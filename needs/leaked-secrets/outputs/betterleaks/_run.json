@@ -2,13 +2,13 @@
  "need": "leaked-secrets",
  "tool": "betterleaks",
  "version": "2.0.3",
- "inputs_hash": "293e71d3a071e9f8",
- "tool_hash": "1a8850c42bb27e51",
- "status": "failed on every input",
+ "inputs_hash": "1ae669322d52b032",
+ "tool_hash": "3457daa931fc7d6f",
+ "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 0.026,
-   "exit": 126
+   "seconds": 0.612,
+   "exit": 0
   }
  },
  "network": "none"

@@ -1,0 +1,49 @@
+
+/scratch/repo/.npmrc
+  1:33  error  [Npmrc_authToken] found npmrc authToken: ****************************************    @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-npm
+  1:33  error  [NPM_ACCESS_TOKEN] found npm access token: ****************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-npm
+
+/scratch/repo/app/alerts.env
+  1:14  error  [IncomingWebhook] found Slack Incoming Webhook: *******************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-slack
+
+/scratch/repo/app/claude.py
+  1:38  error  [ANTHROPIC_API_KEY] found Anthropic Claude API key: ************************************************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-anthropic
+
+/scratch/repo/app/hf.py
+  1:13  error  [HUGGINGFAC[masked]] found Hugging Face User Access Token: *************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-huggingface
+
+/scratch/repo/app/llm.ts
+  1:37  error  [OPENAI_TOKEN] found OpenAI API token: ********************************************************************************************************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-openai
+
+/scratch/repo/app/mail.rb
+  1:28  error  [SENDGRID_KEY] found Sendgrid api key: *********************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-sendgrid
+
+/scratch/repo/app/notify.js
+  1:29  error  [SLACK_TOKEN] found slack token: ********************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-slack
+
+/scratch/repo/app/payments.py
+  3:18  error  [STRIPE_SECRET_KEY_LIVE] found Stripe Live Secret Key: ***********************************************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-stripe
+
+/scratch/repo/app/telegram.py
+  1:7  error  [TELEGRAM_BOT_TOKEN] found Telegram bot token: **********************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-telegram
+
+/scratch/repo/ci/bot.yml
+  2:10  error  [GITHUB_TOKEN] found GitHub Token(***********************************): *********************************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-github
+
+/scratch/repo/config/database.yml
+  2:7  error  [PostgreSQLConnection] found PostgreSQL connection string: ****************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-database-connection-string
+
+/scratch/repo/config/gitlab.toml
+  1:9  error  [GITLAB_PERSONAL_ACCESS_TOKEN] found GitLab Personal Access Token: **************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-gitlab
+
+/scratch/repo/deploy/credentials.ini
+  3:24  error  [AWSSecretAccessKey] found AWS Secret Access Key: ****************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-aws
+
+/scratch/repo/publish/pypirc
+  3:11  error  [PYPI_API_TOKEN] found PyPI API token: **************************************************************************************************************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-pypi
+
+/scratch/repo/scripts/release.sh
+  2:20  error  [GITHUB_TOKEN] found GitHub Token(*****************************): ****************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-github
+
+✖ 16 problems (16 errors, 0 warnings, 0 infos)
+

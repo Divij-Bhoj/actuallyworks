@@ -5,7 +5,7 @@
  "sentence": "Find the keys, tokens and passwords committed to a git repo, including deleted ones, without crying wolf.",
  "order": 9,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
  "inputs": "One small git repo with 24 fake keys in its files, 6 more that were deleted but are still in the history, and 24 harmless files that look a little like secrets (checksums, public keys, documentation examples).",
  "limits": [
   "The keys are fake and random. Several tools can check with the service whether a key works; with the network off, that is not tested.",
@@ -42,7 +42,7 @@
    ],
    "winner": "gitleaks",
    "tied": [],
-   "because": "nothing below 87.5% (its weakest: planted keys found); next was Kingfisher at 75% on planted keys found"
+   "because": "nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone"
   },
   {
    "id": "files",
@@ -53,7 +53,7 @@
    ],
    "winner": "gitleaks",
    "tied": [],
-   "because": "nothing below 87.5% (its weakest: planted keys found); next was Kingfisher at 75% on planted keys found"
+   "because": "nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone"
   }
  ],
  "most_starred": {
@@ -61,6 +61,7 @@
   "stars": 32204,
   "won": true,
   "tied": false,
+  "slower": false,
   "how": "Won"
  },
  "tools": [
@@ -93,8 +94,8 @@
    },
    "seconds": 0.34,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
-   "inputs_hash": "293e71d3a071e9f8",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
+   "inputs_hash": "1ae669322d52b032",
    "tool_hash": "0266a485b84366a0",
    "check_hash": "eafbe97d14617059",
    "too_big": [],
@@ -136,10 +137,10 @@
      "of": 24
     }
    },
-   "seconds": 8.71,
+   "seconds": 8.48,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
-   "inputs_hash": "293e71d3a071e9f8",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
+   "inputs_hash": "1ae669322d52b032",
    "tool_hash": "65f93694beeadf3d",
    "check_hash": "eafbe97d14617059",
    "too_big": [],
@@ -168,20 +169,44 @@
    "stars": 3732,
    "about": "",
    "install": "brew install betterleaks",
-   "command": "betterleaks git \"$IN\" --report-format json --report-path \"$OUT\" --exit-code 0",
+   "command": "betterleaks git \"$IN\" --silent --output /tmp/r.json --exit-code 0 && cp /tmp/r.json \"$OUT\"",
    "tuned": false,
    "note": "",
    "caveats": [],
-   "status": "failed on every input",
-   "scores": null,
-   "seconds": null,
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 22,
+     "of": 24
+    },
+    "history": {
+     "value": 6,
+     "of": 6
+    },
+    "quiet": {
+     "value": 20,
+     "of": 24
+    }
+   },
+   "seconds": 0.61,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
-   "inputs_hash": "293e71d3a071e9f8",
-   "tool_hash": "1a8850c42bb27e51",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
+   "inputs_hash": "1ae669322d52b032",
+   "tool_hash": "3457daa931fc7d6f",
    "check_hash": "eafbe97d14617059",
    "too_big": [],
-   "details": {}
+   "details": {
+    "missed": [
+     "app/telegram.py",
+     "config/basic.conf"
+    ],
+    "false_alarms": [
+     "docs/aws-example.md",
+     "docs/env.sample",
+     "tests/test_login.py",
+     "docs/webhook.md"
+    ]
+   }
   },
   {
    "id": "detect-secrets",
@@ -207,10 +232,10 @@
      "of": 24
     }
    },
-   "seconds": 0.3,
+   "seconds": 0.42,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
-   "inputs_hash": "293e71d3a071e9f8",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
+   "inputs_hash": "1ae669322d52b032",
    "tool_hash": "adf13baacea88e5d",
    "check_hash": "eafbe97d14617059",
    "too_big": [],
@@ -264,10 +289,10 @@
      "of": 24
     }
    },
-   "seconds": 5.78,
+   "seconds": 5.69,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
-   "inputs_hash": "293e71d3a071e9f8",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
+   "inputs_hash": "1ae669322d52b032",
    "tool_hash": "6397fb7f9c112f5c",
    "check_hash": "eafbe97d14617059",
    "too_big": [],
@@ -296,16 +321,45 @@
    "tuned": false,
    "note": "Scans the current files by design, not the history.",
    "caveats": [],
-   "status": "install failed",
-   "scores": null,
-   "seconds": null,
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 15,
+     "of": 24
+    },
+    "history": null,
+    "quiet": {
+     "value": 24,
+     "of": 24
+    }
+   },
+   "seconds": 0.14,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
-   "inputs_hash": "293e71d3a071e9f8",
-   "tool_hash": "58c38925e1203bbf",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
+   "inputs_hash": "1ae669322d52b032",
+   "tool_hash": "305c380e0b738270",
    "check_hash": "eafbe97d14617059",
    "too_big": [],
-   "details": {}
+   "details": {
+    "missed": [
+     "infra/main.tf",
+     "app/maps.html",
+     "keys/server.key",
+     "keys/deploy_ed25519",
+     "app/twilio.php",
+     "app/session.go",
+     "app/generic.py",
+     "app/azure.cs",
+     "config/basic.conf",
+     "old/aws.env",
+     "old/token.txt",
+     "old/id_rsa",
+     "old/stripe.js",
+     "old/slack.py",
+     "old/npm.txt"
+    ],
+    "false_alarms": []
+   }
   },
   {
    "id": "ripsecrets",
@@ -331,10 +385,10 @@
      "of": 24
     }
    },
-   "seconds": 0.08,
+   "seconds": 0.09,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
-   "inputs_hash": "293e71d3a071e9f8",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276377001",
+   "inputs_hash": "1ae669322d52b032",
    "tool_hash": "5dafa6196738fec2",
    "check_hash": "eafbe97d14617059",
    "too_big": [],

@@ -1,0 +1,4 @@
+app@1.0.0 /app
++-- @secretlint/secretlint-rule-preset-recommend@13.1.0
+`-- secretlint@15.4.0
+

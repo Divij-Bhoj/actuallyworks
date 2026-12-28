@@ -1,4 +1,4 @@
-$ docker build  (15s, exit 0)
+$ docker build  (14s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
@@ -24,27 +24,27 @@ $ docker build  (15s, exit 0)
 
 #6 [1/8] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 #6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 done
+#6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
 #6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
-#6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.5s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
-#6 DONE 1.4s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
+#6 DONE 1.2s
 
 #7 [2/8] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git >/dev/null
-#7 2.490 debconf: unable to initialize frontend: Dialog
-#7 2.490 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.490 debconf: falling back to frontend: Readline
-#7 2.490 debconf: unable to initialize frontend: Readline
-#7 2.490 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
-#7 2.490 debconf: falling back to frontend: Teletype
-#7 2.494 debconf: unable to initialize frontend: Teletype
-#7 2.495 debconf: (This frontend requires a controlling tty.)
-#7 2.495 debconf: falling back to frontend: Noninteractive
-#7 DONE 9.9s
+#7 2.398 debconf: unable to initialize frontend: Dialog
+#7 2.398 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.398 debconf: falling back to frontend: Readline
+#7 2.398 debconf: unable to initialize frontend: Readline
+#7 2.398 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
+#7 2.398 debconf: falling back to frontend: Teletype
+#7 2.403 debconf: unable to initialize frontend: Teletype
+#7 2.403 debconf: (This frontend requires a controlling tty.)
+#7 2.403 debconf: falling back to frontend: Noninteractive
+#7 DONE 8.8s
 
 #8 [3/8] WORKDIR /app
 #8 DONE 0.0s
@@ -53,8 +53,8 @@ $ docker build  (15s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/8] RUN mkdir -p /opt/tool && cd /opt/tool && curl -fsSL --retry 3 -o 'trufflehog_3.101.0_linux_amd64.tar.gz' 'https://github.com/trufflesecurity/trufflehog/releases/download/v3.101.0/trufflehog_3.101.0_linux_amd64.tar.gz' && sha256sum 'trufflehog_3.101.0_linux_amd64.tar.gz' | tee /installed.txt
-#10 0.412 6e23e5a51c4be627243c31300c3b00f0aa8582d8de691c6be1d0a0b4e4108b67  trufflehog_3.101.0_linux_amd64.tar.gz
-#10 DONE 0.8s
+#10 0.599 6e23e5a51c4be627243c31300c3b00f0aa8582d8de691c6be1d0a0b4e4108b67  trufflehog_3.101.0_linux_amd64.tar.gz
+#10 DONE 1.0s
 
 #11 [6/8] RUN cd /opt/tool && tar xzf 'trufflehog_3.101.0_linux_amd64.tar.gz' && find . -type f -perm -u+x ! -name '*.so*' -exec ln -sf "$PWD/{}" /usr/local/bin/ ;
 #11 DONE 0.8s
@@ -67,13 +67,14 @@ $ docker build  (15s, exit 0)
 
 #14 exporting to image
 #14 exporting layers
-#14 exporting layers 1.3s done
-#14 writing image sha256:5fd67f5fa8df9cab4e01279528b9b6745ab5437ff1c2583a9aed929b7a4cf552 done
+#14 exporting layers 1.2s done
+#14 writing image sha256:1530b11ae2872bf70c9638b5bef1e73edeeaf008e2e985d556ba2d947807fe5e done
+#14 naming to docker.io/library/aw-leaked-secrets-trufflehog
 #14 naming to docker.io/library/aw-leaked-secrets-trufflehog done
-#14 DONE 1.3s
+#14 DONE 1.2s
 
 $ docker run --network none  (exit 0)
 
 --- repo
-{"level":"info-0","ts":"2026-12-28T10:25:46Z","logger":"trufflehog","msg":"running source","source_name":"trufflehog - git","source_type":"SOURCE_TYPE_GIT","source_id":1,"job_id":1,"source_manager_worker_id":"dQodk","with_units":true}
-{"level":"info-0","ts":"2026-12-28T10:25:53Z","logger":"trufflehog","msg":"finished scanning","chunks":57,"bytes":11846,"verified_secrets":0,"unverified_secrets":22,"scan_duration":"7.049413635s","trufflehog_version":"3.101.0","verification_caching":{"Hits":0,"Misses":23,"HitsWasted":0,"AttemptsSaved":0,"VerificationTimeSpentMS":10255}}
+{"level":"info-0","ts":"2026-12-28T10:32:46Z","logger":"trufflehog","msg":"running source","source_name":"trufflehog - git","source_type":"SOURCE_TYPE_GIT","source_id":1,"job_id":1,"source_manager_worker_id":"mNveg","with_units":true}
+{"level":"info-0","ts":"2026-12-28T10:32:53Z","logger":"trufflehog","msg":"finished scanning","chunks":57,"bytes":11846,"verified_secrets":0,"unverified_secrets":22,"scan_duration":"7.049768493s","trufflehog_version":"3.101.0","verification_caching":{"Hits":0,"Misses":23,"HitsWasted":0,"AttemptsSaved":0,"VerificationTimeSpentMS":10264}}

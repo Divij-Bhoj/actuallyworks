@@ -2,12 +2,12 @@
  "need": "leaked-secrets",
  "tool": "kingfisher",
  "version": "2.25.0",
- "inputs_hash": "293e71d3a071e9f8",
+ "inputs_hash": "1ae669322d52b032",
  "tool_hash": "6397fb7f9c112f5c",
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 5.784,
+   "seconds": 5.689,
    "exit": 0
   }
  },
