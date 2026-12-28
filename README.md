@@ -3,9 +3,22 @@
 Awesome lists tell you what exists. This tells you what works.
 
 <!-- headline:start -->
+**The most-starred tool won 1 of 8 tests.** In 3 more it matched the winner's scores but took longer.
 <!-- headline:end -->
 
 <!-- table:start -->
+| If you need to… | Use | Because | Tools run | Its stars | How the most-starred one did |
+|---|---|---|--:|--:|---|
+| [Turn a PDF into Markdown](needs/pdf-to-markdown/) | **[docling](https://github.com/docling-project/docling)** | Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, LiteParse, got 75% on footnotes and page breaks | 12 | 73k | markitdown (205k): No. 7 of 7. 0% on rows with every cell right |
+| [Shrink command output for coding agents](needs/command-output/) | **[headroom](https://github.com/headroomlabs-ai/headroom)** | 31.9% tokens saved. The next best, tokenfold, got 9.8% | 7 | 83k | rtk (91k): 87.5% on planted facts kept |
+| [Convert Word files to PDF without an office suite](needs/word-to-pdf/) | **[docxide-pdf](https://github.com/sverrejb/docxide-pdf)** | Nothing below 96.9% (its weakest: likeness to the reference). Others matched it, and it was the quickest at 0.02 s per file | 8 | 36 | docx4j (2.4k): as good as the winner, but slower (4.02 s against 0.02 s) |
+| [Turn HTML into Markdown](needs/html-to-markdown/) | **[pandoc](https://github.com/jgm/pandoc)** | Full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters | 8 | 47k | markitdown (205k): No. 5 of the 8. 33.3% on literal characters |
+| [Pull the article out of a cluttered web page](needs/article-text/) | **[defuddle](https://github.com/kepano/defuddle)** | Nothing below 85.7% (its weakest: clutter left out). The next best, goose3, got 90.8% on article sentences kept | 8 | 11k | newspaper3k (15k): No. 3 of the 8. 77.6% on clutter left out |
+| [Read the text on a receipt](needs/receipt-ocr/) | **[RapidOCR](https://github.com/RapidAI/RapidOCR)** | Nothing below 98.4% (its weakest: items read from photos). Others matched it, and it was the quickest at 2.25 s per file | 7 | 8.9k | PaddleOCR (95k): as good as the winner, but slower (4.85 s against 2.25 s) |
+| [Find leaked keys and passwords in a git repo](needs/leaked-secrets/) | **[gitleaks](https://github.com/gitleaks/gitleaks)** | Nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone | 7 | 32k | Won |
+| [Find unused code and packages in a TypeScript project](needs/unused-code/) | **[Fallow](https://github.com/fallow-rs/fallow)** | Full marks on every check. Others matched it, and it was the quickest at 0.21 s per file | 6 | 5.6k | Knip (13k): as good as the winner, but slower (0.62 s against 0.21 s) |
+
+Last run 28 December 2026.
 <!-- table:end -->
 
 ![A PDF invoice, and what two tools made of it](site/picture.png)
@@ -41,6 +54,7 @@ python3 run.py html-to-markdown
 [Open a request](https://github.com/Divij-Bhoj/actuallyworks/issues/new?template=request-a-test.yml). The one with the most 👍 goes next.
 
 <!-- requests:start -->
+No requests yet.
 <!-- requests:end -->
 
 To add a tool, [change five lines](CONTRIBUTING.md). The test runs on your pull request and posts the score.

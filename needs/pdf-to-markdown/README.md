@@ -1,0 +1,76 @@
+# PDF to Markdown
+
+Turn a PDF into Markdown that keeps the text in order, the tables as tables and the headings as headings.
+
+- **For Markdown with tables and headings: [docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, LiteParse, got 75% on footnotes and page breaks.
+- **For plain text in the right order: [docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, markitdown, got 75% on footnotes and page breaks.
+- **For scanned pages: [marker](https://github.com/datalab-to/marker).** 100% scanned sentences. Others matched it, and it was the quickest at 6.15 s per file.
+
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648).
+
+## Scores
+
+| Tool | Version | Stars | Sentence order | Table rows kept together | Rows with every cell right | Headings marked | Rows beside merged cells | Footnotes and page breaks | Scanned sentences | Hindi sentences | Seconds |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| [docling](https://github.com/docling-project/docling) | 2.159.2 | 73k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 7/8 | 8/8 | 6/6 | 12.9 |
+| [LiteParse](https://github.com/run-llama/liteparse) | 2.26.0 | 14k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | 3/8 | 6/6 | 0.14 |
+| [marker](https://github.com/datalab-to/marker) | 2.2.1 | 41k | 66/66 | 13/13 | 13/13 | 6/7 | 8/8 | 6/8 | 8/8 | 6/6 | 6.2 |
+| [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) | 2.3 | 2.3k | 49/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | – | 3/6 | 0.80 |
+| [MinerU](https://github.com/opendatalab/MinerU) | 4.5.6 | 88k | 66/66 | 13/13 | 13/13 | 4/7 | 8/8 | 6/8 | 8/8 | 6/6 | 15.6 |
+| [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) | 2.7.0 | 31k | 66/66 | 13/13 | 7/13 | 6/7 | 8/8 | 6/8 | – | 3/6 | 0.85 |
+| [markitdown](https://github.com/microsoft/markitdown) | 0.1.10 | 205k | 66/66 | 13/13 | 0/13 | 0/7 | 8/8 | 6/8 | – | 3/6 | 0.32 |
+| [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) | 5.16.1 | 891 | 66/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.05 |
+| pdftotext | 25.03 | – | 60/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.01 |
+| [pypdf](https://github.com/py-pdf/pypdf) | 7.4.2 | 10k | 66/66 | 13/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
+| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | 20260107 | 7.1k | 66/66 | 4/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
+| [pdfplumber](https://github.com/jsvine/pdfplumber) | 0.11.11 | 11k | 25/66 | 13/13 | – | – | – | 6/8 | – | 2/6 | 0.12 |
+
+– means the tool doesn't offer this. It is not a failure.
+
+- **Sentence order:** Pairs of sentences on a two-column page that come out in reading order.
+- **Table rows kept together:** Every value of a table row appears, side by side and in order.
+- **Rows with every cell right:** A real table row with each value in its own cell.
+- **Headings marked:** Titles written as Markdown headings.
+- **Rows beside merged cells:** Rows still right in a table with merged cells.
+- **Footnotes and page breaks:** Sentences whole across a page break, and notes kept.
+- **Scanned sentences:** Sentences read from a page that is only a picture.
+- **Hindi sentences:** Sentences exactly right in Devanagari script.
+
+## How some tools were run
+
+- **docling:** Run with PyTorch 2.15. With 2.16, released this month, a plain install can't load its default OCR model (docling issue 6013).
+- **marker:** Runs in its documented default mode for a machine without a graphics card ("fast").
+- **PyMuPDF4LLM:** Can read scans when Tesseract is installed as well. The plain install tested here can't.
+- **pdftotext:** Part of Poppler, which isn't hosted on GitHub, so it has no star count.
+
+## What went in
+
+Seven short PDFs from three producers (Chrome, LibreOffice, ReportLab) - a two-column article, a ruled invoice, a table without lines, a scan, footnotes across a page break, merged cells and a page of Hindi.
+
+## Limits
+
+- Seven short documents is a small sample. Long, messy, real-world PDFs will behave differently.
+- Seconds include starting the program and loading its models, because that is what one conversion costs.
+- Tools that return plain text by design show "–" for tables and headings. That means "doesn't offer this", not "broken".
+
+## Changes made after seeing results
+
+- 28 December 2026: an earlier three-document version of this test was run before this repo existed. Its order check was changed once after results were seen, because the first version missed shuffled columns, and everyone was re-run.
+- 28 December 2026: four documents and four measures were added, and HTML tables were accepted alongside pipe tables, before any tool was run on them. The rules for picking winners were written knowing the earlier three-document results.
+
+## Not tested
+
+- **[Unstructured](https://github.com/Unstructured-IO/unstructured):** Splits documents into typed elements rather than writing Markdown.
+- **[Xberg](https://github.com/xberg-io/xberg):** Not tested yet. Next in line.
+
+## Repeat it
+
+With Docker and Python 3 installed:
+
+```bash
+python3 run.py pdf-to-markdown
+```
+
+Add a tool's name to run only that one, such as `python3 run.py pdf-to-markdown docling`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+
+<sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>

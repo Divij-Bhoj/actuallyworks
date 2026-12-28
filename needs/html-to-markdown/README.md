@@ -1,0 +1,65 @@
+# HTML to Markdown
+
+Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.
+
+- **For keeping the whole structure: [pandoc](https://github.com/jgm/pandoc).** Full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters.
+- **For tables: [pandoc](https://github.com/jgm/pandoc).** 100% table rows. Others matched it, and it was the quickest at 0.02 s per file.
+
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/html-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277209727).
+
+## Scores
+
+| Tool | Version | Stars | Headings | List items | Table rows | Code | Links | Literal characters | Seconds |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| [pandoc](https://github.com/jgm/pandoc) | 3.15 | 47k | 13/13 | 13/13 | 11/11 | 4/4 | 6/6 | 6/6 | 0.02 |
+| [html-to-markdown (Go) + table option](https://github.com/JohannesKaufmann/html-to-markdown) *(tuned)* | 2.5.3 | 3.9k | 13/13 | 13/13 | 11/11 | 4/4 | 6/6 | 6/6 | 0.01 |
+| [html-to-markdown (Xberg)](https://github.com/xberg-io/html-to-markdown) | 4.2.1 | 907 | 12/13 | 11/13 | 11/11 | 4/4 | 6/6 | 5/6 | 0.04 |
+| [node-html-markdown](https://github.com/crosstype/node-html-markdown) | 2.0.0 | 272 | 13/13 | 9/13 | 11/11 | 4/4 | 5/6 | 5/6 | 0.08 |
+| [html2text](https://github.com/Alir3z4/html2text) | 2025.4.15 | 2.2k | 13/13 | 13/13 | 10/11 | 4/4 | 5/6 | 3/6 | 0.03 |
+| [turndown + GFM plugin](https://github.com/mixmark-io/turndown) *(tuned)* | 7.2.5 | 12k | 13/13 | 11/13 | 4/11 | 4/4 | 6/6 | 5/6 | 0.07 |
+| [markitdown](https://github.com/microsoft/markitdown) | 0.1.10 | 205k | 13/13 | 11/13 | 10/11 | 4/4 | 6/6 | 2/6 | 0.30 |
+| [markdownify](https://github.com/matthewwithanm/python-markdownify) | 1.2.4 | 2.3k | 13/13 | 11/13 | 10/11 | 4/4 | 5/6 | 2/6 | 0.11 |
+| [html-to-markdown (Go)](https://github.com/JohannesKaufmann/html-to-markdown) | 2.5.3 | 3.9k | 13/13 | 13/13 | 0/11 | 4/4 | 6/6 | 6/6 | 0.01 |
+| [turndown](https://github.com/mixmark-io/turndown) | 7.2.5 | 12k | 13/13 | 11/13 | 0/11 | 4/4 | 6/6 | 5/6 | 0.08 |
+
+– means the tool doesn't offer this. It is not a failure.
+
+- **Headings:** Right level and right words.
+- **List items:** Right kind of list, right depth, right words.
+- **Table rows:** Every cell of the row right, in a Markdown table.
+- **Code:** Code blocks exact to the space, and inline code kept as code.
+- **Links:** Right words and right address, including awkward addresses.
+- **Literal characters:** Text such as *all* or snake_case still reads the same.
+
+## How some tools were run
+
+- **pandoc:** Asked for GitHub-style Markdown (gfm), because its own Markdown dialect isn't what most readers mean by Markdown.
+- **html-to-markdown (Go) + table option:** The same tool with --plugin-table. Shown for comparison; tuned runs can't win.
+- **turndown + GFM plugin:** The same tool with
+
+## What went in
+
+Five small HTML pages - a how-to guide, release notes, a table with no header row, text full of characters Markdown treats as formatting, and untidy HTML exported from an editor.
+
+## Limits
+
+- Five hand-written pages, not a sample of the live web.
+- The output is read back with a Markdown parser, so any valid style of Markdown counts. HTML tables left inside the Markdown don't count as converted.
+- Seconds include starting the program.
+
+## Changes made after seeing results
+
+- 28 December 2026: the first results marked links wrong when their text wrapped onto a new line, and headings wrong when a curly apostrophe became a straight one. Both were faults in the check, found by reading pandoc's and html2text's output. They were fixed and everyone was scored again.
+- 28 December 2026: a second run of the Go html-to-markdown with its table option was added after seeing that the default leaves tables out. It is marked as tuned and can't win.
+
+## Repeat it
+
+With Docker and Python 3 installed:
+
+```bash
+python3 run.py html-to-markdown
+```
+
+Add a tool's name to run only that one, such as `python3 run.py html-to-markdown pandoc`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+
+<sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>

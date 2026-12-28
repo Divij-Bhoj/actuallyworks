@@ -5,7 +5,7 @@
  "sentence": "Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.",
  "order": 3,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376855",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277209727",
  "inputs": "Six Word files - a letter, an invoice with merged cells, a report with lists and page numbers, a two-column brochure with a picture, a timetable that turns landscape and runs over a page, and a page in four alphabets.",
  "limits": [
   "LibreOffice's rendering is the reference. It is not the truth, and Word may lay the same file out differently. A tool that copies Word more closely than LibreOffice does can lose points here.",
@@ -31,7 +31,7 @@
   },
   {
    "id": "look",
-   "label": "Looks like the reference",
+   "label": "Likeness to the reference",
    "about": "Picture similarity to LibreOffice's pages, ignoring blank areas",
    "unit": "%"
   }
@@ -48,7 +48,7 @@
    ],
    "winner": "docxide-pdf",
    "tied": [],
-   "because": "nothing below 96.9% (its weakest: looks like the reference). Others matched it, and it was the quickest at 0.02 s per file"
+   "because": "nothing below 96.9% (its weakest: likeness to the reference). Others matched it, and it was the quickest at 0.02 s per file"
   }
  ],
  "most_starred": {

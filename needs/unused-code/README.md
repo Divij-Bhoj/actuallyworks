@@ -1,0 +1,64 @@
+# Unused code and packages in TypeScript
+
+Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.
+
+- **For files, exports and packages together: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Others matched it, and it was the quickest at 0.21 s per file.
+- **For unused exports: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Others matched it, and it was the quickest at 0.21 s per file.
+- **For unused packages: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Others matched it, and it was the quickest at 0.21 s per file.
+
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/unused-code/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321).
+
+## Scores
+
+| Tool | Version | Stars | Dead files found | Dead exports found | Unused packages found | Live code left alone | Seconds |
+|---|---|--:|--:|--:|--:|--:|--:|
+| [Fallow](https://github.com/fallow-rs/fallow) | 4.1.0 | 5.6k | 6/6 | 8/8 | 6/6 | 18/18 | 0.21 |
+| [Knip](https://github.com/webpro-nl/knip) | 6.59.0 | 13k | 6/6 | 8/8 | 6/6 | 18/18 | 0.62 |
+| [unimported](https://github.com/smeijer/unimported) | 1.31.1 | 2.0k | 6/6 | – | 4/6 | 14/18 | 0.68 |
+| [depcheck](https://github.com/depcheck/depcheck) | 1.4.7 | 4.9k | – | – | 6/6 | 17/18 | 0.50 |
+| [ts-prune](https://github.com/nadeesha/ts-prune) | 0.10.3 | 2.1k | – | 8/8 | – | 16/18 | 0.75 |
+| [ts-unused-exports](https://github.com/pzavolinsky/ts-unused-exports) | 11.0.1 | 796 | – | 7/8 | – | 15/18 | 0.28 |
+
+– means the tool doesn't offer this. It is not a failure.
+
+- **Dead files found:** Files nothing reaches, including two that only import each other.
+- **Dead exports found:** Functions, constants and types exported but never imported.
+- **Unused packages found:** Listed in package.json, used nowhere.
+- **Live code left alone:** Things in use that were not flagged.
+
+## How some tools were run
+
+- **unimported:** Looks at files and packages, not exports. The project is archived.
+- **depcheck:** Looks at packages only, by design. The project is archived, and still widely installed.
+- **ts-prune:** Looks at exports only, by design. The last release is from 2021.
+- **ts-unused-exports:** Looks at exports only in its default mode.
+
+## What went in
+
+One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.
+
+## Limits
+
+- One small project with no framework. Tools that know many frameworks can't show that here.
+- No configuration was written for any tool. Most of them get better with a few lines of it.
+- The installed packages are empty stand-ins with the right names, so nothing had to be downloaded.
+
+## Changes made after seeing results
+
+- 28 December 2026: Knip was first marked down for calling @types/express unused. It was right: our stand-in for express wrongly said it came with its own types. The stand-ins now match the real packages, and everyone was run again.
+
+## Not tested
+
+- **[tsr](https://github.com/line/tsr):** Has to be told every entry point by hand, and the project is archived.
+
+## Repeat it
+
+With Docker and Python 3 installed:
+
+```bash
+python3 run.py unused-code
+```
+
+Add a tool's name to run only that one, such as `python3 run.py unused-code fallow`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+
+<sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>

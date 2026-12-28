@@ -1,0 +1,65 @@
+# Read a photographed receipt
+
+Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.
+
+- **For photographed receipts: [RapidOCR](https://github.com/RapidAI/RapidOCR).** Nothing below 98.4% (its weakest: items read from photos). Others matched it, and it was the quickest at 2.25 s per file.
+- **For clean prints: [RapidOCR](https://github.com/RapidAI/RapidOCR).** 100% items read from clean prints. Others matched it, and it was the quickest at 2.25 s per file.
+
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/receipt-ocr/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276763757).
+
+## Scores
+
+| Tool | Version | Stars | Items read from clean prints | Items read from photos | Totals | Seconds |
+|---|---|--:|--:|--:|--:|--:|
+| [RapidOCR](https://github.com/RapidAI/RapidOCR) | 3.10.1 | 8.9k | 62/62 | 61/62 | 16/16 | 2.2 |
+| [docTR](https://github.com/mindee/doctr) | 1.2.0 | 6.5k | 61/62 | 62/62 | 16/16 | 11.6 |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 3.8.0 | 95k | 62/62 | 61/62 | 16/16 | 4.8 |
+| [Tesseract, one block](https://github.com/tesseract-ocr/tesseract) *(tuned)* | 5.5.0 | 78k | 57/62 | 56/62 | 15/16 | 0.53 |
+| [ocrs](https://github.com/robertknight/ocrs) | 0.14.0 | 1.9k | 51/62 | 59/62 | 14/16 | 1.2 |
+| [Tesseract.js](https://github.com/naptha/tesseract.js) | 7.0.0 | 39k | 52/62 | 47/62 | 14/16 | 0.73 |
+| [EasyOCR](https://github.com/JaidedAI/EasyOCR) | 1.7.2 | 30k | 49/62 | 42/62 | 13/16 | 7.2 |
+| [Tesseract](https://github.com/tesseract-ocr/tesseract) | 5.5.0 | 78k | 58/62 | 0/62 | 9/16 | 0.32 |
+
+– means the tool doesn't offer this. It is not a failure.
+
+- **Items read from clean prints:** Name and price both exactly right.
+- **Items read from photos:** The same receipts after bending, tilt, blur and noise.
+- **Totals:** Total and card payment both right, prints and photos.
+
+## How some tools were run
+
+- **PaddleOCR:** Run with PaddlePaddle 3.2.2, as its maintainers advise. The current 3.3.1 crashes on ordinary processors (PaddleOCR issue 18162).
+- **Tesseract, one block:** The same tool told that the picture is one block of text (--psm 6), which is what Tesseract.js assumes. Shown for comparison; tuned runs can't win.
+- **Tesseract:** The version Debian ships. The project publishes no Linux binaries of its own.
+
+## What went in
+
+Eight made-up shop receipts in eight typefaces, each once as a clean print and once "photographed" - bent, tilted, unevenly lit, blurred and noisy.
+
+## Limits
+
+- The photographs are simulated. Real ones add creases, faded ink, fingers and shadows.
+- All receipts are in English with Latin letters.
+- The check asks whether each name and price was read, not whether they were kept on the same line.
+- Seconds include loading the models. A long-running program would be faster per receipt.
+
+## Changes made after seeing results
+
+- 28 December 2026: a second Tesseract run with --psm 6 was added after seeing that its default drops the price column of a bent receipt. It is marked as tuned and can't win.
+- 28 December 2026: PaddleOCR crashed on every picture with the newest PaddlePaddle, so it was run again with 3.2.2, the version its maintainers advise.
+
+## Not tested
+
+- **[Surya](https://github.com/datalab-to/surya):** Needs a separate model server (llama.cpp or vLLM) and a 1.4 GB vision model, too slow to compare fairly on two CPU cores.
+
+## Repeat it
+
+With Docker and Python 3 installed:
+
+```bash
+python3 run.py receipt-ocr
+```
+
+Add a tool's name to run only that one, such as `python3 run.py receipt-ocr rapidocr`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+
+<sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>
