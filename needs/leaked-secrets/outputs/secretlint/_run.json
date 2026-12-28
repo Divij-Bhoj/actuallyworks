@@ -2,12 +2,12 @@
  "need": "leaked-secrets",
  "tool": "secretlint",
  "version": "15.4.0",
- "inputs_hash": "1131acac4e099314",
+ "inputs_hash": "b5746fb448ee09ab",
  "tool_hash": "305c380e0b738270",
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 0.172,
+   "seconds": 0.144,
    "exit": 0
   }
  },

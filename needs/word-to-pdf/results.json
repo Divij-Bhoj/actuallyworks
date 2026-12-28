@@ -5,10 +5,10 @@
  "sentence": "Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.",
  "order": 3,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
  "inputs": "Six Word files - a letter, an invoice with merged cells, a report with lists and page numbers, a two-column brochure with a picture, a timetable that turns landscape and runs over a page, and a page in four alphabets.",
  "limits": [
-  "The likeness score is strict about position. A page that looks right but sits a few millimetres higher, as dxpdf's do, loses a lot of it.",
+  "The likeness score is strict about position. A page that looks right but sits a few millimetres higher, as some of dxpdf's do, loses a lot of it.",
   "LibreOffice's rendering is the reference. It is not the truth, and Word may lay the same file out differently. A tool that copies Word more closely than LibreOffice does can lose points here.",
   "The files were written by a program (python-docx), so they are tidier than files people have edited for years.",
   "Every tool had the same fonts installed as the reference (Liberation and DejaVu)."

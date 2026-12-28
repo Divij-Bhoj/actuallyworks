@@ -5,7 +5,7 @@
  "sentence": "Get the article from a web page, all of it, without the menus, ads, comments and cookie notices.",
  "order": 5,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
  "inputs": "Eight hand-written pages built in eight different ways, from tidy HTML5 to nested unnamed boxes, line breaks instead of paragraphs, and tables for layout. One is in Spanish.",
  "limits": [
   "The pages are made up, so every sentence can be labelled. Real sites are bigger, stranger and often need JavaScript first.",
@@ -164,7 +164,7 @@
   },
   {
    "id": "defuddle",
-   "name": "defuddle",
+   "name": "Defuddle",
    "repo": "kepano/defuddle",
    "version": "0.19.13",
    "stars": 10605,
@@ -200,7 +200,7 @@
   },
   {
    "id": "trafilatura",
-   "name": "trafilatura",
+   "name": "Trafilatura",
    "repo": "adbar/trafilatura",
    "version": "2.4.0",
    "stars": 7393,

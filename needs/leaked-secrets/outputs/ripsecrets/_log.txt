@@ -1,18 +1,15 @@
-$ docker build  (17s, exit 0)
+$ docker build  (15s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
 #1 transferring dockerfile: 914B done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/debian:trixie-slim
-#2 ...
+#2 [auth] library/debian:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/debian:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/debian:trixie-slim
-#2 DONE 1.0s
+#3 [internal] load metadata for docker.io/library/debian:trixie-slim
+#3 DONE 0.3s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -27,25 +24,24 @@ $ docker build  (17s, exit 0)
 #6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
 #6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 14.68MB / 29.93MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.5s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 7.34MB / 29.93MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 27.26MB / 29.93MB 0.3s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
-#6 DONE 1.4s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.5s done
+#6 DONE 1.0s
 
 #7 [2/8] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git >/dev/null
-#7 2.747 debconf: unable to initialize frontend: Dialog
-#7 2.747 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.747 debconf: falling back to frontend: Readline
-#7 2.747 debconf: unable to initialize frontend: Readline
-#7 2.747 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
-#7 2.747 debconf: falling back to frontend: Teletype
-#7 2.751 debconf: unable to initialize frontend: Teletype
-#7 2.751 debconf: (This frontend requires a controlling tty.)
-#7 2.751 debconf: falling back to frontend: Noninteractive
-#7 DONE 11.3s
+#7 2.180 debconf: unable to initialize frontend: Dialog
+#7 2.180 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.180 debconf: falling back to frontend: Readline
+#7 2.180 debconf: unable to initialize frontend: Readline
+#7 2.180 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
+#7 2.180 debconf: falling back to frontend: Teletype
+#7 2.183 debconf: unable to initialize frontend: Teletype
+#7 2.183 debconf: (This frontend requires a controlling tty.)
+#7 2.183 debconf: falling back to frontend: Noninteractive
+#7 DONE 6.3s
 
 #8 [3/8] WORKDIR /app
 #8 DONE 0.0s
@@ -54,13 +50,13 @@ $ docker build  (17s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/8] RUN mkdir -p /opt/tool && cd /opt/tool && curl -fsSL --retry 3 -o 'ripsecrets-0.1.11-x86_64-unknown-linux-gnu.tar.gz' 'https://github.com/sirwart/ripsecrets/releases/download/v0.1.11/ripsecrets-0.1.11-x86_64-unknown-linux-gnu.tar.gz' && sha256sum 'ripsecrets-0.1.11-x86_64-unknown-linux-gnu.tar.gz' | tee /installed.txt
-#10 0.294 9daf017dfdea242a58f672450a2526f0406211afe9e872c740adc49b42feccf5  ripsecrets-0.1.11-x86_64-unknown-linux-gnu.tar.gz
-#10 DONE 0.3s
+#10 0.232 9daf017dfdea242a58f672450a2526f0406211afe9e872c740adc49b42feccf5  ripsecrets-0.1.11-x86_64-unknown-linux-gnu.tar.gz
+#10 DONE 0.2s
 
 #11 [6/8] RUN cd /opt/tool && tar xzf 'ripsecrets-0.1.11-x86_64-unknown-linux-gnu.tar.gz' && find . -type f -perm -u+x ! -name '*.so*' -exec ln -sf "$PWD/{}" /usr/local/bin/ ;
-#11 0.134 tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
-#11 0.134 tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
-#11 DONE 0.2s
+#11 0.102 tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+#11 0.102 tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+#11 DONE 0.1s
 
 #12 [7/8] COPY setup.sh /setup.sh
 #12 DONE 0.0s
@@ -70,10 +66,10 @@ $ docker build  (17s, exit 0)
 
 #14 exporting to image
 #14 exporting layers
-#14 exporting layers 1.3s done
-#14 writing image sha256:42ddc8c485a371e141b3ba4927badba76568432a6519571d2b8d5713d36501c7 done
+#14 exporting layers 0.3s done
+#14 writing image sha256:47a2c12bfac70a35da6af22f55279f9f2ca95a8c91a7a5858619d1c7eee02d51 done
 #14 naming to docker.io/library/aw-leaked-secrets-ripsecrets done
-#14 DONE 1.3s
+#14 DONE 0.3s
 
 $ docker run --network none  (exit 0)
 

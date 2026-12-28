@@ -5,7 +5,7 @@
  "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
  "order": 2,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
  "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
  "limits": [
   "Eight outputs of a few hundred lines. Longer logs save more.",
@@ -41,7 +41,7 @@
    "most": "saved",
    "winner": "headroom",
    "tied": [],
-   "because": "31.9% tokens saved. The next best, tokenfold, got 9.8%"
+   "because": "31.9% tokens saved. The next best, Tokenfold, got 9.8%"
   },
   {
    "id": "facts",
@@ -49,12 +49,12 @@
    "most": "facts",
    "winner": "lean-ctx",
    "tied": [],
-   "because": "100% planted facts kept. The next best, headroom, got 95%"
+   "because": "100% planted facts kept. The next best, Headroom, got 95%"
   }
  ],
  "most_starred": {
   "tool": "rtk",
-  "stars": 91449,
+  "stars": 91450,
   "won": false,
   "tied": false,
   "slower": false,
@@ -66,7 +66,7 @@
    "name": "rtk",
    "repo": "rtk-ai/rtk",
    "version": "1.4.0",
-   "stars": 91449,
+   "stars": 91450,
    "about": "",
    "install": "https://github.com/rtk-ai/rtk/releases",
    "command": "(rtk $CMD 2>&1 || true) | cat > \"$OUT\"",
@@ -152,7 +152,7 @@
   },
   {
    "id": "headroom",
-   "name": "headroom",
+   "name": "Headroom",
    "repo": "headroomlabs-ai/headroom",
    "version": "0.46.0",
    "stars": 82685,
@@ -322,7 +322,7 @@
   },
   {
    "id": "tokenfold",
-   "name": "tokenfold",
+   "name": "Tokenfold",
    "repo": "snchimata/tokenfold",
    "version": "0.7.0",
    "stars": 926,
@@ -697,7 +697,7 @@
   },
   {
    "id": "logstrip",
-   "name": "logstrip",
+   "name": "LogStrip",
    "repo": "mrwogu/logstrip",
    "version": "2.0.0",
    "stars": 8,

@@ -2,19 +2,19 @@
 
 Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.
 
-- **For saving tokens while keeping at least 38 of 40 facts: [headroom](https://github.com/headroomlabs-ai/headroom).** 31.9% tokens saved. The next best, tokenfold, got 9.8%.
-- **For keeping the most facts: [LeanCTX](https://github.com/yvgude/lean-ctx).** 100% planted facts kept. The next best, headroom, got 95%.
+- **For saving tokens while keeping at least 38 of 40 facts: [Headroom](https://github.com/headroomlabs-ai/headroom).** 31.9% tokens saved. The next best, Tokenfold, got 9.8%.
+- **For keeping the most facts: [LeanCTX](https://github.com/yvgude/lean-ctx).** 100% planted facts kept. The next best, Headroom, got 95%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/command-output/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/command-output/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
 
 ## Scores
 
 | Tool | Version (log) | Stars | Planted facts kept | Tokens saved | Seconds |
 |---|---|--:|--:|--:|--:|
-| [headroom](https://github.com/headroomlabs-ai/headroom) | [0.46.0](outputs/headroom/_log.txt) | 83k | 38/40 | 31.9% | 0.51 |
-| [tokenfold](https://github.com/snchimata/tokenfold) | [0.7.0](outputs/tokenfold/_log.txt) | 926 | 38/40 | 9.8% | 0.22 |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) | [0.46.0](outputs/headroom/_log.txt) | 83k | 38/40 | 31.9% | 0.51 |
+| [Tokenfold](https://github.com/snchimata/tokenfold) | [0.7.0](outputs/tokenfold/_log.txt) | 926 | 38/40 | 9.8% | 0.22 |
 | [LeanCTX](https://github.com/yvgude/lean-ctx) | [3.12.30](outputs/lean-ctx/_log.txt) | 4.1k | 40/40 | 7.9% | 0.16 |
-| [logstrip](https://github.com/mrwogu/logstrip) | [2.0.0](outputs/logstrip/_log.txt) | 8 | 28/40 | 58.6% | 0.12 |
+| [LogStrip](https://github.com/mrwogu/logstrip) | [2.0.0](outputs/logstrip/_log.txt) | 8 | 28/40 | 58.6% | 0.12 |
 | [rtk](https://github.com/rtk-ai/rtk) | [1.4.0](outputs/rtk/_log.txt) | 91k | 35/40 | 32.1% | 0.04 |
 | [tokf](https://github.com/mpecan/tokf) | [0.2.55](outputs/tokf/_log.txt) | 206 | 29/40 | 45.7% | 0.03 |
 | [chop](https://github.com/AgusRdz/chop) | [1.39.6](outputs/chop/_log.txt) | 50 | 37/40 | 13.9% | 0.02 |
@@ -52,9 +52,9 @@ gcc -o player main.o mod_audio.o mod_video.o mod_input.o mod_net.o mod_store.o m
 
 ## How some tools were run
 
-- **headroom:** Used as a library, with the output passed in as a tool message, as its quick start shows.
+- **Headroom:** Used as a library, with the output passed in as a tool message, as its quick start shows.
 - **LeanCTX:** It refuses commands that aren't on its list. docker had to be allowed first, with the command its own message gives.
-- **logstrip:** Made for logs only, as its README says. The git diff in this test isn't its job, and it returned nothing for it.
+- **LogStrip:** Made for logs only, as its README says. The git diff in this test isn't its job, and it returned nothing for it.
 
 ## What went in
 

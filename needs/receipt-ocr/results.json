@@ -5,7 +5,7 @@
  "sentence": "Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.",
  "order": 6,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
  "inputs": "Eight made-up shop receipts in eight typefaces, each once as a clean print and once \"photographed\" - bent, tilted, unevenly lit, blurred and noisy.",
  "limits": [
   "The photographs are simulated. Real ones add creases, faded ink, fingers and shadows.",
@@ -57,7 +57,7 @@
  ],
  "most_starred": {
   "tool": "paddleocr",
-  "stars": 95085,
+  "stars": 95086,
   "won": false,
   "tied": false,
   "slower": true,
@@ -69,7 +69,7 @@
    "name": "PaddleOCR",
    "repo": "PaddlePaddle/PaddleOCR",
    "version": "3.8.0",
-   "stars": 95085,
+   "stars": 95086,
    "about": "",
    "install": "pip install paddleocr",
    "command": "from paddleocr import PaddleOCR\nr = PaddleOCR(use_doc_orientation_classify=False, use_doc_unwarping=False, use_textline_orientation=False).predict(IN)\nopen(OUT, \"w\").write(\"\\n\".join(t for x in r for t in x[\"rec_texts\"]))\n",

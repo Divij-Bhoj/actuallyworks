@@ -2,12 +2,12 @@
  "need": "leaked-secrets",
  "tool": "detect-secrets",
  "version": "1.5.0",
- "inputs_hash": "1131acac4e099314",
+ "inputs_hash": "b5746fb448ee09ab",
  "tool_hash": "adf13baacea88e5d",
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 0.378,
+   "seconds": 0.318,
    "exit": 0
   }
  },

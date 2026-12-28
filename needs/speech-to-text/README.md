@@ -3,9 +3,9 @@
 Turn a recording into text on an ordinary computer with no graphics card and no internet.
 
 - **For accuracy: [Whisper](https://github.com/openai/whisper).** Nothing below 97% (its weakest: words right with background noise). The next best, sherpa-onnx, got 95.5% on words right with background noise, against 97%.
-- **For speed with at least 90% of words right: no clear winner** between Whisper, whisper.cpp, faster-whisper, sherpa-onnx, Moonshine Voice. 5 tools were too close to separate.
+- **For speed with at least 90% of words right: no clear winner** between whisper.cpp, sherpa-onnx, Moonshine Voice. 3 tools were too close to separate.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/speech-to-text/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/speech-to-text/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
 
 ## Scores
 

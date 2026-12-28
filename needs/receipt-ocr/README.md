@@ -5,7 +5,7 @@ Read every item, price and total from a picture of a receipt, on an ordinary com
 - **For photographed receipts: [RapidOCR](https://github.com/RapidAI/RapidOCR).** Nothing below 98.4% (its weakest: items read from photos). 2 others did as well but took longer than its 2.25 s per file.
 - **For clean prints: [RapidOCR](https://github.com/RapidAI/RapidOCR).** 100% items read from clean prints. 2 others did as well but took longer than its 2.25 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/receipt-ocr/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/receipt-ocr/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
 
 ## Scores
 

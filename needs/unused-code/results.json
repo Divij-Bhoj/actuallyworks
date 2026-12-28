@@ -5,7 +5,7 @@
  "sentence": "Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.",
  "order": 10,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
  "inputs": "One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.",
  "limits": [
   "One small project with no framework. Tools that know many frameworks can't show that here.",
@@ -76,7 +76,7 @@
  ],
  "most_starred": {
   "tool": "knip",
-  "stars": 12919,
+  "stars": 12920,
   "won": false,
   "tied": false,
   "slower": true,
@@ -88,7 +88,7 @@
    "name": "Knip",
    "repo": "webpro-nl/knip",
    "version": "6.59.0",
-   "stars": 12919,
+   "stars": 12920,
    "about": "",
    "install": "npm install knip",
    "command": "knip --no-progress --reporter json > \"$OUT\" || [ $? -eq 1 ]\nnode -e '\n  const fs = require(\"fs\"), j = JSON.parse(fs.readFileSync(process.env.OUT)), o = new Set(), n = (x) => typeof x === \"string\" ? x : x.name ?? x.symbol ?? x.path;\n  for (const f of j.files ?? []) o.add(\"file\\t\" + n(f));\n  for (const i of j.issues ?? []) { for (const f of i.files ?? []) o.add(\"file\\t\" + n(f));\n    for (const k of [\"exports\", \"types\", \"nsExports\", \"nsTypes\"]) for (const x of i[k] ?? []) o.add(\"export\\t\" + n(x));\n    for (const k of [\"dependencies\", \"devDependencies\"]) for (const x of i[k] ?? []) o.add(\"package\\t\" + n(x)); }\n  fs.appendFileSync(process.env.OUT, \"\\n\" + [...o].map((x) => \"@@ \" + x).join(\"\\n\") + \"\\n\");'\n",

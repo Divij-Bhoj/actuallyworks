@@ -2,18 +2,18 @@
 
 Get the article from a web page, all of it, without the menus, ads, comments and cookie notices.
 
-- **For the whole article and nothing else: [defuddle](https://github.com/kepano/defuddle).** Nothing below 85.7% (its weakest: clutter left out). The next best, goose3, got 90.8% on article sentences kept, against 100%.
+- **For the whole article and nothing else: [Defuddle](https://github.com/kepano/defuddle).** Nothing below 85.7% (its weakest: clutter left out). The next best, goose3, got 90.8% on article sentences kept, against 100%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/article-text/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/article-text/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
 
 ## Scores
 
 | Tool | Version (log) | Stars | Article sentences kept | Clutter left out | Pages with no mistake | Seconds |
 |---|---|--:|--:|--:|--:|--:|
-| [defuddle](https://github.com/kepano/defuddle) | [0.19.13](outputs/defuddle/_log.txt) | 11k | 87/87 | 84/98 | 4/8 | 0.20 |
+| [Defuddle](https://github.com/kepano/defuddle) | [0.19.13](outputs/defuddle/_log.txt) | 11k | 87/87 | 84/98 | 4/8 | 0.20 |
 | [goose3](https://github.com/goose3/goose3) | [3.1.22](outputs/goose3/_log.txt) | 916 | 79/87 | 85/98 | 4/8 | 0.13 |
 | [newspaper3k](https://github.com/codelucas/newspaper) | [0.2.8](outputs/newspaper3k/_log.txt) | 15k | 80/87 | 76/98 | 2/8 | 0.30 |
-| [trafilatura](https://github.com/adbar/trafilatura) | [2.4.0](outputs/trafilatura/_log.txt) | 7.4k | 85/87 | 74/98 | 2/8 | 0.20 |
+| [Trafilatura](https://github.com/adbar/trafilatura) | [2.4.0](outputs/trafilatura/_log.txt) | 7.4k | 85/87 | 74/98 | 2/8 | 0.20 |
 | [newspaper4k](https://github.com/AndyTheFactory/newspaper4k) | [0.9.6.1](outputs/newspaper4k/_log.txt) | 1.2k | 66/87 | 80/98 | 4/8 | 0.43 |
 | [readability-lxml](https://github.com/buriy/python-readability) | [0.9](outputs/readability-lxml/_log.txt) | 2.9k | 87/87 | 73/98 | 2/8 | 0.11 |
 | [Mozilla Readability](https://github.com/mozilla/readability) | [0.6.0](outputs/readability/_log.txt) | 12k | 84/87 | 69/98 | 2/8 | 0.38 |
@@ -37,7 +37,7 @@ You can change your choices at any time in the privacy centre.
 All rights reserved by the Example Media Group.
 ```
 
-**defuddle**: The best tool here isn't perfect either. An advert in the middle of the Spanish page is kept. ([whole file](outputs/defuddle/spanish.txt))
+**Defuddle**: The best tool here isn't perfect either. An advert in the middle of the Spanish page is kept. ([whole file](outputs/defuddle/spanish.txt))
 
 ```text
 ...reció casi un tercio respecto a los meses anteriores.</p><p>Advertisement: save forty percent on garden furniture this weekend only.</p> <p>Sponsored: the mattress ...
