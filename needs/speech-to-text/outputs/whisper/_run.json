@@ -1,0 +1,91 @@
+{
+ "need": "speech-to-text",
+ "tool": "whisper",
+ "version": "20250625",
+ "inputs_hash": "9a3aa14c8ab2657f",
+ "tool_hash": "d978a337b354ff25",
+ "status": "ok",
+ "cases": {
+  "clip01-noisy": {
+   "seconds": 48.392,
+   "exit": 0
+  },
+  "clip01-quiet": {
+   "seconds": 49.144,
+   "exit": 0
+  },
+  "clip02-noisy": {
+   "seconds": 46.472,
+   "exit": 0
+  },
+  "clip02-quiet": {
+   "seconds": 42.416,
+   "exit": 0
+  },
+  "clip03-noisy": {
+   "seconds": 43.381,
+   "exit": 0
+  },
+  "clip03-quiet": {
+   "seconds": 43.267,
+   "exit": 0
+  },
+  "clip04-noisy": {
+   "seconds": 43.195,
+   "exit": 0
+  },
+  "clip04-quiet": {
+   "seconds": 43.522,
+   "exit": 0
+  },
+  "clip05-noisy": {
+   "seconds": 41.285,
+   "exit": 0
+  },
+  "clip05-quiet": {
+   "seconds": 41.044,
+   "exit": 0
+  },
+  "clip06-noisy": {
+   "seconds": 41.965,
+   "exit": 0
+  },
+  "clip06-quiet": {
+   "seconds": 41.748,
+   "exit": 0
+  },
+  "clip07-noisy": {
+   "seconds": 45.662,
+   "exit": 0
+  },
+  "clip07-quiet": {
+   "seconds": 45.923,
+   "exit": 0
+  },
+  "clip08-noisy": {
+   "seconds": 45.54,
+   "exit": 0
+  },
+  "clip08-quiet": {
+   "seconds": 46.815,
+   "exit": 0
+  },
+  "clip09-noisy": {
+   "seconds": 46.334,
+   "exit": 0
+  },
+  "clip09-quiet": {
+   "seconds": 44.212,
+   "exit": 0
+  },
+  "clip10-noisy": {
+   "seconds": 43.928,
+   "exit": 0
+  },
+  "clip10-quiet": {
+   "seconds": 45.453,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

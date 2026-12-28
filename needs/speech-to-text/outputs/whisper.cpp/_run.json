@@ -1,0 +1,91 @@
+{
+ "need": "speech-to-text",
+ "tool": "whisper.cpp",
+ "version": "1.9.6",
+ "inputs_hash": "9a3aa14c8ab2657f",
+ "tool_hash": "59bcc0c776d5ffe0",
+ "status": "ok",
+ "cases": {
+  "clip01-noisy": {
+   "seconds": 2.849,
+   "exit": 0
+  },
+  "clip01-quiet": {
+   "seconds": 2.847,
+   "exit": 0
+  },
+  "clip02-noisy": {
+   "seconds": 2.778,
+   "exit": 0
+  },
+  "clip02-quiet": {
+   "seconds": 2.739,
+   "exit": 0
+  },
+  "clip03-noisy": {
+   "seconds": 2.784,
+   "exit": 0
+  },
+  "clip03-quiet": {
+   "seconds": 2.832,
+   "exit": 0
+  },
+  "clip04-noisy": {
+   "seconds": 2.79,
+   "exit": 0
+  },
+  "clip04-quiet": {
+   "seconds": 2.81,
+   "exit": 0
+  },
+  "clip05-noisy": {
+   "seconds": 2.62,
+   "exit": 0
+  },
+  "clip05-quiet": {
+   "seconds": 2.665,
+   "exit": 0
+  },
+  "clip06-noisy": {
+   "seconds": 2.626,
+   "exit": 0
+  },
+  "clip06-quiet": {
+   "seconds": 2.622,
+   "exit": 0
+  },
+  "clip07-noisy": {
+   "seconds": 3.085,
+   "exit": 0
+  },
+  "clip07-quiet": {
+   "seconds": 3.105,
+   "exit": 0
+  },
+  "clip08-noisy": {
+   "seconds": 2.955,
+   "exit": 0
+  },
+  "clip08-quiet": {
+   "seconds": 2.958,
+   "exit": 0
+  },
+  "clip09-noisy": {
+   "seconds": 2.825,
+   "exit": 0
+  },
+  "clip09-quiet": {
+   "seconds": 2.818,
+   "exit": 0
+  },
+  "clip10-noisy": {
+   "seconds": 2.702,
+   "exit": 0
+  },
+  "clip10-quiet": {
+   "seconds": 2.723,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

@@ -1,0 +1,8 @@
+{
+ "need": "speech-to-text",
+ "tool": "pocketsphinx",
+ "version": "5.1.1",
+ "inputs_hash": "9a3aa14c8ab2657f",
+ "tool_hash": "db210b54abde1b4c",
+ "status": "install failed"
+}

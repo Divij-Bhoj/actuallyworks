@@ -1,0 +1,91 @@
+{
+ "need": "speech-to-text",
+ "tool": "vosk",
+ "version": "0.3.45",
+ "inputs_hash": "9a3aa14c8ab2657f",
+ "tool_hash": "aa2852e7180b1f02",
+ "status": "ok",
+ "cases": {
+  "clip01-noisy": {
+   "seconds": 2.027,
+   "exit": 0
+  },
+  "clip01-quiet": {
+   "seconds": 1.904,
+   "exit": 0
+  },
+  "clip02-noisy": {
+   "seconds": 1.755,
+   "exit": 0
+  },
+  "clip02-quiet": {
+   "seconds": 1.516,
+   "exit": 0
+  },
+  "clip03-noisy": {
+   "seconds": 1.825,
+   "exit": 0
+  },
+  "clip03-quiet": {
+   "seconds": 1.602,
+   "exit": 0
+  },
+  "clip04-noisy": {
+   "seconds": 2.197,
+   "exit": 0
+  },
+  "clip04-quiet": {
+   "seconds": 1.818,
+   "exit": 0
+  },
+  "clip05-noisy": {
+   "seconds": 1.752,
+   "exit": 0
+  },
+  "clip05-quiet": {
+   "seconds": 1.529,
+   "exit": 0
+  },
+  "clip06-noisy": {
+   "seconds": 1.704,
+   "exit": 0
+  },
+  "clip06-quiet": {
+   "seconds": 1.622,
+   "exit": 0
+  },
+  "clip07-noisy": {
+   "seconds": 2.243,
+   "exit": 0
+  },
+  "clip07-quiet": {
+   "seconds": 2.14,
+   "exit": 0
+  },
+  "clip08-noisy": {
+   "seconds": 3.148,
+   "exit": 0
+  },
+  "clip08-quiet": {
+   "seconds": 2.341,
+   "exit": 0
+  },
+  "clip09-noisy": {
+   "seconds": 2.826,
+   "exit": 0
+  },
+  "clip09-quiet": {
+   "seconds": 1.754,
+   "exit": 0
+  },
+  "clip10-noisy": {
+   "seconds": 2.282,
+   "exit": 0
+  },
+  "clip10-quiet": {
+   "seconds": 1.703,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

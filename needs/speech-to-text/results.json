@@ -1,0 +1,367 @@
+{
+ "need": "speech-to-text",
+ "title": "Speech to text on a laptop",
+ "short": "turn speech into text on a laptop, offline",
+ "sentence": "Turn a recording into text on an ordinary computer with no graphics card and no internet.",
+ "order": 7,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+ "inputs": "Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.",
+ "limits": [
+  "Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.",
+  "Each tool ran the model its own quick start uses, or the nearest one that suits a laptop. A bigger model is usually more accurate and slower, so this compares what you get by following the instructions, not the engines.",
+  "Models may have been trained on public speech like this. Nobody outside can check.",
+  "Seconds are per clip and include loading the model each time. A long recording would only pay that once."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "quiet",
+   "label": "Words right in clear audio",
+   "about": "100% minus wrong, missing and extra words",
+   "unit": "%"
+  },
+  {
+   "id": "noisy",
+   "label": "Words right with background noise",
+   "about": "The same clips with a loud fan-like noise",
+   "unit": "%"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "accurate",
+   "label": "accuracy",
+   "weakest": [
+    "quiet",
+    "noisy"
+   ],
+   "margin": 0.01,
+   "winner": "whisper",
+   "tied": [],
+   "because": "nothing below 96% (its weakest: words right with background noise). The next best, Moonshine Voice, got 91.9% on words right with background noise"
+  },
+  {
+   "id": "fast",
+   "label": "speed with at least 90% of words right",
+   "require": {
+    "quiet": 0.9
+   },
+   "fastest": true,
+   "winner": "moonshine",
+   "tied": [],
+   "because": "1.77 s per file, the fastest that met the bar"
+  }
+ ],
+ "most_starred": {
+  "tool": "whisper",
+  "stars": 116597,
+  "won": true,
+  "tied": false,
+  "slower": false,
+  "how": "Won"
+ },
+ "tools": [
+  {
+   "id": "whisper",
+   "name": "Whisper",
+   "repo": "openai/whisper",
+   "version": "20250625",
+   "stars": 116597,
+   "about": "",
+   "install": "pip install openai-whisper",
+   "command": "whisper \"$IN\" --output_format txt --output_dir \"$FRESH\" && cp \"$FRESH/$CASE.txt\" \"$OUT\" || cp \"$FRESH\"/*.txt \"$OUT\"",
+   "tuned": false,
+   "note": "Model: turbo, its command's default.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "quiet": {
+     "value": 97.0,
+     "of": 100
+    },
+    "noisy": {
+     "value": 96.0,
+     "of": 100
+    }
+   },
+   "seconds": 44.48,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "inputs_hash": "9a3aa14c8ab2657f",
+   "tool_hash": "d978a337b354ff25",
+   "check_hash": "92fc1f198ed3fdf3",
+   "too_big": [],
+   "details": {
+    "word_errors": {
+     "clip01-quiet": 0,
+     "clip02-quiet": 0,
+     "clip03-quiet": 0,
+     "clip04-quiet": 0,
+     "clip05-quiet": 2,
+     "clip06-quiet": 2,
+     "clip07-quiet": 0,
+     "clip08-quiet": 1,
+     "clip09-quiet": 0,
+     "clip10-quiet": 1,
+     "clip01-noisy": 0,
+     "clip02-noisy": 0,
+     "clip03-noisy": 0,
+     "clip04-noisy": 1,
+     "clip05-noisy": 1,
+     "clip06-noisy": 2,
+     "clip07-noisy": 0,
+     "clip08-noisy": 2,
+     "clip09-noisy": 1,
+     "clip10-noisy": 1
+    },
+    "words": 198
+   }
+  },
+  {
+   "id": "whisper.cpp",
+   "name": "whisper.cpp",
+   "repo": "ggml-org/whisper.cpp",
+   "version": "1.9.6",
+   "stars": 56532,
+   "about": "",
+   "install": "build from source: https://github.com/ggml-org/whisper.cpp",
+   "command": "/opt/w/build/bin/whisper-cli -m /opt/w/models/ggml-base.en.bin -f \"$IN\" -nt -np > \"$OUT\"",
+   "tuned": false,
+   "note": "Model: base.en, the one in its quick start.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "quiet": {
+     "value": 93.9,
+     "of": 100
+    },
+    "noisy": {
+     "value": 87.9,
+     "of": 100
+    }
+   },
+   "seconds": 2.81,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "inputs_hash": "9a3aa14c8ab2657f",
+   "tool_hash": "59bcc0c776d5ffe0",
+   "check_hash": "92fc1f198ed3fdf3",
+   "too_big": [],
+   "details": {
+    "word_errors": {
+     "clip01-quiet": 2,
+     "clip02-quiet": 1,
+     "clip03-quiet": 0,
+     "clip04-quiet": 0,
+     "clip05-quiet": 2,
+     "clip06-quiet": 2,
+     "clip07-quiet": 1,
+     "clip08-quiet": 3,
+     "clip09-quiet": 0,
+     "clip10-quiet": 1,
+     "clip01-noisy": 2,
+     "clip02-noisy": 4,
+     "clip03-noisy": 0,
+     "clip04-noisy": 3,
+     "clip05-noisy": 2,
+     "clip06-noisy": 4,
+     "clip07-noisy": 1,
+     "clip08-noisy": 2,
+     "clip09-noisy": 5,
+     "clip10-noisy": 1
+    },
+    "words": 198
+   }
+  },
+  {
+   "id": "faster-whisper",
+   "name": "faster-whisper",
+   "repo": "SYSTRAN/faster-whisper",
+   "version": "1.2.1",
+   "stars": 27894,
+   "about": "",
+   "install": "pip install faster-whisper",
+   "command": "from faster_whisper import WhisperModel\ns, _ = WhisperModel(\"small\", device=\"cpu\", compute_type=\"int8\").transcribe(IN, beam_size=5)\nopen(OUT, \"w\").write(\" \".join(x.text for x in s))\n",
+   "tuned": false,
+   "note": "Model: small with int8, the setting its own processor benchmark uses.",
+   "caveats": [],
+   "status": "failed on every input",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "inputs_hash": "9a3aa14c8ab2657f",
+   "tool_hash": "95a50df32cd5667d",
+   "check_hash": "92fc1f198ed3fdf3",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "sherpa-onnx",
+   "name": "sherpa-onnx",
+   "repo": "k2-fsa/sherpa-onnx",
+   "version": "2.0.4",
+   "stars": 16948,
+   "about": "",
+   "install": "pip install sherpa-onnx",
+   "command": "import sherpa_onnx, wave, numpy as np\nm = \"/opt/m/\"; r = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=m + \"encoder.int8.onnx\", decoder=m + \"decoder.int8.onnx\", joiner=m + \"joiner.int8.onnx\", tokens=m + \"tokens.txt\", num_threads=2, model_type=\"nemo_transducer\")\nw = wave.open(IN); s = r.create_stream(); s.accept_waveform(w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), \"<i2\").astype(\"float32\") / 32768)\nr.decode_stream(s); open(OUT, \"w\").write(s.result.text)\n",
+   "tuned": false,
+   "note": "It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), from the project's own model page.",
+   "caveats": [],
+   "status": "failed on every input",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "inputs_hash": "9a3aa14c8ab2657f",
+   "tool_hash": "5a11383031708297",
+   "check_hash": "92fc1f198ed3fdf3",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "vosk",
+   "name": "Vosk",
+   "repo": "alphacep/vosk-api",
+   "version": "0.3.45",
+   "stars": 15342,
+   "about": "",
+   "install": "pip install vosk",
+   "command": "vosk-transcriber -i \"$IN\" -o \"$OUT\"",
+   "tuned": false,
+   "note": "Model: small-en-us, its command's default.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "quiet": {
+     "value": 84.3,
+     "of": 100
+    },
+    "noisy": {
+     "value": 70.7,
+     "of": 100
+    }
+   },
+   "seconds": 1.98,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "inputs_hash": "9a3aa14c8ab2657f",
+   "tool_hash": "aa2852e7180b1f02",
+   "check_hash": "92fc1f198ed3fdf3",
+   "too_big": [],
+   "details": {
+    "word_errors": {
+     "clip01-quiet": 2,
+     "clip02-quiet": 2,
+     "clip03-quiet": 0,
+     "clip04-quiet": 1,
+     "clip05-quiet": 2,
+     "clip06-quiet": 5,
+     "clip07-quiet": 2,
+     "clip08-quiet": 10,
+     "clip09-quiet": 2,
+     "clip10-quiet": 5,
+     "clip01-noisy": 3,
+     "clip02-noisy": 4,
+     "clip03-noisy": 0,
+     "clip04-noisy": 9,
+     "clip05-noisy": 4,
+     "clip06-noisy": 7,
+     "clip07-noisy": 2,
+     "clip08-noisy": 11,
+     "clip09-noisy": 14,
+     "clip10-noisy": 4
+    },
+    "words": 198
+   }
+  },
+  {
+   "id": "moonshine",
+   "name": "Moonshine Voice",
+   "repo": "moonshine-ai/moonshine",
+   "version": "0.1.6",
+   "stars": 11787,
+   "about": "",
+   "install": "pip install moonshine-voice",
+   "command": "from moonshine_voice import Transcriber, get_model_for_language, load_wav_file\npath, arch = get_model_for_language(\"en\"); audio, rate = load_wav_file(IN)\nt = Transcriber(model_path=path, model_arch=arch).transcribe_without_streaming(audio, sample_rate=rate, flags=0)\nopen(OUT, \"w\").write(\" \".join(l.text for l in t.lines))\n",
+   "tuned": false,
+   "note": "Model: its default for English.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "quiet": {
+     "value": 93.4,
+     "of": 100
+    },
+    "noisy": {
+     "value": 91.9,
+     "of": 100
+    }
+   },
+   "seconds": 1.77,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "inputs_hash": "9a3aa14c8ab2657f",
+   "tool_hash": "6429ff7cebc1766c",
+   "check_hash": "92fc1f198ed3fdf3",
+   "too_big": [],
+   "details": {
+    "word_errors": {
+     "clip01-quiet": 1,
+     "clip02-quiet": 1,
+     "clip03-quiet": 0,
+     "clip04-quiet": 2,
+     "clip05-quiet": 2,
+     "clip06-quiet": 2,
+     "clip07-quiet": 1,
+     "clip08-quiet": 1,
+     "clip09-quiet": 2,
+     "clip10-quiet": 1,
+     "clip01-noisy": 2,
+     "clip02-noisy": 1,
+     "clip03-noisy": 0,
+     "clip04-noisy": 2,
+     "clip05-noisy": 2,
+     "clip06-noisy": 2,
+     "clip07-noisy": 1,
+     "clip08-noisy": 1,
+     "clip09-noisy": 1,
+     "clip10-noisy": 4
+    },
+    "words": 198
+   }
+  },
+  {
+   "id": "pocketsphinx",
+   "name": "PocketSphinx",
+   "repo": "cmusphinx/pocketsphinx",
+   "version": "5.1.1",
+   "stars": 4357,
+   "about": "",
+   "install": "pip install pocketsphinx",
+   "command": "pocketsphinx single \"$IN\" > /tmp/j && python -c \"import json; print(json.load(open('/tmp/j'))['t'])\" > \"$OUT\"",
+   "tuned": false,
+   "note": "Model: the one it ships with.",
+   "caveats": [],
+   "status": "install failed",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "inputs_hash": "9a3aa14c8ab2657f",
+   "tool_hash": "db210b54abde1b4c",
+   "check_hash": "92fc1f198ed3fdf3",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "Transformers.js",
+   "repo": "huggingface/transformers.js",
+   "why": "A general library for running models in JavaScript, not a speech tool.",
+   "stars": 16535
+  }
+ ]
+}

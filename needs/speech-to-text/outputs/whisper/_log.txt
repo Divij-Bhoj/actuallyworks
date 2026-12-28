@@ -1,0 +1,261 @@
+$ docker build  (130s, exit 0)
+                  | 328M/1.51G [00:02<00:13, 96.9MiB/s]
+ 22%|████████▌                              | 339M/1.51G [00:02<00:12, 102MiB/s]
+ 23%|████████▊                              | 351M/1.51G [00:02<00:11, 107MiB/s]
+ 23%|█████████▏                             | 362M/1.51G [00:03<00:11, 109MiB/s]
+ 24%|█████████▍                             | 373M/1.51G [00:03<00:11, 106MiB/s]
+ 25%|█████████▋                             | 384M/1.51G [00:03<00:11, 106MiB/s]
+ 26%|█████████▉                             | 395M/1.51G [00:03<00:10, 111MiB/s]
+ 26%|██████████▎                            | 406M/1.51G [00:03<00:10, 111MiB/s]
+ 27%|██████████▌                            | 417M/1.51G [00:03<00:11, 106MiB/s]
+ 28%|██████████▉                            | 430M/1.51G [00:03<00:10, 115MiB/s]
+ 29%|███████████▏                           | 441M/1.51G [00:03<00:10, 114MiB/s]
+ 29%|███████████▍                           | 454M/1.51G [00:03<00:09, 119MiB/s]
+ 30%|███████████▊                           | 466M/1.51G [00:04<00:09, 120MiB/s]
+ 31%|████████████                           | 477M/1.51G [00:04<00:09, 118MiB/s]
+ 32%|████████████▎                          | 489M/1.51G [00:04<00:09, 118MiB/s]
+ 32%|████████████▋                          | 500M/1.51G [00:04<00:09, 115MiB/s]
+ 33%|████████████▉                          | 511M/1.51G [00:04<00:09, 112MiB/s]
+ 34%|█████████████▏                         | 523M/1.51G [00:04<00:09, 116MiB/s]
+ 35%|█████████████▌                         | 535M/1.51G [00:04<00:08, 119MiB/s]
+ 35%|█████████████▊                         | 546M/1.51G [00:04<00:09, 110MiB/s]
+ 36%|██████████████                         | 558M/1.51G [00:04<00:09, 115MiB/s]
+ 37%|██████████████▍                        | 569M/1.51G [00:05<00:09, 111MiB/s]
+ 38%|██████████████▋                        | 581M/1.51G [00:05<00:08, 115MiB/s]
+ 39%|███████████████                        | 595M/1.51G [00:05<00:08, 124MiB/s]
+ 39%|███████████████▎                       | 607M/1.51G [00:05<00:07, 125MiB/s]
+ 40%|███████████████▋                       | 619M/1.51G [00:05<00:07, 121MiB/s]
+ 41%|███████████████▉                       | 632M/1.51G [00:05<00:07, 123MiB/s]
+ 42%|████████████████▎                      | 646M/1.51G [00:05<00:07, 130MiB/s]
+ 43%|████████████████▋                      | 658M/1.51G [00:05<00:07, 120MiB/s]
+ 43%|████████████████▉                      | 671M/1.51G [00:05<00:07, 124MiB/s]
+ 44%|█████████████████▎                     | 683M/1.51G [00:05<00:07, 124MiB/s]
+ 45%|█████████████████▌                     | 695M/1.51G [00:06<00:07, 124MiB/s]
+ 46%|█████████████████▉                     | 709M/1.51G [00:06<00:06, 130MiB/s]
+ 47%|██████████████████▏                    | 722M/1.51G [00:06<00:06, 127MiB/s]
+ 48%|██████████████████▌                    | 735M/1.51G [00:06<00:06, 130MiB/s]
+ 48%|██████████████████▉                    | 747M/1.51G [00:06<00:06, 130MiB/s]
+ 49%|███████████████████▏                   | 760M/1.51G [00:06<00:06, 132MiB/s]
+ 50%|███████████████████▌                   | 774M/1.51G [00:06<00:05, 134MiB/s]
+ 51%|███████████████████▉                   | 787M/1.51G [00:06<00:06, 123MiB/s]
+ 52%|████████████████████▏                  | 799M/1.51G [00:06<00:06, 119MiB/s]
+ 53%|████████████████████▍                  | 810M/1.51G [00:07<00:06, 111MiB/s]
+ 53%|████████████████████▊                  | 823M/1.51G [00:07<00:06, 118MiB/s]
+ 54%|█████████████████████                  | 835M/1.51G [00:07<00:06, 117MiB/s]
+ 55%|█████████████████████▍                 | 846M/1.51G [00:07<00:06, 116MiB/s]
+ 56%|█████████████████████▋                 | 859M/1.51G [00:07<00:05, 120MiB/s]
+ 56%|█████████████████████▉                 | 870M/1.51G [00:07<00:05, 120MiB/s]
+ 57%|██████████████████████▎                | 883M/1.51G [00:07<00:05, 123MiB/s]
+ 58%|██████████████████████▋                | 897M/1.51G [00:07<00:05, 131MiB/s]
+ 59%|███████████████████████                | 911M/1.51G [00:07<00:04, 136MiB/s]
+ 60%|███████████████████████▎               | 924M/1.51G [00:07<00:04, 136MiB/s]
+ 61%|███████████████████████▋               | 937M/1.51G [00:08<00:04, 135MiB/s]
+ 62%|████████████████████████               | 950M/1.51G [00:08<00:04, 134MiB/s]
+ 62%|████████████████████████▎              | 963M/1.51G [00:08<00:04, 127MiB/s]
+ 63%|████████████████████████▋              | 975M/1.51G [00:08<00:04, 124MiB/s]
+ 64%|████████████████████████▉              | 987M/1.51G [00:08<00:04, 121MiB/s]
+ 65%|█████████████████████████▏             | 999M/1.51G [00:08<00:04, 121MiB/s]
+ 65%|████████████████████████▉             | 0.99G/1.51G [00:08<00:05, 110MiB/s]
+ 66%|█████████████████████████▏            | 1.00G/1.51G [00:08<00:05, 109MiB/s]
+ 67%|█████████████████████████▍            | 1.01G/1.51G [00:08<00:04, 112MiB/s]
+ 68%|█████████████████████████▋            | 1.02G/1.51G [00:09<00:04, 114MiB/s]
+ 68%|██████████████████████████            | 1.03G/1.51G [00:09<00:04, 118MiB/s]
+ 69%|██████████████████████████▎           | 1.04G/1.51G [00:09<00:04, 121MiB/s]
+ 70%|██████████████████████████▌           | 1.06G/1.51G [00:09<00:03, 122MiB/s]
+ 71%|██████████████████████████▉           | 1.07G/1.51G [00:09<00:04, 116MiB/s]
+ 72%|███████████████████████████▏          | 1.08G/1.51G [00:09<00:03, 116MiB/s]
+ 72%|███████████████████████████▍          | 1.09G/1.51G [00:09<00:04, 104MiB/s]
+ 73%|███████████████████████████▋          | 1.10G/1.51G [00:09<00:03, 110MiB/s]
+ 74%|████████████████████████████          | 1.11G/1.51G [00:09<00:03, 113MiB/s]
+ 75%|████████████████████████████▎         | 1.12G/1.51G [00:10<00:03, 119MiB/s]
+ 75%|████████████████████████████▋         | 1.14G/1.51G [00:10<00:03, 119MiB/s]
+ 76%|████████████████████████████▉         | 1.15G/1.51G [00:10<00:03, 126MiB/s]
+ 77%|█████████████████████████████▎        | 1.16G/1.51G [00:10<00:02, 130MiB/s]
+ 78%|█████████████████████████████▌        | 1.17G/1.51G [00:10<00:02, 129MiB/s]
+ 79%|█████████████████████████████▉        | 1.19G/1.51G [00:10<00:02, 124MiB/s]
+ 80%|█████████████████████████████▍       | 1.20G/1.51G [00:10<00:03, 84.7MiB/s]
+ 80%|██████████████████████████████▌       | 1.21G/1.51G [00:10<00:03, 100MiB/s]
+ 81%|██████████████████████████████▉       | 1.23G/1.51G [00:10<00:02, 111MiB/s]
+ 82%|███████████████████████████████▏      | 1.24G/1.51G [00:11<00:02, 114MiB/s]
+ 83%|███████████████████████████████▌      | 1.25G/1.51G [00:11<00:02, 124MiB/s]
+ 84%|███████████████████████████████▉      | 1.26G/1.51G [00:11<00:02, 125MiB/s]
+ 85%|████████████████████████████████▏     | 1.28G/1.51G [00:11<00:01, 131MiB/s]
+ 86%|████████████████████████████████▌     | 1.29G/1.51G [00:11<00:01, 136MiB/s]
+ 87%|████████████████████████████████▉     | 1.31G/1.51G [00:11<00:01, 137MiB/s]
+ 87%|█████████████████████████████████▏    | 1.32G/1.51G [00:11<00:01, 127MiB/s]
+ 88%|█████████████████████████████████▌    | 1.33G/1.51G [00:11<00:01, 132MiB/s]
+ 89%|█████████████████████████████████▉    | 1.34G/1.51G [00:11<00:01, 114MiB/s]
+ 90%|██████████████████████████████████▏   | 1.36G/1.51G [00:12<00:01, 115MiB/s]
+ 91%|██████████████████████████████████▍   | 1.37G/1.51G [00:12<00:01, 115MiB/s]
+ 91%|██████████████████████████████████▊   | 1.38G/1.51G [00:12<00:01, 119MiB/s]
+ 92%|███████████████████████████████████   | 1.39G/1.51G [00:12<00:01, 119MiB/s]
+ 93%|███████████████████████████████████▎  | 1.40G/1.51G [00:12<00:00, 120MiB/s]
+ 94%|███████████████████████████████████▋  | 1.41G/1.51G [00:12<00:00, 122MiB/s]
+ 95%|███████████████████████████████████▉  | 1.42G/1.51G [00:12<00:00, 120MiB/s]
+ 95%|████████████████████████████████████▏ | 1.44G/1.51G [00:12<00:00, 119MiB/s]
+ 96%|████████████████████████████████████▍ | 1.45G/1.51G [00:12<00:00, 117MiB/s]
+ 97%|████████████████████████████████████▊ | 1.46G/1.51G [00:13<00:00, 120MiB/s]
+ 98%|█████████████████████████████████████ | 1.47G/1.51G [00:13<00:00, 118MiB/s]
+ 98%|█████████████████████████████████████▍| 1.48G/1.51G [00:13<00:00, 123MiB/s]
+ 99%|█████████████████████████████████████▋| 1.49G/1.51G [00:13<00:00, 122MiB/s]
+100%|█████████████████████████████████████▉| 1.51G/1.51G [00:13<00:00, 122MiB/s]
+100%|██████████████████████████████████████| 1.51G/1.51G [00:13<00:00, 121MiB/s]
+#15 58.97 /usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+#15 58.97   warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+#15 58.97 Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+#15 58.97 Detected language: English
+#15 58.97 [00:00.000 --> 00:08.600]  Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.
+#15 58.97 cp: cannot stat '/fresh/warm.txt': No such file or directory
+#15 DONE 59.0s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 12.1s done
+#16 writing image sha256:0b6da16c8e5ed6ccc799ed5f144cdb7da00d518cf95ce2a982da385795f00942 done
+#16 naming to docker.io/library/aw-speech-to-text-whisper done
+#16 DONE 12.1s
+
+$ docker run --network none  (exit 0)
+
+--- clip01-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:09.000]  Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.
+
+--- clip01-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:08.600]  Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.
+
+--- clip02-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:05.180]  He did not set a figure for the cuts saying they will be made based on China's economic output.
+
+--- clip02-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:05.240]  He did not set a figure for the cuts, saying they will be made based on China's economic output.
+
+--- clip03-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:04.380]  You may also wish to consult the advice of governments other than your own, but their
+[00:04.380 --> 00:06.500]  advice is designed for their citizens.
+
+--- clip03-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:04.240]  You may also wish to consult the advice of governments other than your own, but
+[00:04.240 --> 00:08.240]  their advice is designed for their citizens.
+
+--- clip04-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:09.300]  Be careful not to allow fabric to become too hot, which can cause shrinking, or in extreme cases, scorch.
+
+--- clip04-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:09.320]  Be careful not to allow fabric to become too hot, which can cause shrinkage or, in extreme cases, scorch.
+
+--- clip05-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:06.600]  In some areas boiling water for a minute is enough and others several minutes are needed.
+
+--- clip05-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:07.000]  In some areas boiling water for a minute is enough and other several minutes are needed.
+
+--- clip06-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:05.000]  Today, the only insects that cannot fold back their wings are dragonflies and mayflies.
+
+--- clip06-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:05.000]  Today, the only insects that cannot fold back their wings are dragonflies and mayflies.
+
+--- clip07-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:10.960]  Oliver Sacks, in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.
+
+--- clip07-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:11.000]  Oliver Sacks, in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.
+
+--- clip08-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:12.000]  As a result, the process of an organization working together to overcome an obstacle can lead to a new, innovative process to serve a customer's needs.
+
+--- clip08-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:10.520]  As a result, the process of an organization working together to overcome an obstacle can lead to a new, innovative process to serve the customer's needs.
+
+--- clip09-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:07.000]  On some routes, the larger companies have their own claims, but for other routes and smaller firms, there was a problem.
+
+--- clip09-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:07.000]  On some routes, the larger companies have their own planes, but for other routes and smaller firms there was a problem.
+
+--- clip10-noisy
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.000 --> 00:07.000]  According to Japan's nuclear agency, radioactive casium and iodine has been identified at the plant.
+
+--- clip10-quiet
+/usr/local/lib/python3.12/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+[00:00.720 --> 00:05.720]  According to Japan's nuclear agency, radioactive KCM and iodine has been identified at the
+[00:05.720 --> 00:06.120]  plant.

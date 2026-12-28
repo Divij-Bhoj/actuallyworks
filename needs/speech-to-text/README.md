@@ -1,0 +1,62 @@
+# Speech to text on a laptop
+
+Turn a recording into text on an ordinary computer with no graphics card and no internet.
+
+- **For accuracy: [Whisper](https://github.com/openai/whisper).** Nothing below 96% (its weakest: words right with background noise). The next best, Moonshine Voice, got 91.9% on words right with background noise.
+- **For speed with at least 90% of words right: [Moonshine Voice](https://github.com/moonshine-ai/moonshine).** 1.77 s per file, the fastest that met the bar.
+
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/speech-to-text/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972).
+
+## Scores
+
+| Tool | Version | Stars | Words right in clear audio | Words right with background noise | Seconds |
+|---|---|--:|--:|--:|--:|
+| [Whisper](https://github.com/openai/whisper) | 20250625 | 117k | 97% | 96% | 44.5 |
+| [Moonshine Voice](https://github.com/moonshine-ai/moonshine) | 0.1.6 | 12k | 93.4% | 91.9% | 1.8 |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 1.9.6 | 57k | 93.9% | 87.9% | 2.8 |
+| [Vosk](https://github.com/alphacep/vosk-api) | 0.3.45 | 15k | 84.3% | 70.7% | 2.0 |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 1.2.1 | 28k |  |  | failed on every input |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | 2.0.4 | 17k |  |  | failed on every input |
+| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | 5.1.1 | 4.4k |  |  | install failed |
+
+– means the tool doesn't offer this. It is not a failure.
+
+- **Words right in clear audio:** 100% minus wrong, missing and extra words.
+- **Words right with background noise:** The same clips with a loud fan-like noise.
+
+## How some tools were run
+
+- **Whisper:** Model: turbo, its command's default.
+- **Moonshine Voice:** Model: its default for English.
+- **whisper.cpp:** Model: base.en, the one in its quick start.
+- **Vosk:** Model: small-en-us, its command's default.
+- **faster-whisper:** Model: small with int8, the setting its own processor benchmark uses.
+- **sherpa-onnx:** It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), from the project's own model page.
+- **PocketSphinx:** Model: the one it ships with.
+
+## What went in
+
+Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.
+
+## Limits
+
+- Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.
+- Each tool ran the model its own quick start uses, or the nearest one that suits a laptop. A bigger model is usually more accurate and slower, so this compares what you get by following the instructions, not the engines.
+- Models may have been trained on public speech like this. Nobody outside can check.
+- Seconds are per clip and include loading the model each time. A long recording would only pay that once.
+
+## Not tested
+
+- **[Transformers.js](https://github.com/huggingface/transformers.js):** A general library for running models in JavaScript, not a speech tool.
+
+## Repeat it
+
+With Docker and Python 3 installed:
+
+```bash
+python3 run.py speech-to-text
+```
+
+Add a tool's name to run only that one, such as `python3 run.py speech-to-text whisper`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+
+<sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>
