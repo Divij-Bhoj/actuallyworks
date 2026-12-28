@@ -10,6 +10,9 @@ limits:
   - All receipts are in English with Latin letters.
   - The check asks whether each name and price was read, not whether they were kept on the same line.
   - Seconds include loading the models. A long-running program would be faster per receipt.
+changes:
+  - "28 December 2026: a second Tesseract run with --psm 6 was added after seeing that its default drops the price column of a bent receipt. It is marked as tuned and can't win."
+  - "28 December 2026: PaddleOCR crashed on every picture with the newest PaddlePaddle, so it was run again with 3.2.2, the version its maintainers advise."
 cases: ["*.jpg"]
 output: txt
 timeout: 180
@@ -27,7 +30,9 @@ tools:
     repo: PaddlePaddle/PaddleOCR
     from: pypi:paddleocr
     version: 3.8.0
-    with: [paddlepaddle]
+    with: ["paddlepaddle==3.2.2"]
+    note: "Run with PaddlePaddle 3.2.2, as its maintainers advise. The current 3.3.1 crashes on ordinary processors (PaddleOCR issue 18162)."
+    caveats: ["A plain install picks PaddlePaddle 3.3.1, which crashes on ordinary processors. Install paddlepaddle==3.2.2 with it (PaddleOCR issue 18162)."]
     apt: [libgl1, libglib2.0-0, libgomp1]
     warm: receipt1-print.jpg
     py: |
@@ -41,6 +46,15 @@ tools:
     version: "5.5.0"
     note: The version Debian ships. The project publishes no Linux binaries of its own.
     run: tesseract "$IN" stdout > "$OUT"
+  - id: tesseract-psm6
+    name: Tesseract, one block
+    repo: tesseract-ocr/tesseract
+    from: apt:tesseract-ocr
+    version: "5.5.0"
+    tuned: true
+    note: The same tool told that the picture is one block of text (--psm 6), which is what Tesseract.js assumes. Shown for comparison; tuned runs can't win.
+    install_hint: apt install tesseract-ocr
+    run: tesseract "$IN" stdout --psm 6 > "$OUT"
   - id: tesseract.js
     name: Tesseract.js
     repo: naptha/tesseract.js
