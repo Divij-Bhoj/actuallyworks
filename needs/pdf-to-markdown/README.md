@@ -36,6 +36,38 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Scanned sentences:** Sentences read from a page that is only a picture.
 - **Hindi sentences:** Sentences exactly right in Devanagari script.
 
+## What broke
+
+**markitdown**: Finds the table, but puts quantity and unit price in one cell, and tax and total in another. Five columns become three. ([whole file](outputs/markitdown/invoice.md))
+
+```text
+| Item           | Qty Unit price | Tax Line total |
+| -------------- | -------------- | -------------- |
+| Desk lamp      | 4 ₹1,250.00    | 18% ₹5,900.00  |
+| Office chair   | 2 ₹7,499.00    | 18% ₹17,697.64 |
+```
+
+**pdfplumber**: Reads straight across a two-column page, so sentences from both columns are mixed. ([whole file](outputs/pdfplumber/paper.md))
+
+```text
+A spare unit was installed beside the lock gate.
+The river gauge at Marlow failed on the ninth of Staff described the week as busy but orderly, and
+March. Staff described the week as busy but thanked neighbours for lending pumps and
+orderly, and thanked neighbours for lending pumps sandbags.
+and sandbags.
+```
+
+**LiteParse**: On a scanned page, some words drop out of their sentence and land on a line of their own. ([whole file](outputs/liteparse/scan.md))
+
+```text
+Visitors should the entrance on Harbour Street instead.
+
+use
+
+Two guides will stand at the crossing between nine and five.
+```
+
+
 ## How some tools were run
 
 - **docling:** Run with PyTorch 2.15. With 2.16, released this month, a plain install can't load its default OCR model (docling issue 6013).

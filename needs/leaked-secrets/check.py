@@ -22,11 +22,13 @@ def score(out, inputs):
 def publish(out, inputs):
     """Fake or not, key-shaped strings are masked before the outputs go into the repo."""
     vals = json.loads((inputs / "truth.json").read_text())["values"]
+    # The random-looking runs inside each value too, because a tool may print the key without the "NAME=" in front of it.
+    vals = sorted({*vals, *(x for v in vals for x in re.findall(r"[A-Za-z0-9+/_\-]{16,}", v) if re.search(r"\d", x) and re.search(r"[a-z]", x))}, key=len, reverse=True)
     for p in out.rglob("*"):
         if p.is_file() and p.name != "_run.json":
             t = p.read_text(errors="replace")
             for v in vals: t = t.replace(v, v[:4] + "[masked]")
-            t = re.sub(r"(AKIA|ghp_|github_pat_|sk_live_|xox[bp]-|SG\.|AIza|sk-proj-|sk-ant-|npm_|glpat-|pypi-|hf_|AC)[A-Za-z0-9_\-.]{12,}", r"\1[masked]", t)
+            t = re.sub(r"(AKIA|ghp_|github_pat_|sk_live_|xox[bp]-|SG\.|AIza|sk-proj-|sk-ant-|npm_|glpat-|pypi-|hf_)[A-Za-z0-9_\-.]{12,}|\bAC[0-9a-f]{32}", lambda m: (m[1] or "AC") + "[masked]", t)
             p.write_text(re.sub(r"(?s)(-----BEGIN [A-Z ]*PRIVATE KEY-----).*?(-----END|\"|\Z)", r"\1[masked]\2", t))
 
 

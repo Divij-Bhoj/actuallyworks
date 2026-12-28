@@ -31,6 +31,25 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Links:** Right words and right address, including awkward addresses.
 - **Literal characters:** Text such as *all* or snake_case still reads the same.
 
+## What broke
+
+**markitdown**: Text that only looks like Markdown isn't escaped, so a plain sentence turns into a list and another into a heading. ([whole file](outputs/markitdown/literal.md))
+
+```text
+1. is not a list here
+
+# neither is this a heading
+
+Use <div> for blocks & [brackets] stay.
+```
+
+**html-to-markdown (Go)**: Without its table option, a table collapses into one run of words. ([whole file](outputs/html-to-markdown-go/plain-table.md))
+
+```text
+DayOpensClosesMonday09:0017:30 Saturday10:00**14:00**Sundayclosed
+```
+
+
 ## How some tools were run
 
 - **pandoc:** Asked for GitHub-style Markdown (gfm), because its own Markdown dialect isn't what most readers mean by Markdown.

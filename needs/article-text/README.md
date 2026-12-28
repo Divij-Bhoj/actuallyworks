@@ -25,6 +25,26 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Clutter left out:** Menu, ad, comment and footer sentences that did not.
 - **Pages with no mistake:** Every article sentence in, every clutter sentence out.
 
+## What broke
+
+**newspaper3k**: The newsletter box, cookie notice and footer come through with the article. ([whole file](outputs/newspaper3k/interview.txt))
+
+```text
+Get our best stories in your inbox every morning.
+
+Closing a loop is the only way to learn how wrong you have been. The work began by accident, when a friend dropped a compass down a shaft and asked her to help find it...
+
+Closing a loop is the only way to learn how wrong you have been. The work began by accident, when a friend dropped a compass down a shaft and asked her to help find it...
+
+```
+
+**defuddle**: The best tool here isn't perfect either. An advert in the middle of the Spanish page is kept. ([whole file](outputs/defuddle/spanish.txt))
+
+```text
+<article><p>La biblioteca municipal abrirá también los domingos a partir de marzo. El cambio responde a una petición firmada por más de dos mil vecinos. Durante el pri...
+```
+
+
 ## How some tools were run
 
 - **newspaper3k:** The last release is from 2018. It needs one extra package (lxml_html_clean) to start on current Python.

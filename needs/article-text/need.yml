@@ -10,6 +10,7 @@ limits:
   - Seconds include starting the program.
 changes:
   - "28 December 2026: in the first version of these pages every paragraph was one short sentence. Real articles aren't written like that, and tools that judge a paragraph by its length threw the articles away (jusText returned nothing at all). The pages were rewritten with longer articles and normal paragraphs after those results were seen, and everyone was run again. The scoring didn't change."
+show: news
 cases: ["*.html"]
 output: txt
 measures:
@@ -83,6 +84,9 @@ tools:
       import justext
       raw = open(IN, "rb").read(); lang = "Spanish" if b'lang="es"' in raw else "English"
       open(OUT, "w", encoding="utf-8").write("\n".join(p.text for p in justext.justext(raw, justext.get_stoplist(lang)) if not p.is_boilerplate))
+broke:
+  - {tool: newspaper3k, file: interview.txt, find: "Get our best stories", lines: 6, say: "The newsletter box, cookie notice and footer come through with the article."}
+  - {tool: defuddle, file: spanish.txt, find: "Advertisement", lines: 1, say: "The best tool here isn't perfect either. An advert in the middle of the Spanish page is kept."}
 not_tested:
   - {name: Postlight Parser, repo: postlight/parser, why: "No release since 2022."}
   - {name: go-readability, repo: go-shiori/go-readability, why: "The project is archived."}

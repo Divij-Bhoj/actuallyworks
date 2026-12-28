@@ -12,3 +12,40 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: Tools run as root inside the container, but with every Linux capability dropped, no network, no secrets, and limits on memory, processors and time.
 - 28 Dec: Models that a tool downloads on first use are fetched during install by one throwaway run. The network is cut after that.
 - 28 Dec: Python tools run on 3.12, because some candidates don't install on newer versions yet.
+
+## Choosing tools and files
+
+- 28 Dec: Inputs are committed, except fake keys (GitHub's scanner would block them), audio (too big) and the unused-code project (it needs a fake `node_modules`). Those are rebuilt from a fixed seed for each run.
+- 28 Dec: The speech clips are the first ten in FLEURS that fit the length limit and contain no numbers. Picking by rule means nobody picked favourites.
+- 28 Dec: The background-removal pictures use scanned 3D objects placed in real photos from Poly Haven, all CC0. It is the only cheap way to know the exact outline.
+- 28 Dec: Two well-known unused-code tools whose repos are archived (ts-prune and unimported) were tested anyway, because people still install them.
+- 28 Dec: Tesseract is the version Debian ships. The project publishes no Linux binaries of its own.
+- 28 Dec: Commands in the output-shrinking test are stand-ins that replay a recorded output and exit code. That way every tool sees the same bytes.
+- 28 Dec: Ream needs a Chinese font installed on Linux before it starts. Its README says so, so it got one.
+- 28 Dec: LeanCTX refuses to run `docker` until it is allowed once. We allowed it, as its message asks.
+- 28 Dec: Surya, Gotenberg, docx2pdf, git-secrets and others were skipped. The reason is on each test's page.
+- 28 Dec: No need had to be swapped for one from the reserve list.
+
+## Changed after seeing results
+
+- 28 Dec: The harness reused a temporary folder between files, so OpenDataLoader was handed another file's output. Our fault. Every run now gets an empty folder, and everyone was run again.
+- 28 Dec: The HTML checker marked wrapped links and curly quotes as wrong. Fixed, and everyone was scored again.
+- 28 Dec: The article pages first had one-sentence paragraphs, which no real article has. They were rewritten and everyone was run again.
+- 28 Dec: docling (PyTorch 2.16) and PaddleOCR (PaddlePaddle 3.3.1) both broke on a new release of something they depend on. They were pinned to the version their own issue trackers point to, and both pages say so.
+- 28 Dec: Knip was marked down for flagging `@types/express`. Knip was right: our stand-in for express claimed to ship types. The stand-ins now match the real packages, and everyone was run again.
+- 28 Dec: LeanCTX leaves output alone when it goes straight to a file. All wrapped commands now go through a pipe.
+- 28 Dec: Added to the ranking rule: nobody wins with a zero. When it was added it changed no result.
+- 28 Dec: The wording of the reasons was changed so each names the score that decided. Picks weren't affected.
+
+## Raw outputs we read
+
+Best, worst and most-starred for each test, opened by hand.
+
+- 28 Dec, PDF to Markdown: docling (best) rejoins a sentence split across pages, which no other tool did. It adds stray spaces inside some Hindi words, which the check ignores. pdfplumber (worst at order) mixes two columns. markitdown (most-starred) squeezes five columns into three, splits the merged-cell table in two and leaves `(cid:127)` where bullets were. The scores match what we saw.
+- 28 Dec, command output: Headroom (best) keeps logs and long builds short but leaves small outputs untouched. ztk (worst) prints "cargo build: ok" for a failed build, because the errors are on stderr. rtk (most-starred) reports 0 errors for a log with five problems, because it only asks Docker for the last 100 lines. We checked that our stand-in honours `--tail` the way Docker does.
+- 28 Dec, Word to PDF: docxide-pdf (best) and docx4j (most-starred) are hard to tell from the reference by eye. XDocReport (worst) puts a two-column page in one column. dxpdf looks right but sits a few millimetres high, and the likeness score is hard on that. The page says so.
+- 28 Dec, HTML to Markdown: pandoc (best) is clean, though it puts a blank header on a table that has none, as markitdown does too. The Go html-to-markdown and Turndown (worst) run table cells together unless a table option is on. markitdown (most-starred) doesn't escape "1." or "#" in plain text.
+- 28 Dec, article text: defuddle (best) returns tidy HTML rather than plain text, and the check reads the text inside it. It still lets in a newsletter box and, on one page, the whole footer. jusText (worst) returns nothing for three of the eight pages. newspaper3k (most-starred) loses five sentences of the recipe and lets in the footer on two pages.
+- 28 Dec, receipts: RapidOCR (best) and PaddleOCR (most-starred) read the same words on the receipts we opened, and the gap is speed. Tesseract (worst on photos) drops the price column. With `--psm 6` it reads 56 of 62, so that run is shown beside the default.
+- 28 Dec, leaked secrets: gitleaks (best and most-starred) misses a database password, a Telegram token and a Basic header. detect-secrets (worst on look-alikes) flags six harmless files, including a git commit hash. One look-alike, the all-X Slack address, is arguable, and it counts the same against everyone. Reading gitleaks' output also showed that our masking missed one fake Slack address. That is fixed.
+- 28 Dec, unused code: Fallow (best) and Knip (most-starred) both got everything, and the gap is speed. unimported flags a worker, a command and a public entry point that are in use, and ts-unused-exports (worst) flags three live exports.

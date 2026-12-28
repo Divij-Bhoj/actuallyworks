@@ -13,6 +13,7 @@ changes:
   - "28 December 2026: four documents and four measures were added, and HTML tables were accepted alongside pipe tables, before any tool was run on them. The rules for picking winners were written knowing the earlier three-document results."
 inputs: committed
 make_apt: [libreoffice-writer, fonts-dejavu, fonts-noto-core]
+show: invoice
 cases: ["*.pdf"]
 output: md
 timeout: 420
@@ -133,6 +134,10 @@ tools:
     skips: [cells, headings, merged, scan]
     note: Part of Poppler, which isn't hosted on GitHub, so it has no star count.
     run: pdftotext "$IN" "$OUT"
+broke:
+  - {tool: markitdown, file: invoice.md, find: "^. Item", lines: 4, say: "Finds the table, but puts quantity and unit price in one cell, and tax and total in another. Five columns become three."}
+  - {tool: pdfplumber, file: paper.md, find: "The river gauge at Marlow", before: 1, lines: 4, say: "Reads straight across a two-column page, so sentences from both columns are mixed."}
+  - {tool: liteparse, file: scan.md, find: "Visitors should", lines: 5, say: "On a scanned page, some words drop out of their sentence and land on a line of their own."}
 not_tested:
   - {name: Unstructured, repo: Unstructured-IO/unstructured, why: "Splits documents into typed elements rather than writing Markdown."}
   - {name: Xberg, repo: xberg-io/xberg, why: "Not tested yet. Next in line."}

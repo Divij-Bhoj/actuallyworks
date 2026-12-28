@@ -45,7 +45,8 @@ def pct(x):
     return f"{p:.0f}%" if abs(p - round(p)) < 0.05 else f"{p:.1f}%"
 
 
-def because(win, rest, job, labels, speed):
+def because(win, rest, job, labels, level):
+    """level: the tools whose scores were as good, when speed had to decide."""
     v = vector(win, job)
     if job.get("fastest"):
         return f"{win['seconds']:g} s per file, the fastest that met the bar"
@@ -56,13 +57,14 @@ def because(win, rest, job, labels, speed):
         text = "full marks on every check"
     else:
         text = f"nothing below {pct(low)} (its weakest: {labels[m].lower()})"
-    if speed:
-        return text + f". Others matched it, and it was the quickest at {win['seconds']:g} s per file"
+    if level:
+        return text + f". {level[0]['name'] if len(level) == 1 else str(len(level)) + ' others'} did as well but took longer than its {win['seconds']:g} s per file"
     if rest:
         nxt = max(rest, key=lambda t: order_key(t, job))
         for (a, _), (b, nm) in zip(v, vector(nxt, job)):   # the first place where the two part ways
             if a - b > job.get("margin", MARGIN) + 1e-9:
-                return text + f". The next best, {nxt['name']}, got {pct(b)}" + ("" if job.get("most") else f" on {labels[nm].lower()}")
+                mine = share(win["scores"][nm]); more = "" if job.get("most") else f" on {labels[nm].lower()}" + (f", against {pct(mine)}" if mine > b else "")
+                return text + f". The next best, {nxt['name']}, got {pct(b)}{more}"
     return text
 
 
@@ -81,16 +83,16 @@ def judge(job, tools, labels):
     if not job.get("fastest") and max(vector(t, job)[0][0] for t in ok) <= 0:
         out["because"] = "every tool scored zero on at least one part of it"
         return out
-    left, speed = (ok, True) if job.get("fastest") else (narrow(ok, job), False)
+    left, level = (ok if job.get("fastest") else narrow(ok, job)), []
     if len(left) > 1:
         w = by_speed(left)
         if not w:
             out["tied"] = [t["id"] for t in sorted(left, key=lambda t: -(t["stars"] or 0))]
             out["because"] = f"{len(left)} tools were too close to separate"
             return out
-        speed, left = True, [w]
+        level, left = [t for t in left if t is not w], [w]
     out["winner"] = left[0]["id"]
-    out["because"] = because(left[0], [t for t in ok if t is not left[0]], job, labels, speed)
+    out["because"] = because(left[0], [t for t in ok if t is not left[0]], job, labels, level)
     return out
 
 

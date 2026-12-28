@@ -25,6 +25,31 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Planted facts kept:** Error codes, line numbers and names still visible in the output.
 - **Tokens saved:** Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it.
 
+## What broke
+
+**rtk**: Reads only the last 100 lines of the container log, so the five problems further up are reported as 0 errors. ([whole file](outputs/rtk/docker-logs.txt))
+
+```text
+[docker] Logs for api:
+Log Summary
+   [error] 0 errors (0 unique)
+   [warn] 0 warnings (0 unique)
+   [info] 100 info messages
+```
+
+**ztk**: This build failed with two compiler errors, which cargo writes to stderr. This is the whole output. ([whole file](outputs/ztk/cargo-build.txt))
+
+```text
+cargo build: ok
+```
+
+**ztk**: The same happens with make: the last line is the link command, and the linker error after it is gone. ([whole file](outputs/ztk/make.txt))
+
+```text
+gcc -o player main.o mod_audio.o mod_video.o mod_input.o mod_net.o mod_store.o mod_ui.o
+```
+
+
 ## How some tools were run
 
 - **headroom:** Used as a library, with the output passed in as a tool message, as its quick start shows.

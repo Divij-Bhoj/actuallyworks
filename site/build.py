@@ -7,9 +7,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from markdown_it import MarkdownIt                          # noqa: E402
 from PIL import Image                                       # noqa: E402
-import rank                                                 # noqa: E402
-from common import inputs_dir                               # noqa: E402
-from data import HOME, NEEDS, REPO, SITE, all_results, broke, dump, headline, in_order, index, load_need, public, ran, score, seconds, stars, tool, use   # noqa: E402
+from data import HOME, NEEDS, REPO, SITE, all_results, broke, dump, headline, in_order, index, load_need, public, ran, rank, score, seconds, stars, tool, use   # noqa: E402
 
 OUT = ROOT / "site" / "public"
 e = lambda s: html.escape(str(s), quote=True)
@@ -79,7 +77,7 @@ def viewer(r):
     here = lambda p: p.relative_to(made).as_posix()
     raw = made / "raw"
     kept = [t for t in in_order(r) if ran(t)]
-    names = sorted({p.stem for t in kept for p in (NEEDS / need / "outputs" / t["id"]).glob(f"*.{ext}")})
+    names = sorted({p.stem for t in kept for p in (NEEDS / need / "outputs" / t["id"]).glob(f"*.{ext}") if p.name[0] != "_"})
     said = {}
     if (NEEDS / need / "transcripts.json").exists():
         said = json.loads((NEEDS / need / "transcripts.json").read_text())

@@ -26,6 +26,30 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Items read from photos:** The same receipts after bending, tilt, blur and noise.
 - **Totals:** Total and card payment both right, prints and photos.
 
+## What broke
+
+**Tesseract**: On a bent receipt, its default layout step drops the whole column of prices. ([whole file](outputs/tesseract/receipt2-photo.txt))
+
+```text
+Dark Chocolate
+Oat Biscuits
+Orange Juice
+
+Vitamin C
+
+Travel Guide
+```
+
+**EasyOCR**: Finds every line, but misreads letters and digits in small print. ([whole file](outputs/easyocr/receipt5-photo.txt))
+
+```text
+16 Suation Rodd
+2026M.KK4
+Diesel 34AL
+36.42
+```
+
+
 ## How some tools were run
 
 - **PaddleOCR:** Run with PaddlePaddle 3.2.2, as its maintainers advise. The current 3.3.1 crashes on ordinary processors (PaddleOCR issue 18162).

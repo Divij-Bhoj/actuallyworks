@@ -13,6 +13,7 @@ limits:
 changes:
   - "28 December 2026: a second Tesseract run with --psm 6 was added after seeing that its default drops the price column of a bent receipt. It is marked as tuned and can't win."
   - "28 December 2026: PaddleOCR crashed on every picture with the newest PaddlePaddle, so it was run again with 3.2.2, the version its maintainers advise."
+show: receipt2-photo
 cases: ["*.jpg"]
 output: txt
 timeout: 180
@@ -104,5 +105,8 @@ tools:
     version: 0.14.0
     warm: receipt1-print.jpg
     run: ocrs "$IN" -o "$OUT"
+broke:
+  - {tool: tesseract, file: receipt2-photo.txt, find: "Dark Chocolate", lines: 7, say: "On a bent receipt, its default layout step drops the whole column of prices."}
+  - {tool: easyocr, file: receipt5-photo.txt, find: "Suation", lines: 4, say: "Finds every line, but misreads letters and digits in small print."}
 not_tested:
   - {name: Surya, repo: datalab-to/surya, why: "Needs a separate model server (llama.cpp or vLLM) and a 1.4 GB vision model, too slow to compare fairly on two CPU cores."}

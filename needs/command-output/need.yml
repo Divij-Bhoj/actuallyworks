@@ -13,6 +13,7 @@ limits:
 changes:
   - "28 December 2026: the first run repeated every command three times. ztk answers a repeat with '(unchanged)', so it was scored on the wrong text, and LeanCTX refused docker until it was allowed. Both were faults in how the test ran them. They were fixed after those outputs were read, and everyone was run again. The scoring didn't change."
   - "28 December 2026: LeanCTX leaves output alone when it is written straight to a file, which is how it was first captured. Every wrapped command now goes through a pipe, as it would to an agent, and everyone was run again."
+show: docker-logs
 cases: ["pytest", "cargo-test", "cargo-build", "tsc", "npm-test", "docker-logs", "git-diff", "make"]
 output: txt
 repeats: 1
@@ -97,7 +98,12 @@ tools:
     from: npm:logstrip
     version: 2.0.0
     env: {LOGSTRIP_NO_UPDATE_CHECK: "1"}
+    note: "Made for logs only, as its README says. The git diff in this test isn't its job, and it returned nothing for it."
     run: ($CMD 2>&1 || true) | logstrip > "$OUT"
+broke:
+  - {tool: rtk, file: docker-logs.txt, find: "Log Summary", before: 1, lines: 5, say: "Reads only the last 100 lines of the container log, so the five problems further up are reported as 0 errors."}
+  - {tool: ztk, file: cargo-build.txt, find: "cargo build: ok", lines: 1, say: "This build failed with two compiler errors, which cargo writes to stderr. This is the whole output."}
+  - {tool: ztk, file: make.txt, find: "gcc -o player", lines: 1, say: "The same happens with make: the last line is the link command, and the linker error after it is gone."}
 not_tested:
   - {name: "Tools that change how a model writes", why: "Their effect can't be measured without paid model runs."}
   - {name: "RTK pipelines, Headroom proxy, LeanCTX memory", why: "Extra features that need a live agent session. Only the shrinking of command output is compared here."}
