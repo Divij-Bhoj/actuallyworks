@@ -17,7 +17,7 @@ measures:
   - {id: text, label: Text present, about: "Headings, sentences and words in other alphabets that made it into the PDF"}
   - {id: rows, label: Table rows intact, about: "All cells of a row on one line, in order"}
   - {id: pages, label: Files with the right page count, about: "Same number of pages as the reference"}
-  - {id: look, label: Looks like the reference, about: "Picture similarity to LibreOffice's pages, ignoring blank areas", unit: "%"}
+  - {id: look, label: Likeness to the reference, about: "Picture similarity to LibreOffice's pages, ignoring blank areas", unit: "%"}
 jobs:
   - {id: faithful, label: the closest match to an office suite, weakest: [text, rows, pages, look]}
 tools:

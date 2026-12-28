@@ -12,14 +12,18 @@ from common import NEEDS, WORK, check_hash, inputs_dir, inputs_hash, load_check,
 LIMIT = 200_000
 
 
-def stars(repo):
+def stars(repo, before=None):
+    """The count today, or the last known one when GitHub won't answer."""
     if not repo:
         return None
     r = urllib.request.Request(f"https://api.github.com/repos/{repo}", headers={"Accept": "application/vnd.github+json", "User-Agent": "actuallyworks"})
     if os.environ.get("GITHUB_TOKEN"):
         r.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
-    with urllib.request.urlopen(r, timeout=30) as f:
-        return json.load(f)["stargazers_count"]
+    try:
+        with urllib.request.urlopen(r, timeout=30) as f:
+            return json.load(f)["stargazers_count"]
+    except OSError:
+        return before
 
 
 def publish(spec, check, src, dst):
@@ -47,7 +51,7 @@ def score_need(need, run_url, today):
     tools, todo = [], []
     for t in spec["tools"]:
         th = tool_hash(spec, t); fresh = WORK / "out" / need / t["id"]; kept = NEEDS / need / "outputs" / t["id"]; p = prev.get(t["id"])
-        row = {"id": t["id"], "name": t.get("name", t["id"]), "repo": t.get("repo"), "version": str(t["version"]), "stars": stars(t.get("repo")),
+        row = {"id": t["id"], "name": t.get("name", t["id"]), "repo": t.get("repo"), "version": str(t["version"]), "stars": stars(t.get("repo"), (prev.get(t["id"]) or {}).get("stars")),
                "about": t.get("about", ""), "install": t.get("install_hint") or hint(t), "command": t.get("run") or t.get("py") or t.get("js"),
                "tuned": bool(t.get("tuned")), "note": t.get("note", ""), "caveats": t.get("caveats", [])}
         same = p and p["inputs_hash"] == ih and p["tool_hash"] == th

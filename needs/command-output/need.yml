@@ -37,7 +37,7 @@ prelude: |
   trap 'cat /tmp/calls 2>/dev/null || true; rm -f /tmp/calls /tmp/shim/*' EXIT
 measures:
   - {id: facts, label: Planted facts kept, about: "Error codes, line numbers and names still visible in the output"}
-  - {id: saved, label: Tokens saved, about: "Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it", unit: "%"}
+  - {id: saved, label: Tokens saved, about: "Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it", unit: "%", amount: true}
 jobs:
   - {id: safe, label: saving tokens while keeping at least 38 of 40 facts, require: {facts: 0.95}, most: saved}
   - {id: facts, label: keeping the most facts, most: facts}
