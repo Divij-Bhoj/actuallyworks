@@ -1,0 +1,7 @@
+pyyaml==6.0.5
+pillow==13.0.0
+numpy==2.5.5
+markdown-it-py==4.4.0
+python-docx==1.2.0
+reportlab==5.2.0
+tiktoken==0.14.0

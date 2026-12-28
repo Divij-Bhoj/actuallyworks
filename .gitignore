@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+node_modules/
+/work/
+/dist/
+/site/public/
+*.tgz
+needs/*/inputs-generated/
