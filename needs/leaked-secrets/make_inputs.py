@@ -73,5 +73,5 @@ def git(*a):
     subprocess.run(["git", "-c", "user.name=Dev", "-c", "user.email=dev@example.com", "-c", "commit.gpgsign=false", *a], cwd=repo, check=True, capture_output=True, env={"PATH": "/usr/bin:/bin:/usr/local/bin", "HOME": "/tmp", "GIT_AUTHOR_DATE": "2026-12-01T10:00:00Z", "GIT_COMMITTER_DATE": "2026-12-01T10:00:00Z"})
 git("init", "-q", "-b", "main"); put({"README.md": "# Shop\n"}); put(HISTORY); git("add", "-Af"); git("commit", "-qm", "first version"); shutil.rmtree(repo / "old"); put(SECRETS); put(HARMLESS); git("add", "-Af"); git("commit", "-qm", "tidy up")
 for f in (repo / ".git" / "hooks").glob("*"): f.unlink()
-vals = sorted({w for t in [*SECRETS.values(), *HISTORY.values()] for w in __import__("re").findall(r"[A-Za-z0-9_\-+/=:.]{18,}", t)}, key=len, reverse=True)
+vals = sorted({w for t in [*SECRETS.values(), *HISTORY.values()] for w in __import__("re").findall(r"[A-Za-z0-9_\-+/=:.]{18,}", t)}, key=lambda w: (-len(w), w))
 (out / "truth.json").write_text(json.dumps({"secrets": list(SECRETS), "history": list(HISTORY), "harmless": list(HARMLESS), "values": vals}, indent=1))
