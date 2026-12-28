@@ -40,7 +40,7 @@ measures:
   - {id: saved, label: Tokens saved, about: "Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it", unit: "%"}
 jobs:
   - {id: safe, label: saving tokens while keeping at least 38 of 40 facts, require: {facts: 0.95}, most: saved}
-  - {id: facts, label: keeping every fact, most: facts}
+  - {id: facts, label: keeping the most facts, most: facts}
 tools:
   - id: rtk
     repo: rtk-ai/rtk

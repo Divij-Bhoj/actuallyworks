@@ -5,6 +5,8 @@ order: 10
 search: [unused, dead, code, typescript, javascript, exports, dependencies, packages, npm, lint, cleanup]
 inputs: generated
 inputs_about: One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.
+changes:
+  - "28 December 2026: Knip was first marked down for calling @types/express unused. It was right: our stand-in for express wrongly said it came with its own types. The stand-ins now match the real packages, and everyone was run again."
 limits:
   - One small project with no framework. Tools that know many frameworks can't show that here.
   - No configuration was written for any tool. Most of them get better with a few lines of it.

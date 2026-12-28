@@ -115,7 +115,8 @@ def most_starred(tools, jobs, verdicts, labels):
         short = [(m, lo) for m, lo in job.get("require", {}).items() if (share(t["scores"].get(m)) or 0) < lo]
         x, m = (share(t["scores"][short[0][0]]), short[0][0]) if short else vector(t, job)[0]
         better = [o for o in ok if order_key(o, job) > order_key(t, job)]
-        place = "" if short else f"No. {max(len(better), 1) + 1} of {len(ok)}. "
+        whole = len(ok) == sum(bool(o.get("scores")) and not o.get("tuned") for o in tools)
+        place = "" if short else f"No. {max(len(better), 1) + 1} of the {len(ok)}{'' if whole else ' that do all of it'}. "
         out["how"] = f"{place}{pct(x)} on {labels[m].lower()}"
     return out
 

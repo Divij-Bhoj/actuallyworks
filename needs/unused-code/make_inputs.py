@@ -51,9 +51,11 @@ F["package.json"] = json.dumps({"name": "ledger-app", "version": "1.0.0", "priva
     "scripts": {"start": "tsx -r dotenv/config src/index.ts", "test": "vitest run", "typecheck": "tsc --noEmit"}, "dependencies": DEPS, "devDependencies": DEV}, indent=2) + "\n"
 F[".gitignore"] = "node_modules\n"
 BIN = {"typescript": {"tsc": "./bin.js"}, "vitest": {"vitest": "./bin.js"}, "tsx": {"tsx": "./bin.js"}, "rimraf": {"rimraf": "./bin.js"}}
+UNTYPED = {"express", "d3-scale", "lodash", "tsx"}   # the real ones ship no types, which is why @types/express is needed
 for n, v in {**DEPS, **DEV}.items():   # stand-ins for the installed packages, so nothing has to be downloaded
-    F[f"node_modules/{n}/package.json"] = json.dumps({"name": n, "version": v, "main": "./index.js", "types": "./index.d.ts", **({"bin": BIN[n]} if n in BIN else {}), **({"exports": {".": "./index.js", "./config": "./index.js", "./package.json": "./package.json"}} if n in ("vitest", "dotenv") else {})})
-    F[f"node_modules/{n}/index.js"] = "module.exports = {};\n"; F[f"node_modules/{n}/index.d.ts"] = "declare const x: any;\nexport = x;\n"
+    F[f"node_modules/{n}/package.json"] = json.dumps({"name": n, "version": v, "main": "./index.js", **({} if n in UNTYPED else {"types": "./index.d.ts"}), **({"bin": BIN[n]} if n in BIN else {}), **({"exports": {".": "./index.js", "./config": "./index.js", "./package.json": "./package.json"}} if n in ("vitest", "dotenv") else {})})
+    F[f"node_modules/{n}/index.js"] = "module.exports = {};\n"
+    if n not in UNTYPED: F[f"node_modules/{n}/index.d.ts"] = "declare const x: any;\nexport = x;\n"
     if n in BIN: F[f"node_modules/{n}/bin.js"] = "#!/usr/bin/env node\n"
 F["node_modules/vitest/index.js"] = "exports.defineConfig = (c) => c;\nexports.test = exports.expect = () => {};\n"   # tools may load vitest.config.ts for real
 for n, t in F.items():
