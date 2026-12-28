@@ -1,0 +1,96 @@
+title: Shorter command output for coding agents
+short: shrink command output for coding agents
+sentence: Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.
+order: 2
+search: [tokens, llm, agent, agents, claude, output, compress, logs, context, shrink, command, cli, coding]
+make_apt: [gcc, make]
+inputs_about: Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.
+limits:
+  - Eight outputs of a few hundred lines. Longer logs save more.
+  - A stand-in command replays the recording, so a tool that asks the real command for a different format gets the recorded one. git is the real git.
+  - Several tools keep the full output on disk and tell the agent how to fetch it. A fact that needs a second command counts as not kept here.
+  - Tokens are counted with OpenAI's public o200k_base tokenizer. Other models count a little differently.
+cases: ["pytest", "cargo-test", "cargo-build", "tsc", "npm-test", "docker-logs", "git-diff", "make"]
+output: txt
+apt: [git]
+prelude: |
+  cd "$IN"; CMD=$(cat cmd); BIN=${CMD%% *}; export AW_CASE="$PWD"
+  if [ "$BIN" = git ]; then
+    export GIT_AUTHOR_NAME=t GIT_AUTHOR_EMAIL=t@example.com GIT_COMMITTER_NAME=t GIT_COMMITTER_EMAIL=t@example.com
+    mkdir repo; cp -r before/. repo/; cd repo; git init -q; git add -A; git commit -qm before; rm -rf ./*; cp -r ../after/. .
+  else
+    mkdir -p /tmp/shim; cat > "/tmp/shim/$BIN" <<'SH'
+  #!/bin/bash
+  # Replays the recorded output. Notes how it was called, and honours --tail and -n.
+  echo "stand-in called as: $(basename "$0") $*" >> /tmp/calls
+  prev=; n=; for a in "$@"; do case "$prev" in --tail|-n) n=$a;; esac; case "$a" in --tail=*) n=${a#*=};; --version|-V) echo "$(basename "$0") 1.0.0"; exit 0;; esac; prev=$a; done
+  cat "$AW_CASE/stderr.txt" >&2
+  if [[ "$n" =~ ^[0-9]+$ ]]; then tail -n "$n" "$AW_CASE/stdout.txt"; else cat "$AW_CASE/stdout.txt"; fi
+  exit "$(cat "$AW_CASE/exit")"
+  SH
+    chmod +x "/tmp/shim/$BIN"; export PATH="/tmp/shim:$PATH"
+  fi
+  trap 'cat /tmp/calls 2>/dev/null; rm -f /tmp/calls /tmp/shim/*' EXIT
+measures:
+  - {id: facts, label: Planted facts kept, about: "Error codes, line numbers and names still visible in the output"}
+  - {id: saved, label: Tokens saved, about: "Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it", unit: "%"}
+jobs:
+  - {id: safe, label: saving tokens while keeping at least 38 of 40 facts, require: {facts: 0.95}, most: saved}
+  - {id: facts, label: keeping every fact, most: facts}
+tools:
+  - id: rtk
+    repo: rtk-ai/rtk
+    from: github:rtk_{version}-1_amd64.deb
+    version: 1.4.0
+    env: {RTK_TELEMETRY_DISABLED: "1"}
+    run: rtk $CMD > "$OUT" 2>&1 || true
+  - id: headroom
+    repo: headroomlabs-ai/headroom
+    from: pypi:headroom-ai
+    version: 0.46.0
+    env: {HEADROOM_OFFLINE: "1"}
+    note: Used as a library, with the output passed in as a tool message, as its quick start shows.
+    py: |
+      import subprocess; from headroom import compress
+      cmd = os.environ.get("CMD") or open(os.environ["AW_CASE"] + "/cmd").read()
+      r = subprocess.run(cmd, shell=True, capture_output=True, text=True); raw = r.stderr + r.stdout
+      msgs = [{"role": "user", "content": "Run " + cmd + " and fix what is wrong."},
+              {"role": "assistant", "content": None, "tool_calls": [{"id": "c1", "type": "function", "function": {"name": "bash", "arguments": '{"command": "%s"}' % cmd}}]},
+              {"role": "tool", "tool_call_id": "c1", "content": raw}]
+      open(OUT, "w").write(compress(msgs, model="gpt-4o").messages[-1]["content"])
+  - id: lean-ctx
+    name: LeanCTX
+    repo: yvgude/lean-ctx
+    from: npm:lean-ctx-bin
+    version: 3.12.30
+    run: lean-ctx -c "$CMD" > "$OUT" 2>&1 || true
+  - id: tokenfold
+    repo: snchimata/tokenfold
+    from: npm:tokenfold
+    version: 0.7.0
+    run: ($CMD > /tmp/raw.txt 2>&1 || true); tokenfold compress /tmp/raw.txt --format text > "$OUT"
+  - id: ztk
+    repo: codejunkie99/ztk
+    from: github:ztk-x86_64-linux-musl.tar.gz
+    version: 0.3.1
+    run: ztk run $CMD > "$OUT" 2>&1 || true
+  - id: tokf
+    repo: mpecan/tokf
+    from: crates:tokf
+    version: 0.2.55
+    apt: [pkg-config, libssl-dev]
+    run: tokf run $CMD > "$OUT" 2>&1 || true
+  - id: chop
+    repo: AgusRdz/chop
+    from: github:chop-linux-amd64
+    version: 1.39.6
+    run: chop $CMD > "$OUT" 2>&1 || true
+  - id: logstrip
+    repo: mrwogu/logstrip
+    from: npm:logstrip
+    version: 2.0.0
+    env: {LOGSTRIP_NO_UPDATE_CHECK: "1"}
+    run: ($CMD 2>&1 || true) | logstrip > "$OUT"
+not_tested:
+  - {name: "Tools that change how a model writes", why: "Their effect can't be measured without paid model runs."}
+  - {name: "RTK pipelines, Headroom proxy, LeanCTX memory", why: "Extra features that need a live agent session. Only the shrinking of command output is compared here."}

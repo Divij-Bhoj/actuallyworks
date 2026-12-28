@@ -1,0 +1,316 @@
+{
+ "headings": [
+  [
+   "guide",
+   1,
+   "Installing the logger"
+  ],
+  [
+   "guide",
+   2,
+   "Steps"
+  ],
+  [
+   "guide",
+   3,
+   "Flashing from a terminal"
+  ],
+  [
+   "release",
+   1,
+   "Release 4.2"
+  ],
+  [
+   "release",
+   2,
+   "What’s new"
+  ],
+  [
+   "release",
+   2,
+   "Timings"
+  ],
+  [
+   "release",
+   4,
+   "Upgrading"
+  ],
+  [
+   "plain-table",
+   1,
+   "Opening hours"
+  ],
+  [
+   "plain-table",
+   2,
+   "Notes"
+  ],
+  [
+   "literal",
+   1,
+   "Characters that Markdown would eat"
+  ],
+  [
+   "literal",
+   2,
+   "Links in odd places"
+  ],
+  [
+   "messy",
+   2,
+   "Meeting notes"
+  ],
+  [
+   "messy",
+   3,
+   "Next meeting"
+  ]
+ ],
+ "lists": [
+  [
+   "guide",
+   "ol",
+   1,
+   "Flash the firmware"
+  ],
+  [
+   "guide",
+   "ul",
+   2,
+   "Hold the reset button"
+  ],
+  [
+   "guide",
+   "ul",
+   2,
+   "Run the flasher"
+  ],
+  [
+   "guide",
+   "ul",
+   3,
+   "Wait for the green light"
+  ],
+  [
+   "guide",
+   "ol",
+   1,
+   "Connect the sensor"
+  ],
+  [
+   "guide",
+   "ol",
+   1,
+   "Open the console"
+  ],
+  [
+   "release",
+   "ul",
+   1,
+   "Faster start-up"
+  ],
+  [
+   "release",
+   "ul",
+   1,
+   "New --quiet flag"
+  ],
+  [
+   "release",
+   "ul",
+   1,
+   "Smaller images"
+  ],
+  [
+   "messy",
+   "ul",
+   1,
+   "Budget"
+  ],
+  [
+   "messy",
+   "ul",
+   2,
+   "Travel"
+  ],
+  [
+   "messy",
+   "ul",
+   2,
+   "Hardware"
+  ],
+  [
+   "messy",
+   "ul",
+   1,
+   "Dates"
+  ]
+ ],
+ "tables": [
+  [
+   "release",
+   [
+    "Task",
+    "4.1",
+    "4.2"
+   ]
+  ],
+  [
+   "release",
+   [
+    "Cold start",
+    "820 ms",
+    "410 ms"
+   ]
+  ],
+  [
+   "release",
+   [
+    "Warm start",
+    "95 ms",
+    "90 ms"
+   ]
+  ],
+  [
+   "release",
+   [
+    "Export | CSV",
+    "2.1 s",
+    "1.8 s"
+   ]
+  ],
+  [
+   "plain-table",
+   [
+    "Day",
+    "Opens",
+    "Closes"
+   ]
+  ],
+  [
+   "plain-table",
+   [
+    "Monday",
+    "09:00",
+    "17:30"
+   ]
+  ],
+  [
+   "plain-table",
+   [
+    "Saturday",
+    "10:00",
+    "14:00"
+   ]
+  ],
+  [
+   "plain-table",
+   [
+    "Sunday",
+    "closed",
+    ""
+   ]
+  ],
+  [
+   "messy",
+   [
+    "Who",
+    "What"
+   ]
+  ],
+  [
+   "messy",
+   [
+    "Asha",
+    "Book the room"
+   ]
+  ],
+  [
+   "messy",
+   [
+    "Tom",
+    "Send the invoice"
+   ]
+  ]
+ ],
+ "code": [
+  [
+   "guide",
+   "bash",
+   "flash --port /dev/ttyUSB0 \\\n  --image logger_v2.bin\n# wait for \"done\""
+  ],
+  [
+   "release",
+   "python",
+   "def upgrade(path):\n    if not path.exists():\n        return None\n\n    return path.read_text()"
+  ]
+ ],
+ "inline_code": [
+  [
+   "guide",
+   "flash --help"
+  ],
+  [
+   "release",
+   "--quiet"
+  ]
+ ],
+ "links": [
+  [
+   "guide",
+   "board list",
+   "https://example.com/boards?type=serial&page=2"
+  ],
+  [
+   "guide",
+   "the error codes",
+   "/docs/errors"
+  ],
+  [
+   "release",
+   "mira_k",
+   "https://example.com/u/mira_k"
+  ],
+  [
+   "literal",
+   "Brackets in the address",
+   "https://example.com/a_(b)"
+  ],
+  [
+   "literal",
+   "Space in the address",
+   "https://example.com/x%20y"
+  ],
+  [
+   "messy",
+   "room",
+   "https://example.com/room"
+  ]
+ ],
+ "literal": [
+  [
+   "literal",
+   "Set *all* files with snake_case_name to 0."
+  ],
+  [
+   "literal",
+   "1. is not a list here"
+  ],
+  [
+   "literal",
+   "# neither is this a heading"
+  ],
+  [
+   "literal",
+   "Use <div> for blocks & [brackets] stay."
+  ],
+  [
+   "literal",
+   "A price of 5 * 3 * 2 dollars"
+  ],
+  [
+   "literal",
+   "+ plus sign first"
+  ]
+ ]
+}

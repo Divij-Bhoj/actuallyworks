@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Release notes</title></head>
+<body>
+<header><h1>Release 4.2</h1></header>
+<h2 id="new">What&rsquo;s new</h2>
+<ul><li><p>Faster start-up</p></li><li><p>New <code>--quiet</code> flag</p><p>It hides progress bars.</p></li><li>Smaller images</li></ul>
+<h2>Timings</h2>
+<table><thead><tr><th>Task</th><th>4.1</th><th>4.2</th></tr></thead>
+<tbody><tr><td>Cold start</td><td>820 ms</td><td>410 ms</td></tr><tr><td>Warm start</td><td>95 ms</td><td>90 ms</td></tr><tr><td>Export | CSV</td><td>2.1 s</td><td>1.8 s</td></tr></tbody></table>
+<h4>Upgrading</h4>
+<pre><code class="language-python">def upgrade(path):
+    if not path.exists():
+        return None
+
+    return path.read_text()</code></pre>
+<p>Thanks to <a href="https://example.com/u/mira_k">mira_k</a>.</p>
+</body></html>

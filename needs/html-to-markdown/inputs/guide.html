@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Installing the logger</title></head>
+<body>
+<h1>Installing the logger</h1>
+<p>The logger runs on <strong>any</strong> board with a <em>serial</em> port. Read the <a href="https://example.com/boards?type=serial&amp;page=2">board list</a> first.</p>
+<h2>Steps</h2>
+<ol><li>Flash the firmware
+  <ul><li>Hold the reset button</li><li>Run the flasher
+    <ul><li>Wait for the green light</li></ul></li></ul></li>
+<li>Connect the sensor</li><li>Open the console</li></ol>
+<h3>Flashing from a terminal</h3>
+<pre><code class="language-bash">flash --port /dev/ttyUSB0 \
+  --image logger_v2.bin
+# wait for "done"</code></pre>
+<p>Use <code>flash --help</code> for the rest. See also <a href="/docs/errors" title="Error codes">the error codes</a>.</p>
+</body></html>

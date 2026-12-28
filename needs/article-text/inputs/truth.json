@@ -1,0 +1,196 @@
+{
+ "article": {
+  "news": [
+   "The council voted on Tuesday to reopen the riverside path before the end of the month.",
+   "Engineers had closed it in October after a section of the bank slipped into the water.",
+   "Repairs cost slightly less than the contractor first estimated.",
+   "“We tested every metre of the new wall,” said Ines Okafor, who led the works.",
+   "Cyclists will share the path with walkers, as they did before the closure.",
+   "A second phase will add lighting near the old boathouse.",
+   "Residents can comment on the lighting plan until the first week of February.",
+   "The boathouse itself is not part of the project.",
+   "Its owner has asked for a separate survey of the roof.",
+   "Councillors expect to discuss that request in the spring."
+  ],
+  "blog": [
+   "I spent the winter rebuilding a wooden canoe that had sat behind a shed for eleven years.",
+   "The hull was sound, but every seam had opened as the cedar dried out.",
+   "My first attempt at sealing it used far too much epoxy.",
+   "Sanding that mistake away took longer than the whole second attempt.",
+   "What finally worked was warming the wood gently before applying a thin coat.",
+   "The difference was obvious within an hour.",
+   "I also replaced both seats with woven cane.",
+   "Cane is slow to weave but surprisingly forgiving of errors.",
+   "She floated level on the first try, which I still find hard to believe."
+  ],
+  "docs": [
+   "The scheduler starts one worker for each queue listed in the settings file.",
+   "A worker that stops responding is restarted after thirty seconds.",
+   "You can change that delay with the restart_after option.",
+   "Setting it to zero turns automatic restarts off.",
+   "Jobs that were running when a worker stopped are placed back at the front of the queue.",
+   "They keep their original identifier, so logs from both attempts can be matched.",
+   "A job is abandoned after five attempts.",
+   "Abandoned jobs stay visible in the dashboard for two weeks."
+  ],
+  "recipe": [
+   "This soup began as a way to use up a glut of leeks from the garden.",
+   "Slice the leeks thinly and wash them twice, because grit hides between the layers.",
+   "Cook them slowly in butter until they collapse but have not browned.",
+   "Add the potatoes, cover with stock, and simmer for twenty minutes.",
+   "Blend only half of the soup if you like some texture.",
+   "A spoonful of mustard at the end sharpens the whole pot.",
+   "It keeps for three days in the fridge and freezes well.",
+   "Reheat it gently, since boiling makes the potato gluey."
+  ],
+  "brbr": [
+   "The museum's oldest clock has not kept time since 1911.",
+   "Its maker left no drawings, and two earlier repairs removed parts that nobody recorded.",
+   "Curators decided this year to scan the movement instead of dismantling it.",
+   "The scan showed a cracked wheel hidden behind the striking train.",
+   "A replacement was cut from brass of a similar age.",
+   "Visitors heard the clock strike for the first time in more than a century last Sunday.",
+   "It loses about two minutes a day, which the staff consider a triumph."
+  ],
+  "interview": [
+   "Marta Lindqvist has mapped caves on four continents, usually lying on her stomach.",
+   "She says the hardest part is not the tight spaces but the arithmetic afterwards.",
+   "Every measurement carries a small error, and the errors add up along a passage.",
+   "Closing a loop is the only way to learn how wrong you have been.",
+   "Her longest survey took nine years and produced a single sheet of paper.",
+   "She keeps a copy of it above her desk.",
+   "Younger surveyors use lasers, and she envies them only slightly.",
+   "Batteries fail in the cold, she points out, while pencils do not."
+  ],
+  "short": [
+   "The swimming pool will close at noon on Friday for maintenance.",
+   "It reopens on Saturday at the usual time.",
+   "Season tickets will be extended by one day."
+  ],
+  "spanish": [
+   "La biblioteca municipal abrirá también los domingos a partir de marzo.",
+   "El cambio responde a una petición firmada por más de dos mil vecinos.",
+   "Durante el primer mes habrá talleres gratuitos de encuadernación.",
+   "El horario de verano no se modificará por ahora.",
+   "Las salas de estudio podrán reservarse por teléfono o en el mostrador.",
+   "El ayuntamiento calcula que el gasto adicional será pequeño.",
+   "La directora espera que las familias aprovechen las mañanas."
+  ]
+ },
+ "clutter": {
+  "news": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "We use cookies to improve your experience on this site.",
+   "You can change your choices at any time in the privacy centre.",
+   "Read more: ten walks you can finish before lunch",
+   "Related: why the ferry timetable changed again",
+   "Most popular: the bakery that sells out by eight",
+   "Advertisement: save forty percent on garden furniture this weekend only.",
+   "Sponsored: the mattress that doctors talk about.",
+   "Share this story on your favourite network",
+   "Copy the link to your clipboard",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ],
+  "blog": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "Great post, I had the same problem with my kayak last year!",
+   "First time commenting here, love the photos.",
+   "Does anybody know where to buy the thin epoxy?",
+   "Read more: ten walks you can finish before lunch",
+   "Related: why the ferry timetable changed again",
+   "Most popular: the bakery that sells out by eight",
+   "Get our best stories in your inbox every morning.",
+   "Enter your email address to join ninety thousand readers.",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ],
+  "docs": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "Share this story on your favourite network",
+   "Copy the link to your clipboard",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ],
+  "recipe": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "Advertisement: save forty percent on garden furniture this weekend only.",
+   "Sponsored: the mattress that doctors talk about.",
+   "Get our best stories in your inbox every morning.",
+   "Enter your email address to join ninety thousand readers.",
+   "Read more: ten walks you can finish before lunch",
+   "Related: why the ferry timetable changed again",
+   "Most popular: the bakery that sells out by eight",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ],
+  "brbr": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "Read more: ten walks you can finish before lunch",
+   "Related: why the ferry timetable changed again",
+   "Most popular: the bakery that sells out by eight",
+   "Advertisement: save forty percent on garden furniture this weekend only.",
+   "Sponsored: the mattress that doctors talk about.",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ],
+  "interview": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "Get our best stories in your inbox every morning.",
+   "Enter your email address to join ninety thousand readers.",
+   "Read more: ten walks you can finish before lunch",
+   "Related: why the ferry timetable changed again",
+   "Most popular: the bakery that sells out by eight",
+   "We use cookies to improve your experience on this site.",
+   "You can change your choices at any time in the privacy centre.",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ],
+  "short": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "Read more: ten walks you can finish before lunch",
+   "Related: why the ferry timetable changed again",
+   "Most popular: the bakery that sells out by eight",
+   "Get our best stories in your inbox every morning.",
+   "Enter your email address to join ninety thousand readers.",
+   "We use cookies to improve your experience on this site.",
+   "You can change your choices at any time in the privacy centre.",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ],
+  "spanish": [
+   "Subscribe for unlimited access",
+   "Sign in to your account",
+   "Browse all newsletters",
+   "Advertisement: save forty percent on garden furniture this weekend only.",
+   "Sponsored: the mattress that doctors talk about.",
+   "Read more: ten walks you can finish before lunch",
+   "Related: why the ferry timetable changed again",
+   "Most popular: the bakery that sells out by eight",
+   "All rights reserved by the Example Media Group.",
+   "Contact our advertising department for current rates.",
+   "Terms of use and accessibility statement"
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 """Makes the input files for the needs in $NEEDS. Committed ones are only rebuilt when $REBUILD is true or they are missing."""
 import os, shutil, subprocess, sys
-from common import NEEDS, ROOT, inputs_dir, load_need, need_ids
+from common import NEEDS, ROOT, inputs_dir, load_check, load_need, need_ids
 
 want = os.environ.get("NEEDS", "all"); want = need_ids() if want.strip() == "all" else want.split()
 for need in want:
@@ -14,3 +14,7 @@ for need in want:
     shutil.rmtree(d, ignore_errors=True)
     subprocess.run([sys.executable, str(NEEDS / need / "make_inputs.py")], check=True, cwd=ROOT)
     print(need, "inputs:", sum(p.is_file() for p in d.rglob("*")), "files")
+
+# No tool runs until every checker has passed a perfect answer and failed a broken one on these exact inputs.
+for need in want:
+    load_check(need).self_test(); print(need, "checker ok")

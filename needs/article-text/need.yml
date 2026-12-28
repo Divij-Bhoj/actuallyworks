@@ -1,0 +1,86 @@
+title: Article text from a web page
+short: pull the article out of a cluttered web page
+sentence: Get the article from a web page, all of it, without the menus, ads, comments and cookie notices.
+order: 5
+search: [article, text, web, page, extract, scrape, readability, content, news, boilerplate]
+inputs_about: Eight hand-written pages built in eight different ways, from tidy HTML5 to nested unnamed boxes, line breaks instead of paragraphs, and tables for layout. One is in Spanish.
+limits:
+  - The pages are made up, so every sentence can be labelled. Real sites are bigger, stranger and often need JavaScript first.
+  - A tool that is careful on short pages may return nothing for them. That counts here, and may be what you want elsewhere.
+  - Seconds include starting the program.
+cases: ["*.html"]
+output: txt
+measures:
+  - {id: kept, label: Article sentences kept, about: "Whole sentences of the article that came through"}
+  - {id: clean, label: Clutter left out, about: "Menu, ad, comment and footer sentences that did not"}
+  - {id: perfect, label: Pages with no mistake, about: "Every article sentence in, every clutter sentence out"}
+jobs:
+  - {id: article, label: the whole article and nothing else, weakest: [kept, clean]}
+tools:
+  - id: newspaper3k
+    repo: codelucas/newspaper
+    from: pypi:newspaper3k
+    version: 0.2.8
+    with: ["lxml_html_clean"]
+    note: The last release is from 2018. It needs one extra package (lxml_html_clean) to start on current Python.
+    py: |
+      from newspaper import Article
+      a = Article("https://example.com/story"); a.download(input_html=open(IN, encoding="utf-8").read()); a.parse()
+      open(OUT, "w", encoding="utf-8").write(a.text)
+  - id: newspaper4k
+    repo: AndyTheFactory/newspaper4k
+    from: pypi:newspaper4k
+    version: 0.9.6.1
+    py: |
+      import newspaper
+      a = newspaper.article("https://example.com/story", input_html=open(IN, encoding="utf-8").read())
+      open(OUT, "w", encoding="utf-8").write(a.text)
+  - id: readability
+    name: Mozilla Readability
+    repo: mozilla/readability
+    from: npm:@mozilla/readability
+    version: 0.6.0
+    with: ["jsdom@31.3.0"]
+    install_hint: npm install @mozilla/readability jsdom
+    js: |
+      import fs from "node:fs"; import { Readability } from "@mozilla/readability"; import { JSDOM } from "jsdom";
+      const r = new Readability(new JSDOM(fs.readFileSync(IN, "utf8"), {url: "https://example.com/story"}).window.document).parse();
+      fs.writeFileSync(OUT, r?.content ?? "");
+  - id: defuddle
+    repo: kepano/defuddle
+    from: npm:defuddle
+    version: 0.19.13
+    with: ["jsdom@31.3.0"]
+    run: defuddle parse "$IN" > "$OUT"
+  - id: trafilatura
+    repo: adbar/trafilatura
+    from: pypi:trafilatura
+    version: 2.4.0
+    run: trafilatura < "$IN" > "$OUT"
+  - id: readability-lxml
+    repo: buriy/python-readability
+    from: pypi:readability-lxml
+    version: "0.9"
+    py: |
+      from readability import Document
+      open(OUT, "w", encoding="utf-8").write(Document(open(IN, encoding="utf-8").read()).summary())
+  - id: goose3
+    repo: goose3/goose3
+    from: pypi:goose3
+    version: 3.1.22
+    py: |
+      from goose3 import Goose
+      open(OUT, "w", encoding="utf-8").write(Goose().extract(raw_html=open(IN, encoding="utf-8").read()).cleaned_text)
+  - id: justext
+    name: jusText
+    repo: miso-belica/jusText
+    from: pypi:jusText
+    version: 5.1.1
+    note: Needs to be told the language of the page, so it was.
+    py: |
+      import justext
+      raw = open(IN, "rb").read(); lang = "Spanish" if b'lang="es"' in raw else "English"
+      open(OUT, "w", encoding="utf-8").write("\n".join(p.text for p in justext.justext(raw, justext.get_stoplist(lang)) if not p.is_boilerplate))
+not_tested:
+  - {name: Postlight Parser, repo: postlight/parser, why: "No release since 2022."}
+  - {name: go-readability, repo: go-shiori/go-readability, why: "The project is archived."}

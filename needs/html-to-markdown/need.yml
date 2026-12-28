@@ -1,0 +1,89 @@
+title: HTML to Markdown
+short: turn HTML into Markdown
+sentence: Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.
+order: 4
+search: [html, markdown, md, convert, web, page, scrape]
+inputs_about: Five small HTML pages - a how-to guide, release notes, a table with no header row, text full of characters Markdown treats as formatting, and untidy HTML exported from an editor.
+limits:
+  - Five hand-written pages, not a sample of the live web.
+  - The output is read back with a Markdown parser, so any valid style of Markdown counts. HTML tables left inside the Markdown don't count as converted.
+  - Seconds include starting the program.
+cases: ["*.html"]
+output: md
+measures:
+  - {id: headings, label: Headings, about: "Right level and right words"}
+  - {id: lists, label: List items, about: "Right kind of list, right depth, right words"}
+  - {id: tables, label: Table rows, about: "Every cell of the row right, in a Markdown table"}
+  - {id: code, label: Code, about: "Code blocks exact to the space, and inline code kept as code"}
+  - {id: links, label: Links, about: "Right words and right address, including awkward addresses"}
+  - {id: literal, label: Literal characters, about: "Text such as *all* or snake_case still reads the same"}
+jobs:
+  - {id: all, label: keeping the whole structure, weakest: [headings, lists, tables, code, links, literal]}
+  - {id: tables, label: tables, most: tables}
+tools:
+  - id: markitdown
+    repo: microsoft/markitdown
+    from: pypi:markitdown
+    version: 0.1.10
+    run: markitdown "$IN" -o "$OUT"
+  - id: pandoc
+    repo: jgm/pandoc
+    from: github:pandoc-{version}-1-amd64.deb
+    tag: "{version}"
+    version: "3.15"
+    install_hint: apt install pandoc
+    note: Asked for GitHub-style Markdown (gfm), because its own Markdown dialect isn't what most readers mean by Markdown.
+    run: pandoc -f html -t gfm "$IN" -o "$OUT"
+  - id: turndown
+    repo: mixmark-io/turndown
+    from: npm:turndown
+    version: 7.2.5
+    js: |
+      import fs from "node:fs"; import TurndownService from "turndown";
+      fs.writeFileSync(OUT, new TurndownService().turndown(fs.readFileSync(IN, "utf8")));
+  - id: turndown-gfm
+    name: turndown + GFM plugin
+    repo: mixmark-io/turndown
+    from: npm:turndown
+    version: 7.2.5
+    with: ["turndown-plugin-gfm@1.0.2"]
+    tuned: true
+    note: The same tool with # headings, fenced code and a tables plugin turned on. Shown for comparison; tuned runs can't win.
+    js: |
+      import fs from "node:fs"; import TurndownService from "turndown"; import { gfm } from "turndown-plugin-gfm";
+      const t = new TurndownService({headingStyle: "atx", codeBlockStyle: "fenced"}); t.use(gfm);
+      fs.writeFileSync(OUT, t.turndown(fs.readFileSync(IN, "utf8")));
+  - id: html-to-markdown-go
+    name: html-to-markdown (Go)
+    repo: JohannesKaufmann/html-to-markdown
+    from: github:html2markdown_{version}_linux_amd64.deb
+    version: 2.5.3
+    install_hint: go install github.com/JohannesKaufmann/html-to-markdown/v2/cli/html2markdown@latest
+    run: html2markdown --input "$IN" --output "$OUT"
+  - id: markdownify
+    repo: matthewwithanm/python-markdownify
+    from: pypi:markdownify
+    version: 1.2.4
+    run: markdownify "$IN" > "$OUT"
+  - id: html2text
+    repo: Alir3z4/html2text
+    from: pypi:html2text
+    version: 2025.4.15
+    run: html2text "$IN" > "$OUT"
+  - id: html-to-markdown
+    name: html-to-markdown (Xberg)
+    repo: xberg-io/html-to-markdown
+    from: pypi:html-to-markdown
+    version: 4.2.1
+    py: |
+      from html_to_markdown import convert
+      r = convert(open(IN, encoding="utf-8").read())
+      open(OUT, "w", encoding="utf-8").write(r if isinstance(r, str) else r.content)
+  - id: node-html-markdown
+    repo: crosstype/node-html-markdown
+    from: npm:node-html-markdown
+    version: 2.0.0
+    js: |
+      import fs from "node:fs"; import { NodeHtmlMarkdown } from "node-html-markdown";
+      fs.writeFileSync(OUT, NodeHtmlMarkdown.translate(fs.readFileSync(IN, "utf8")));
+not_tested: []
