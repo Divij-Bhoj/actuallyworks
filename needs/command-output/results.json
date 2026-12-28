@@ -5,7 +5,7 @@
  "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
  "order": 2,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52310815438",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52311081217",
  "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
  "limits": [
   "Eight outputs of a few hundred lines. Longer logs save more.",

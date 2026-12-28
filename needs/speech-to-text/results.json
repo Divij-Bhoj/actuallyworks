@@ -5,7 +5,7 @@
  "sentence": "Turn a recording into text on an ordinary computer with no graphics card and no internet.",
  "order": 7,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52310815438",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52311081217",
  "inputs": "Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.",
  "limits": [
   "Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.",
