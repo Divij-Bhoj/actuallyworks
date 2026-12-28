@@ -2,9 +2,9 @@
 
 Cut the main object out of a photo and leave the background transparent, offline.
 
-- **For clean cut-outs: [withoutbg](https://github.com/withoutbg/withoutbg-python).** Nothing below 97.3% (its weakest: overlap on its worst picture). 2 others did as well but took longer than its 23.93 s per file.
+- **For clean cut-outs: no clear winner** between withoutbg, transparent-background. 2 tools were too close to separate. rembg did as well but took at least twice as long.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/background-removal/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279445477).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/background-removal/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52282295860).
 
 ## Scores
 
@@ -14,8 +14,8 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 | [transparent-background](https://github.com/plemeri/transparent-background) | [1.3.4](outputs/transparent-background/_log.txt) | 1.3k | 98.8% | 96.5% | 10/10 | 38.6 |
 | [rembg](https://github.com/danielgatis/rembg) | [2.0.98](outputs/rembg/_log.txt) | 26k | 98.6% | 96% | 10/10 | 70.5 |
 | [CarveKit](https://github.com/OPHoperHPO/image-background-remove-tool) | [4.1.2](outputs/carvekit/_log.txt) | 1.5k | 92% | 28.6% | 9/10 | 12.1 |
+| [IMG.LY background-removal](https://github.com/imgly/background-removal-js) | [1.4.5](outputs/background-removal-js/_log.txt) | 7.4k | 89.3% | 5.5% | 9/10 | 6.7 |
 | [backgroundremover](https://github.com/nadermx/backgroundremover) | [0.4.5](outputs/backgroundremover/_log.txt) | 8.2k | 88.5% | 6.3% | 9/10 | 6.7 |
-| [IMG.LY background-removal](https://github.com/imgly/background-removal-js) | [1.4.5](outputs/background-removal-js/_log.txt) | 7.4k |  |  |  | failed on every input |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -32,8 +32,8 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## How some tools were run
 
+- **IMG.LY background-removal:** The Node version. The browser version is newer. It is told where its model files are with publicPath, as its README shows.
 - **backgroundremover:** Run with PyTorch 2.15. Version 2.16, released this month, no longer opens its default model file (backgroundremover pull request 192).
-- **IMG.LY background-removal:** The Node version. The browser version is newer.
 
 ## What went in
 
@@ -44,6 +44,10 @@ Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot
 - The pictures are composed, not taken. There are no people, animals with fur or hair, which are the hardest cases.
 - Each tool ran the model it picks by default. Most of them offer others.
 - Seconds include loading the model for every picture.
+
+## Changes made after seeing results
+
+- 28 December 2026: Speed settles a draw only when a tool is at least twice as fast. The first rule said 1.25 times, then 1.5. It was raised for every test after the same tool here took 26 seconds in one run and 39 in the next. With the lower bar withoutbg would have won, but which machine it got could have decided that.
 
 ## Not tested
 

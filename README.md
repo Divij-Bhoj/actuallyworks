@@ -3,7 +3,7 @@
 Awesome lists tell you what exists. This tells you what works.
 
 <!-- headline:start -->
-**The most-starred tool won 2 of 10 tests.** In 4 more it matched the winner's scores but took longer.
+**The most-starred tool won 2 of 10 tests.** In 4 more it matched the best scores but took longer.
 <!-- headline:end -->
 
 <!-- table:start -->
@@ -16,7 +16,7 @@ Awesome lists tell you what exists. This tells you what works.
 | [Pull the article out of a cluttered web page](needs/article-text/) | **[defuddle](https://github.com/kepano/defuddle)** | At worst 85.7%, on clutter left out. Next best: goose3, 90.8% on article sentences kept, against 100% | 8 | 11k | newspaper3k (15k): No. 3 of the 8. 77.6% on clutter left out |
 | [Read the text on a receipt](needs/receipt-ocr/) | **[RapidOCR](https://github.com/RapidAI/RapidOCR)** | At worst 98.4%, on items read from photos. 2 others did as well but took longer | 7 | 8.9k | PaddleOCR (95k): as good as the winner, but slower (4.85 s against 2.25 s) |
 | [Turn speech into text on a laptop, offline](needs/speech-to-text/) | **[Whisper](https://github.com/openai/whisper)** | At worst 96%, on words right with background noise. Next best: sherpa-onnx, 93.4% on words right with background noise | 6 | 117k | Won |
-| [Remove the background from a photo](needs/background-removal/) | **[withoutbg](https://github.com/withoutbg/withoutbg-python)** | At worst 97.3%, on overlap on its worst picture. 2 others did as well but took longer | 5 | 1.3k | rembg (26k): as good as the winner, but slower (70.53 s against 23.93 s) |
+| [Remove the background from a photo](needs/background-removal/) | No clear winner: [withoutbg](https://github.com/withoutbg/withoutbg-python) or [transparent-background](https://github.com/plemeri/transparent-background) | 2 tools were too close to separate. rembg did as well but took at least twice as long | 6 | – | rembg (26k): as good as the best, but slower (70.53 s against 23.93 s) |
 | [Find leaked keys and passwords in a git repo](needs/leaked-secrets/) | **[gitleaks](https://github.com/gitleaks/gitleaks)** | At worst 87.5%, on planted keys found. Next best: Betterleaks, 83.3% on look-alikes left alone, against 95.8% | 7 | 32k | Won |
 | [Find unused code and packages in a TypeScript project](needs/unused-code/) | **[Fallow](https://github.com/fallow-rs/fallow)** | Full marks. Knip did as well but took longer | 6 | 5.6k | Knip (13k): as good as the winner, but slower (0.62 s against 0.21 s) |
 
