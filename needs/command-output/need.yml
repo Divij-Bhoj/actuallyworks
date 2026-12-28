@@ -85,7 +85,7 @@ tools:
     repo: mpecan/tokf
     from: crates:tokf
     version: 0.2.55
-    apt: [pkg-config, libssl-dev]
+    apt: [pkg-config, libssl-dev, g++, make]
     run: (tokf run $CMD 2>&1 || true) | cat > "$OUT"
   - id: chop
     repo: AgusRdz/chop

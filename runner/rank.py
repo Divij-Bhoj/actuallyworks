@@ -5,7 +5,7 @@ Three kinds of job:
   most: a              the highest value of one measure
   fastest: true        the least time
 `require: {a: 0.9}` drops tools below 90% on a measure first. Values within MARGIN count as equal.
-If tools are still equal, a tool at least 1.25 times faster than the rest wins. Otherwise: no clear winner."""
+Nobody wins with a zero. If tools are still equal, a tool at least 1.25 times faster than the rest wins. Otherwise: no clear winner."""
 MARGIN = 0.02
 FASTER = 1.25
 
@@ -78,6 +78,9 @@ def judge(job, tools, labels):
     if not ok:
         out["because"] = "no tool met the bar for this job"
         return out
+    if not job.get("fastest") and max(vector(t, job)[0][0] for t in ok) <= 0:
+        out["because"] = "every tool scored zero on at least one part of it"
+        return out
     left, speed = (ok, True) if job.get("fastest") else (narrow(ok, job), False)
     if len(left) > 1:
         w = by_speed(left)
@@ -132,6 +135,8 @@ def self_test():
     assert judge(J, [T("x", 9, 9, 1), T("y", 9, 9, 2)], L)["winner"] == "x", "clearly faster breaks a tie"
     assert judge({**J, "require": {"a": 0.95}}, [T("x", 9, 9, 1), T("y", 10, 1, 1)], L)["winner"] == "y", "the bar must be enforced"
     assert judge(J, [T("x", 9, 9, 1, tuned=True), T("y", 1, 1, 1)], L)["winner"] == "y", "tuned runs can't win"
+    r = judge(J, [T("x", 0, 9, 1), T("y", 9, 0, 1)], L)
+    assert r["winner"] is None and not r["tied"], "nobody wins with a zero"
     ts = [T("x", 10, 5, 1, 99), T("y", 7, 7, 1, 3)]
     m = most_starred(ts, [J], [judge(J, ts, L)], L)
     assert m["tool"] == "x" and not m["won"] and "50%" in m["how"], m
