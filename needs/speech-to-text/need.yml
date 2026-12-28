@@ -51,7 +51,9 @@ tools:
     from: pypi:faster-whisper
     version: 1.2.1
     warm: clip01-quiet.wav
-    note: "Model: small with int8, the setting its own processor benchmark uses."
+    with: ["av<19"]
+    note: "Model: small with int8, the setting its own processor benchmark uses. Run with PyAV 18, as its README advises (faster-whisper issue 1794)."
+    caveats: ["A plain install picks PyAV 19, which this version can't use. Install \"av<19\" with it (faster-whisper issue 1794)."]
     py: |
       from faster_whisper import WhisperModel
       s, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(IN, beam_size=5)
@@ -63,7 +65,7 @@ tools:
     with: [numpy]
     apt: [bzip2]
     note: "It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), from the project's own model page."
-    setup: curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj -C /opt && mv /opt/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 /opt/m && ls /opt/m
+    setup: curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj -C /opt && mv /opt/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 /opt/m && chmod -R a+rX /opt/m && ls /opt/m
     py: |
       import sherpa_onnx, wave, numpy as np
       m = "/opt/m/"; r = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=m + "encoder.int8.onnx", decoder=m + "decoder.int8.onnx", joiner=m + "joiner.int8.onnx", tokens=m + "tokens.txt", num_threads=2, model_type="nemo_transducer")
@@ -95,7 +97,12 @@ tools:
     repo: cmusphinx/pocketsphinx
     from: pypi:pocketsphinx
     version: 5.1.1
+    apt: [gcc, libc6-dev]
     note: "Model: the one it ships with."
     run: pocketsphinx single "$IN" > /tmp/j && python -c "import json; print(json.load(open('/tmp/j'))['t'])" > "$OUT"
+show: clip07-noisy
+broke:
+  - {tool: moonshine, file: clip07-noisy.txt, find: "sincerity", lines: 1, say: "Repeats the last word when there is noise."}
+  - {tool: vosk, file: clip07-noisy.txt, find: "or nevertheless", lines: 1, say: "Hears short words wrong, which can turn a sentence around: \"are nevertheless\" became \"or nevertheless\"."}
 not_tested:
   - {name: Transformers.js, repo: huggingface/transformers.js, why: "A general library for running models in JavaScript, not a speech tool."}

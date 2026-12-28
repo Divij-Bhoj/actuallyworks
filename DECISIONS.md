@@ -31,7 +31,7 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: The harness reused a temporary folder between files, so OpenDataLoader was handed another file's output. Our fault. Every run now gets an empty folder, and everyone was run again.
 - 28 Dec: The HTML checker marked wrapped links and curly quotes as wrong. Fixed, and everyone was scored again.
 - 28 Dec: The article pages first had one-sentence paragraphs, which no real article has. They were rewritten and everyone was run again.
-- 28 Dec: docling (PyTorch 2.16) and PaddleOCR (PaddlePaddle 3.3.1) both broke on a new release of something they depend on. They were pinned to the version their own issue trackers point to, and both pages say so.
+- 28 Dec: Four tools failed because of a new release of something they depend on: docling and backgroundremover (PyTorch 2.16), PaddleOCR (PaddlePaddle 3.3.1) and faster-whisper (PyAV 19). Each was run with the older version its own maintainers or issue tracker point to, and each page says a plain install breaks.
 - 28 Dec: Knip was marked down for flagging `@types/express`. Knip was right: our stand-in for express claimed to ship types. The stand-ins now match the real packages, and everyone was run again.
 - 28 Dec: LeanCTX leaves output alone when it goes straight to a file. All wrapped commands now go through a pipe.
 - 28 Dec: Added to the ranking rule: nobody wins with a zero. When it was added it changed no result.

@@ -24,6 +24,21 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Words right in clear audio:** 100% minus wrong, missing and extra words.
 - **Words right with background noise:** The same clips with a loud fan-like noise.
 
+## What broke
+
+**Moonshine Voice**: Repeats the last word when there is noise. ([whole file](outputs/moonshine/clip07-noisy.txt))
+
+```text
+...ech because of brain damage are nevertheless able to assess sincerity accurately. Accurately
+```
+
+**Vosk**: Hears short words wrong, which can turn a sentence around: "are nevertheless" became "or nevertheless". ([whole file](outputs/vosk/clip07-noisy.txt))
+
+```text
+...who are unable to understand speech because of brain damage or nevertheless able to assess sincerity accurately
+```
+
+
 ## How some tools were run
 
 - **Whisper:** Model: turbo, its command's default.
