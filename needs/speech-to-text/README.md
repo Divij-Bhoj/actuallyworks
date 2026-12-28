@@ -9,15 +9,15 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## Scores
 
-| Tool | Version | Stars | Words right in clear audio | Words right with background noise | Seconds |
+| Tool | Version (log) | Stars | Words right in clear audio | Words right with background noise | Seconds |
 |---|---|--:|--:|--:|--:|
-| [Whisper](https://github.com/openai/whisper) | 20250625 | 117k | 97% | 96% | 44.5 |
-| [Moonshine Voice](https://github.com/moonshine-ai/moonshine) | 0.1.6 | 12k | 93.4% | 91.9% | 1.8 |
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 1.9.6 | 57k | 93.9% | 87.9% | 2.8 |
-| [Vosk](https://github.com/alphacep/vosk-api) | 0.3.45 | 15k | 84.3% | 70.7% | 2.0 |
-| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 1.2.1 | 28k |  |  | failed on every input |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | 2.0.4 | 17k |  |  | failed on every input |
-| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | 5.1.1 | 4.4k |  |  | install failed |
+| [Whisper](https://github.com/openai/whisper) | [20250625](outputs/whisper/_log.txt) | 117k | 97% | 96% | 44.5 |
+| [Moonshine Voice](https://github.com/moonshine-ai/moonshine) | [0.1.6](outputs/moonshine/_log.txt) | 12k | 93.4% | 91.9% | 1.8 |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | [1.9.6](outputs/whisper.cpp/_log.txt) | 57k | 93.9% | 87.9% | 2.8 |
+| [Vosk](https://github.com/alphacep/vosk-api) | [0.3.45](outputs/vosk/_log.txt) | 15k | 84.3% | 70.7% | 2.0 |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [1.2.1](outputs/faster-whisper/_log.txt) | 28k |  |  | failed on every input |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | [2.0.4](outputs/sherpa-onnx/_log.txt) | 17k |  |  | failed on every input |
+| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | [5.1.1](outputs/pocketsphinx/_log.txt) | 4.4k |  |  | install failed |
 
 – means the tool doesn't offer this. It is not a failure.
 

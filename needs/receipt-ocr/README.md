@@ -9,16 +9,16 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## Scores
 
-| Tool | Version | Stars | Items read from clean prints | Items read from photos | Totals | Seconds |
+| Tool | Version (log) | Stars | Items read from clean prints | Items read from photos | Totals | Seconds |
 |---|---|--:|--:|--:|--:|--:|
-| [RapidOCR](https://github.com/RapidAI/RapidOCR) | 3.10.1 | 8.9k | 62/62 | 61/62 | 16/16 | 2.2 |
-| [docTR](https://github.com/mindee/doctr) | 1.2.0 | 6.5k | 61/62 | 62/62 | 16/16 | 11.6 |
-| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 3.8.0 | 95k | 62/62 | 61/62 | 16/16 | 4.8 |
-| [Tesseract, one block](https://github.com/tesseract-ocr/tesseract) *(tuned)* | 5.5.0 | 78k | 57/62 | 56/62 | 15/16 | 0.53 |
-| [ocrs](https://github.com/robertknight/ocrs) | 0.14.0 | 1.9k | 51/62 | 59/62 | 14/16 | 1.2 |
-| [Tesseract.js](https://github.com/naptha/tesseract.js) | 7.0.0 | 39k | 52/62 | 47/62 | 14/16 | 0.73 |
-| [EasyOCR](https://github.com/JaidedAI/EasyOCR) | 1.7.2 | 30k | 49/62 | 42/62 | 13/16 | 7.2 |
-| [Tesseract](https://github.com/tesseract-ocr/tesseract) | 5.5.0 | 78k | 58/62 | 0/62 | 9/16 | 0.32 |
+| [RapidOCR](https://github.com/RapidAI/RapidOCR) | [3.10.1](outputs/rapidocr/_log.txt) | 8.9k | 62/62 | 61/62 | 16/16 | 2.2 |
+| [docTR](https://github.com/mindee/doctr) | [1.2.0](outputs/doctr/_log.txt) | 6.5k | 61/62 | 62/62 | 16/16 | 11.6 |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | [3.8.0](outputs/paddleocr/_log.txt) | 95k | 62/62 | 61/62 | 16/16 | 4.8 |
+| [Tesseract, one block](https://github.com/tesseract-ocr/tesseract) *(tuned)* | [5.5.0](outputs/tesseract-psm6/_log.txt) | 78k | 57/62 | 56/62 | 15/16 | 0.53 |
+| [ocrs](https://github.com/robertknight/ocrs) | [0.14.0](outputs/ocrs/_log.txt) | 1.9k | 51/62 | 59/62 | 14/16 | 1.2 |
+| [Tesseract.js](https://github.com/naptha/tesseract.js) | [7.0.0](outputs/tesseract.js/_log.txt) | 39k | 52/62 | 47/62 | 14/16 | 0.73 |
+| [EasyOCR](https://github.com/JaidedAI/EasyOCR) | [1.7.2](outputs/easyocr/_log.txt) | 30k | 49/62 | 42/62 | 13/16 | 7.2 |
+| [Tesseract](https://github.com/tesseract-ocr/tesseract) | [5.5.0](outputs/tesseract/_log.txt) | 78k | 58/62 | 0/62 | 9/16 | 0.32 |
 
 – means the tool doesn't offer this. It is not a failure.
 

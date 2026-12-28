@@ -137,17 +137,17 @@ def test_page(r):
 <div><label for="b">Another</label><select id="b">{opts([t['name'] for t in v['tools']])}</select><div class="pane" id="out-b"></div><a class="small" id="raw-b">Raw output</a></div></div>
 <noscript><p>Without JavaScript, <a href="{HOME}/tree/main/needs/{need}/outputs">read the raw outputs on GitHub</a>.</p></noscript>
 <script type="application/json" id="data">{json.dumps(v, ensure_ascii=False).replace('</', '<\\/')}</script>""")
-    o.append("<h2>Scores</h2><div class=scroll tabindex=0 role=region aria-label=Scores><table class=scores><thead><tr><th>Tool</th><th>Version</th><th class=n>Stars</th>" + "".join(f'<th class=n title="{e(m["about"])}">{e(m["label"])}</th>' for m in ms) + "<th class=n>Seconds</th></tr></thead><tbody>")
+    o.append("<h2>Scores</h2><div class=scroll tabindex=0 role=region aria-label=Scores><table class=scores><thead><tr><th>Tool</th><th>Version (log)</th><th class=n>Stars</th>" + "".join(f'<th class=n title="{e(m["about"])}">{e(m["label"])}</th>' for m in ms) + "<th class=n>Seconds</th></tr></thead><tbody>")
     for t in in_order(r):
         name = f'<a href="https://github.com/{t["repo"]}">{e(t["name"])}</a>' if t["repo"] else e(t["name"])
-        o.append(f"<tr class={'won' if t['id'] == r['jobs'][0]['winner'] else 'x'}><td>{name}{' <span class=small>tuned</span>' if t['tuned'] else ''}</td><td>{e(t['version'])}</td><td class=n>{stars(t['stars'])}</td>")
+        o.append(f"<tr class={'won' if t['id'] == r['jobs'][0]['winner'] else 'x'}><td>{name}{' <span class=small>tuned</span>' if t['tuned'] else ''}</td><td><a href=\"{HOME}/blob/main/needs/{need}/outputs/{t['id']}/_log.txt\">{e(t['version'])}</a></td><td class=n>{stars(t['stars'])}</td>")
         if ran(t):
             for m in ms:
                 s = t["scores"][m["id"]]
                 o.append(f"<td class=n>{score(m, s)}" + (f'<span class=meter><i style="width:{100 * rank.share(s):.0f}%"></i></span>' if s else "") + "</td>")
             o.append(f"<td class=n>{seconds(t)}</td></tr>")
         else:
-            o.append(f"<td colspan={len(ms) + 1}>{e(cap(t['status']))}. <a href=\"{HOME}/blob/main/needs/{need}/outputs/{t['id']}/_log.txt\">Log</a></td></tr>")
+            o.append(f"<td colspan={len(ms) + 1}>{e(cap(t['status']))}.</td></tr>")
     o.append(f"</tbody></table></div><p class=small>– means the tool doesn't offer this. It is not a failure. Tested {day(r['date'])}. <a href=\"{r['run_url']}\">Full log</a>.</p><ul class=small>" + "".join(f"<li><b>{e(m['label'])}:</b> {e(m['about'])}.</li>" for m in ms) + "</ul>")
     bs = broke(r)
     if bs:

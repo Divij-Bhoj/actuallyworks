@@ -10,14 +10,14 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## Scores
 
-| Tool | Version | Stars | Dead files found | Dead exports found | Unused packages found | Live code left alone | Seconds |
+| Tool | Version (log) | Stars | Dead files found | Dead exports found | Unused packages found | Live code left alone | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| [Fallow](https://github.com/fallow-rs/fallow) | 4.1.0 | 5.6k | 6/6 | 8/8 | 6/6 | 18/18 | 0.21 |
-| [Knip](https://github.com/webpro-nl/knip) | 6.59.0 | 13k | 6/6 | 8/8 | 6/6 | 18/18 | 0.62 |
-| [unimported](https://github.com/smeijer/unimported) | 1.31.1 | 2.0k | 6/6 | – | 4/6 | 14/18 | 0.68 |
-| [depcheck](https://github.com/depcheck/depcheck) | 1.4.7 | 4.9k | – | – | 6/6 | 17/18 | 0.50 |
-| [ts-prune](https://github.com/nadeesha/ts-prune) | 0.10.3 | 2.1k | – | 8/8 | – | 16/18 | 0.75 |
-| [ts-unused-exports](https://github.com/pzavolinsky/ts-unused-exports) | 11.0.1 | 796 | – | 7/8 | – | 15/18 | 0.28 |
+| [Fallow](https://github.com/fallow-rs/fallow) | [4.1.0](outputs/fallow/_log.txt) | 5.6k | 6/6 | 8/8 | 6/6 | 18/18 | 0.21 |
+| [Knip](https://github.com/webpro-nl/knip) | [6.59.0](outputs/knip/_log.txt) | 13k | 6/6 | 8/8 | 6/6 | 18/18 | 0.62 |
+| [unimported](https://github.com/smeijer/unimported) | [1.31.1](outputs/unimported/_log.txt) | 2.0k | 6/6 | – | 4/6 | 14/18 | 0.68 |
+| [depcheck](https://github.com/depcheck/depcheck) | [1.4.7](outputs/depcheck/_log.txt) | 4.9k | – | – | 6/6 | 17/18 | 0.50 |
+| [ts-prune](https://github.com/nadeesha/ts-prune) | [0.10.3](outputs/ts-prune/_log.txt) | 2.1k | – | 8/8 | – | 16/18 | 0.75 |
+| [ts-unused-exports](https://github.com/pzavolinsky/ts-unused-exports) | [11.0.1](outputs/ts-unused-exports/_log.txt) | 796 | – | 7/8 | – | 15/18 | 0.28 |
 
 – means the tool doesn't offer this. It is not a failure.
 

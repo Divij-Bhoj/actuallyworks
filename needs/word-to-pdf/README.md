@@ -8,16 +8,16 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## Scores
 
-| Tool | Version | Stars | Text present | Table rows intact | Files with the right page count | Likeness to the reference | Seconds |
+| Tool | Version (log) | Stars | Text present | Table rows intact | Files with the right page count | Likeness to the reference | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| [docxide-pdf](https://github.com/sverrejb/docxide-pdf) | 0.23.4 | 36 | 46/46 | 49/49 | 6/6 | 96.9% | 0.02 |
-| [docx4j](https://github.com/plutext/docx4j) | 17.3.9 | 2.4k | 46/46 | 49/49 | 6/6 | 96.7% | 4.0 |
-| [topdf](https://github.com/itsgiahung/topdf) | 0.2.2 | 0 | 46/46 | 49/49 | 6/6 | 92.4% | 0.14 |
-| [ReamKit](https://github.com/alex-krassavin/reamkit) | 1.40.1 | 22 | 46/46 | 49/49 | 6/6 | 85.5% | 0.46 |
-| [office2pdf](https://github.com/developer0hye/office2pdf) | 0.12.1 | 158 | 46/46 | 49/49 | 6/6 | 81.5% | 0.08 |
-| [dxpdf](https://github.com/nerdy-pro/dxpdf) | 0.8.1 | 60 | 46/46 | 49/49 | 6/6 | 51.9% | 0.23 |
-| [Ream](https://github.com/tanlei888/ream) | 0.2.0 | 5 | 46/46 | 49/49 | 5/6 | 39.9% | 0.07 |
-| [XDocReport](https://github.com/opensagres/xdocreport) | 2.2.0 | 1.3k | 46/46 | 49/49 | 5/6 | 38.7% | 1.1 |
+| [docxide-pdf](https://github.com/sverrejb/docxide-pdf) | [0.23.4](outputs/docxide-pdf/_log.txt) | 36 | 46/46 | 49/49 | 6/6 | 96.9% | 0.02 |
+| [docx4j](https://github.com/plutext/docx4j) | [17.3.9](outputs/docx4j/_log.txt) | 2.4k | 46/46 | 49/49 | 6/6 | 96.7% | 4.0 |
+| [topdf](https://github.com/itsgiahung/topdf) | [0.2.2](outputs/topdf/_log.txt) | 0 | 46/46 | 49/49 | 6/6 | 92.4% | 0.14 |
+| [ReamKit](https://github.com/alex-krassavin/reamkit) | [1.40.1](outputs/reamkit/_log.txt) | 22 | 46/46 | 49/49 | 6/6 | 85.5% | 0.46 |
+| [office2pdf](https://github.com/developer0hye/office2pdf) | [0.12.1](outputs/office2pdf/_log.txt) | 158 | 46/46 | 49/49 | 6/6 | 81.5% | 0.08 |
+| [dxpdf](https://github.com/nerdy-pro/dxpdf) | [0.8.1](outputs/dxpdf/_log.txt) | 60 | 46/46 | 49/49 | 6/6 | 51.9% | 0.23 |
+| [Ream](https://github.com/tanlei888/ream) | [0.2.0](outputs/ream/_log.txt) | 5 | 46/46 | 49/49 | 5/6 | 39.9% | 0.07 |
+| [XDocReport](https://github.com/opensagres/xdocreport) | [2.2.0](outputs/xdocreport/_log.txt) | 1.3k | 46/46 | 49/49 | 5/6 | 38.7% | 1.1 |
 
 – means the tool doesn't offer this. It is not a failure.
 

@@ -62,15 +62,15 @@ def need_page(r):
         else:
             o.append(f"- **For {j['label']}: no clear winner** between {', '.join(tool(r, i)['name'] for i in j['tied'])}. {j['because'][0].upper() + j['because'][1:]}." if j["tied"] else f"- **For {j['label']}: no pick.** {j['because'][0].upper() + j['because'][1:]}.")
     o += ["", f"Tested {day(r['date'])}. [Compare the outputs side by side]({SITE}/{r['need']}/), or read the [raw files](outputs) and the [full log]({r['run_url']}).", "", "## Scores", ""]
-    o += ["| Tool | Version | Stars | " + " | ".join(m["label"] for m in ms) + " | Seconds |", "|---|---|--:|" + "--:|" * (len(ms) + 1)]
+    o += ["| Tool | Version (log) | Stars | " + " | ".join(m["label"] for m in ms) + " | Seconds |", "|---|---|--:|" + "--:|" * (len(ms) + 1)]
     for t in in_order(r):
         name = f"[{t['name']}](https://github.com/{t['repo']})" if t["repo"] else t["name"]
         if t["tuned"]:
             name += " *(tuned)*"
         if ran(t):
-            o.append(f"| {name} | {t['version']} | {stars(t['stars'])} | " + " | ".join(score(m, t["scores"][m["id"]]) for m in ms) + f" | {seconds(t)} |")
+            o.append(f"| {name} | [{t['version']}](outputs/{t['id']}/_log.txt) | {stars(t['stars'])} | " + " | ".join(score(m, t["scores"][m["id"]]) for m in ms) + f" | {seconds(t)} |")
         else:
-            o.append(f"| {name} | {t['version']} | {stars(t['stars'])} | " + " | ".join("" for m in ms) + f" | {t['status']} |")
+            o.append(f"| {name} | [{t['version']}](outputs/{t['id']}/_log.txt) | {stars(t['stars'])} | " + " | ".join("" for m in ms) + f" | {t['status']} |")
     o += ["", "– means the tool doesn't offer this. It is not a failure.", ""]
     o += [f"- **{m['label']}:** {m['about']}." for m in ms]
     bs = broke(r)

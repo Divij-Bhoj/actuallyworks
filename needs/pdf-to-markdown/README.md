@@ -10,20 +10,20 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## Scores
 
-| Tool | Version | Stars | Sentence order | Table rows kept together | Rows with every cell right | Headings marked | Rows beside merged cells | Footnotes and page breaks | Scanned sentences | Hindi sentences | Seconds |
+| Tool | Version (log) | Stars | Sentence order | Table rows kept together | Rows with every cell right | Headings marked | Rows beside merged cells | Footnotes and page breaks | Scanned sentences | Hindi sentences | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| [docling](https://github.com/docling-project/docling) | 2.159.2 | 73k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 7/8 | 8/8 | 6/6 | 12.9 |
-| [LiteParse](https://github.com/run-llama/liteparse) | 2.26.0 | 14k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | 3/8 | 6/6 | 0.14 |
-| [marker](https://github.com/datalab-to/marker) | 2.2.1 | 41k | 66/66 | 13/13 | 13/13 | 6/7 | 8/8 | 6/8 | 8/8 | 6/6 | 6.2 |
-| [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) | 2.3 | 2.3k | 49/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | – | 3/6 | 0.80 |
-| [MinerU](https://github.com/opendatalab/MinerU) | 4.5.6 | 88k | 66/66 | 13/13 | 13/13 | 4/7 | 8/8 | 6/8 | 8/8 | 6/6 | 15.6 |
-| [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) | 2.7.0 | 31k | 66/66 | 13/13 | 7/13 | 6/7 | 8/8 | 6/8 | – | 3/6 | 0.85 |
-| [markitdown](https://github.com/microsoft/markitdown) | 0.1.10 | 205k | 66/66 | 13/13 | 0/13 | 0/7 | 8/8 | 6/8 | – | 3/6 | 0.32 |
-| [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) | 5.16.1 | 891 | 66/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.05 |
-| pdftotext | 25.03 | – | 60/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.01 |
-| [pypdf](https://github.com/py-pdf/pypdf) | 7.4.2 | 10k | 66/66 | 13/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
-| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | 20260107 | 7.1k | 66/66 | 4/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
-| [pdfplumber](https://github.com/jsvine/pdfplumber) | 0.11.11 | 11k | 25/66 | 13/13 | – | – | – | 6/8 | – | 2/6 | 0.12 |
+| [docling](https://github.com/docling-project/docling) | [2.159.2](outputs/docling/_log.txt) | 73k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 7/8 | 8/8 | 6/6 | 12.9 |
+| [LiteParse](https://github.com/run-llama/liteparse) | [2.26.0](outputs/liteparse/_log.txt) | 14k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | 3/8 | 6/6 | 0.14 |
+| [marker](https://github.com/datalab-to/marker) | [2.2.1](outputs/marker/_log.txt) | 41k | 66/66 | 13/13 | 13/13 | 6/7 | 8/8 | 6/8 | 8/8 | 6/6 | 6.2 |
+| [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) | [2.3](outputs/pymupdf4llm/_log.txt) | 2.3k | 49/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | – | 3/6 | 0.80 |
+| [MinerU](https://github.com/opendatalab/MinerU) | [4.5.6](outputs/mineru/_log.txt) | 88k | 66/66 | 13/13 | 13/13 | 4/7 | 8/8 | 6/8 | 8/8 | 6/6 | 15.6 |
+| [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) | [2.7.0](outputs/opendataloader-pdf/_log.txt) | 31k | 66/66 | 13/13 | 7/13 | 6/7 | 8/8 | 6/8 | – | 3/6 | 0.85 |
+| [markitdown](https://github.com/microsoft/markitdown) | [0.1.10](outputs/markitdown/_log.txt) | 205k | 66/66 | 13/13 | 0/13 | 0/7 | 8/8 | 6/8 | – | 3/6 | 0.32 |
+| [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) | [5.16.1](outputs/pypdfium2/_log.txt) | 891 | 66/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.05 |
+| pdftotext | [25.03](outputs/pdftotext/_log.txt) | – | 60/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.01 |
+| [pypdf](https://github.com/py-pdf/pypdf) | [7.4.2](outputs/pypdf/_log.txt) | 10k | 66/66 | 13/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
+| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | [20260107](outputs/pdfminer.six/_log.txt) | 7.1k | 66/66 | 4/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
+| [pdfplumber](https://github.com/jsvine/pdfplumber) | [0.11.11](outputs/pdfplumber/_log.txt) | 11k | 25/66 | 13/13 | – | – | – | 6/8 | – | 2/6 | 0.12 |
 
 – means the tool doesn't offer this. It is not a failure.
 
