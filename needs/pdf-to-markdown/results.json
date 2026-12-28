@@ -1,0 +1,694 @@
+{
+ "need": "pdf-to-markdown",
+ "title": "PDF to Markdown",
+ "short": "turn a PDF into Markdown",
+ "sentence": "Turn a PDF into Markdown that keeps the text in order, the tables as tables and the headings as headings.",
+ "order": 1,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+ "inputs": "Seven short PDFs from three producers (Chrome, LibreOffice, ReportLab) - a two-column article, a ruled invoice, a table without lines, a scan, footnotes across a page break, merged cells and a page of Hindi.",
+ "limits": [
+  "Seven short documents is a small sample. Long, messy, real-world PDFs will behave differently.",
+  "Seconds include starting the program and loading its models, because that is what one conversion costs.",
+  "Tools that return plain text by design show \"–\" for tables and headings. That means \"doesn't offer this\", not \"broken\"."
+ ],
+ "changes": [
+  "28 December 2026: an earlier three-document version of this test was run before this repo existed. Its order check was changed once after results were seen, because the first version missed shuffled columns, and everyone was re-run.",
+  "28 December 2026: four documents and four measures were added, and HTML tables were accepted alongside pipe tables, before any tool was run on them. The rules for picking winners were written knowing the earlier three-document results."
+ ],
+ "measures": [
+  {
+   "id": "order",
+   "label": "Sentence order",
+   "about": "Pairs of sentences on a two-column page that come out in reading order"
+  },
+  {
+   "id": "rows",
+   "label": "Table rows kept together",
+   "about": "Every value of a table row appears, side by side and in order"
+  },
+  {
+   "id": "cells",
+   "label": "Rows with every cell right",
+   "about": "A real table row with each value in its own cell"
+  },
+  {
+   "id": "headings",
+   "label": "Headings marked",
+   "about": "Titles written as Markdown headings"
+  },
+  {
+   "id": "merged",
+   "label": "Rows beside merged cells",
+   "about": "Rows still right in a table with merged cells"
+  },
+  {
+   "id": "footnotes",
+   "label": "Footnotes and page breaks",
+   "about": "Sentences whole across a page break, and notes kept"
+  },
+  {
+   "id": "scan",
+   "label": "Scanned sentences",
+   "about": "Sentences read from a page that is only a picture"
+  },
+  {
+   "id": "hindi",
+   "label": "Hindi sentences",
+   "about": "Sentences exactly right in Devanagari script"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "markdown",
+   "label": "Markdown with tables and headings",
+   "weakest": [
+    "order",
+    "rows",
+    "cells",
+    "headings",
+    "merged",
+    "footnotes"
+   ],
+   "winner": "liteparse",
+   "tied": [],
+   "because": "nothing below 75% (its weakest: footnotes and page breaks); next was marker at 75% on footnotes and page breaks"
+  },
+  {
+   "id": "text",
+   "label": "plain text in the right order",
+   "weakest": [
+    "order",
+    "rows",
+    "footnotes"
+   ],
+   "winner": "pypdfium2",
+   "tied": [],
+   "because": "nothing below 75% (its weakest: footnotes and page breaks), and the quickest of those that tied, at 0.06 s per file"
+  },
+  {
+   "id": "scans",
+   "label": "scanned pages",
+   "most": "scan",
+   "winner": "marker",
+   "tied": [],
+   "because": "100% scanned sentences, and the quickest of those that tied, at 6 s per file"
+  }
+ ],
+ "most_starred": {
+  "tool": "markitdown",
+  "stars": 204966,
+  "won": false,
+  "tied": false,
+  "how": "No. 5 of 6. 0% on rows with every cell right"
+ },
+ "tools": [
+  {
+   "id": "markitdown",
+   "name": "markitdown",
+   "repo": "microsoft/markitdown",
+   "version": "0.1.10",
+   "stars": 204966,
+   "about": "",
+   "install": "pip install \"markitdown[pdf]\"",
+   "command": "markitdown \"$IN\" -o \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 0,
+     "of": 13
+    },
+    "headings": {
+     "value": 0,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.43,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "33a65952fe0b7cac",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "docling",
+   "name": "docling",
+   "repo": "docling-project/docling",
+   "version": "2.159.2",
+   "stars": 72523,
+   "about": "",
+   "install": "pip install docling",
+   "command": "docling \"$IN\" --to md --image-export-mode placeholder --output /tmp/d && cp \"/tmp/d/$(basename \"${IN%.pdf}\").md\" \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "install failed",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "b9e247a4bb605976",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "mineru",
+   "name": "MinerU",
+   "repo": "opendatalab/MinerU",
+   "version": "4.5.6",
+   "stars": 87709,
+   "about": "",
+   "install": "pip install mineru",
+   "command": "mineru-kit parse \"$IN\" -o \"$OUT\" --tier standard",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 4,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": {
+     "value": 8,
+     "of": 8
+    },
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 20.4,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "9736a861bd1675d2",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "marker",
+   "name": "marker",
+   "repo": "datalab-to/marker",
+   "version": "2.2.1",
+   "stars": 41361,
+   "about": "",
+   "install": "pip install marker-pdf",
+   "command": "marker_single \"$IN\" --output_dir /tmp/m && cp /tmp/m/*/\"$(basename \"${IN%.pdf}\").md\" \"$OUT\"",
+   "tuned": false,
+   "note": "Runs in its documented default mode for a machine without a graphics card (\"fast\").",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 6,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": {
+     "value": 8,
+     "of": 8
+    },
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 6.0,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "2bb9284ccc697243",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "opendataloader-pdf",
+   "name": "OpenDataLoader PDF",
+   "repo": "opendataloader-project/opendataloader-pdf",
+   "version": "2.7.0",
+   "stars": 30810,
+   "about": "",
+   "install": "pip install opendataloader-pdf",
+   "command": "import glob, shutil, opendataloader_pdf\nopendataloader_pdf.convert(input_path=[IN], output_dir=\"/tmp/o\", format=\"markdown\")\nshutil.copy(glob.glob(\"/tmp/o/**/*.md\", recursive=True)[0], OUT)\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 0,
+     "of": 66
+    },
+    "rows": {
+     "value": 0,
+     "of": 13
+    },
+    "cells": {
+     "value": 0,
+     "of": 13
+    },
+    "headings": {
+     "value": 0,
+     "of": 7
+    },
+    "merged": {
+     "value": 0,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.57,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "37652959ee8d0309",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "liteparse",
+   "name": "LiteParse",
+   "repo": "run-llama/liteparse",
+   "version": "2.26.0",
+   "stars": 13808,
+   "about": "",
+   "install": "pip install liteparse",
+   "command": "lit parse \"$IN\" --format markdown -o \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 7,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": {
+     "value": 3,
+     "of": 8
+    },
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 0.21,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "9609e2ad1b949808",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pymupdf4llm",
+   "name": "PyMuPDF4LLM",
+   "repo": "pymupdf/pymupdf4llm",
+   "version": "2.3",
+   "stars": 2326,
+   "about": "",
+   "install": "pip install pymupdf4llm",
+   "command": "import pathlib, pymupdf4llm\npathlib.Path(OUT).write_text(pymupdf4llm.to_markdown(IN), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 49,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 7,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": {
+     "value": 0,
+     "of": 8
+    },
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.61,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "3b2a4e73f161577d",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pdfplumber",
+   "name": "pdfplumber",
+   "repo": "jsvine/pdfplumber",
+   "version": "0.11.11",
+   "stars": 11001,
+   "about": "",
+   "install": "pip install pdfplumber",
+   "command": "import pathlib, pdfplumber\nwith pdfplumber.open(IN) as pdf:\n    pathlib.Path(OUT).write_text(\"\\n\".join(p.extract_text() or \"\" for p in pdf.pages), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 25,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 2,
+     "of": 6
+    }
+   },
+   "seconds": 0.13,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "3b005802ec2540ef",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pypdf",
+   "name": "pypdf",
+   "repo": "py-pdf/pypdf",
+   "version": "7.4.2",
+   "stars": 10352,
+   "about": "",
+   "install": "pip install pypdf",
+   "command": "import pathlib; from pypdf import PdfReader\npathlib.Path(OUT).write_text(\"\\n\".join(p.extract_text() for p in PdfReader(IN).pages), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.13,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "692f340830050b84",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pdfminer.six",
+   "name": "pdfminer.six",
+   "repo": "pdfminer/pdfminer.six",
+   "version": "20260107",
+   "stars": 7066,
+   "about": "",
+   "install": "pip install pdfminer.six",
+   "command": "pdf2txt.py --outfile \"$OUT\" \"$IN\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 4,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.12,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "dc83f3961724e0b8",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pypdfium2",
+   "name": "pypdfium2",
+   "repo": "pypdfium2-team/pypdfium2",
+   "version": "5.16.1",
+   "stars": 891,
+   "about": "",
+   "install": "pip install pypdfium2",
+   "command": "import pathlib, pypdfium2\npathlib.Path(OUT).write_text(\"\\n\".join(p.get_textpage().get_text_range() for p in pypdfium2.PdfDocument(IN)), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 0.06,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "baad8f354125616f",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pdftotext",
+   "name": "pdftotext",
+   "repo": null,
+   "version": "25.03",
+   "stars": null,
+   "about": "",
+   "install": "apt install poppler-utils",
+   "command": "pdftotext \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "Part of Poppler, which isn't hosted on GitHub, so it has no star count.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 60,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 0.01,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52273473342",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "1157ecc7bc2a57f9",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "Unstructured",
+   "repo": "Unstructured-IO/unstructured",
+   "why": "Splits documents into typed elements rather than writing Markdown.",
+   "stars": 16045
+  },
+  {
+   "name": "Xberg",
+   "repo": "xberg-io/xberg",
+   "why": "Not tested yet. Next in line.",
+   "stars": 9748
+  }
+ ]
+}

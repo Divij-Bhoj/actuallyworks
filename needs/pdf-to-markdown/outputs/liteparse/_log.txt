@@ -1,0 +1,152 @@
+$ docker build  (11s, exit 0)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 671B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#2 DONE 0.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 178.56kB 0.0s done
+#5 DONE 0.0s
+
+#6 [ 1/10] FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done
+#6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
+#6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
+#6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.2s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.5s done
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.0s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.1s
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.3s done
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
+#6 DONE 1.2s
+
+#7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
+#7 2.292 debconf: unable to initialize frontend: Dialog
+#7 2.292 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.292 debconf: falling back to frontend: Readline
+#7 2.292 debconf: unable to initialize frontend: Readline
+#7 2.293 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
+#7 2.293 debconf: falling back to frontend: Teletype
+#7 2.296 debconf: unable to initialize frontend: Teletype
+#7 2.296 debconf: (This frontend requires a controlling tty.)
+#7 2.296 debconf: falling back to frontend: Noninteractive
+#7 DONE 3.5s
+
+#8 [ 3/10] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [ 4/10] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [ 5/10] RUN pip install -q 'liteparse==2.26.0'
+#10 DONE 1.5s
+
+#11 [ 6/10] RUN pip freeze > /installed.txt
+#11 DONE 0.3s
+
+#12 [ 7/10] COPY setup.sh /setup.sh
+#12 DONE 0.0s
+
+#13 [ 8/10] COPY harness/ /harness/
+#13 DONE 0.0s
+
+#14 [ 9/10] COPY warm/ /warm/
+#14 DONE 0.0s
+
+#15 [10/10] RUN mkdir -p /tmp/w && cd /tmp/w && cp -r /warm/* . && IN=/tmp/w/scan.pdf OUT=/tmp/w/out.md CASE=warm bash /harness/run.sh 2>&1 | tail -5; rm -rf /tmp/w
+#15 1.069 [liteparse] ocr: 959.7ms
+#15 1.069 [liteparse] project: 0.3ms
+#15 1.069 [liteparse] markdown: 0.2ms
+#15 1.069 [liteparse] total: 961.4ms
+#15 1.069 [liteparse] wrote output to /tmp/w/out.md
+#15 DONE 1.1s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 0.2s done
+#16 writing image sha256:8dad80c5db1c7ebce77cec15365aad553116921cc73528083a45fdaf05857434 done
+#16 naming to docker.io/library/aw-pdf-to-markdown-liteparse done
+#16 DONE 0.2s
+
+$ docker run --network none  (exit 1)
+chmod: changing permissions of '/out': Operation not permitted
+
+--- footnotes
+[liteparse] extract: 3.7ms (3 pages)
+[liteparse] ocr: 279.5ms
+[liteparse] project: 0.2ms
+[liteparse] markdown: 0.2ms
+[liteparse] total: 283.7ms
+[liteparse] wrote output to /out/footnotes.md
+
+--- hindi
+[liteparse] extract: 5.0ms (1 pages)
+[liteparse] ocr: 1.2ms
+[liteparse] project: 0.2ms
+[liteparse] markdown: 0.2ms
+[liteparse] total: 6.7ms
+[liteparse] wrote output to /out/hindi.md
+
+--- invoice
+[liteparse] extract: 4.0ms (1 pages)
+[liteparse] ocr: 114.3ms
+[liteparse] project: 0.4ms
+[liteparse] markdown: 0.4ms
+[liteparse] total: 119.2ms
+[liteparse] wrote output to /out/invoice.md
+
+--- merged
+[liteparse] extract: 4.8ms (1 pages)
+[liteparse] ocr: 114.0ms
+[liteparse] project: 0.3ms
+[liteparse] markdown: 0.5ms
+[liteparse] total: 119.7ms
+[liteparse] wrote output to /out/merged.md
+
+--- paper
+[liteparse] extract: 12.3ms (1 pages)
+[liteparse] ocr: 1.5ms
+[liteparse] project: 0.4ms
+[liteparse] markdown: 0.4ms
+[liteparse] total: 14.8ms
+[liteparse] wrote output to /out/paper.md
+
+--- scan
+[liteparse] extract: 1.2ms (1 pages)
+[liteparse] ocr: 631.4ms
+[liteparse] project: 0.3ms
+[liteparse] markdown: 0.2ms
+[liteparse] total: 633.1ms
+[liteparse] wrote output to /out/scan.md
+
+--- survey
+[liteparse] extract: 4.8ms (1 pages)
+[liteparse] ocr: 110.8ms
+[liteparse] project: 0.3ms
+[liteparse] markdown: 0.2ms
+[liteparse] total: 116.2ms
+[liteparse] wrote output to /out/survey.md

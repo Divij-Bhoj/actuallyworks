@@ -1,0 +1,179 @@
+{
+ "sentences": [
+  "The river gauge at Marlow failed on the ninth of March.",
+  "Engineers replaced the float within two days of the report.",
+  "Readings from the old sensor were kept for comparison.",
+  "Three volunteers checked the log by hand every morning.",
+  "Their notes matched the digital record in most cases.",
+  "Two gaps appeared where the battery had run flat.",
+  "A spare unit was installed beside the lock gate.",
+  "Water levels rose sharply after the second storm.",
+  "The warning reached residents before the towpath flooded.",
+  "Nobody was hurt and the lock reopened on Friday.",
+  "Costs stayed below the figure agreed in January.",
+  "A full review will be published before the summer."
+ ],
+ "invoice": [
+  [
+   "Item",
+   "Qty",
+   "Unit price",
+   "Tax",
+   "Line total"
+  ],
+  [
+   "Desk lamp",
+   "4",
+   "₹1,250.00",
+   "18%",
+   "₹5,900.00"
+  ],
+  [
+   "Office chair",
+   "2",
+   "₹7,499.00",
+   "18%",
+   "₹17,697.64"
+  ],
+  [
+   "Whiteboard",
+   "1",
+   "₹3,200.00",
+   "12%",
+   "₹3,584.00"
+  ],
+  [
+   "Marker set",
+   "10",
+   "₹85.00",
+   "12%",
+   "₹952.00"
+  ],
+  [
+   "HDMI cable",
+   "6",
+   "₹340.00",
+   "18%",
+   "₹2,407.20"
+  ],
+  [
+   "Extension cord",
+   "3",
+   "₹610.00",
+   "18%",
+   "₹2,159.40"
+  ]
+ ],
+ "survey": [
+  [
+   "Region",
+   "2024",
+   "2025",
+   "Change"
+  ],
+  [
+   "North",
+   "412",
+   "455",
+   "+43"
+  ],
+  [
+   "South",
+   "388",
+   "371",
+   "-17"
+  ],
+  [
+   "Coastal towns",
+   "209",
+   "264",
+   "+55"
+  ],
+  [
+   "Highlands",
+   "97",
+   "101",
+   "+4"
+  ],
+  [
+   "Islands",
+   "45",
+   "39",
+   "-6"
+  ]
+ ],
+ "scan": [
+  "The north gate will stay closed until the masonry is repaired.",
+  "Visitors should use the entrance on Harbour Street instead.",
+  "Two guides will stand at the crossing between nine and five.",
+  "Deliveries are accepted at the rear yard before eleven.",
+  "The lift serves every floor except the bell tower.",
+  "Refunds are paid within ten working days.",
+  "Please carry this letter when you collect your badge.",
+  "Questions can be sent to the site office at any time."
+ ],
+ "notes": [
+  "Measured at the east pier, not the harbour mouth.",
+  "The 1987 survey used a different datum.",
+  "Excludes vessels under six metres."
+ ],
+ "body": [
+  "Traffic through the harbour rose steadily between April and June.",
+  "Most arrivals came from the two island routes.",
+  "The harbour master counted four hundred and twelve arrivals."
+ ],
+ "span": [
+  "The new fenders absorbed the impact of the larger ferries far better than the timber ones they had replaced the previous autumn.",
+  "Divers who inspected the footings reported no movement at all, although silt had gathered along the western edge."
+ ],
+ "merged": [
+  [
+   "April",
+   "318",
+   "301"
+  ],
+  [
+   "May",
+   "294",
+   "290"
+  ],
+  [
+   "June",
+   "347",
+   "322"
+  ],
+  [
+   "April",
+   "120",
+   "118"
+  ],
+  [
+   "May",
+   "133",
+   "127"
+  ],
+  [
+   "April",
+   "76",
+   "61"
+  ],
+  [
+   "May",
+   "81",
+   "79"
+  ],
+  [
+   "June",
+   "92",
+   "70"
+  ]
+ ],
+ "hindi": [
+  "पुस्तकालय सोमवार को बंद रहता है।",
+  "नए सदस्य अपना पहचान पत्र साथ लाएँ।",
+  "बच्चों की किताबें दूसरी मंज़िल पर हैं।",
+  "एक बार में पाँच किताबें ली जा सकती हैं।",
+  "देर से लौटाने पर प्रतिदिन दो रुपये लगेंगे।",
+  "वाचनालय शाम सात बजे तक खुला है।"
+ ]
+}

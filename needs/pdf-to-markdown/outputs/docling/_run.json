@@ -1,0 +1,8 @@
+{
+ "need": "pdf-to-markdown",
+ "tool": "docling",
+ "version": "2.159.2",
+ "inputs_hash": "5a8df43123e8c4b3",
+ "tool_hash": "b9e247a4bb605976",
+ "status": "install failed"
+}

@@ -1,0 +1,39 @@
+{
+ "need": "pdf-to-markdown",
+ "tool": "pdfplumber",
+ "version": "0.11.11",
+ "inputs_hash": "5a8df43123e8c4b3",
+ "tool_hash": "3b005802ec2540ef",
+ "status": "ok",
+ "cases": {
+  "footnotes": {
+   "seconds": 0.131,
+   "exit": 0
+  },
+  "hindi": {
+   "seconds": 0.126,
+   "exit": 0
+  },
+  "invoice": {
+   "seconds": 0.128,
+   "exit": 0
+  },
+  "merged": {
+   "seconds": 0.127,
+   "exit": 0
+  },
+  "paper": {
+   "seconds": 0.165,
+   "exit": 0
+  },
+  "scan": {
+   "seconds": 0.111,
+   "exit": 0
+  },
+  "survey": {
+   "seconds": 0.125,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}
