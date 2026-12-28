@@ -79,6 +79,7 @@ tools:
     run: withoutbg "$IN" --output "$OUT"
 show: scissors
 broke:
+  - {tool: background-removal-js, file: scissors.png, below: {worst: 30}, say: "Keeps an armchair and almost none of the scissors. Its other nine pictures are clean."}
   - {tool: backgroundremover, file: scissors.png, below: {worst: 30}, say: "Fades the scissors out and keeps the armchairs. Its other nine pictures are at least 95% right."}
   - {tool: carvekit, file: scissors.png, below: {worst: 60}, say: "Keeps the armchair behind the scissors along with the scissors. Its other nine pictures are clean."}
 not_tested:

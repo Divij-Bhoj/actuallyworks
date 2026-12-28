@@ -25,6 +25,8 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## What broke
 
+**IMG.LY background-removal**: Keeps an armchair and almost none of the scissors. Its other nine pictures are clean. ([the file](outputs/background-removal-js/scissors.png))
+
 **backgroundremover**: Fades the scissors out and keeps the armchairs. Its other nine pictures are at least 95% right. ([the file](outputs/backgroundremover/scissors.png))
 
 **CarveKit**: Keeps the armchair behind the scissors along with the scissors. Its other nine pictures are clean. ([the file](outputs/carvekit/scissors.png))
