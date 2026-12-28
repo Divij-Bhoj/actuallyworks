@@ -1,0 +1,75 @@
+{
+ "need": "receipt-ocr",
+ "tool": "tesseract-psm6",
+ "version": "5.5.0",
+ "inputs_hash": "d308394a32b20fd5",
+ "tool_hash": "423f667efaac59b7",
+ "status": "ok",
+ "cases": {
+  "receipt1-photo": {
+   "seconds": 0.705,
+   "exit": 0
+  },
+  "receipt1-print": {
+   "seconds": 0.442,
+   "exit": 0
+  },
+  "receipt2-photo": {
+   "seconds": 0.682,
+   "exit": 0
+  },
+  "receipt2-print": {
+   "seconds": 0.458,
+   "exit": 0
+  },
+  "receipt3-photo": {
+   "seconds": 0.537,
+   "exit": 0
+  },
+  "receipt3-print": {
+   "seconds": 0.556,
+   "exit": 0
+  },
+  "receipt4-photo": {
+   "seconds": 0.507,
+   "exit": 0
+  },
+  "receipt4-print": {
+   "seconds": 0.508,
+   "exit": 0
+  },
+  "receipt5-photo": {
+   "seconds": 0.408,
+   "exit": 0
+  },
+  "receipt5-print": {
+   "seconds": 0.428,
+   "exit": 0
+  },
+  "receipt6-photo": {
+   "seconds": 0.487,
+   "exit": 0
+  },
+  "receipt6-print": {
+   "seconds": 0.479,
+   "exit": 0
+  },
+  "receipt7-photo": {
+   "seconds": 0.585,
+   "exit": 0
+  },
+  "receipt7-print": {
+   "seconds": 0.442,
+   "exit": 0
+  },
+  "receipt8-photo": {
+   "seconds": 0.719,
+   "exit": 0
+  },
+  "receipt8-print": {
+   "seconds": 0.462,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

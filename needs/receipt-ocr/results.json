@@ -5,7 +5,7 @@
  "sentence": "Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.",
  "order": 6,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276763757",
  "inputs": "Eight made-up shop receipts in eight typefaces, each once as a clean print and once \"photographed\" - bent, tilted, unevenly lit, blurred and noisy.",
  "limits": [
   "The photographs are simulated. Real ones add creases, faded ink, fingers and shadows.",
@@ -13,7 +13,10 @@
   "The check asks whether each name and price was read, not whether they were kept on the same line.",
   "Seconds include loading the models. A long-running program would be faster per receipt."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: a second Tesseract run with --psm 6 was added after seeing that its default drops the price column of a bent receipt. It is marked as tuned and can't win.",
+  "28 December 2026: PaddleOCR crashed on every picture with the newest PaddlePaddle, so it was run again with 3.2.2, the version its maintainers advise."
+ ],
  "measures": [
   {
    "id": "clean",
@@ -41,7 +44,7 @@
    ],
    "winner": "rapidocr",
    "tied": [],
-   "because": "nothing below 98.4% (its weakest: items read from photos), and the quickest of those that tied, at 2.25 s per file"
+   "because": "nothing below 98.4% (its weakest: items read from photos). Others matched it, and it was the quickest at 2.25 s per file"
   },
   {
    "id": "prints",
@@ -49,15 +52,16 @@
    "most": "clean",
    "winner": "rapidocr",
    "tied": [],
-   "because": "100% items read from clean prints, and the quickest of those that tied, at 2.25 s per file"
+   "because": "100% items read from clean prints. Others matched it, and it was the quickest at 2.25 s per file"
   }
  ],
  "most_starred": {
   "tool": "paddleocr",
-  "stars": 95082,
+  "stars": 95083,
   "won": false,
   "tied": false,
-  "how": "Didn't run: failed on every input"
+  "slower": true,
+  "how": "As good as the winner, but slower (4.85 s against 2.25 s)"
  },
  "tools": [
   {
@@ -65,20 +69,35 @@
    "name": "PaddleOCR",
    "repo": "PaddlePaddle/PaddleOCR",
    "version": "3.8.0",
-   "stars": 95082,
+   "stars": 95083,
    "about": "",
    "install": "pip install paddleocr",
    "command": "from paddleocr import PaddleOCR\nr = PaddleOCR(use_doc_orientation_classify=False, use_doc_unwarping=False, use_textline_orientation=False).predict(IN)\nopen(OUT, \"w\").write(\"\\n\".join(t for x in r for t in x[\"rec_texts\"]))\n",
    "tuned": false,
-   "note": "",
-   "caveats": [],
-   "status": "failed on every input",
-   "scores": null,
-   "seconds": null,
+   "note": "Run with PaddlePaddle 3.2.2, as its maintainers advise. The current 3.3.1 crashes on ordinary processors (PaddleOCR issue 18162).",
+   "caveats": [
+    "A plain install picks PaddlePaddle 3.3.1, which crashes on ordinary processors. Install paddlepaddle==3.2.2 with it (PaddleOCR issue 18162)."
+   ],
+   "status": "ok",
+   "scores": {
+    "clean": {
+     "value": 62,
+     "of": 62
+    },
+    "photo": {
+     "value": 61,
+     "of": 62
+    },
+    "totals": {
+     "value": 16,
+     "of": 16
+    }
+   },
+   "seconds": 4.85,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276763757",
    "inputs_hash": "d308394a32b20fd5",
-   "tool_hash": "3d53fb3fa5805f8c",
+   "tool_hash": "0e62e033cdbf65f1",
    "check_hash": "45670940e762e527",
    "too_big": [],
    "details": {}
@@ -115,6 +134,42 @@
    "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "d8805e25f181bfef",
+   "check_hash": "45670940e762e527",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "tesseract-psm6",
+   "name": "Tesseract, one block",
+   "repo": "tesseract-ocr/tesseract",
+   "version": "5.5.0",
+   "stars": 78134,
+   "about": "",
+   "install": "apt install tesseract-ocr",
+   "command": "tesseract \"$IN\" stdout --psm 6 > \"$OUT\"",
+   "tuned": true,
+   "note": "The same tool told that the picture is one block of text (--psm 6), which is what Tesseract.js assumes. Shown for comparison; tuned runs can't win.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "clean": {
+     "value": 57,
+     "of": 62
+    },
+    "photo": {
+     "value": 56,
+     "of": 62
+    },
+    "totals": {
+     "value": 15,
+     "of": 16
+    }
+   },
+   "seconds": 0.53,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276763757",
+   "inputs_hash": "d308394a32b20fd5",
+   "tool_hash": "423f667efaac59b7",
    "check_hash": "45670940e762e527",
    "too_big": [],
    "details": {}
