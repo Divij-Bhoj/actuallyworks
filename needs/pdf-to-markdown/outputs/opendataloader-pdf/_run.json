@@ -3,35 +3,35 @@
  "tool": "opendataloader-pdf",
  "version": "2.7.0",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "37652959ee8d0309",
+ "tool_hash": "e6e1c7464f9b4fb8",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 0.542,
+   "seconds": 0.799,
    "exit": 0
   },
   "hindi": {
-   "seconds": 0.527,
+   "seconds": 0.732,
    "exit": 0
   },
   "invoice": {
-   "seconds": 0.486,
+   "seconds": 0.73,
    "exit": 0
   },
   "merged": {
-   "seconds": 0.498,
+   "seconds": 0.744,
    "exit": 0
   },
   "paper": {
-   "seconds": 0.634,
+   "seconds": 0.984,
    "exit": 0
   },
   "scan": {
-   "seconds": 0.736,
+   "seconds": 1.166,
    "exit": 0
   },
   "survey": {
-   "seconds": 0.554,
+   "seconds": 0.828,
    "exit": 0
   }
  },

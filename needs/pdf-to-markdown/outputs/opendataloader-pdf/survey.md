@@ -1,4 +1,17 @@
-# पुस्तकालय के नयम
+# Annual Visitor Survey
 
-पुस्तकालय सोमवार को बंद रहता है। नए सदस्य अपना पहचान पत्र साथ लाएँ। ब क कताब दूसरी मंज़ल पर ह। एक बार म पाँच कताब ली जा सकती ह। देर से लौटाने पर प्रतदन दो रुपये लगगे। वाचनालय शाम सात बजे तक खुला है।
+## Summary
+
+Visits grew in three of five regions. The efficient ferry timetable helped, and staff offered first-aid training to 38 guides.
+
+- Longer weekday opening hours
+- A single ticket for all museums
+- Free entry for under-12s Visits by region
+
+
+Region 2024 2025 Change North 412 455 +43 South 388 371 -17 Coastal towns 209 264 +55 Highlands 97 101 +4 Islands 45 39 -6
+
+## Method
+
+Counts come from door sensors, corrected for staff entries.
 

@@ -3,6 +3,37 @@
  "tool": "docling",
  "version": "2.159.2",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "b9e247a4bb605976",
- "status": "install failed"
+ "tool_hash": "d15ee5b10783f3b2",
+ "status": "failed on merged, scan",
+ "cases": {
+  "footnotes": {
+   "seconds": 15.389,
+   "exit": 0
+  },
+  "hindi": {
+   "seconds": 10.861,
+   "exit": 0
+  },
+  "invoice": {
+   "seconds": 14.955,
+   "exit": 0
+  },
+  "merged": {
+   "seconds": 11.243,
+   "exit": 1
+  },
+  "paper": {
+   "seconds": 11.037,
+   "exit": 0
+  },
+  "scan": {
+   "seconds": 11.184,
+   "exit": 1
+  },
+  "survey": {
+   "seconds": 13.955,
+   "exit": 0
+  }
+ },
+ "network": "none"
 }
