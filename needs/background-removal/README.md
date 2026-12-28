@@ -4,7 +4,7 @@ Cut the main object out of a photo and leave the background transparent, offline
 
 - **For clean cut-outs: no clear winner** between withoutbg, transparent-background. 2 tools were too close to separate. rembg did as well but took at least twice as long.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/background-removal/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52282295860).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -22,6 +22,13 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Overlap with the true outline:** Shared area divided by combined area, averaged over ten pictures.
 - **Overlap on its worst picture:** The picture it did least well on.
 - **Pictures at least 95% right:** Good enough to use without touching up.
+
+## Compare the outputs
+
+| | | | |
+|---|---|---|---|
+| **The photo**<br><img src="inputs/scissors.jpg" width="200" alt="The photo: scissors"> | **withoutbg**<br><img src="outputs/withoutbg/scissors.png" width="200" alt="withoutbg: scissors"> | **transparent-background**<br><img src="outputs/transparent-background/scissors.png" width="200" alt="transparent-background: scissors"> | **rembg**<br><img src="outputs/rembg/scissors.png" width="200" alt="rembg: scissors"> |
+| **CarveKit**<br><img src="outputs/carvekit/scissors.png" width="200" alt="CarveKit: scissors"> | **IMG.LY background-removal**<br><img src="outputs/background-removal-js/scissors.png" width="200" alt="IMG.LY background-removal: scissors"> | **backgroundremover**<br><img src="outputs/backgroundremover/scissors.png" width="200" alt="backgroundremover: scissors"> |  |
 
 ## What broke
 

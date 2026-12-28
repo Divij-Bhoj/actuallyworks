@@ -12,7 +12,7 @@ How we ran it: `transparent-background --source "$IN" --dest "$FRESH" --type rgb
 
 To repeat it: `python3 run.py background-removal transparent-background`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/background-removal/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/background-removal
 
 If this isn't how transparent-background should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

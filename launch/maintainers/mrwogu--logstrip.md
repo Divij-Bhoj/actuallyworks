@@ -14,7 +14,7 @@ Note: Made for logs only, as its README says. The git diff in this test isn't it
 
 To repeat it: `python3 run.py command-output logstrip`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/command-output/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/command-output
 
 If this isn't how LogStrip should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

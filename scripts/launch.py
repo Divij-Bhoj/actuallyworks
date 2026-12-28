@@ -2,7 +2,7 @@
 
     python scripts/launch.py"""
 import json, shutil
-from data import HOME, ROOT, SITE, all_results, falls_short, headline, missing, rank, ran, score, seconds, stars, tool
+from data import HOME, RAW, ROOT, all_results, falls_short, headline, missing, page, rank, ran, score, seconds, stars, tool
 
 OUT = ROOT / "launch"
 rs = {r["need"]: r for r in all_results()}
@@ -41,7 +41,7 @@ def show_hn():
 
 **Title:** {title}
 
-**Link:** {SITE}/
+**Link:** {HOME}
 
 **First comment:**
 
@@ -63,8 +63,6 @@ Several first results were wrong, and it was my fault each time: a reused temp f
 Every raw output and log is linked, and one command repeats a test: `python3 run.py pdf-to-markdown`. If your tool was run the wrong way, tell me and I'll fix it.
 
 There are no sponsors or affiliate links.
-
-{HOME}
 """)
 
 
@@ -91,7 +89,7 @@ What I'd take from it:
 
 Limits: eight recorded outputs, default settings, and it doesn't measure what an agent does with the result. The token count uses one public tokenizer.
 
-Raw outputs side by side: {SITE}/{n}/
+Every raw output: {page(n)}
 """)
     n = "pdf-to-markdown"
     write("post-2-pdf-for-rag.md", f"""
@@ -114,7 +112,7 @@ I made seven short PDFs with known text: a two-column article, a ruled invoice, 
 - MarkItDown, the most-starred at {star(n, 'markitdown')}, keeps the words in order but got {of(n, 'markitdown', 'cells')} table rows fully right. It put quantity and price in one cell.
 - For plain text, pypdfium2 takes {seconds(tool(rs[n], 'pypdfium2'))} seconds and had the order and the Hindi right.
 
-Seven short files is a small sample, so try the top two on your own documents. Outputs side by side: {SITE}/{n}/
+Seven short files is a small sample, so try the top two on your own documents. Every raw output: {page(n)}
 """)
     n = "word-to-pdf"; w = tool(rs[n], rs[n]["jobs"][0]["winner"]); m = tool(rs[n], rs[n]["most_starred"]["tool"])
     write("post-3-rust-word-to-pdf.md", f"""
@@ -134,7 +132,7 @@ I tested eight ways to turn a .docx into a PDF without Word or LibreOffice on th
 
 Two cautions. LibreOffice's rendering is the reference, not Word's. And the likeness score is strict: dxpdf's pages look right to me, but several sit a few millimetres higher, and that costs it a lot.
 
-Pages side by side: {SITE}/{n}/
+Every PDF: {page(n)}
 """)
 
 
@@ -152,8 +150,8 @@ def maintainers():
             got = ", ".join(f"{low(m['label'])} {score(m, t['scores'][m['id']])}" for m in r["measures"] if t["scores"][m["id"]]) if ran(t) else f"it didn't run: {t['status']}"
             parts.append(f"**{r['title']}** (version {t['version']}): {got}." + (f" It is the pick for {' and '.join(wins)}." if wins else "")
                          + (f"\n\nHow we ran it: `{t['command'].strip()}`" if t["command"] and "\n" not in t["command"].strip() else f"\n\nHow we ran it: [need.yml]({HOME}/blob/main/needs/{r['need']}/need.yml)")
-                         + (f"\n\nNote: {t['note']}" if t["note"] else "") + f"\n\nTo repeat it: `python3 run.py {r['need']} {t['id']}`\n\nOutputs: {SITE}/{r['need']}/")
-        badge = next((f"\n\nIf you'd like a badge, this one links to the test page and changes if the pick does:\n\n`[![actuallyworks]({SITE}/badges/{r['need']}--{j['id']}.svg)]({SITE}/{r['need']}/)`" for r, t in xs for j in r["jobs"] if j["winner"] == t["id"]), "")
+                         + (f"\n\nNote: {t['note']}" if t["note"] else "") + f"\n\nTo repeat it: `python3 run.py {r['need']} {t['id']}`\n\nOutputs: {page(r['need'])}")
+        badge = next((f"\n\nIf you'd like a badge, this one links to the test page and changes if the pick does:\n\n`[![actuallyworks]({RAW}/images/badges/{r['need']}--{j['id']}.svg)]({page(r['need'])})`" for r, t in xs for j in r["jobs"] if j["winner"] == t["id"]), "")
         write(f"maintainers/{repo.replace('/', '--')}.md", f"""
 To: https://github.com/{repo}
 
@@ -217,7 +215,7 @@ Drafts only. Nothing here has been sent. The numbers come from the results, so r
 
 ## Order
 
-1. Make the repo public. In Settings, under Pages, choose "GitHub Actions" as the source. Under Secrets and variables > Actions > Variables, add `PUBLISH_SITE` with the value `yes`, then run the `pages` workflow.
+1. Make the repo public.
 2. Publish the command-line package: `cd cli && npm publish`.
 3. Send the notes in [maintainers/](maintainers), {count} in all, a few days before posting. Fix whatever they catch and run those tests again.
 4. Post [Show HN](show-hn.md). Stay for the comments, with [the answers](answers.md) at hand.
@@ -227,7 +225,7 @@ Never buy stars, ask for votes or use extra accounts.
 
 ## Pictures
 
-- One 1200x630 image per test, plus one for the whole project: [site/share/](../site/share)
+- One 1200x630 image per test, plus one for the whole project: [images/share/](../images/share)
 - Twelve seconds of the command line: [cli.gif](cli.gif)
 """)
 

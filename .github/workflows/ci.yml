@@ -20,17 +20,15 @@ jobs:
       - run: python runner/make_inputs.py
         env: {NEEDS: all, QUICK: "1"}
   pages:
-    # Everything generated must match the results, and the site must build with no dead links.
+    # Everything generated must match the results, and no link inside the repo may be dead.
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: {persist-credentials: false}
-      - run: pip install -q --break-system-packages pyyaml==6.0.5 pillow==13.0.0 markdown-it-py==4.4.0 && { command -v pdftoppm >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq poppler-utils >/dev/null; }; }
+      - run: pip install -q --break-system-packages pyyaml==6.0.5 pillow==13.0.0
       - run: python3 scripts/build.py --check
-      - run: python3 site/build.py --check
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with: {name: site, path: site/public, retention-days: 14}
+      - run: python3 scripts/links.py
   cli:
     runs-on: ubuntu-24.04
     timeout-minutes: 5

@@ -12,6 +12,8 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: Tools run as root inside the container, but with every Linux capability dropped, no network, no secrets, and limits on memory, processors and time.
 - 28 Dec: Models that a tool downloads on first use are fetched during install by one throwaway run. The network is cut after that.
 - 28 Dec: Python tools run on 3.12, because some candidates don't install on newer versions yet.
+- 28 Dec: There is no website. The repo shows everything itself: each test page compares the outputs, and one JSON file holds the data. That leaves less to maintain and nothing to host.
+- 28 Dec: Commits made by the scheduled jobs carry the owner's name. Each one that adds results links to the run that produced them.
 
 ## Choosing tools and files
 

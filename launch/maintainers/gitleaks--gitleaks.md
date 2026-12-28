@@ -12,12 +12,12 @@ How we ran it: `cd "$IN" && gitleaks git --no-banner --report-format json --repo
 
 To repeat it: `python3 run.py leaked-secrets gitleaks`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/leaked-secrets/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/leaked-secrets
 
 If this isn't how Gitleaks should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
 If you'd like a badge, this one links to the test page and changes if the pick does:
 
-`[![actuallyworks](https://divij-bhoj.github.io/actuallyworks/badges/leaked-secrets--repo.svg)](https://divij-bhoj.github.io/actuallyworks/leaked-secrets/)`
+`[![actuallyworks](https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/images/badges/leaked-secrets--repo.svg)](https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/leaked-secrets)`
 
 Thank you for making Gitleaks.

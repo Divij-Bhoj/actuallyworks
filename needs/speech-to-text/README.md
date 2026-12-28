@@ -5,7 +5,7 @@ Turn a recording into text on an ordinary computer with no graphics card and no 
 - **For accuracy: [Whisper](https://github.com/openai/whisper).** Nothing below 97% (its weakest: words right with background noise). The next best, sherpa-onnx, got 95.5% on words right with background noise, against 97%.
 - **For speed with at least 90% of words right: no clear winner** between whisper.cpp, sherpa-onnx, Moonshine Voice. 3 tools were too close to separate.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/speech-to-text/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -23,6 +23,18 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 - **Words right in clear audio:** 100% minus wrong, missing and extra words.
 - **Words right with background noise:** The same clips with a loud fan-like noise.
+
+## Compare the outputs
+
+The same file, `clip07-noisy`, from every tool. The clip isn't stored here, but the test rebuilds it.
+
+- [Whisper](outputs/whisper/clip07-noisy.txt)
+- [sherpa-onnx](outputs/sherpa-onnx/clip07-noisy.txt)
+- [Moonshine Voice](outputs/moonshine/clip07-noisy.txt)
+- [faster-whisper](outputs/faster-whisper/clip07-noisy.txt)
+- [whisper.cpp](outputs/whisper.cpp/clip07-noisy.txt)
+- [Vosk](outputs/vosk/clip07-noisy.txt)
+- [PocketSphinx](outputs/pocketsphinx/clip07-noisy.txt)
 
 ## What broke
 

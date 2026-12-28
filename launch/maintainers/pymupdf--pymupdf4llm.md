@@ -14,7 +14,7 @@ Note: Can read scans when Tesseract is installed as well. The plain install test
 
 To repeat it: `python3 run.py pdf-to-markdown pymupdf4llm`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/pdf-to-markdown
 
 If this isn't how PyMuPDF4LLM should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

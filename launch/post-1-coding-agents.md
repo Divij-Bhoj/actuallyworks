@@ -25,4 +25,4 @@ What I'd take from it:
 
 Limits: eight recorded outputs, default settings, and it doesn't measure what an agent does with the result. The token count uses one public tokenizer.
 
-Raw outputs side by side: https://divij-bhoj.github.io/actuallyworks/command-output/
+Every raw output: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/command-output

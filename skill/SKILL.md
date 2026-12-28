@@ -9,7 +9,7 @@ actuallyworks runs competing open-source tools on the same files and publishes t
 
 ## Before you pick a library or write your own version
 
-1. Run `npx actuallyworks <the job in plain words>`, such as `npx actuallyworks pdf to markdown`. Add `--json` for the data. Without npm, read `https://divij-bhoj.github.io/actuallyworks/api/index.json`, then the `json` address of the test that fits.
+1. Run `npx actuallyworks <the job in plain words>`, such as `npx actuallyworks pdf to markdown`. Add `--json` for the data. Without npm, read `https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/cli/data.json`: `index` lists the tests and `needs` holds each one in full.
 2. Find the job closest to the user's. One test can have different picks for different jobs, such as tables or scanned pages.
 3. Use that job's pick unless the project already has a tool that does the job, or its licence, language or size rules the pick out. In that case, look at the same test's other tools.
 

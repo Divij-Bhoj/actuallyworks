@@ -14,7 +14,7 @@ Note: The version Debian ships. The project publishes no Linux binaries of its o
 
 To repeat it: `python3 run.py receipt-ocr tesseract`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/receipt-ocr/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/receipt-ocr
 
 If this isn't how Tesseract should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

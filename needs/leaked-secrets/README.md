@@ -5,7 +5,7 @@ Find the keys, tokens and passwords committed to a git repo, including deleted o
 - **For scanning a repo and its history: [Gitleaks](https://github.com/gitleaks/gitleaks).** Nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone, against 95.8%.
 - **For scanning current files only: [Gitleaks](https://github.com/gitleaks/gitleaks).** Nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone, against 95.8%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/leaked-secrets/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 

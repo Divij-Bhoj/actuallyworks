@@ -37,7 +37,7 @@ The rule is code: [runner/rank.py](runner/rank.py).
 
 ## Keeping it current
 
-Every week a job looks for new versions, runs the tools that changed, and commits the scores. If the pick changes, that becomes a release and a [feed](https://divij-bhoj.github.io/actuallyworks/feed.xml) entry.
+Every week a job looks for new versions, runs the tools that changed, and commits the scores. If the pick changes, that becomes a [release](https://github.com/Divij-Bhoj/actuallyworks/releases), so watching the repo for releases tells you.
 
 ## What this can't tell you
 

@@ -12,7 +12,7 @@ How we ran it: `java -cp "/adapter/target/classes:/adapter/target/lib/*" Convert
 
 To repeat it: `python3 run.py word-to-pdf xdocreport`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/word-to-pdf/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/word-to-pdf
 
 If this isn't how XDocReport should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

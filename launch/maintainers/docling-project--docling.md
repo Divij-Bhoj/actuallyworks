@@ -14,12 +14,12 @@ Note: Run with PyTorch 2.15. With 2.16, released this month, a plain install can
 
 To repeat it: `python3 run.py pdf-to-markdown docling`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/pdf-to-markdown
 
 If this isn't how Docling should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
 If you'd like a badge, this one links to the test page and changes if the pick does:
 
-`[![actuallyworks](https://divij-bhoj.github.io/actuallyworks/badges/pdf-to-markdown--markdown.svg)](https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/)`
+`[![actuallyworks](https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/images/badges/pdf-to-markdown--markdown.svg)](https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/pdf-to-markdown)`
 
 Thank you for making Docling.

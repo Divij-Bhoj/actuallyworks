@@ -4,11 +4,10 @@ set -euo pipefail
 for n in $NEEDS; do [ -d "/tmp/results/$n" ] || continue; rm -rf "needs/$n/outputs"; cp -r "/tmp/results/$n/." "needs/$n/"; done
 pip install -q --break-system-packages pyyaml==6.0.5 pillow==13.0.0
 [ ! -f /tmp/results/held.json ] || python3 scripts/new_versions.py --put-back /tmp/results/held.json
-[ -z "${BEFORE:-}" ] || python3 scripts/news.py
 python3 scripts/build.py
 command -v pdftoppm >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq poppler-utils >/dev/null; }
 python3 scripts/images.py
-git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+git config user.name "DIVIJ BHOJ"; git config user.email "63516223+Divij-Bhoj@users.noreply.github.com"
 git add -A
 git diff --cached --quiet && exit 0
 git commit -qm "results: $NEEDS" -m "https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

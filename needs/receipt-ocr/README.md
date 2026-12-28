@@ -5,7 +5,7 @@ Read every item, price and total from a picture of a receipt, on an ordinary com
 - **For photographed receipts: [RapidOCR](https://github.com/RapidAI/RapidOCR).** Nothing below 98.4% (its weakest: items read from photos). 2 others did as well but took longer than its 2.25 s per file.
 - **For clean prints: [RapidOCR](https://github.com/RapidAI/RapidOCR).** 100% items read from clean prints. 2 others did as well but took longer than its 2.25 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/receipt-ocr/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -25,6 +25,19 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Items read from clean prints:** Name and price both exactly right.
 - **Items read from photos:** The same receipts after bending, tilt, blur and noise.
 - **Totals:** Total and card payment both right, prints and photos.
+
+## Compare the outputs
+
+The same file, `receipt2-photo`, from every tool. [What went in](inputs/receipt2-photo.jpg).
+
+- [RapidOCR](outputs/rapidocr/receipt2-photo.txt)
+- [docTR](outputs/doctr/receipt2-photo.txt)
+- [PaddleOCR](outputs/paddleocr/receipt2-photo.txt)
+- [Tesseract, one block](outputs/tesseract-psm6/receipt2-photo.txt)
+- [ocrs](outputs/ocrs/receipt2-photo.txt)
+- [Tesseract.js](outputs/tesseract.js/receipt2-photo.txt)
+- [EasyOCR](outputs/easyocr/receipt2-photo.txt)
+- [Tesseract](outputs/tesseract/receipt2-photo.txt)
 
 ## What broke
 

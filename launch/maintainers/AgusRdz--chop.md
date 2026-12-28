@@ -12,7 +12,7 @@ How we ran it: `(chop $CMD 2>&1 || true) | cat > "$OUT"`
 
 To repeat it: `python3 run.py command-output chop`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/command-output/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/command-output
 
 If this isn't how chop should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

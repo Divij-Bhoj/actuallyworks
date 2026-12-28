@@ -12,7 +12,7 @@ How we ran it: `markitdown "$IN" -o "$OUT"`
 
 To repeat it: `python3 run.py pdf-to-markdown markitdown`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/pdf-to-markdown
 
 **HTML to Markdown** (version 0.1.10): headings 13/13, list items 11/13, table rows 10/11, code 4/4, links 6/6, literal characters 2/6.
 
@@ -20,7 +20,7 @@ How we ran it: `markitdown "$IN" -o "$OUT"`
 
 To repeat it: `python3 run.py html-to-markdown markitdown`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/html-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/html-to-markdown
 
 If this isn't how MarkItDown should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

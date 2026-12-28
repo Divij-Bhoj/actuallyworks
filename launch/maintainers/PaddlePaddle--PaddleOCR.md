@@ -14,7 +14,7 @@ Note: Run with PaddlePaddle 3.2.2, as its maintainers advise. The current 3.3.1 
 
 To repeat it: `python3 run.py receipt-ocr paddleocr`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/receipt-ocr/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/receipt-ocr
 
 If this isn't how PaddleOCR should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

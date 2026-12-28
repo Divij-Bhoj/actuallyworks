@@ -1,10 +1,8 @@
-"""Compares the picks with the ones in the commit $BEFORE. A changed pick becomes a feed entry, and with --release a GitHub Release.
+"""Compares the picks with the ones in the commit $BEFORE. A changed pick becomes a GitHub Release.
 
     python scripts/news.py --test   checks itself"""
 import json, os, subprocess, sys
-from data import ROOT, SITE, all_results
-
-NEWS = ROOT / "site" / "news.json"
+from data import ROOT, all_results, page
 
 
 def changes(old, new):
@@ -21,7 +19,7 @@ def changes(old, new):
         else:
             title = f"No clear winner any more for {new['title']}"
         why = j["because"][0].upper() + j["because"][1:]
-        out.append({"date": new["date"], "need": new["need"], "job": j["id"], "title": title, "text": f"For {j['label']}: {why}. {SITE}/{new['need']}/", "log": new["run_url"]})
+        out.append({"date": new["date"], "need": new["need"], "job": j["id"], "title": title, "text": f"For {j['label']}: {why}. {page(new['need'])}", "log": new["run_url"]})
     return out
 
 
@@ -41,11 +39,6 @@ if __name__ == "__main__":
     if "--test" in sys.argv:
         test(); sys.exit()
     found = [c for r in all_results() if (o := before(r["need"], os.environ["BEFORE"])) for c in changes(o, r)]
-    kept = json.loads(NEWS.read_text(encoding="utf-8")) if NEWS.exists() else []
-    seen = {(k["date"], k["need"], k["job"]) for k in kept}
-    fresh = [c for c in found if (c["date"], c["need"], c["job"]) not in seen]
-    if fresh:
-        NEWS.write_text(json.dumps((fresh + kept)[:100], indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     for c in found:
         print(c["title"])
         if "--release" in sys.argv:

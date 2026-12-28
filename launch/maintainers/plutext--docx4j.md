@@ -14,7 +14,7 @@ Note: Uses its free built-in route (XSL-FO), not the paid or cloud converters it
 
 To repeat it: `python3 run.py word-to-pdf docx4j`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/word-to-pdf/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/word-to-pdf
 
 If this isn't how docx4j should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

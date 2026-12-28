@@ -14,7 +14,7 @@ Note: Scans the current files by design, not the history.
 
 To repeat it: `python3 run.py leaked-secrets detect-secrets`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/leaked-secrets/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/leaked-secrets
 
 If this isn't how detect-secrets should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

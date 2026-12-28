@@ -4,7 +4,7 @@ Get the article from a web page, all of it, without the menus, ads, comments and
 
 - **For the whole article and nothing else: [Defuddle](https://github.com/kepano/defuddle).** Nothing below 85.7% (its weakest: clutter left out). The next best, goose3, got 90.8% on article sentences kept, against 100%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/article-text/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -24,6 +24,19 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Article sentences kept:** Whole sentences of the article that came through.
 - **Clutter left out:** Menu, ad, comment and footer sentences that did not.
 - **Pages with no mistake:** Every article sentence in, every clutter sentence out.
+
+## Compare the outputs
+
+The same file, `news`, from every tool. [What went in](inputs/news.html).
+
+- [Defuddle](outputs/defuddle/news.txt)
+- [goose3](outputs/goose3/news.txt)
+- [newspaper3k](outputs/newspaper3k/news.txt)
+- [Trafilatura](outputs/trafilatura/news.txt)
+- [newspaper4k](outputs/newspaper4k/news.txt)
+- [readability-lxml](outputs/readability-lxml/news.txt)
+- [Mozilla Readability](outputs/readability/news.txt)
+- [jusText](outputs/justext/news.txt)
 
 ## What broke
 

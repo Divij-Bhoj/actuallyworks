@@ -6,7 +6,7 @@ Turn a PDF into Markdown that keeps the text in order, the tables as tables and 
 - **For plain text in the right order: [Docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, MarkItDown, got 75% on footnotes and page breaks, against 87.5%.
 - **For scanned pages: [Marker](https://github.com/datalab-to/marker).** 100% scanned sentences. 2 others did as well but took longer than its 6.15 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -35,6 +35,23 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Footnotes and page breaks:** Sentences whole across a page break, and notes kept.
 - **Scanned sentences:** Sentences read from a page that is only a picture.
 - **Hindi sentences:** Sentences exactly right in Devanagari script.
+
+## Compare the outputs
+
+The same file, `invoice`, from every tool. [What went in](inputs/invoice.html).
+
+- [Docling](outputs/docling/invoice.md)
+- [LiteParse](outputs/liteparse/invoice.md)
+- [Marker](outputs/marker/invoice.md)
+- [PyMuPDF4LLM](outputs/pymupdf4llm/invoice.md)
+- [MinerU](outputs/mineru/invoice.md)
+- [OpenDataLoader PDF](outputs/opendataloader-pdf/invoice.md)
+- [MarkItDown](outputs/markitdown/invoice.md)
+- [pypdfium2](outputs/pypdfium2/invoice.md)
+- [pdftotext](outputs/pdftotext/invoice.md)
+- [pypdf](outputs/pypdf/invoice.md)
+- [pdfminer.six](outputs/pdfminer.six/invoice.md)
+- [pdfplumber](outputs/pdfplumber/invoice.md)
 
 ## What broke
 

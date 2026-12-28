@@ -28,4 +28,4 @@ I made seven short PDFs with known text: a two-column article, a ruled invoice, 
 - MarkItDown, the most-starred at 205k, keeps the words in order but got 0 of 13 table rows fully right. It put quantity and price in one cell.
 - For plain text, pypdfium2 takes 0.05 seconds and had the order and the Hindi right.
 
-Seven short files is a small sample, so try the top two on your own documents. Outputs side by side: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/
+Seven short files is a small sample, so try the top two on your own documents. Every raw output: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/pdf-to-markdown

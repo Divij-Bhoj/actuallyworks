@@ -14,7 +14,7 @@ Note: It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v
 
 To repeat it: `python3 run.py speech-to-text sherpa-onnx`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/speech-to-text/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/speech-to-text
 
 If this isn't how sherpa-onnx should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

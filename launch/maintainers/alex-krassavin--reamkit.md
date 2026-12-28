@@ -14,7 +14,7 @@ Note: By default it downloads fonts while converting. The network is off here, s
 
 To repeat it: `python3 run.py word-to-pdf reamkit`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/word-to-pdf/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/word-to-pdf
 
 If this isn't how ReamKit should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

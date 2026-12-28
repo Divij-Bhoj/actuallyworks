@@ -12,7 +12,7 @@ How we ran it: `html2markdown --input "$IN" --output "$OUT"`
 
 To repeat it: `python3 run.py html-to-markdown html-to-markdown-go`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/html-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/html-to-markdown
 
 If this isn't how html-to-markdown (Go) should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

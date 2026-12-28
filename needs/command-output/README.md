@@ -5,7 +5,7 @@ Cut the tokens in test, build and log output before a coding agent reads it, wit
 - **For saving tokens while keeping at least 38 of 40 facts: [Headroom](https://github.com/headroomlabs-ai/headroom).** 31.9% tokens saved. The next best, Tokenfold, got 9.8%.
 - **For keeping the most facts: [LeanCTX](https://github.com/yvgude/lean-ctx).** 100% planted facts kept. The next best, Headroom, got 95%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/command-output/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -24,6 +24,19 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 - **Planted facts kept:** Error codes, line numbers and names still visible in the output.
 - **Tokens saved:** Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it.
+
+## Compare the outputs
+
+The same file, `docker-logs`, from every tool. [What went in](inputs/docker-logs).
+
+- [Headroom](outputs/headroom/docker-logs.txt)
+- [Tokenfold](outputs/tokenfold/docker-logs.txt)
+- [LeanCTX](outputs/lean-ctx/docker-logs.txt)
+- [LogStrip](outputs/logstrip/docker-logs.txt)
+- [rtk](outputs/rtk/docker-logs.txt)
+- [tokf](outputs/tokf/docker-logs.txt)
+- [chop](outputs/chop/docker-logs.txt)
+- [ztk](outputs/ztk/docker-logs.txt)
 
 ## What broke
 

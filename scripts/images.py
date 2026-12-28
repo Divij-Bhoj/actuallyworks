@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, PngImagePlugin
 from data import NEEDS, ROOT, all_results, headline, in_order, rank, stars, tool, use
 
-SHARE = ROOT / "site" / "share"
+SHARE = ROOT / "images" / "share"
 CHROME = next((c for c in ("chromium", "google-chrome", "chromium-browser", "chrome") if shutil.which(c)), None)
 e = lambda s: html.escape(str(s))
 cap = lambda s: s[0].upper() + s[1:]
@@ -51,7 +51,7 @@ def picture(rs):
 <section>{head(b)}<pre>{e(tidy(text(b)))}</pre><p class=note>Five columns in, five columns out.</p></section></main>"""
     css = """main{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px;padding:26px}h2{font-size:21px}p{font-size:15px;margin:2px 0 12px}img{height:404px;max-width:100%;border:1px solid #dfe3e8}
 pre{font-size:11.5px;line-height:1.75;background:#f5f7f9;padding:14px 10px;white-space:pre-wrap;border-radius:6px}.note{margin-top:12px;font-size:15px}.ring{outline:3px solid #c92a2a;outline-offset:4px;border-radius:14px}"""
-    return shoot(ROOT / "site" / "picture.png", body, 1280, 500, css, 2)
+    return shoot(ROOT / "images" / "picture.png", body, 1280, 500, css, 2)
 
 
 def card(r):

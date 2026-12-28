@@ -14,12 +14,12 @@ Note: Asked for GitHub-style Markdown (gfm), because its own Markdown dialect is
 
 To repeat it: `python3 run.py html-to-markdown pandoc`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/html-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/html-to-markdown
 
 If this isn't how Pandoc should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
 If you'd like a badge, this one links to the test page and changes if the pick does:
 
-`[![actuallyworks](https://divij-bhoj.github.io/actuallyworks/badges/html-to-markdown--all.svg)](https://divij-bhoj.github.io/actuallyworks/html-to-markdown/)`
+`[![actuallyworks](https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/images/badges/html-to-markdown--all.svg)](https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/html-to-markdown)`
 
 Thank you for making Pandoc.

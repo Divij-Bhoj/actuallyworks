@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { readFileSync } from "node:fs";
 
-const SITE = process.env.ACTUALLYWORKS_URL ?? "https://divij-bhoj.github.io/actuallyworks";
+const LIVE = process.env.ACTUALLYWORKS_URL ?? "https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/cli/data.json";
 const HELP = `Which open-source tool actually works?
 
   npx actuallyworks pdf to markdown     the pick for a job, and why
@@ -23,18 +23,18 @@ function wrap(text, indent = "  ") {
   return lines.map((l) => indent + l).join("\n");
 }
 
-// The website has the newest results. Without a connection, the copy in this package is used and its date is shown.
+// The repo has the newest results. Without a connection, the copy in this package is used and its date is shown.
 const bundled = JSON.parse(readFileSync(new URL("./data.json", import.meta.url), "utf8"));
 let offline = has("--offline");
-async function load(path, fallback) {
+async function load() {
   if (!offline) {
     try {
-      const r = await fetch(`${SITE}/api/${path}.json`, { signal: AbortSignal.timeout(3000) });
-      if (r.ok) return await r.json();
+      const r = await fetch(LIVE, { signal: AbortSignal.timeout(3000) });
+      if (r.ok) { const d = await r.json(); if (d.index?.version === bundled.index.version) return d; }
     } catch {}
     offline = true;
   }
-  return fallback;
+  return bundled;
 }
 
 // Exact words count most, then words that start the same way. "ocr receipts" finds "read the text on a receipt".
@@ -77,13 +77,13 @@ function show(t) {
 
 if (has("--help") || has("-h")) console.log(HELP);
 else {
-  const index = await load("index", bundled.index), typed = args.filter((a) => !a.startsWith("-")).join(" ");
+  const data = await load(), index = data.index, typed = args.filter((a) => !a.startsWith("-")).join(" ");
   const all = typed.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean), asked = all.filter((w) => !STOP.has(w));
   if (!all.length) console.log(has("--json") ? JSON.stringify(index, null, 1) : `\n${bold(index.headline.text)}\n\n${list(index.needs)}\n\n${dim("  npx actuallyworks <what you need to do>")}\n`);
   else {
     const exact = index.needs.find((n) => n.need === typed), hits = exact ? [exact] : find(index, asked.length ? asked : all);
     if (hits.length === 1) {
-      const t = await load(hits[0].need, bundled.needs[hits[0].need]);
+      const t = data.needs[hits[0].need];
       console.log(has("--json") ? JSON.stringify(t, null, 1) : show(t));
     } else {
       console.error(hits.length ? `\nThat fits more than one test:\n\n${list(hits)}\n` : `\nNothing tested for "${typed}" yet. These are:\n\n${list(index.needs)}\n\nAsk for it: https://github.com/Divij-Bhoj/actuallyworks/issues/new?template=request-a-test.yml\n`);

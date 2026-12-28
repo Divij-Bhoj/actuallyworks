@@ -5,7 +5,7 @@ Turn a web page's HTML into Markdown without losing headings, nested lists, tabl
 - **For keeping the whole structure: [Pandoc](https://github.com/jgm/pandoc).** Full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters, against 100%.
 - **For tables: [Pandoc](https://github.com/jgm/pandoc).** 100% table rows. 2 others did as well but took longer than its 0.02 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/html-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -30,6 +30,21 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Code:** Code blocks exact to the space, and inline code kept as code.
 - **Links:** Right words and right address, including awkward addresses.
 - **Literal characters:** Text such as *all* or snake_case still reads the same.
+
+## Compare the outputs
+
+The same file, `literal`, from every tool. [What went in](inputs/literal.html).
+
+- [Pandoc](outputs/pandoc/literal.md)
+- [html-to-markdown (Go) + table option](outputs/html-to-markdown-go-table/literal.md)
+- [html-to-markdown (Xberg)](outputs/html-to-markdown/literal.md)
+- [node-html-markdown](outputs/node-html-markdown/literal.md)
+- [html2text](outputs/html2text/literal.md)
+- [turndown + GFM plugin](outputs/turndown-gfm/literal.md)
+- [MarkItDown](outputs/markitdown/literal.md)
+- [markdownify](outputs/markdownify/literal.md)
+- [html-to-markdown (Go)](outputs/html-to-markdown-go/literal.md)
+- [Turndown](outputs/turndown/literal.md)
 
 ## What broke
 

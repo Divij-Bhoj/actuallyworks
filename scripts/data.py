@@ -8,7 +8,11 @@ from common import NEEDS, all_results, load_need        # noqa: E402
 
 REPO = "Divij-Bhoj/actuallyworks"
 HOME = f"https://github.com/{REPO}"
-SITE = "https://divij-bhoj.github.io/actuallyworks"
+RAW = f"https://raw.githubusercontent.com/{REPO}/main"
+
+
+def page(need):
+    return f"{HOME}/tree/main/needs/{need}"
 
 
 def stars(n):
@@ -135,14 +139,14 @@ def broke(r):
 
 
 def public(r):
-    """The published JSON for one need. Field names here are a promise: see site/api.md."""
+    """The published JSON for one need. Field names here are a promise: see DATA.md."""
     ts = []
     for t in in_order(r):
         ts.append({"id": t["id"], "name": t["name"], "repo": t["repo"], "version": t["version"], "stars": t["stars"], "install": t["install"], "tuned": t["tuned"],
                    "note": t["note"], "status": t["status"], "seconds": t["seconds"], "scores": t["scores"], "falls_short": falls_short(r, t), "does_not_offer": missing(r, t),
                    "tested": t["date"], "log": t["run_url"]})
     jobs = [{"id": j["id"], "job": j["label"], "winner": j["winner"], "tied": j["tied"], "because": j["because"]} for j in r["jobs"]]
-    return {"need": r["need"], "title": r["title"], "sentence": r["sentence"], "tested": r["date"], "page": f"{SITE}/{r['need']}/", "jobs": jobs, "most_starred": r["most_starred"],
+    return {"need": r["need"], "title": r["title"], "sentence": r["sentence"], "tested": r["date"], "page": page(r["need"]), "jobs": jobs, "most_starred": r["most_starred"],
             "measures": [{k: m[k] for k in ("id", "label", "about")} for m in r["measures"]], "limits": r["limits"], "changes": r["changes"], "tools": ts,
             "not_tested": r["not_tested"]}
 
@@ -153,7 +157,7 @@ def index(rs):
         j = r["jobs"][0]; w = tool(r, j["winner"]) if j["winner"] else None
         needs.append({"need": r["need"], "title": r["title"], "short": r["short"], "search": load_need(r["need"])["search"], "tested": r["date"], "tools_run": sum(ran(t) and not t["tuned"] for t in r["tools"]),
                       "use": {"id": w["id"], "name": w["name"], "install": w["install"], "repo": w["repo"], "stars": w["stars"]} if w else None, "tied": j["tied"], "because": j["because"],
-                      "most_starred": r["most_starred"], "page": f"{SITE}/{r['need']}/", "json": f"{SITE}/api/{r['need']}.json"})
+                      "most_starred": r["most_starred"], "page": page(r["need"])})
     return {"version": 1, "updated": max(r["date"] for r in rs), "headline": headline(rs), "needs": needs}
 
 

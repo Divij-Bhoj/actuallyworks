@@ -21,4 +21,4 @@ docxide-pdf (36 stars) and docx4j (2,389 stars) are level on quality. docxide-pd
 
 Two cautions. LibreOffice's rendering is the reference, not Word's. And the likeness score is strict: dxpdf's pages look right to me, but several sit a few millimetres higher, and that costs it a lot.
 
-Pages side by side: https://divij-bhoj.github.io/actuallyworks/word-to-pdf/
+Every PDF: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/word-to-pdf

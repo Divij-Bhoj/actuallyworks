@@ -14,12 +14,12 @@ Note: It refuses commands that aren't on its list. docker had to be allowed firs
 
 To repeat it: `python3 run.py command-output lean-ctx`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/command-output/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/command-output
 
 If this isn't how LeanCTX should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
 If you'd like a badge, this one links to the test page and changes if the pick does:
 
-`[![actuallyworks](https://divij-bhoj.github.io/actuallyworks/badges/command-output--facts.svg)](https://divij-bhoj.github.io/actuallyworks/command-output/)`
+`[![actuallyworks](https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/images/badges/command-output--facts.svg)](https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/command-output)`
 
 Thank you for making LeanCTX.

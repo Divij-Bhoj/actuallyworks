@@ -12,12 +12,12 @@ How we ran it: `docxide-pdf "$IN" "$OUT"`
 
 To repeat it: `python3 run.py word-to-pdf docxide-pdf`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/word-to-pdf/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/word-to-pdf
 
 If this isn't how docxide-pdf should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
 If you'd like a badge, this one links to the test page and changes if the pick does:
 
-`[![actuallyworks](https://divij-bhoj.github.io/actuallyworks/badges/word-to-pdf--faithful.svg)](https://divij-bhoj.github.io/actuallyworks/word-to-pdf/)`
+`[![actuallyworks](https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/images/badges/word-to-pdf--faithful.svg)](https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/word-to-pdf)`
 
 Thank you for making docxide-pdf.

@@ -12,7 +12,7 @@ How we ran it: `kingfisher scan "$IN" --format json --no-validate > "$OUT" || [ 
 
 To repeat it: `python3 run.py leaked-secrets kingfisher`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/leaked-secrets/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/leaked-secrets
 
 If this isn't how Kingfisher should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

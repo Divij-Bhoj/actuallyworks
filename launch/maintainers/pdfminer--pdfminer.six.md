@@ -12,7 +12,7 @@ How we ran it: `pdf2txt.py --outfile "$OUT" "$IN"`
 
 To repeat it: `python3 run.py pdf-to-markdown pdfminer.six`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/pdf-to-markdown
 
 If this isn't how pdfminer.six should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

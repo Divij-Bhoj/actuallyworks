@@ -12,7 +12,7 @@ How we ran it: `mineru-kit parse "$IN" -o "$OUT" --tier standard`
 
 To repeat it: `python3 run.py pdf-to-markdown mineru`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/pdf-to-markdown
 
 If this isn't how MinerU should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

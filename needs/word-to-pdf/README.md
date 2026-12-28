@@ -4,7 +4,7 @@ Turn a .docx into a PDF that looks the way an office suite would print it, witho
 
 - **For the closest match to an office suite: [docxide-pdf](https://github.com/sverrejb/docxide-pdf).** Nothing below 96.9% (its weakest: likeness to the reference). docx4j did as well but took longer than its 0.02 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/word-to-pdf/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355).
+Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
 ## Scores
 
@@ -25,6 +25,19 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Table rows intact:** All cells of a row on one line, in order.
 - **Files with the right page count:** Same number of pages as the reference.
 - **Likeness to the reference:** Picture similarity to LibreOffice's pages, ignoring blank areas.
+
+## Compare the outputs
+
+The same file, `brochure`, from every tool. [What went in](inputs/brochure.docx).
+
+- [docxide-pdf](outputs/docxide-pdf/brochure.pdf)
+- [docx4j](outputs/docx4j/brochure.pdf)
+- [topdf](outputs/topdf/brochure.pdf)
+- [ReamKit](outputs/reamkit/brochure.pdf)
+- [office2pdf](outputs/office2pdf/brochure.pdf)
+- [dxpdf](outputs/dxpdf/brochure.pdf)
+- [Ream](outputs/ream/brochure.pdf)
+- [XDocReport](outputs/xdocreport/brochure.pdf)
 
 ## What broke
 

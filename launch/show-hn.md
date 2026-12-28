@@ -2,7 +2,7 @@
 
 **Title:** Show HN: The most-starred tool won 2 of 10 tests I ran
 
-**Link:** https://divij-bhoj.github.io/actuallyworks/
+**Link:** https://github.com/Divij-Bhoj/actuallyworks
 
 **First comment:**
 
@@ -24,5 +24,3 @@ Several first results were wrong, and it was my fault each time: a reused temp f
 Every raw output and log is linked, and one command repeats a test: `python3 run.py pdf-to-markdown`. If your tool was run the wrong way, tell me and I'll fix it.
 
 There are no sponsors or affiliate links.
-
-https://github.com/Divij-Bhoj/actuallyworks

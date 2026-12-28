@@ -14,7 +14,7 @@ Note: Looks at exports only in its default mode.
 
 To repeat it: `python3 run.py unused-code ts-unused-exports`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/unused-code/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/unused-code
 
 If this isn't how ts-unused-exports should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

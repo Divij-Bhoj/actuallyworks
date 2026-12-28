@@ -14,7 +14,7 @@ Note: Model: the one it ships with. Run as in its own example, examples/simple.p
 
 To repeat it: `python3 run.py speech-to-text pocketsphinx`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/speech-to-text/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/speech-to-text
 
 If this isn't how PocketSphinx should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

@@ -14,7 +14,7 @@ Note: Model: small with int8, the setting its own processor benchmark uses. Run 
 
 To repeat it: `python3 run.py speech-to-text faster-whisper`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/speech-to-text/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/speech-to-text
 
 If this isn't how faster-whisper should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

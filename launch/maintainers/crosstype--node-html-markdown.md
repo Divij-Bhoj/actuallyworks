@@ -12,7 +12,7 @@ How we ran it: [need.yml](https://github.com/Divij-Bhoj/actuallyworks/blob/main/
 
 To repeat it: `python3 run.py html-to-markdown node-html-markdown`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/html-to-markdown/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/html-to-markdown
 
 If this isn't how node-html-markdown should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 

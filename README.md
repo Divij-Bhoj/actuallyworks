@@ -23,7 +23,7 @@ Awesome lists tell you what exists. This tells you what works.
 Last run 28 December 2026.
 <!-- table:end -->
 
-![A PDF invoice, and what two tools made of it](site/picture.png)
+![A PDF invoice, and what two tools made of it](images/picture.png)
 
 Star this so you can find it the next time you're choosing a library.
 
@@ -41,7 +41,7 @@ Star this so you can find it the next time you're choosing a library.
 
 - **Command line:** `npx actuallyworks pdf to markdown`
 - **Coding agents:** [SKILL.md](skill/SKILL.md)
-- **Website:** [compare outputs side by side](https://divij-bhoj.github.io/actuallyworks/), or get the [JSON](site/api.md)
+- **Data:** [one JSON file](DATA.md)
 - **Repeat a test** (needs Docker and Python 3): `python3 run.py html-to-markdown`
 
 ## Ask for a test

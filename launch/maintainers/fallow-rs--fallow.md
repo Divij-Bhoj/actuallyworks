@@ -12,12 +12,12 @@ How we ran it: [need.yml](https://github.com/Divij-Bhoj/actuallyworks/blob/main/
 
 To repeat it: `python3 run.py unused-code fallow`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/unused-code/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/unused-code
 
 If this isn't how Fallow should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
 If you'd like a badge, this one links to the test page and changes if the pick does:
 
-`[![actuallyworks](https://divij-bhoj.github.io/actuallyworks/badges/unused-code--all.svg)](https://divij-bhoj.github.io/actuallyworks/unused-code/)`
+`[![actuallyworks](https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/images/badges/unused-code--all.svg)](https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/unused-code)`
 
 Thank you for making Fallow.

@@ -14,7 +14,7 @@ Note: Model: small-en-us, its command's default.
 
 To repeat it: `python3 run.py speech-to-text vosk`
 
-Outputs: https://divij-bhoj.github.io/actuallyworks/speech-to-text/
+Outputs: https://github.com/Divij-Bhoj/actuallyworks/tree/main/needs/speech-to-text
 
 If this isn't how Vosk should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
