@@ -1,0 +1,29 @@
+# Posts the scores of a finished "pr" run. It runs from the main branch and treats the results as untrusted text:
+# nothing from the pull request is executed here.
+name: pr-comment
+on:
+  workflow_run: {workflows: [pr], types: [completed]}
+permissions: {contents: read}
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions: {contents: read, actions: read, pull-requests: write}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        continue-on-error: true
+        with: {name: results, path: /tmp/results, run-id: "${{ github.event.workflow_run.id }}", github-token: "${{ github.token }}"}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+          BRANCH: ${{ github.event.workflow_run.head_branch }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN: ${{ github.event.workflow_run.html_url }}
+        run: |
+          pr=$(gh api -X GET "repos/$GITHUB_REPOSITORY/pulls" -f state=open -f head="$OWNER:$BRANCH" --jq "[.[] | select(.head.sha == \"$SHA\")][0].number // empty")
+          [ -n "$pr" ] || { echo "no open pull request for this commit"; exit 0; }
+          python3 scripts/pr_comment.py /tmp/results "$RUN" > /tmp/comment.md
+          gh pr comment "$pr" -R "$GITHUB_REPOSITORY" --body-file /tmp/comment.md --edit-last --create-if-none

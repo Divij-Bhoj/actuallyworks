@@ -27,21 +27,20 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 
 ## What broke
 
-**newspaper3k**: The newsletter box, cookie notice and footer come through with the article. ([whole file](outputs/newspaper3k/interview.txt))
+**newspaper3k**: The cookie notice and footer come through with the article. ([whole file](outputs/newspaper3k/interview.txt))
 
 ```text
-Get our best stories in your inbox every morning.
+We use cookies to improve your experience on this site.
 
-Closing a loop is the only way to learn how wrong you have been. The work began by accident, when a friend dropped a compass down a shaft and asked her to help find it...
+You can change your choices at any time in the privacy centre.
 
-Closing a loop is the only way to learn how wrong you have been. The work began by accident, when a friend dropped a compass down a shaft and asked her to help find it...
-
+All rights reserved by the Example Media Group.
 ```
 
 **defuddle**: The best tool here isn't perfect either. An advert in the middle of the Spanish page is kept. ([whole file](outputs/defuddle/spanish.txt))
 
 ```text
-<article><p>La biblioteca municipal abrirá también los domingos a partir de marzo. El cambio responde a una petición firmada por más de dos mil vecinos. Durante el pri...
+...reció casi un tercio respecto a los meses anteriores.</p><p>Advertisement: save forty percent on garden furniture this weekend only.</p> <p>Sponsored: the mattress ...
 ```
 
 

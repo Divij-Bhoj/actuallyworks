@@ -1,0 +1,54 @@
+name: ci
+on:
+  push: {branches: [main]}
+  pull_request:
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency: {group: "ci-${{ github.ref }}", cancel-in-progress: true}
+jobs:
+  checkers:
+    # Every checker must pass a perfect answer and fail a broken one.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: runner/requirements.txt}
+      - run: pip install -q -r runner/requirements.txt
+      - run: python runner/rank.py
+      - run: python runner/make_inputs.py
+        env: {NEEDS: all, QUICK: "1"}
+  pages:
+    # Everything generated must match the results, and the site must build with no dead links.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - run: pip install -q --break-system-packages pyyaml==6.0.5 pillow==13.0.0 markdown-it-py==4.4.0 && { command -v pdftoppm >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq poppler-utils >/dev/null; }; }
+      - run: python3 scripts/build.py --check
+      - run: python3 site/build.py --check
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: site, path: site/public, retention-days: 14}
+  cli:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: {node-version: 24}
+      - run: cd cli && npm test
+      - name: Install the packed file in an empty folder and use it
+        run: |
+          file=$(cd cli && npm pack --silent); empty=$(mktemp -d); mv "cli/$file" "$empty/"; cd "$empty"
+          npx --yes "./$file" pdf to markdown | tee out.txt; grep -q "Tested 20" out.txt
+  repeat:
+    # The one command the README gives must work on a fresh clone.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - run: python3 run.py html-to-markdown markdownify | tee /tmp/out.txt; grep -q "markdownify  *ok" /tmp/out.txt

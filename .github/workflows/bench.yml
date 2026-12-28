@@ -1,0 +1,78 @@
+# The read-only half: make inputs, run each tool in its own container, score. Holds no secrets and can't write to the repo,
+# so pull requests from anyone can use it too.
+name: bench
+on:
+  workflow_call:
+    inputs:
+      needs: {type: string, default: all}
+      tools: {type: string, default: changed}
+      rebuild_inputs: {type: boolean, default: false}
+      ref: {type: string, default: ""}
+      hold: {type: boolean, default: false, description: "keep the old version of a tool whose new version doesn't run"}
+    outputs:
+      needs: {value: "${{ jobs.inputs.outputs.needs }}"}
+permissions: {contents: read}
+jobs:
+  inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs: {matrix: "${{ steps.plan.outputs.matrix }}", needs: "${{ steps.plan.outputs.needs }}", any: "${{ steps.plan.outputs.any }}"}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false, ref: "${{ inputs.ref }}"}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: runner/requirements.txt}
+      - run: pip install -q -r runner/requirements.txt
+      - name: Make the input files that aren't in the repo
+        env: {NEEDS: "${{ inputs.needs }}", REBUILD: "${{ inputs.rebuild_inputs }}"}
+        run: python runner/make_inputs.py
+      - id: plan
+        env: {NEEDS: "${{ inputs.needs }}", TOOLS: "${{ inputs.tools }}"}
+        run: python runner/plan.py >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: inputs, path: "needs/*/inputs*/", include-hidden-files: true, retention-days: 7}
+  run:
+    needs: inputs
+    if: needs.inputs.outputs.any == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy: {fail-fast: false, max-parallel: 20, matrix: {include: "${{ fromJSON(needs.inputs.outputs.matrix) }}"}}
+    name: ${{ matrix.need }} / ${{ matrix.tool }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false, ref: "${{ inputs.ref }}"}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {name: inputs, path: needs}
+      - name: Install the tool in a container, cut the network, run it
+        env: {NEED: "${{ matrix.need }}", TOOL: "${{ matrix.tool }}"}
+        run: python3 -c "import yaml" 2>/dev/null || pip install -q --break-system-packages pyyaml; python3 runner/run_tool.py "$NEED" "$TOOL"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: {name: "out-${{ matrix.need }}-${{ matrix.tool }}", path: work/out, retention-days: 90}
+  score:
+    needs: [inputs, run]
+    if: always() && needs.inputs.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false, ref: "${{ inputs.ref }}"}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: runner/requirements.txt}
+      - run: pip install -q -r runner/requirements.txt && { command -v pdftotext >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null; }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {name: inputs, path: needs}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {pattern: "out-*", path: work/out, merge-multiple: true}
+      - name: Score every output
+        env: {GITHUB_TOKEN: "${{ github.token }}", NEEDS: "${{ needs.inputs.outputs.needs }}", AW_FLAGS: "--partial${{ inputs.hold && ' --hold' || '' }}"}
+        run: python runner/score.py $NEEDS | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: results
+          path: |
+            needs/*/results.json
+            needs/*/outputs/
+            needs/*/inputs/
+            needs/held.json
+          retention-days: 90

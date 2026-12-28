@@ -1,0 +1,12 @@
+name: A result looks wrong
+description: A check is unfair, a tool was run the wrong way, or a number doesn't match its output.
+labels: [check]
+body:
+  - type: input
+    id: test
+    attributes: {label: "Which test and which tool?", placeholder: "receipt-ocr, Tesseract"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: "What's wrong?", description: "Name the file and the line if you can. If the documented way to run the tool is different, link to it."}
+    validations: {required: true}

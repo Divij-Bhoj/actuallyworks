@@ -10,6 +10,8 @@ import rank
 from common import NEEDS, WORK, check_hash, inputs_dir, inputs_hash, load_check, load_need, load_results, tool_hash
 
 LIMIT = 200_000
+HOLD = "--hold" in os.environ.get("AW_FLAGS", "")
+held = []
 
 
 def stars(repo, before=None):
@@ -64,6 +66,10 @@ def score_need(need, run_url, today):
         else:
             todo.append(t["id"]); continue
         run = json.loads((src / "_run.json").read_text())
+        if HOLD and src is fresh and run["status"] != "ok" and p and p["status"] == "ok" and p["version"] != str(t["version"]):
+            # A new version that doesn't run may be our fault, so the last good result stays until someone has looked.
+            held.append({"need": need, "tool": t["id"], "old": p["version"], "new": str(t["version"]), "status": run["status"], "run_url": run_url})
+            tools.append(p); continue
         if run["inputs_hash"] != ih or run["tool_hash"] != th:
             todo.append(t["id"]); continue
         ran = run.get("cases") and any(c["exit"] == 0 for c in run["cases"].values())
@@ -110,4 +116,6 @@ if __name__ == "__main__":
     rank.self_test()
     url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}" if os.environ.get("GITHUB_RUN_ID") else ""
     missing = {n: score_need(n, url, datetime.date.today().isoformat()) for n in sys.argv[1:]}
+    if held:
+        (NEEDS / "held.json").write_text(json.dumps(held, indent=1) + "\n")
     sys.exit(0 if not any(missing.values()) or "--partial" in os.environ.get("AW_FLAGS", "") else 3)

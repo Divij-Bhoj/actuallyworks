@@ -3,6 +3,8 @@ import os, shutil, subprocess, sys
 from common import NEEDS, ROOT, inputs_dir, load_check, load_need, need_ids
 
 want = os.environ.get("NEEDS", "all"); want = need_ids() if want.strip() == "all" else want.split()
+
+
 def apt(names):
     if names and os.environ.get("CI"):
         subprocess.run(["sudo", "apt-get", "update", "-qq"], check=True)
@@ -11,6 +13,8 @@ def apt(names):
 
 for need in want:
     spec = load_need(need); d = inputs_dir(spec)
+    if spec.get("big_download") and os.environ.get("QUICK"):   # its checker can test itself without the inputs
+        continue
     if spec.get("inputs", "committed") == "committed" and d.exists() and os.environ.get("REBUILD") != "true":
         apt(spec.get("check_apt"))
         continue

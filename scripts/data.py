@@ -101,8 +101,14 @@ def broke(r):
         lines = p.read_text(encoding="utf-8", errors="replace").splitlines()
         at = next((i for i, l in enumerate(lines) if re.search(b["find"], l)), None)
         if at is not None:
-            cut = [l if len(l) < 170 else l[:167] + "..." for l in lines[max(0, at - b.get("before", 0)):at + b.get("lines", 4)]]
-            out.append({"tool": t["name"], "id": t["id"], "file": b["file"], "say": b["say"], "text": "\n".join(cut)})
+            cut = []
+            for l in lines[max(0, at - b.get("before", 0)):at + b.get("lines", 4)]:
+                if len(l) > 170:   # long lines are shortened around the words that matter
+                    m = re.search(b["find"], l); a = max(0, m.start() - 60) if m else 0
+                    l = ("..." if a else "") + l[a:a + 164] + ("..." if a + 164 < len(l) else "")
+                if l.strip() or (cut and cut[-1].strip()):
+                    cut.append(l)
+            out.append({"tool": t["name"], "id": t["id"], "file": b["file"], "say": b["say"], "text": "\n".join(cut).rstrip()})
     return out
 
 

@@ -1,0 +1,22 @@
+# Runs the tools a pull request adds or changes. Read-only and without secrets, whoever sent it.
+name: pr
+on:
+  pull_request: {paths: ["needs/**", "runner/**"]}
+permissions: {contents: read}
+concurrency: {group: "pr-${{ github.event.number }}", cancel-in-progress: true}
+jobs:
+  which:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs: {needs: "${{ steps.list.outputs.needs }}"}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {fetch-depth: 0, persist-credentials: false}
+      - id: list
+        env: {BASE: "${{ github.event.pull_request.base.sha }}"}
+        run: echo "needs=$(git diff --name-only "$BASE"...HEAD -- needs | cut -d/ -f2 | sort -u | while read -r n; do if [ -f "needs/$n/need.yml" ]; then echo "$n"; fi; done | paste -sd' ')" >> "$GITHUB_OUTPUT"
+  bench:
+    needs: which
+    if: needs.which.outputs.needs != ''
+    uses: ./.github/workflows/bench.yml
+    with: {needs: "${{ needs.which.outputs.needs }}", tools: changed}

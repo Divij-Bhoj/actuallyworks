@@ -85,7 +85,7 @@ tools:
       raw = open(IN, "rb").read(); lang = "Spanish" if b'lang="es"' in raw else "English"
       open(OUT, "w", encoding="utf-8").write("\n".join(p.text for p in justext.justext(raw, justext.get_stoplist(lang)) if not p.is_boilerplate))
 broke:
-  - {tool: newspaper3k, file: interview.txt, find: "Get our best stories", lines: 6, say: "The newsletter box, cookie notice and footer come through with the article."}
+  - {tool: newspaper3k, file: interview.txt, find: "We use cookies", lines: 5, say: "The cookie notice and footer come through with the article."}
   - {tool: defuddle, file: spanish.txt, find: "Advertisement", lines: 1, say: "The best tool here isn't perfect either. An advert in the middle of the Spanish page is kept."}
 not_tested:
   - {name: Postlight Parser, repo: postlight/parser, why: "No release since 2022."}

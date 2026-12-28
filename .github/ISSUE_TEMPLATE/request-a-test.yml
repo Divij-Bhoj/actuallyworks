@@ -1,0 +1,16 @@
+name: Request a test
+description: Which job should be tested next? The request with the most 👍 goes first.
+title: "Test: "
+labels: [test request]
+body:
+  - type: input
+    id: job
+    attributes: {label: "What do you need to do?", placeholder: Read tables out of a PDF}
+    validations: {required: true}
+  - type: textarea
+    id: tools
+    attributes: {label: "Which open-source tools should be compared?", description: "Five or more is ideal. Links help."}
+    validations: {required: true}
+  - type: textarea
+    id: right
+    attributes: {label: "How would a script know the answer is right?", description: "Leave it empty if you aren't sure."}

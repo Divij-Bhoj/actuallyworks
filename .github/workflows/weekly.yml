@@ -1,0 +1,47 @@
+# Looks for new versions, runs the tools that changed, commits the scores, and says so when a pick changes.
+name: weekly
+on:
+  schedule: [{cron: "17 4 * * 1"}]
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency: {group: weekly, cancel-in-progress: false}
+jobs:
+  versions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions: {contents: write, issues: read}
+    outputs: {ref: "${{ steps.push.outputs.ref }}", before: "${{ steps.push.outputs.before }}"}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {ref: "${{ github.ref_name }}"}
+      - run: pip install -q --break-system-packages pyyaml==6.0.5 pillow==13.0.0
+      - env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: python3 scripts/new_versions.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Most-wanted tests
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 scripts/requests.py
+      - id: push
+        run: |
+          echo "before=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          python3 scripts/build.py
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A; git diff --cached --quiet || { git commit -qm "weekly: new versions to test"; git push -q; }
+          echo "ref=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  bench:
+    needs: versions
+    uses: ./.github/workflows/bench.yml
+    with: {needs: all, tools: changed, ref: "${{ needs.versions.outputs.ref }}", hold: true}
+  commit:
+    needs: [versions, bench]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions: {contents: write, issues: write}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {ref: "${{ github.ref_name }}", fetch-depth: 0}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {name: results, path: /tmp/results}
+      - env: {NEEDS: "${{ needs.bench.outputs.needs }}", BEFORE: "${{ needs.versions.outputs.before }}", GH_TOKEN: "${{ github.token }}"}
+        run: |
+          bash scripts/commit_results.sh
+          python3 scripts/news.py --release

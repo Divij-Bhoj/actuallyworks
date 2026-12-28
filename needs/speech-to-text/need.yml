@@ -4,6 +4,7 @@ sentence: Turn a recording into text on an ordinary computer with no graphics ca
 order: 7
 search: [speech, voice, audio, transcribe, transcription, text, stt, asr, whisper, offline]
 inputs: generated
+big_download: true
 inputs_about: Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.
 limits:
   - Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.
