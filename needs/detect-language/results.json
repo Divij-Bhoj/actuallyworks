@@ -5,7 +5,7 @@
  "sentence": "Name the language of a text, from two full sentences down to three words.",
  "order": 11,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
  "inputs": "136 texts in 36 languages, in four lists. Every language has two everyday sentences, one very short question, and the first sentence again in capitals with a link, a name and an emoji around it. Fourteen languages that are easy to take for one another, such as Danish and Norwegian, have two more sentences each.",
  "limits": [
   "We wrote the sentences ourselves, about everyday things, and native speakers haven't checked all 36 languages. If one reads wrong to you, please open an issue.",
@@ -13,7 +13,9 @@
   "No text mixes two languages.",
   "Seconds include starting the program and loading its data."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: the first run wrote Turkish and Greek capitals the English way. That is fixed, and everyone was run again."
+ ],
  "measures": [
   {
    "id": "sentences",
@@ -99,10 +101,10 @@
      "of": 28
     }
    },
-   "seconds": 0.09,
+   "seconds": 0.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "3b53ac2f6cf9e3cf",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],
@@ -139,10 +141,10 @@
      "of": 28
     }
    },
-   "seconds": 0.38,
+   "seconds": 0.48,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "23e9ae90c75842be",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],
@@ -179,10 +181,10 @@
      "of": 28
     }
    },
-   "seconds": 0.07,
+   "seconds": 0.05,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "d5987eccd7deb972",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],
@@ -211,7 +213,7 @@
      "of": 36
     },
     "messy": {
-     "value": 22,
+     "value": 23,
      "of": 36
     },
     "close": {
@@ -219,10 +221,10 @@
      "of": 28
     }
    },
-   "seconds": 0.44,
+   "seconds": 0.46,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "bab195614b444a6c",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],
@@ -259,10 +261,10 @@
      "of": 28
     }
    },
-   "seconds": 0.51,
+   "seconds": 0.49,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "13ea0df7ccf2cd39",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],
@@ -299,10 +301,10 @@
      "of": 28
     }
    },
-   "seconds": 0.03,
+   "seconds": 0.02,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "47204583eafb5282",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],
@@ -339,10 +341,10 @@
      "of": 28
     }
    },
-   "seconds": 0.66,
+   "seconds": 0.77,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "a1b19a59dd35482c",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],
@@ -379,10 +381,10 @@
      "of": 28
     }
    },
-   "seconds": 0.14,
+   "seconds": 0.11,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "dd68583533ec70ab",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "5a2ebc9decaaca78",
    "tool_hash": "34802325196694ca",
    "check_hash": "d09e43f9689ea534",
    "too_big": [],

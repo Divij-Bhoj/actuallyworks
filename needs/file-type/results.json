@@ -5,7 +5,7 @@
  "sentence": "Name a file's type from its contents alone, when it has no name or ending to go by.",
  "order": 14,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
  "inputs": "58 small files with their names taken away: 17 pictures, sounds and videos, 15 documents, archives and programs, 14 kinds of text and code, and 12 made to mislead.",
  "limits": [
   "One small file of each kind, made for this test. Real files vary more, and rarer formats aren't here.",
@@ -13,7 +13,9 @@
   "A tool that says it doesn't know a plain text file isn't marked down for it in the misleading files.",
   "Seconds include starting the program, for all the files in a group together."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: several files in the first run were too small or bare to be fair, such as a 64-pixel picture, an OpenDocument file with no version and a hand-written program. They are now real ones, and application/mp4 counts for MP4. Everyone was run again."
+ ],
  "measures": [
   {
    "id": "media",
@@ -48,7 +50,7 @@
    ],
    "winner": "magika",
    "tied": [],
-   "because": "nothing below 86.7% (its weakest: documents and archives). The next best, libmagic (python-magic), got 78.6% on text and code, against 100%"
+   "because": "nothing below 88.2% (its weakest: pictures, sound, video). The next best, libmagic (python-magic), got 78.6% on text and code, against 100%"
   },
   {
    "id": "binary",
@@ -60,7 +62,7 @@
    ],
    "winner": "python-magic",
    "tied": [],
-   "because": "nothing below 91.7% (its weakest: misleading files). The next best, Magika, got 86.7% on documents and archives, against 100%"
+   "because": "nothing below 91.7% (its weakest: misleading files). The next best, Magika, got 88.2% on pictures, sound, video, against 100%"
   }
  ],
  "most_starred": {
@@ -91,7 +93,7 @@
      "of": 17
     },
     "documents": {
-     "value": 13,
+     "value": 14,
      "of": 15
     },
     "text": {
@@ -103,10 +105,10 @@
      "of": 12
     }
    },
-   "seconds": 0.27,
+   "seconds": 0.4,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "34ca502757af88bf",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "62f98adc0ba8a4dd",
    "tool_hash": "72cccf98e9ce832d",
    "check_hash": "c9f67b36662ef4c1",
    "too_big": [],
@@ -143,10 +145,10 @@
      "of": 12
     }
    },
-   "seconds": 0.04,
+   "seconds": 0.06,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "34ca502757af88bf",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "62f98adc0ba8a4dd",
    "tool_hash": "e354ab90afb22296",
    "check_hash": "c9f67b36662ef4c1",
    "too_big": [],
@@ -182,8 +184,8 @@
    },
    "seconds": 0.06,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "34ca502757af88bf",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "62f98adc0ba8a4dd",
    "tool_hash": "fec4951808ff1d6e",
    "check_hash": "c9f67b36662ef4c1",
    "too_big": [],
@@ -217,10 +219,10 @@
      "of": 12
     }
    },
-   "seconds": 0.02,
+   "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "34ca502757af88bf",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "62f98adc0ba8a4dd",
    "tool_hash": "179f229f8022a725",
    "check_hash": "c9f67b36662ef4c1",
    "too_big": [],
@@ -259,8 +261,8 @@
    },
    "seconds": 0.07,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "34ca502757af88bf",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "62f98adc0ba8a4dd",
    "tool_hash": "1b155a9369b6531a",
    "check_hash": "c9f67b36662ef4c1",
    "too_big": [],
@@ -281,11 +283,11 @@
    "status": "ok",
    "scores": {
     "media": {
-     "value": 13,
+     "value": 14,
      "of": 17
     },
     "documents": {
-     "value": 11,
+     "value": 12,
      "of": 15
     },
     "text": {
@@ -297,10 +299,10 @@
      "of": 12
     }
    },
-   "seconds": 0.09,
+   "seconds": 0.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "34ca502757af88bf",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "62f98adc0ba8a4dd",
    "tool_hash": "8b926cb096c127f8",
    "check_hash": "c9f67b36662ef4c1",
    "too_big": [],

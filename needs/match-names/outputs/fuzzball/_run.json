@@ -2,25 +2,25 @@
  "need": "match-names",
  "tool": "fuzzball",
  "version": "2.2.6",
- "inputs_hash": "9c13daa1e29ff05e",
- "tool_hash": "336eaa400ba8861d",
- "status": "failed on every input",
+ "inputs_hash": "0a3f346517a1675c",
+ "tool_hash": "36f60deb72f6529e",
+ "status": "ok",
  "cases": {
   "letters": {
-   "seconds": 0.034,
-   "exit": 1
+   "seconds": 0.041,
+   "exit": 0
   },
   "order": {
-   "seconds": 0.034,
-   "exit": 1
+   "seconds": 0.037,
+   "exit": 0
   },
   "partial": {
-   "seconds": 0.034,
-   "exit": 1
+   "seconds": 0.041,
+   "exit": 0
   },
   "typos": {
-   "seconds": 0.036,
-   "exit": 1
+   "seconds": 0.041,
+   "exit": 0
   }
  },
  "network": "none"

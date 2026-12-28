@@ -2,24 +2,24 @@
  "need": "file-type",
  "tool": "python-magic",
  "version": "0.4.27",
- "inputs_hash": "34ca502757af88bf",
+ "inputs_hash": "62f98adc0ba8a4dd",
  "tool_hash": "e354ab90afb22296",
  "status": "ok",
  "cases": {
   "documents": {
-   "seconds": 0.041,
+   "seconds": 0.055,
    "exit": 0
   },
   "media": {
-   "seconds": 0.041,
+   "seconds": 0.056,
    "exit": 0
   },
   "text": {
-   "seconds": 0.045,
+   "seconds": 0.06,
    "exit": 0
   },
   "tricky": {
-   "seconds": 0.042,
+   "seconds": 0.057,
    "exit": 0
   }
  },

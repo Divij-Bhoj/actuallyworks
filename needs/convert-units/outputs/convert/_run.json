@@ -2,24 +2,24 @@
  "need": "convert-units",
  "tool": "convert",
  "version": "8.3.0",
- "inputs_hash": "3819ea3303dee8d5",
+ "inputs_hash": "03c904f3d8c05883",
  "tool_hash": "12207c69947e424b",
  "status": "ok",
  "cases": {
   "combined": {
-   "seconds": 0.037,
+   "seconds": 0.042,
    "exit": 0
   },
   "everyday": {
-   "seconds": 0.037,
+   "seconds": 0.043,
    "exit": 0
   },
   "lookalikes": {
-   "seconds": 0.04,
+   "seconds": 0.042,
    "exit": 0
   },
   "temperature": {
-   "seconds": 0.038,
+   "seconds": 0.043,
    "exit": 0
   }
  },

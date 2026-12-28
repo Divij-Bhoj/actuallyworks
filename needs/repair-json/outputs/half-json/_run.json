@@ -2,28 +2,28 @@
  "need": "repair-json",
  "tool": "half-json",
  "version": "0.2.2",
- "inputs_hash": "851fdc862d88b857",
+ "inputs_hash": "2997922376b1aea6",
  "tool_hash": "5e3935e0ce087e24",
  "status": "ok",
  "cases": {
   "cut": {
-   "seconds": 0.031,
+   "seconds": 0.026,
    "exit": 0
   },
   "good": {
-   "seconds": 0.029,
+   "seconds": 0.024,
    "exit": 0
   },
   "strings": {
-   "seconds": 0.032,
+   "seconds": 0.026,
    "exit": 0
   },
   "syntax": {
-   "seconds": 0.032,
+   "seconds": 0.027,
    "exit": 0
   },
   "wrapped": {
-   "seconds": 0.031,
+   "seconds": 0.026,
    "exit": 0
   }
  },

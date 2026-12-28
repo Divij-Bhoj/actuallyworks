@@ -7,19 +7,19 @@
  "status": "ok",
  "cases": {
   "borders": {
-   "seconds": 0.055,
+   "seconds": 0.075,
    "exit": 0
   },
   "cities": {
-   "seconds": 0.045,
+   "seconds": 0.059,
    "exit": 0
   },
   "exceptions": {
-   "seconds": 0.043,
+   "seconds": 0.064,
    "exit": 0
   },
   "islands": {
-   "seconds": 0.042,
+   "seconds": 0.063,
    "exit": 0
   }
  },

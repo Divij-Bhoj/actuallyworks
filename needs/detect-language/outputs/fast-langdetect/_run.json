@@ -2,24 +2,24 @@
  "need": "detect-language",
  "tool": "fast-langdetect",
  "version": "1.2.0",
- "inputs_hash": "dd68583533ec70ab",
+ "inputs_hash": "5a2ebc9decaaca78",
  "tool_hash": "13ea0df7ccf2cd39",
  "status": "ok",
  "cases": {
   "close": {
-   "seconds": 0.51,
+   "seconds": 0.486,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.507,
+   "seconds": 0.487,
    "exit": 0
   },
   "sentences": {
-   "seconds": 0.507,
+   "seconds": 0.49,
    "exit": 0
   },
   "short": {
-   "seconds": 0.507,
+   "seconds": 0.487,
    "exit": 0
   }
  },

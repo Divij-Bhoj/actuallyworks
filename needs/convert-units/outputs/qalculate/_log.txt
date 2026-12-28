@@ -1,4 +1,4 @@
-$ docker build  (15s, exit 0)
+$ docker build  (14s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
@@ -12,14 +12,14 @@ $ docker build  (15s, exit 0)
 #3 DONE 0.0s
 
 #2 [internal] load metadata for docker.io/library/debian:trixie-slim
-#2 DONE 0.7s
+#2 DONE 0.8s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
 #4 DONE 0.0s
 
 #5 [internal] load build context
-#5 transferring context: 2.28kB done
+#5 transferring context: 2.34kB done
 #5 DONE 0.0s
 
 #6 [1/7] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
@@ -28,24 +28,23 @@ $ docker build  (15s, exit 0)
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
 #6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 17.83MB / 29.93MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 9.44MB / 29.93MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
-#6 DONE 1.0s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.9s done
+#6 DONE 1.2s
 
 #7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl python3 >/dev/null
-#7 2.253 debconf: unable to initialize frontend: Dialog
-#7 2.253 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.253 debconf: falling back to frontend: Readline
-#7 2.253 debconf: unable to initialize frontend: Readline
-#7 2.253 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 38.)
-#7 2.253 debconf: falling back to frontend: Teletype
-#7 2.257 debconf: unable to initialize frontend: Teletype
-#7 2.257 debconf: (This frontend requires a controlling tty.)
-#7 2.257 debconf: falling back to frontend: Noninteractive
-#7 DONE 7.4s
+#7 2.646 debconf: unable to initialize frontend: Dialog
+#7 2.646 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.646 debconf: falling back to frontend: Readline
+#7 2.647 debconf: unable to initialize frontend: Readline
+#7 2.647 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 38.)
+#7 2.647 debconf: falling back to frontend: Teletype
+#7 2.651 debconf: unable to initialize frontend: Teletype
+#7 2.651 debconf: (This frontend requires a controlling tty.)
+#7 2.651 debconf: falling back to frontend: Noninteractive
+#7 DONE 8.2s
 
 #8 [3/7] WORKDIR /app
 #8 DONE 0.0s
@@ -54,17 +53,17 @@ $ docker build  (15s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/7] RUN apt-get install -y -qq --no-install-recommends qalc >/dev/null && dpkg-query -W qalc | tee /installed.txt
-#10 0.954 debconf: unable to initialize frontend: Dialog
-#10 0.954 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#10 0.954 debconf: falling back to frontend: Readline
-#10 0.955 debconf: unable to initialize frontend: Readline
-#10 0.955 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 9.)
-#10 0.955 debconf: falling back to frontend: Teletype
-#10 0.958 debconf: unable to initialize frontend: Teletype
-#10 0.958 debconf: (This frontend requires a controlling tty.)
-#10 0.958 debconf: falling back to frontend: Noninteractive
-#10 1.889 qalc	5.5.2-1+b1
-#10 DONE 2.2s
+#10 1.174 debconf: unable to initialize frontend: Dialog
+#10 1.174 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#10 1.174 debconf: falling back to frontend: Readline
+#10 1.174 debconf: unable to initialize frontend: Readline
+#10 1.174 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 9.)
+#10 1.174 debconf: falling back to frontend: Teletype
+#10 1.179 debconf: unable to initialize frontend: Teletype
+#10 1.179 debconf: (This frontend requires a controlling tty.)
+#10 1.179 debconf: falling back to frontend: Noninteractive
+#10 2.389 qalc	5.5.2-1+b1
+#10 DONE 2.4s
 
 #11 [6/7] COPY setup.sh /setup.sh
 #11 DONE 0.0s
@@ -74,56 +73,56 @@ $ docker build  (15s, exit 0)
 
 #13 exporting to image
 #13 exporting layers
-#13 exporting layers 0.6s done
-#13 writing image sha256:baa32ae37d6f9f1e9b4bd551c1e51a5e50466060b3481b512b8e6b9a1fc4b725 done
+#13 exporting layers 0.7s done
+#13 writing image sha256:fb33d4e347137e408b71f6f6b448ddce10522a75f379323f6d78c689b6b67684 done
 #13 naming to docker.io/library/aw-convert-units-qalculate done
-#13 DONE 0.6s
+#13 DONE 0.7s
 
 $ docker run --network none  (exit 0)
 
 --- combined
-5 foot + 10 inch to centimeter => 177.8 cm 
-8 pound + 6 ounce to kilogram => 3.798836099 kg 
-2 hour + 45 minute to minute => 165 min 
-9 stone + 4 pound to kilogram => 58.9670081 kg 
-65 mile/hour to kilometer/hour => 104.60736 km/h 
-10 meter/second to mile/hour => 22.36936292 mi/h 
-120 foot^2 to meter^2 => 11.1483648 m² 
-3 meter^3 to liter => 3000 L 
-1.5 gram/centimeter^3 to kilogram/meter^3 => 1500 kg/m³ 
-2.5 kilowatt*hour to megajoule => 9 MJ 
-100 megabit/second to megabyte/second => 12.5 MB/s 
-8 minute/mile to minute/kilometer => 4.970969538 min/km 
+5 foot + 10 inch to -centimeter => 177.8 cm 
+8 pound + 6 ounce to -kilogram => 3.798836099 kg 
+2 hour + 45 minute to -minute => 165 min 
+9 stone + 4 pound to -kilogram => 58.9670081 kg 
+65 mile/hour to -kilometer/hour => 104.60736 km/h 
+10 meter/second to -mile/hour => 22.36936292 mi/h 
+120 foot^2 to -meter^2 => 11.1483648 m² 
+3 meter^3 to -liter => 3000 L 
+1.5 gram/centimeter^3 to -kilogram/meter^3 => 1500 kg/m³ 
+2.5 kilowatt*hour to -megajoule => 9 MJ 
+100 megabit/second to -megabyte/second => 12.5 MB/s 
+8 minute/mile to -minute/kilometer => 4.970969538 min/km 
 
 --- everyday
-5 mile to kilometer => 8.04672 km 
-26.2 mile to kilometer => 42.1648128 km 
-180 pound to kilogram => 81.6466266 kg 
-75 kilogram to pound => 165 lb + 5.547146219 oz 
-8 ounce to gram => 226.796185 g 
-2 gallon to liter => 7.570823568 L 
-500 milliliter to US_cup => (0 / 0) × 0.0000005 S·Ω·cup·U/m 
-3 US_tablespoon to milliliter => 0 mL·m/Ω 
-10 acre to hectare => 4.046856422 ha 
-90 minute to hour => 1 h + 30 min 
-100 yard to meter => 91.44 m 
-12 inch to centimeter => 30.48 cm 
-32 psi to bar => 2.206322334 bars 
-2 atmosphere to psi => 29.39189755 psi 
+5 mile to -kilometer => 8.04672 km 
+26.2 mile to -kilometer => 42.1648128 km 
+180 pound to -kilogram => 81.6466266 kg 
+75 kilogram to -pound => 165.3466966 lb 
+8 ounce to -gram => 226.796185 g 
+2 gallon to -liter => 7.570823568 L 
+6 foot to -meter => 1.8288 m 
+250 gram to -ounce => 8.818490487 oz 
+10 acre to -hectare => 4.046856422 ha 
+90 minute to -hour => 1.5 h 
+100 yard to -meter => 91.44 m 
+12 inch to -centimeter => 30.48 cm 
+32 psi to -bar => 2.206322334 bars 
+2 atmosphere to -psi => 29.39189755 psi 
 
 --- lookalikes
-1 imperial_gallon to liter => 4.54609 L 
-1 imperial_pint to milliliter => 568.26125 mL 
-10 fluid_ounce to milliliter => 295.7352956 mL 
-1 troy_ounce to gram => 31.1034768 g 
-1 short_ton to kilogram => 907.18474 kg 
-2000 pound to tonne => 0.90718474 t 
-10 nautical_mile to kilometer => 18.52 km 
-20 knot to kilometer/hour => 37.04 km/h 
-1 gigabyte to mebibyte => 953.6743164 MiB 
-16 gibibyte to gigabyte => 17.17986918 GB 
-1 mebibyte to byte => 1048576 B 
-4 lightyear to kilometer => 3.784292189E13 km 
+1 imperial_gallon to -liter => 4.54609 L 
+1 imperial_pint to -milliliter => 568.26125 mL 
+10 fluid_ounce to -milliliter => 295.7352956 mL 
+1 troy_ounce to -gram => 31.1034768 g 
+1 short_ton to -kilogram => 907.18474 kg 
+2000 pound to -tonne => 0.90718474 t 
+10 nautical_mile to -kilometer => 18.52 km 
+20 knot to -kilometer/hour => 37.04 km/h 
+1 gigabyte to -mebibyte => 953.6743164 MiB 
+16 gibibyte to -gigabyte => 17.17986918 GB 
+1 mebibyte to -byte => 1048576 B 
+4 lightyear to -kilometer => 3.784292189E13 km 
 
 --- temperature
 98.6 °F to °C => 37 °C 
@@ -131,6 +130,6 @@ $ docker run --network none  (exit 0)
 -40 °F to °C => -40 °C 
 20 °C to °F => 68 °F 
 0 K to °C => -273.15 °C 
-37 °C to K => 310.15 K 
+37 °C to -K => 310.15 K 
 -10 °C to °F => 14 °F 
-451 °F to K => 505.9277778 K 
+451 °F to -K => 505.9277778 K 

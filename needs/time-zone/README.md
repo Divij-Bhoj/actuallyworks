@@ -13,10 +13,10 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Large cities | Border towns | Islands and coasts | Local exceptions | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| [geo-tz](https://github.com/evansiroky/node-geo-tz) | [8.1.11](outputs/geo-tz/_log.txt) | 461 | 20/20 | 22/22 | 18/18 | 12/12 | 0.05 |
-| [tzfpy](https://github.com/ringsaturn/tzfpy) | [2.2.0](outputs/tzfpy/_log.txt) | 143 | 20/20 | 22/22 | 18/18 | 12/12 | 0.06 |
-| [timezonefinder](https://github.com/jannikmi/timezonefinder) | [9.2.0](outputs/timezonefinder/_log.txt) | 541 | 20/20 | 22/22 | 18/18 | 12/12 | 0.20 |
-| [Timeshape](https://github.com/RomanIakovlev/timeshape) | [2026f.30](outputs/timeshape/_log.txt) | 206 | 20/20 | 22/22 | 18/18 | 12/12 | 1.6 |
+| [geo-tz](https://github.com/evansiroky/node-geo-tz) | [8.1.11](outputs/geo-tz/_log.txt) | 461 | 20/20 | 22/22 | 18/18 | 12/12 | 0.07 |
+| [tzfpy](https://github.com/ringsaturn/tzfpy) | [2.2.0](outputs/tzfpy/_log.txt) | 143 | 20/20 | 22/22 | 18/18 | 12/12 | 0.08 |
+| [timezonefinder](https://github.com/jannikmi/timezonefinder) | [9.2.0](outputs/timezonefinder/_log.txt) | 541 | 20/20 | 22/22 | 18/18 | 12/12 | 0.25 |
+| [Timeshape](https://github.com/RomanIakovlev/timeshape) | [2026f.30](outputs/timeshape/_log.txt) | 206 | 20/20 | 22/22 | 18/18 | 12/12 | 2.1 |
 | [tz-lookup](https://github.com/photostructure/tz-lookup) | [11.8.0](outputs/tz-lookup/_log.txt) | 178 | 20/20 | 20/22 | 16/18 | 10/12 | 0.03 |
 
 – means the tool doesn't offer this. It is not a failure.

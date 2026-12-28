@@ -2,48 +2,48 @@
  "need": "highlight-code",
  "tool": "starry-night",
  "version": "3.12.0",
- "inputs_hash": "220317d0f05c0e1a",
+ "inputs_hash": "c4146c07b3896d45",
  "tool_hash": "2873f024d89f7041",
  "status": "ok",
  "cases": {
   "bash": {
-   "seconds": 0.468,
+   "seconds": 0.525,
    "exit": 0
   },
   "css": {
-   "seconds": 0.472,
+   "seconds": 0.528,
    "exit": 0
   },
   "go": {
-   "seconds": 0.427,
+   "seconds": 0.477,
    "exit": 0
   },
   "html": {
-   "seconds": 0.489,
+   "seconds": 0.538,
    "exit": 0
   },
   "java": {
-   "seconds": 0.439,
+   "seconds": 0.475,
    "exit": 0
   },
   "javascript": {
-   "seconds": 0.488,
+   "seconds": 0.54,
    "exit": 0
   },
   "python": {
-   "seconds": 0.461,
+   "seconds": 0.513,
    "exit": 0
   },
   "rust": {
-   "seconds": 0.437,
+   "seconds": 0.496,
    "exit": 0
   },
   "sql": {
-   "seconds": 0.427,
+   "seconds": 0.485,
    "exit": 0
   },
   "typescript": {
-   "seconds": 0.532,
+   "seconds": 0.613,
    "exit": 0
   }
  },

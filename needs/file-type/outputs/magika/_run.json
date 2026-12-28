@@ -2,24 +2,24 @@
  "need": "file-type",
  "tool": "magika",
  "version": "1.0.3",
- "inputs_hash": "34ca502757af88bf",
+ "inputs_hash": "62f98adc0ba8a4dd",
  "tool_hash": "72cccf98e9ce832d",
  "status": "ok",
  "cases": {
   "documents": {
-   "seconds": 0.261,
+   "seconds": 0.429,
    "exit": 0
   },
   "media": {
-   "seconds": 0.304,
+   "seconds": 0.404,
    "exit": 0
   },
   "text": {
-   "seconds": 0.263,
+   "seconds": 0.402,
    "exit": 0
   },
   "tricky": {
-   "seconds": 0.246,
+   "seconds": 0.379,
    "exit": 0
   }
  },

@@ -2,24 +2,24 @@
  "need": "detect-language",
  "tool": "lingua",
  "version": "2.2.0",
- "inputs_hash": "dd68583533ec70ab",
+ "inputs_hash": "5a2ebc9decaaca78",
  "tool_hash": "3b53ac2f6cf9e3cf",
  "status": "ok",
  "cases": {
   "close": {
-   "seconds": 0.071,
+   "seconds": 0.062,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.117,
-   "exit": 0
-  },
-  "sentences": {
    "seconds": 0.115,
    "exit": 0
   },
+  "sentences": {
+   "seconds": 0.111,
+   "exit": 0
+  },
   "short": {
-   "seconds": 0.056,
+   "seconds": 0.049,
    "exit": 0
   }
  },

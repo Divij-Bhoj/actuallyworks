@@ -1,18 +1,15 @@
-$ docker build  (15s, exit 0)
+$ docker build  (13s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
-#1 transferring dockerfile: 808B done
+#1 transferring dockerfile: 808B 0.0s done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#2 ...
+#2 [auth] library/python:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/python:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#2 DONE 0.9s
+#3 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#3 DONE 0.5s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -23,41 +20,35 @@ $ docker build  (15s, exit 0)
 #5 DONE 0.0s
 
 #6 [ 1/11] FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
-#6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
+#6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 0.0s done
 #6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
 #6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
 #6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.3s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.3s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.4s done
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.4s done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s done
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0B / 248B 0.5s
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.5s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 25.17MB / 29.93MB 0.1s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.1s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.1s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.1s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.9s done
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
 #6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
-#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.4s done
-#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.5s done
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
-#6 DONE 2.8s
+#6 DONE 2.0s
 
 #7 [ 2/11] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.775 debconf: unable to initialize frontend: Dialog
-#7 2.775 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.775 debconf: falling back to frontend: Readline
-#7 2.775 debconf: unable to initialize frontend: Readline
-#7 2.775 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
-#7 2.775 debconf: falling back to frontend: Teletype
-#7 2.779 debconf: unable to initialize frontend: Teletype
-#7 2.779 debconf: (This frontend requires a controlling tty.)
-#7 2.779 debconf: falling back to frontend: Noninteractive
-#7 DONE 4.3s
+#7 2.494 debconf: unable to initialize frontend: Dialog
+#7 2.494 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.494 debconf: falling back to frontend: Readline
+#7 2.494 debconf: unable to initialize frontend: Readline
+#7 2.494 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
+#7 2.494 debconf: falling back to frontend: Teletype
+#7 2.499 debconf: unable to initialize frontend: Teletype
+#7 2.499 debconf: (This frontend requires a controlling tty.)
+#7 2.499 debconf: falling back to frontend: Noninteractive
+#7 DONE 3.8s
 
 #8 [ 3/11] WORKDIR /app
 #8 DONE 0.0s
@@ -66,7 +57,7 @@ $ docker build  (15s, exit 0)
 #9 DONE 0.0s
 
 #10 [ 5/11] RUN pip install -q 'fast-langdetect==1.2.0'
-#10 DONE 2.4s
+#10 DONE 2.2s
 
 #11 [ 6/11] RUN pip freeze > /installed.txt
 #11 DONE 0.4s
@@ -84,26 +75,29 @@ $ docker build  (15s, exit 0)
 #15 DONE 0.0s
 
 #16 [11/11] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/short.json OUT=/tmp/w/out.json CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#16 2.160 [[36m2026-12-28 14:26:20,561[0m][[32mINFO[0m] - Downloading https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin to lid.176.bin.12.d7319bee560c4311a1b4ac03229fd74a.tmp (125.2M)[0m
-#16 2.160 
+#16 2.278 [[36m2026-12-28 14:33:18,650[0m][[32mINFO[0m] - Downloading https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin to lid.176.bin.12.4392656da72d4eab86f707ae029ccf1b.tmp (125.2M)[0m
+#16 2.278 
   0%|          | 0.00/125M [00:00<?, ?B/s]
-  6%|▌         | 7.78M/125M [00:00<00:01, 81.5MB/s]
- 18%|█▊        | 22.5M/125M [00:00<00:00, 124MB/s] 
- 30%|███       | 37.7M/125M [00:00<00:00, 140MB/s]
- 42%|████▏     | 52.9M/125M [00:00<00:00, 148MB/s]
- 55%|█████▍    | 68.2M/125M [00:00<00:00, 152MB/s]
- 67%|██████▋   | 83.4M/125M [00:00<00:00, 155MB/s]
- 79%|███████▉  | 98.7M/125M [00:00<00:00, 157MB/s]
- 91%|█████████ | 114M/125M [00:00<00:00, 158MB/s] 
-100%|██████████| 125M/125M [00:00<00:00, 151MB/s]
-#16 DONE 2.9s
+  8%|▊         | 10.0M/125M [00:00<00:01, 105MB/s]
+ 17%|█▋        | 20.8M/125M [00:00<00:00, 110MB/s]
+ 25%|██▌       | 31.6M/125M [00:00<00:00, 111MB/s]
+ 34%|███▍      | 42.4M/125M [00:00<00:00, 112MB/s]
+ 43%|████▎     | 53.3M/125M [00:00<00:00, 113MB/s]
+ 51%|█████▏    | 64.2M/125M [00:00<00:00, 113MB/s]
+ 60%|██████    | 75.2M/125M [00:00<00:00, 114MB/s]
+ 69%|██████▉   | 86.1M/125M [00:00<00:00, 114MB/s]
+ 78%|███████▊  | 97.1M/125M [00:00<00:00, 115MB/s]
+ 86%|████████▋ | 108M/125M [00:01<00:00, 114MB/s] 
+ 95%|█████████▍| 119M/125M [00:01<00:00, 114MB/s]
+100%|██████████| 125M/125M [00:01<00:00, 113MB/s]
+#16 DONE 2.3s
 
 #17 exporting to image
 #17 exporting layers
-#17 exporting layers 0.8s done
-#17 writing image sha256:6cb1c0a82d044b704ebc5103ae4f9c20d9fc71c5d6ee427740caa7656f702747 done
-#17 naming to docker.io/library/aw-detect-language-fast-langdetect 0.0s done
-#17 DONE 0.8s
+#17 exporting layers 1.0s done
+#17 writing image sha256:c0a80f711b7b8cf76b3db473eded278762933ece2fe35c445f1499b1b9bf0228 done
+#17 naming to docker.io/library/aw-detect-language-fast-langdetect done
+#17 DONE 1.1s
 
 $ docker run --network none  (exit 0)
 

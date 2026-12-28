@@ -14,14 +14,14 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Two sentences | Short questions | Messy posts | Close relatives | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| [ELD](https://github.com/nitotm/efficient-language-detector-js) | [2.1.1](outputs/eld/_log.txt) | 133 | 36/36 | 36/36 | 36/36 | 28/28 | 0.66 |
-| [Lingua](https://github.com/pemistahl/lingua-py) | [2.2.0](outputs/lingua/_log.txt) | 1.8k | 36/36 | 34/36 | 35/36 | 28/28 | 0.09 |
-| [TinyLD](https://github.com/komodojp/tinyld) | [1.3.4](outputs/tinyld/_log.txt) | 483 | 36/36 | 33/36 | 36/36 | 28/28 | 0.14 |
-| [fast-langdetect](https://github.com/LlmKira/fast-langdetect) | [1.2.0](outputs/fast-langdetect/_log.txt) | 327 | 35/36 | 33/36 | 31/36 | 27/28 | 0.51 |
-| [CLD2 (pycld2)](https://github.com/aboSamoor/pycld2) | [0.42](outputs/pycld2/_log.txt) | 179 | 36/36 | 25/36 | 33/36 | 28/28 | 0.03 |
-| [py3langid](https://github.com/adbar/py3langid) | [0.4.0](outputs/py3langid/_log.txt) | 71 | 36/36 | 33/36 | 22/36 | 28/28 | 0.44 |
-| [franc](https://github.com/wooorm/franc) | [6.2.0](outputs/franc/_log.txt) | 4.4k | 33/36 | 21/36 | 23/36 | 21/28 | 0.07 |
-| [langdetect](https://github.com/Mimino666/langdetect) | [1.0.9](outputs/langdetect/_log.txt) | 1.9k | 36/36 | 33/36 | 18/36 | 28/28 | 0.38 |
+| [ELD](https://github.com/nitotm/efficient-language-detector-js) | [2.1.1](outputs/eld/_log.txt) | 133 | 36/36 | 36/36 | 36/36 | 28/28 | 0.77 |
+| [Lingua](https://github.com/pemistahl/lingua-py) | [2.2.0](outputs/lingua/_log.txt) | 1.8k | 36/36 | 34/36 | 35/36 | 28/28 | 0.08 |
+| [TinyLD](https://github.com/komodojp/tinyld) | [1.3.4](outputs/tinyld/_log.txt) | 483 | 36/36 | 33/36 | 36/36 | 28/28 | 0.11 |
+| [fast-langdetect](https://github.com/LlmKira/fast-langdetect) | [1.2.0](outputs/fast-langdetect/_log.txt) | 327 | 35/36 | 33/36 | 31/36 | 27/28 | 0.49 |
+| [CLD2 (pycld2)](https://github.com/aboSamoor/pycld2) | [0.42](outputs/pycld2/_log.txt) | 179 | 36/36 | 25/36 | 33/36 | 28/28 | 0.02 |
+| [py3langid](https://github.com/adbar/py3langid) | [0.4.0](outputs/py3langid/_log.txt) | 71 | 36/36 | 33/36 | 23/36 | 28/28 | 0.46 |
+| [franc](https://github.com/wooorm/franc) | [6.2.0](outputs/franc/_log.txt) | 4.4k | 33/36 | 21/36 | 23/36 | 21/28 | 0.05 |
+| [langdetect](https://github.com/Mimino666/langdetect) | [1.0.9](outputs/langdetect/_log.txt) | 1.9k | 36/36 | 33/36 | 18/36 | 28/28 | 0.48 |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -61,6 +61,10 @@ The same file, `short`, from every tool. [What went in](inputs/short.json).
 - Only languages that every tool lists are used, so tools get no credit here for covering more. franc and py3langid cover far more than 36.
 - No text mixes two languages.
 - Seconds include starting the program and loading its data.
+
+## Changes made after seeing results
+
+- 28 December 2026: the first run wrote Turkish and Greek capitals the English way. That is fixed, and everyone was run again.
 
 ## Not tested
 

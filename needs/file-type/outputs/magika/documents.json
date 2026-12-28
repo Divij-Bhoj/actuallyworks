@@ -12,6 +12,6 @@
  "11": "application/x-xz",
  "12": "application/x-tar",
  "13": "application/octet-stream",
- "14": "application/octet-stream",
+ "14": "application/x-executable-elf",
  "15": "application/wasm"
 }

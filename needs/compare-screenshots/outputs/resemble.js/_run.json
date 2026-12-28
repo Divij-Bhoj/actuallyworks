@@ -3,12 +3,12 @@
  "tool": "resemble.js",
  "version": "5.0.0",
  "inputs_hash": "2f237ae031cb5422",
- "tool_hash": "5d0b72fbd8ceb624",
- "status": "failed on every input",
+ "tool_hash": "ba363047aa1cf193",
+ "status": "ok",
  "cases": {
   "pairs": {
-   "seconds": 0.03,
-   "exit": 1
+   "seconds": 0.398,
+   "exit": 0
   }
  },
  "network": "none"

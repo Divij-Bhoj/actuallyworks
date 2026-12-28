@@ -2,18 +2,20 @@
  "need": "convert-units",
  "title": "Convert units",
  "short": "convert units",
- "sentence": "Turn one unit into another, from miles and cups to temperatures, speeds and gibibytes.",
+ "sentence": "Turn one unit into another, from miles and pounds to temperatures, speeds and gibibytes.",
  "order": 15,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
  "inputs": "46 conversions: 14 everyday ones, 8 temperatures, 12 with more than one unit such as feet and inches or miles per hour, and 12 where a lookalike unit gives a wrong answer, such as US and imperial gallons.",
  "limits": [
-  "Units whose size depends on who you ask, such as calories and horsepower, are left out.",
+  "Units whose size depends on who you ask, such as cups, spoons, calories and horsepower, are left out.",
   "Each tool was given its own names for the units. A unit it doesn't know counts as a missing answer.",
   "Five significant digits are enough, because some tools round what they print.",
   "Seconds include starting the program. Command-line tools start once for every conversion."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: the first run asked about cups and tablespoons, which differ between countries, and misread how Qalculate! and Numbat print or take some values. Those questions were replaced, both readers were fixed, and everyone was run again."
+ ],
  "measures": [
   {
    "id": "everyday",
@@ -49,9 +51,10 @@
    "winner": null,
    "tied": [
     "pint",
+    "qalculate",
     "gnu-units"
    ],
-   "because": "2 tools were too close to separate"
+   "because": "3 tools were too close to separate"
   },
   {
    "id": "simple",
@@ -62,12 +65,13 @@
    ],
    "winner": null,
    "tied": [
+    "mathjs",
     "pint",
     "js-quantities",
     "convert",
     "gnu-units"
    ],
-   "because": "4 tools were too close to separate"
+   "because": "5 tools were too close to separate. 2 others did as well but took at least ten times as long"
   }
  ],
  "most_starred": {
@@ -110,10 +114,10 @@
      "of": 12
     }
    },
-   "seconds": 0.27,
+   "seconds": 0.37,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "3819ea3303dee8d5",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "03c904f3d8c05883",
    "tool_hash": "158eec26588f293f",
    "check_hash": "e4443b5ff4754769",
    "too_big": [],
@@ -134,7 +138,7 @@
    "status": "ok",
    "scores": {
     "everyday": {
-     "value": 13,
+     "value": 14,
      "of": 14
     },
     "temperature": {
@@ -150,10 +154,10 @@
      "of": 12
     }
    },
-   "seconds": 0.53,
+   "seconds": 0.39,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "3819ea3303dee8d5",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "03c904f3d8c05883",
    "tool_hash": "f5cab297f0e69890",
    "check_hash": "e4443b5ff4754769",
    "too_big": [],
@@ -178,7 +182,7 @@
      "of": 14
     },
     "temperature": {
-     "value": 6,
+     "value": 8,
      "of": 8
     },
     "combined": {
@@ -190,11 +194,11 @@
      "of": 12
     }
    },
-   "seconds": 0.37,
+   "seconds": 0.57,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "3819ea3303dee8d5",
-   "tool_hash": "d0c7adb73f022fd6",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "03c904f3d8c05883",
+   "tool_hash": "8b18798a55672215",
    "check_hash": "e4443b5ff4754769",
    "too_big": [],
    "details": {}
@@ -214,7 +218,7 @@
    "status": "ok",
    "scores": {
     "everyday": {
-     "value": 10,
+     "value": 14,
      "of": 14
     },
     "temperature": {
@@ -230,11 +234,11 @@
      "of": 12
     }
    },
-   "seconds": 0.67,
+   "seconds": 0.88,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "3819ea3303dee8d5",
-   "tool_hash": "3c32d28b28cd7c3d",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "03c904f3d8c05883",
+   "tool_hash": "943267781b6207af",
    "check_hash": "e4443b5ff4754769",
    "too_big": [],
    "details": {}
@@ -270,11 +274,11 @@
      "of": 12
     }
    },
-   "seconds": 0.19,
+   "seconds": 0.16,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "3819ea3303dee8d5",
-   "tool_hash": "857e6c3c9325ae25",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "03c904f3d8c05883",
+   "tool_hash": "239d00ccbf084e37",
    "check_hash": "e4443b5ff4754769",
    "too_big": [],
    "details": {}
@@ -312,8 +316,8 @@
    },
    "seconds": 0.04,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "3819ea3303dee8d5",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "03c904f3d8c05883",
    "tool_hash": "32de0d68d98e2b06",
    "check_hash": "e4443b5ff4754769",
    "too_big": [],
@@ -349,8 +353,8 @@
    },
    "seconds": 0.04,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "3819ea3303dee8d5",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "03c904f3d8c05883",
    "tool_hash": "12207c69947e424b",
    "check_hash": "e4443b5ff4754769",
    "too_big": [],

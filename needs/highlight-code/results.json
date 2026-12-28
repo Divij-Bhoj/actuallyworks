@@ -5,7 +5,7 @@
  "sentence": "Turn source code into HTML with the comments, strings, keywords and numbers marked, without being fooled by a quote inside a comment.",
  "order": 17,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
  "inputs": "Ten short programs, in Python, JavaScript, TypeScript, Rust, Go, Java, SQL, Bash, CSS and HTML. They are full of awkward spots: quotes inside comments, comment signs inside links, code inside strings, and names that contain a keyword.",
  "limits": [
   "Ten languages out of the hundreds these tools know, and one short program in each.",
@@ -13,7 +13,9 @@
   "Only clear cases are marked. Built-in types and functions are left out, because tools fairly disagree on them.",
   "Seconds include starting the program, for one short file."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: the first check read Chroma's wrapper label as a comment, and marked a few things tools fairly disagree on, such as the letters in front of a raw string. Those were taken out or fixed, and everyone was scored again."
+ ],
  "measures": [
   {
    "id": "comments",
@@ -23,7 +25,7 @@
   {
    "id": "strings",
    "label": "Text in quotes",
-   "about": "Strings, raw strings, text blocks and regular expressions marked from end to end"
+   "about": "Strings, raw strings, text blocks and regular expressions marked as text to the very end"
   },
   {
    "id": "words",
@@ -46,9 +48,9 @@
     "words",
     "plain"
    ],
-   "winner": "pygments",
+   "winner": "shiki",
    "tied": [],
-   "because": "nothing below 96.9% (its weakest: keywords and numbers). The next best, Prism, got 94.8% on keywords and numbers, against 96.9%"
+   "because": "full marks on every check. The next best, Chroma, got 97.9% on keywords and numbers, against 100%"
   }
  ],
  "most_starred": {
@@ -57,7 +59,7 @@
   "won": false,
   "tied": false,
   "slower": false,
-  "how": "No. 3 of the 6. 94.1% on text in quotes"
+  "how": "No. 5 of the 6. 97% on text in quotes"
  },
  "tools": [
   {
@@ -80,23 +82,23 @@
     },
     "strings": {
      "value": 32,
-     "of": 34
+     "of": 33
     },
     "words": {
-     "value": 94,
-     "of": 96
+     "value": 93,
+     "of": 94
     },
     "plain": {
      "value": 35,
      "of": 36
     }
    },
-   "seconds": 0.12,
+   "seconds": 0.14,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "220317d0f05c0e1a",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "c4146c07b3896d45",
    "tool_hash": "aa2382b2de2aa9c0",
-   "check_hash": "39cad9372e8c00e8",
+   "check_hash": "ff0ebd6a234da3fd",
    "too_big": [],
    "details": {}
   },
@@ -119,12 +121,12 @@
      "of": 22
     },
     "strings": {
-     "value": 33,
-     "of": 34
+     "value": 32,
+     "of": 33
     },
     "words": {
-     "value": 91,
-     "of": 96
+     "value": 92,
+     "of": 94
     },
     "plain": {
      "value": 35,
@@ -133,10 +135,10 @@
    },
    "seconds": 0.04,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "220317d0f05c0e1a",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "c4146c07b3896d45",
    "tool_hash": "85c5f7a7ae3d4544",
-   "check_hash": "39cad9372e8c00e8",
+   "check_hash": "ff0ebd6a234da3fd",
    "too_big": [],
    "details": {}
   },
@@ -159,24 +161,24 @@
      "of": 22
     },
     "strings": {
-     "value": 30,
-     "of": 34
+     "value": 33,
+     "of": 33
     },
     "words": {
-     "value": 93,
-     "of": 96
+     "value": 94,
+     "of": 94
     },
     "plain": {
      "value": 36,
      "of": 36
     }
    },
-   "seconds": 0.21,
+   "seconds": 0.31,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "220317d0f05c0e1a",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "c4146c07b3896d45",
    "tool_hash": "b30e5463dbc6eace",
-   "check_hash": "39cad9372e8c00e8",
+   "check_hash": "ff0ebd6a234da3fd",
    "too_big": [],
    "details": {}
   },
@@ -200,23 +202,23 @@
     },
     "strings": {
      "value": 33,
-     "of": 34
+     "of": 33
     },
     "words": {
-     "value": 93,
-     "of": 96
+     "value": 94,
+     "of": 94
     },
     "plain": {
      "value": 35,
      "of": 36
     }
    },
-   "seconds": 0.05,
+   "seconds": 0.06,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "220317d0f05c0e1a",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "c4146c07b3896d45",
    "tool_hash": "04dbb0d34783437d",
-   "check_hash": "39cad9372e8c00e8",
+   "check_hash": "ff0ebd6a234da3fd",
    "too_big": [],
    "details": {}
   },
@@ -240,23 +242,23 @@
     },
     "strings": {
      "value": 33,
-     "of": 34
+     "of": 33
     },
     "words": {
      "value": 92,
-     "of": 96
+     "of": 94
     },
     "plain": {
-     "value": 32,
+     "value": 36,
      "of": 36
     }
    },
    "seconds": 0.01,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "220317d0f05c0e1a",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "c4146c07b3896d45",
    "tool_hash": "73c8b4ee0572d177",
-   "check_hash": "39cad9372e8c00e8",
+   "check_hash": "ff0ebd6a234da3fd",
    "too_big": [],
    "details": {}
   },
@@ -279,24 +281,24 @@
      "of": 22
     },
     "strings": {
-     "value": 29,
-     "of": 34
+     "value": 32,
+     "of": 33
     },
     "words": {
      "value": 92,
-     "of": 96
+     "of": 94
     },
     "plain": {
-     "value": 33,
+     "value": 36,
      "of": 36
     }
    },
-   "seconds": 0.46,
+   "seconds": 0.52,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "220317d0f05c0e1a",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "c4146c07b3896d45",
    "tool_hash": "2873f024d89f7041",
-   "check_hash": "39cad9372e8c00e8",
+   "check_hash": "ff0ebd6a234da3fd",
    "too_big": [],
    "details": {}
   }

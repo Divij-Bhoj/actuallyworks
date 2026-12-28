@@ -4,7 +4,7 @@
 
 Get the data back from JSON that was cut short, typed by hand or wrapped in chat by an AI model.
 
-- **For anything that might be wrong: [json_repair](https://github.com/mangiucugna/json_repair).** Nothing below 70% (its weakest: cut short). The next best, jsonrepair, got 57.1% on wrapped in text, against 100%.
+- **For anything that might be wrong: [json_repair](https://github.com/mangiucugna/json_repair).** Nothing below 90% (its weakest: cut short). The next best, jsonrepair, got 57.1% on wrapped in text, against 100%.
 - **For text that was cut short: no clear winner** between jsonrepair, half-json. 2 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
@@ -14,12 +14,12 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Typing mistakes | Cut short | Wrapped in text | Awkward text | Good JSON kept | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|--:|
-| [json_repair](https://github.com/mangiucugna/json_repair) | [0.64.10](outputs/json-repair/_log.txt) | 5.2k | 14/14 | 7/10 | 7/7 | 10/10 | 8/8 | 0.05 |
-| [jsonrepair](https://github.com/josdejong/jsonrepair) | [3.15.0](outputs/jsonrepair/_log.txt) | 2.4k | 13/14 | 9/10 | 4/7 | 8/10 | 8/8 | 0.03 |
+| [json_repair](https://github.com/mangiucugna/json_repair) | [0.64.10](outputs/json-repair/_log.txt) | 5.2k | 14/14 | 9/10 | 7/7 | 10/10 | 8/8 | 0.05 |
+| [jsonrepair](https://github.com/josdejong/jsonrepair) | [3.15.0](outputs/jsonrepair/_log.txt) | 2.4k | 13/14 | 10/10 | 4/7 | 8/10 | 8/8 | 0.04 |
 | [best-effort-json-parser](https://github.com/beenotung/best-effort-json-parser) | [1.5.1](outputs/best-effort-json-parser/_log.txt) | 282 | 9/14 | 10/10 | 4/7 | 5/10 | 7/8 | 0.03 |
-| [fix-busted-json](https://github.com/Qarj/fix-busted-json) | [0.0.19](outputs/fix-busted-json/_log.txt) | 25 | 9/14 | 0/10 | 5/7 | 5/10 | 6/8 | 0.03 |
-| [dirty-json](https://github.com/RyanMarcus/dirty-json) | [0.9.2](outputs/dirty-json/_log.txt) | 331 | 6/14 | 4/10 | 0/7 | 9/10 | 7/8 | 0.03 |
-| [half-json](https://github.com/half-pie/half-json) | [0.2.2](outputs/half-json/_log.txt) | 64 | 6/14 | 9/10 | 0/7 | 3/10 | 8/8 | 0.03 |
+| [fix-busted-json](https://github.com/Qarj/fix-busted-json) | [0.0.19](outputs/fix-busted-json/_log.txt) | 25 | 9/14 | 0/10 | 5/7 | 5/10 | 6/8 | 0.02 |
+| [dirty-json](https://github.com/RyanMarcus/dirty-json) | [0.9.2](outputs/dirty-json/_log.txt) | 331 | 6/14 | 5/10 | 0/7 | 9/10 | 7/8 | 0.03 |
+| [half-json](https://github.com/half-pie/half-json) | [0.2.2](outputs/half-json/_log.txt) | 64 | 6/14 | 10/10 | 0/7 | 3/10 | 8/8 | 0.03 |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -42,7 +42,7 @@ The same file, `strings`, from every tool. [What went in](inputs/strings.json).
 
 ## How some tools were run
 
-- **fix-busted-json:** Uses first_json, which its README gives for JSON inside other text.
+- **fix-busted-json:** Uses repair_json, and for JSON inside other text first_json, as its README shows.
 
 ## What went in
 
@@ -51,8 +51,12 @@ The same file, `strings`, from every tool. [What went in](inputs/strings.json).
 ## Limits
 
 - We chose the ways to break it from what people type and what AI models return. It isn't a count of what goes wrong most often.
-- When a text is cut in the middle of a word, keeping the half word and dropping it both count.
+- When a text is cut in the middle of a word, keeping the half word and dropping it both count. So does leaving a missing value empty.
 - Seconds include starting the program.
+
+## Changes made after seeing results
+
+- 28 December 2026: reading the first answers showed two cases where the check was stricter than its own rule about half words, and that fix-busted-json was run with the wrong one of its functions. Both are fixed, and everyone was run again.
 
 ## Not tested
 

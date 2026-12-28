@@ -4,8 +4,7 @@
 
 Spot what changed between two screenshots of a page, without raising the alarm when only the font smoothing differs.
 
-- **For catching changes without false alarms: no clear winner** between pixelmatch, odiff, imgdiff, BlazeDiff. 4 tools were too close to separate.
-- **For missing nothing: [looks-same](https://github.com/gemini-testing/looks-same).** 100% real changes found. The next best, pixelmatch, got 91.7%.
+- **For catching changes without false alarms: [Resemble.js](https://github.com/rsmbl/Resemble.js).** Nothing below 83.3% (its weakest: real changes found). The next best, pixelmatch, got 75% on same page passed, against 87.5%.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 [Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/compare-screenshots/) on the website.
@@ -14,12 +13,12 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Real changes found | Same page passed | Seconds |
 |---|---|--:|--:|--:|--:|
-| [odiff](https://github.com/dmtrKovalenko/odiff) | [4.5.1](outputs/odiff/_log.txt) | 3.3k | 11/12 | 6/8 | 0.12 |
+| [Resemble.js](https://github.com/rsmbl/Resemble.js) | [5.0.0](outputs/resemble.js/_log.txt) | 4.6k | 10/12 | 7/8 | 0.40 |
+| [odiff](https://github.com/dmtrKovalenko/odiff) | [4.5.1](outputs/odiff/_log.txt) | 3.3k | 11/12 | 6/8 | 0.17 |
+| [imgdiff](https://github.com/n7olkachev/imgdiff) | [1.0.2](outputs/imgdiff/_log.txt) | 1.7k | 11/12 | 6/8 | 0.26 |
 | [BlazeDiff](https://github.com/teimurjan/blazediff) | [2.0.3](outputs/blazediff/_log.txt) | 361 | 11/12 | 6/8 | 0.27 |
-| [pixelmatch](https://github.com/mapbox/pixelmatch) | [8.0.0](outputs/pixelmatch/_log.txt) | 7.1k | 11/12 | 6/8 | 0.29 |
-| [imgdiff](https://github.com/n7olkachev/imgdiff) | [1.0.2](outputs/imgdiff/_log.txt) | 1.7k | 11/12 | 6/8 | 0.40 |
-| [looks-same](https://github.com/gemini-testing/looks-same) | [10.0.1](outputs/looks-same/_log.txt) | 826 | 12/12 | 3/8 | 0.38 |
-| [Resemble.js](https://github.com/rsmbl/Resemble.js) | [5.0.0](outputs/resemble.js/_log.txt) | 4.6k |  |  | failed on every input |
+| [pixelmatch](https://github.com/mapbox/pixelmatch) | [8.0.0](outputs/pixelmatch/_log.txt) | 7.1k | 11/12 | 6/8 | 0.30 |
+| [looks-same](https://github.com/gemini-testing/looks-same) | [10.0.1](outputs/looks-same/_log.txt) | 826 | 12/12 | 3/8 | 0.56 |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -30,17 +29,18 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 The same file, `pairs`, from every tool. [What went in](inputs/pairs).
 
+- [Resemble.js](outputs/resemble.js/pairs.json)
 - [odiff](outputs/odiff/pairs.json)
+- [imgdiff](outputs/imgdiff/pairs.json)
 - [BlazeDiff](outputs/blazediff/pairs.json)
 - [pixelmatch](outputs/pixelmatch/pairs.json)
-- [imgdiff](outputs/imgdiff/pairs.json)
 - [looks-same](outputs/looks-same/pairs.json)
 
 ## How some tools were run
 
+- **Resemble.js:** Run with its antialiasing setting, which ignores smoothed edges. The canvas package it asks for didn't install on Node 24, so a newer one is used.
 - **odiff:** Run with its antialiasing option on.
 - **imgdiff:** It has no setting for smoothed edges. It says in words whether two images match, and that is what is read here.
-- **Resemble.js:** Run with its antialiasing setting, which ignores smoothed edges.
 
 ## What went in
 
@@ -65,6 +65,6 @@ With Docker and Python 3 installed:
 python3 run.py compare-screenshots
 ```
 
-Add a tool's name to run only that one, such as `python3 run.py compare-screenshots odiff`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+Add a tool's name to run only that one, such as `python3 run.py compare-screenshots resemble.js`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
 
 <sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>

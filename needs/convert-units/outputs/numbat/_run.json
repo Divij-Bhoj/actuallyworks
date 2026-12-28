@@ -2,24 +2,24 @@
  "need": "convert-units",
  "tool": "numbat",
  "version": "1.24.0",
- "inputs_hash": "3819ea3303dee8d5",
- "tool_hash": "d0c7adb73f022fd6",
+ "inputs_hash": "03c904f3d8c05883",
+ "tool_hash": "8b18798a55672215",
  "status": "ok",
  "cases": {
   "combined": {
-   "seconds": 0.406,
+   "seconds": 0.596,
    "exit": 0
   },
   "everyday": {
-   "seconds": 0.47,
+   "seconds": 0.675,
    "exit": 0
   },
   "lookalikes": {
-   "seconds": 0.406,
+   "seconds": 0.591,
    "exit": 0
   },
   "temperature": {
-   "seconds": 0.216,
+   "seconds": 0.4,
    "exit": 0
   }
  },

@@ -3,7 +3,7 @@
 Awesome lists tell you what exists. This tells you what works.
 
 <!-- headline:start -->
-**The most-starred tool won 5 of 18 tests.** In 5 more it tied for first. In 1 it matched the best scores but took at least ten times as long.
+**The most-starred tool won 5 of 18 tests.** In 4 more it tied for first. In 1 it matched the best scores but took at least ten times as long.
 <!-- headline:end -->
 
 **[Search the picks and compare the raw answers on the website](https://divij-bhoj.github.io/actuallyworks/)**
@@ -62,7 +62,7 @@ Awesome lists tell you what exists. This tells you what works.
 
 | If you need to… | Use | Because | The most-starred tool |
 |---|---|---|---|
-| [Fix broken JSON](needs/repair-json/) | **[json_repair](https://github.com/mangiucugna/json_repair)** (5.2k) | At worst 70%, on cut short. Next best: jsonrepair, 57.1% on wrapped in text, against 100% | It is the pick |
+| [Fix broken JSON](needs/repair-json/) | **[json_repair](https://github.com/mangiucugna/json_repair)** (5.2k) | At worst 90%, on cut short. Next best: jsonrepair, 57.1% on wrapped in text, against 100% | It is the pick |
 
 [9 more tests wanted](WANTED.md#data)
 
@@ -102,7 +102,7 @@ Awesome lists tell you what exists. This tells you what works.
 
 | If you need to… | Use | Because | The most-starred tool |
 |---|---|---|---|
-| [Tell what kind of file something is](needs/file-type/) | **[Magika](https://github.com/google/magika)** (19k) | At worst 86.7%, on documents and archives. Next best: libmagic (python-magic), 78.6% on text and code, against 100% | It is the pick |
+| [Tell what kind of file something is](needs/file-type/) | **[Magika](https://github.com/google/magika)** (19k) | At worst 88.2%, on pictures, sound, video. Next best: libmagic (python-magic), 78.6% on text and code, against 100% | It is the pick |
 
 [6 more tests wanted](WANTED.md#files-and-backup)
 
@@ -110,7 +110,7 @@ Awesome lists tell you what exists. This tells you what works.
 
 | If you need to… | Use | Because | The most-starred tool |
 |---|---|---|---|
-| [Convert units](needs/convert-units/) | No clear winner: [Pint](https://github.com/hgrecco/pint) or GNU Units | 2 tools were too close to separate | math.js (15k): No. 6 of the 6 that do all of it. 50% on lookalike units |
+| [Convert units](needs/convert-units/) | No clear winner: [Pint](https://github.com/hgrecco/pint), [Qalculate! (qalc)](https://github.com/Qalculate/libqalculate) or GNU Units | 3 tools were too close to separate | math.js (15k): No. 6 of the 6 that do all of it. 50% on lookalike units |
 
 [6 more tests wanted](WANTED.md#maths-and-science)
 
@@ -126,7 +126,7 @@ Awesome lists tell you what exists. This tells you what works.
 
 | If you need to… | Use | Because | The most-starred tool |
 |---|---|---|---|
-| [Colour source code for a web page](needs/highlight-code/) | **[Pygments](https://github.com/pygments/pygments)** (2.2k) | At worst 96.9%, on keywords and numbers. Next best: Prism, 94.8% on keywords and numbers | highlight.js (25k): No. 3 of the 6. 94.1% on text in quotes |
+| [Colour source code for a web page](needs/highlight-code/) | **[Shiki](https://github.com/shikijs/shiki)** (14k) | Full marks. Next best: Chroma, 97.9% on keywords and numbers | highlight.js (25k): No. 5 of the 6. 97% on text in quotes |
 
 [5 more tests wanted](WANTED.md#diagrams-and-design)
 
@@ -134,7 +134,7 @@ Awesome lists tell you what exists. This tells you what works.
 
 | If you need to… | Use | Because | The most-starred tool |
 |---|---|---|---|
-| [Tell whether two screenshots really differ](needs/compare-screenshots/) | No clear winner: [pixelmatch](https://github.com/mapbox/pixelmatch), [odiff](https://github.com/dmtrKovalenko/odiff), [imgdiff](https://github.com/n7olkachev/imgdiff) or [BlazeDiff](https://github.com/teimurjan/blazediff) | 4 tools were too close to separate | pixelmatch (7.1k): tied for first |
+| [Tell whether two screenshots really differ](needs/compare-screenshots/) | **[Resemble.js](https://github.com/rsmbl/Resemble.js)** (4.6k) | At worst 83.3%, on real changes found. Next best: pixelmatch, 75% on same page passed, against 87.5% | pixelmatch (7.1k): No. 2 of the 6. 75% on same page passed |
 
 [6 more tests wanted](WANTED.md#testing-and-servers)
 

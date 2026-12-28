@@ -2,48 +2,48 @@
  "need": "highlight-code",
  "tool": "highlight.js",
  "version": "11.13.0",
- "inputs_hash": "220317d0f05c0e1a",
+ "inputs_hash": "c4146c07b3896d45",
  "tool_hash": "aa2382b2de2aa9c0",
  "status": "ok",
  "cases": {
   "bash": {
-   "seconds": 0.11,
+   "seconds": 0.126,
    "exit": 0
   },
   "css": {
-   "seconds": 0.118,
+   "seconds": 0.141,
    "exit": 0
   },
   "go": {
-   "seconds": 0.108,
+   "seconds": 0.122,
    "exit": 0
   },
   "html": {
-   "seconds": 0.134,
+   "seconds": 0.152,
    "exit": 0
   },
   "java": {
-   "seconds": 0.146,
+   "seconds": 0.169,
    "exit": 0
   },
   "javascript": {
-   "seconds": 0.117,
+   "seconds": 0.132,
    "exit": 0
   },
   "python": {
-   "seconds": 0.118,
+   "seconds": 0.136,
    "exit": 0
   },
   "rust": {
-   "seconds": 0.111,
+   "seconds": 0.123,
    "exit": 0
   },
   "sql": {
-   "seconds": 0.108,
+   "seconds": 0.123,
    "exit": 0
   },
   "typescript": {
-   "seconds": 0.116,
+   "seconds": 0.138,
    "exit": 0
   }
  },

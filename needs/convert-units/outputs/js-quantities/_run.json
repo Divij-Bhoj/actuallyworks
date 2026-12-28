@@ -2,24 +2,24 @@
  "need": "convert-units",
  "tool": "js-quantities",
  "version": "1.9.0",
- "inputs_hash": "3819ea3303dee8d5",
+ "inputs_hash": "03c904f3d8c05883",
  "tool_hash": "32de0d68d98e2b06",
  "status": "ok",
  "cases": {
   "combined": {
-   "seconds": 0.043,
+   "seconds": 0.036,
    "exit": 0
   },
   "everyday": {
-   "seconds": 0.042,
+   "seconds": 0.036,
    "exit": 0
   },
   "lookalikes": {
-   "seconds": 0.042,
+   "seconds": 0.036,
    "exit": 0
   },
   "temperature": {
-   "seconds": 0.041,
+   "seconds": 0.035,
    "exit": 0
   }
  },

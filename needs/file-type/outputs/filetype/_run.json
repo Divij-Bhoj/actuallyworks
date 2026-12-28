@@ -2,24 +2,24 @@
  "need": "file-type",
  "tool": "filetype",
  "version": "1.2.0",
- "inputs_hash": "34ca502757af88bf",
+ "inputs_hash": "62f98adc0ba8a4dd",
  "tool_hash": "179f229f8022a725",
  "status": "ok",
  "cases": {
   "documents": {
-   "seconds": 0.023,
+   "seconds": 0.026,
    "exit": 0
   },
   "media": {
-   "seconds": 0.022,
+   "seconds": 0.027,
    "exit": 0
   },
   "text": {
-   "seconds": 0.022,
+   "seconds": 0.025,
    "exit": 0
   },
   "tricky": {
-   "seconds": 0.022,
+   "seconds": 0.025,
    "exit": 0
   }
  },

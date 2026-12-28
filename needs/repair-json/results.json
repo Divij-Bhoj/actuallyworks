@@ -5,14 +5,16 @@
  "sentence": "Get the data back from JSON that was cut short, typed by hand or wrapped in chat by an AI model.",
  "order": 12,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
  "inputs": "49 short pieces of text: 41 pieces of JSON we broke in known ways, and 8 good ones that must come back unchanged.",
  "limits": [
   "We chose the ways to break it from what people type and what AI models return. It isn't a count of what goes wrong most often.",
-  "When a text is cut in the middle of a word, keeping the half word and dropping it both count.",
+  "When a text is cut in the middle of a word, keeping the half word and dropping it both count. So does leaving a missing value empty.",
   "Seconds include starting the program."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: reading the first answers showed two cases where the check was stricter than its own rule about half words, and that fix-busted-json was run with the wrong one of its functions. Both are fixed, and everyone was run again."
+ ],
  "measures": [
   {
    "id": "syntax",
@@ -53,7 +55,7 @@
    ],
    "winner": "json-repair",
    "tied": [],
-   "because": "nothing below 70% (its weakest: cut short). The next best, jsonrepair, got 57.1% on wrapped in text, against 100%"
+   "because": "nothing below 90% (its weakest: cut short). The next best, jsonrepair, got 57.1% on wrapped in text, against 100%"
   },
   {
    "id": "cut",
@@ -98,7 +100,7 @@
      "of": 14
     },
     "cut": {
-     "value": 7,
+     "value": 9,
      "of": 10
     },
     "wrapped": {
@@ -116,8 +118,8 @@
    },
    "seconds": 0.05,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "851fdc862d88b857",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "2997922376b1aea6",
    "tool_hash": "07475fba00612840",
    "check_hash": "09dec24f31c98cfe",
    "too_big": [],
@@ -142,7 +144,7 @@
      "of": 14
     },
     "cut": {
-     "value": 9,
+     "value": 10,
      "of": 10
     },
     "wrapped": {
@@ -158,10 +160,10 @@
      "of": 8
     }
    },
-   "seconds": 0.03,
+   "seconds": 0.04,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "851fdc862d88b857",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "2997922376b1aea6",
    "tool_hash": "d3bfc387b3fa0a71",
    "check_hash": "09dec24f31c98cfe",
    "too_big": [],
@@ -186,7 +188,7 @@
      "of": 14
     },
     "cut": {
-     "value": 4,
+     "value": 5,
      "of": 10
     },
     "wrapped": {
@@ -204,8 +206,8 @@
    },
    "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "851fdc862d88b857",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "2997922376b1aea6",
    "tool_hash": "9564d816fc812174",
    "check_hash": "09dec24f31c98cfe",
    "too_big": [],
@@ -248,8 +250,8 @@
    },
    "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "851fdc862d88b857",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "2997922376b1aea6",
    "tool_hash": "918d89e9aefaa17e",
    "check_hash": "09dec24f31c98cfe",
    "too_big": [],
@@ -263,9 +265,9 @@
    "stars": 25,
    "about": "",
    "install": "pip install fix-busted-json",
-   "command": "import json; from fix_busted_json import first_json\ndef one(t):\n    try: return first_json(t)\n    except Exception: return None\njson.dump([one(t) for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"), indent=1)\n",
+   "command": "import json; import os; from fix_busted_json import first_json, repair_json\ndef one(t):\n    try: return (first_json if os.environ[\"CASE\"] == \"wrapped\" else repair_json)(t)\n    except Exception: return None\njson.dump([one(t) for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"), indent=1)\n",
    "tuned": false,
-   "note": "Uses first_json, which its README gives for JSON inside other text.",
+   "note": "Uses repair_json, and for JSON inside other text first_json, as its README shows.",
    "caveats": [],
    "status": "ok",
    "scores": {
@@ -290,11 +292,11 @@
      "of": 8
     }
    },
-   "seconds": 0.03,
+   "seconds": 0.02,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "851fdc862d88b857",
-   "tool_hash": "a6cf040faaf96479",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "2997922376b1aea6",
+   "tool_hash": "c632bb5147f96a9b",
    "check_hash": "09dec24f31c98cfe",
    "too_big": [],
    "details": {}
@@ -318,7 +320,7 @@
      "of": 14
     },
     "cut": {
-     "value": 9,
+     "value": 10,
      "of": 10
     },
     "wrapped": {
@@ -336,8 +338,8 @@
    },
    "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
-   "inputs_hash": "851fdc862d88b857",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
+   "inputs_hash": "2997922376b1aea6",
    "tool_hash": "5e3935e0ce087e24",
    "check_hash": "09dec24f31c98cfe",
    "too_big": [],

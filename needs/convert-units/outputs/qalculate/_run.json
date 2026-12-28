@@ -2,24 +2,24 @@
  "need": "convert-units",
  "tool": "qalculate",
  "version": "5.5.2",
- "inputs_hash": "3819ea3303dee8d5",
- "tool_hash": "3c32d28b28cd7c3d",
+ "inputs_hash": "03c904f3d8c05883",
+ "tool_hash": "943267781b6207af",
  "status": "ok",
  "cases": {
   "combined": {
-   "seconds": 0.712,
+   "seconds": 0.915,
    "exit": 0
   },
   "everyday": {
-   "seconds": 0.801,
+   "seconds": 1.06,
    "exit": 0
   },
   "lookalikes": {
-   "seconds": 0.681,
+   "seconds": 0.911,
    "exit": 0
   },
   "temperature": {
-   "seconds": 0.493,
+   "seconds": 0.621,
    "exit": 0
   }
  },

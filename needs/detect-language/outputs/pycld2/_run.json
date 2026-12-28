@@ -2,24 +2,24 @@
  "need": "detect-language",
  "tool": "pycld2",
  "version": "0.42",
- "inputs_hash": "dd68583533ec70ab",
+ "inputs_hash": "5a2ebc9decaaca78",
  "tool_hash": "47204583eafb5282",
  "status": "ok",
  "cases": {
   "close": {
-   "seconds": 0.027,
+   "seconds": 0.024,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.027,
+   "seconds": 0.024,
    "exit": 0
   },
   "sentences": {
-   "seconds": 0.027,
+   "seconds": 0.023,
    "exit": 0
   },
   "short": {
-   "seconds": 0.027,
+   "seconds": 0.022,
    "exit": 0
   }
  },

@@ -2,24 +2,24 @@
  "need": "file-type",
  "tool": "puremagic",
  "version": "2.3.1",
- "inputs_hash": "34ca502757af88bf",
+ "inputs_hash": "62f98adc0ba8a4dd",
  "tool_hash": "1b155a9369b6531a",
  "status": "ok",
  "cases": {
   "documents": {
-   "seconds": 0.073,
+   "seconds": 0.064,
    "exit": 0
   },
   "media": {
-   "seconds": 0.079,
+   "seconds": 0.073,
    "exit": 0
   },
   "text": {
-   "seconds": 0.076,
+   "seconds": 0.064,
    "exit": 0
   },
   "tricky": {
-   "seconds": 0.072,
+   "seconds": 0.062,
    "exit": 0
   }
  },

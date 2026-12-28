@@ -5,7 +5,7 @@
  "sentence": "Spot what changed between two screenshots of a page, without raising the alarm when only the font smoothing differs.",
  "order": 18,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
  "inputs": "20 pairs of screenshots of a made-up shop. In 12 of them something changed, such as one digit of a price or a thin line. In 8 the page is the same and only the drawing differs, as it does between two computers.",
  "limits": [
   "The pages are drawn by a script, not a browser, so the font smoothing is a stand-in for the real thing.",
@@ -34,31 +34,18 @@
     "found",
     "passed"
    ],
-   "winner": null,
-   "tied": [
-    "pixelmatch",
-    "odiff",
-    "imgdiff",
-    "blazediff"
-   ],
-   "because": "4 tools were too close to separate"
-  },
-  {
-   "id": "found",
-   "label": "missing nothing",
-   "most": "found",
-   "winner": "looks-same",
+   "winner": "resemble.js",
    "tied": [],
-   "because": "100% real changes found. The next best, pixelmatch, got 91.7%"
+   "because": "nothing below 83.3% (its weakest: real changes found). The next best, pixelmatch, got 75% on same page passed, against 87.5%"
   }
  ],
  "most_starred": {
   "tool": "pixelmatch",
   "stars": 7059,
   "won": false,
-  "tied": true,
+  "tied": false,
   "slower": false,
-  "how": "Tied for first"
+  "how": "No. 2 of the 6. 75% on same page passed"
  },
  "tools": [
   {
@@ -84,9 +71,9 @@
      "of": 8
     }
    },
-   "seconds": 0.29,
+   "seconds": 0.3,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
    "inputs_hash": "2f237ae031cb5422",
    "tool_hash": "686f186fba76f2dc",
    "check_hash": "31c444bdcddf8af4",
@@ -116,9 +103,9 @@
      "of": 8
     }
    },
-   "seconds": 0.12,
+   "seconds": 0.17,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
    "inputs_hash": "2f237ae031cb5422",
    "tool_hash": "f21c349f0f02f13e",
    "check_hash": "31c444bdcddf8af4",
@@ -135,15 +122,24 @@
    "install": "npm install resemblejs",
    "command": "import fs from \"node:fs\"; import compareImages from \"resemblejs/compareImages.js\";\nconst got = {};\nfor (const f of fs.readdirSync(IN).filter((f) => f.endsWith(\"-before.png\")).sort()) {\n  const p = f.slice(0, 2), r = await compareImages(fs.readFileSync(`${IN}/${f}`), fs.readFileSync(`${IN}/${p}-after.png`), { ignore: \"antialiasing\" });\n  got[p] = r.rawMisMatchPercentage > 0;\n}\nfs.writeFileSync(OUT, JSON.stringify(got, null, 1));\n",
    "tuned": false,
-   "note": "Run with its antialiasing setting, which ignores smoothed edges.",
+   "note": "Run with its antialiasing setting, which ignores smoothed edges. The canvas package it asks for didn't install on Node 24, so a newer one is used.",
    "caveats": [],
-   "status": "failed on every input",
-   "scores": null,
-   "seconds": null,
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 10,
+     "of": 12
+    },
+    "passed": {
+     "value": 7,
+     "of": 8
+    }
+   },
+   "seconds": 0.4,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
    "inputs_hash": "2f237ae031cb5422",
-   "tool_hash": "5d0b72fbd8ceb624",
+   "tool_hash": "ba363047aa1cf193",
    "check_hash": "31c444bdcddf8af4",
    "too_big": [],
    "details": {}
@@ -171,9 +167,9 @@
      "of": 8
     }
    },
-   "seconds": 0.4,
+   "seconds": 0.26,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
    "inputs_hash": "2f237ae031cb5422",
    "tool_hash": "b3883797aa4123a3",
    "check_hash": "31c444bdcddf8af4",
@@ -203,9 +199,9 @@
      "of": 8
     }
    },
-   "seconds": 0.38,
+   "seconds": 0.56,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
    "inputs_hash": "2f237ae031cb5422",
    "tool_hash": "32df845986789617",
    "check_hash": "31c444bdcddf8af4",
@@ -237,7 +233,7 @@
    },
    "seconds": 0.27,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
    "inputs_hash": "2f237ae031cb5422",
    "tool_hash": "047f329e9f11e3ce",
    "check_hash": "31c444bdcddf8af4",

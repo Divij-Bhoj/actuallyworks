@@ -4,8 +4,8 @@
 
 Name a file's type from its contents alone, when it has no name or ending to go by.
 
-- **For any kind of file: [Magika](https://github.com/google/magika).** Nothing below 86.7% (its weakest: documents and archives). The next best, libmagic (python-magic), got 78.6% on text and code, against 100%.
-- **For pictures, media and documents: [libmagic (python-magic)](https://github.com/ahupp/python-magic).** Nothing below 91.7% (its weakest: misleading files). The next best, Magika, got 86.7% on documents and archives, against 100%.
+- **For any kind of file: [Magika](https://github.com/google/magika).** Nothing below 88.2% (its weakest: pictures, sound, video). The next best, libmagic (python-magic), got 78.6% on text and code, against 100%.
+- **For pictures, media and documents: [libmagic (python-magic)](https://github.com/ahupp/python-magic).** Nothing below 91.7% (its weakest: misleading files). The next best, Magika, got 88.2% on pictures, sound, video, against 100%.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 [Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/file-type/) on the website.
@@ -14,12 +14,12 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Pictures, sound, video | Documents and archives | Text and code | Misleading files | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| [Magika](https://github.com/google/magika) | [1.0.3](outputs/magika/_log.txt) | 19k | 15/17 | 13/15 | 14/14 | 11/12 | 0.27 |
-| [libmagic (python-magic)](https://github.com/ahupp/python-magic) | [0.4.27](outputs/python-magic/_log.txt) | 2.9k | 17/17 | 15/15 | 11/14 | 11/12 | 0.04 |
+| [Magika](https://github.com/google/magika) | [1.0.3](outputs/magika/_log.txt) | 19k | 15/17 | 14/15 | 14/14 | 11/12 | 0.40 |
+| [libmagic (python-magic)](https://github.com/ahupp/python-magic) | [0.4.27](outputs/python-magic/_log.txt) | 2.9k | 17/17 | 15/15 | 11/14 | 11/12 | 0.06 |
 | [puremagic](https://github.com/cdgriffith/puremagic) | [2.3.1](outputs/puremagic/_log.txt) | 249 | 16/17 | 11/15 | 9/14 | 8/12 | 0.07 |
-| [Siegfried](https://github.com/richardlehane/siegfried) | [1.11.9](outputs/siegfried/_log.txt) | 280 | 13/17 | 11/15 | 4/14 | 10/12 | 0.09 |
+| [Siegfried](https://github.com/richardlehane/siegfried) | [1.11.9](outputs/siegfried/_log.txt) | 280 | 14/17 | 12/15 | 4/14 | 10/12 | 0.08 |
 | [file-type](https://github.com/sindresorhus/file-type) | [22.4.0](outputs/file-type/_log.txt) | 4.3k | 17/17 | 15/15 | – | 9/12 | 0.06 |
-| [filetype.py](https://github.com/h2non/filetype.py) | [1.2.0](outputs/filetype/_log.txt) | 780 | 17/17 | 15/15 | – | 8/12 | 0.02 |
+| [filetype.py](https://github.com/h2non/filetype.py) | [1.2.0](outputs/filetype/_log.txt) | 780 | 17/17 | 15/15 | – | 8/12 | 0.03 |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -57,6 +57,10 @@ The same file, `tricky`, from every tool. [What went in](inputs/tricky).
 - The answer has to be the specific type. Calling a Word file a zip, or Python code plain text, counts as wrong.
 - A tool that says it doesn't know a plain text file isn't marked down for it in the misleading files.
 - Seconds include starting the program, for all the files in a group together.
+
+## Changes made after seeing results
+
+- 28 December 2026: several files in the first run were too small or bare to be fair, such as a 64-pixel picture, an OpenDocument file with no version and a hand-written program. They are now real ones, and application/mp4 counts for MP4. Everyone was run again.
 
 ## Repeat it
 

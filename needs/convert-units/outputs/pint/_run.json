@@ -2,24 +2,24 @@
  "need": "convert-units",
  "tool": "pint",
  "version": "0.26.2",
- "inputs_hash": "3819ea3303dee8d5",
+ "inputs_hash": "03c904f3d8c05883",
  "tool_hash": "158eec26588f293f",
  "status": "ok",
  "cases": {
   "combined": {
-   "seconds": 0.269,
+   "seconds": 0.367,
    "exit": 0
   },
   "everyday": {
-   "seconds": 0.268,
+   "seconds": 0.365,
    "exit": 0
   },
   "lookalikes": {
-   "seconds": 0.265,
+   "seconds": 0.371,
    "exit": 0
   },
   "temperature": {
-   "seconds": 0.264,
+   "seconds": 0.361,
    "exit": 0
   }
  },

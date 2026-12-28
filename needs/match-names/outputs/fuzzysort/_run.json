@@ -2,24 +2,24 @@
  "need": "match-names",
  "tool": "fuzzysort",
  "version": "4.1.0",
- "inputs_hash": "9c13daa1e29ff05e",
+ "inputs_hash": "0a3f346517a1675c",
  "tool_hash": "d6a3f62d9fef7d68",
  "status": "ok",
  "cases": {
   "letters": {
-   "seconds": 0.032,
+   "seconds": 0.041,
    "exit": 0
   },
   "order": {
-   "seconds": 0.029,
+   "seconds": 0.041,
    "exit": 0
   },
   "partial": {
-   "seconds": 0.034,
+   "seconds": 0.043,
    "exit": 0
   },
   "typos": {
-   "seconds": 0.035,
+   "seconds": 0.045,
    "exit": 0
   }
  },

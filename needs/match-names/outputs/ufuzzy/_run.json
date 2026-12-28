@@ -2,24 +2,24 @@
  "need": "match-names",
  "tool": "ufuzzy",
  "version": "1.0.19",
- "inputs_hash": "9c13daa1e29ff05e",
+ "inputs_hash": "0a3f346517a1675c",
  "tool_hash": "3bb6d48a32b8d89e",
  "status": "ok",
  "cases": {
   "letters": {
-   "seconds": 0.043,
+   "seconds": 0.046,
    "exit": 0
   },
   "order": {
-   "seconds": 0.044,
+   "seconds": 0.046,
    "exit": 0
   },
   "partial": {
-   "seconds": 0.043,
+   "seconds": 0.047,
    "exit": 0
   },
   "typos": {
-   "seconds": 0.044,
+   "seconds": 0.049,
    "exit": 0
   }
  },

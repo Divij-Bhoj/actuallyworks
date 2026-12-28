@@ -2,24 +2,24 @@
  "need": "detect-language",
  "tool": "eld",
  "version": "2.1.1",
- "inputs_hash": "dd68583533ec70ab",
+ "inputs_hash": "5a2ebc9decaaca78",
  "tool_hash": "a1b19a59dd35482c",
  "status": "ok",
  "cases": {
   "close": {
-   "seconds": 0.665,
+   "seconds": 0.783,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.664,
+   "seconds": 0.767,
    "exit": 0
   },
   "sentences": {
-   "seconds": 0.666,
+   "seconds": 0.757,
    "exit": 0
   },
   "short": {
-   "seconds": 0.662,
+   "seconds": 0.757,
    "exit": 0
   }
  },

@@ -2,28 +2,28 @@
  "need": "repair-json",
  "tool": "dirty-json",
  "version": "0.9.2",
- "inputs_hash": "851fdc862d88b857",
+ "inputs_hash": "2997922376b1aea6",
  "tool_hash": "9564d816fc812174",
  "status": "ok",
  "cases": {
   "cut": {
-   "seconds": 0.027,
+   "seconds": 0.033,
    "exit": 0
   },
   "good": {
-   "seconds": 0.024,
+   "seconds": 0.031,
    "exit": 0
   },
   "strings": {
-   "seconds": 0.027,
+   "seconds": 0.029,
    "exit": 0
   },
   "syntax": {
-   "seconds": 0.026,
+   "seconds": 0.03,
    "exit": 0
   },
   "wrapped": {
-   "seconds": 0.025,
+   "seconds": 0.028,
    "exit": 0
   }
  },

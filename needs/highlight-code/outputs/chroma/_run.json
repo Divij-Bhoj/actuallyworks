@@ -2,7 +2,7 @@
  "need": "highlight-code",
  "tool": "chroma",
  "version": "3.1.1",
- "inputs_hash": "220317d0f05c0e1a",
+ "inputs_hash": "c4146c07b3896d45",
  "tool_hash": "73c8b4ee0572d177",
  "status": "ok",
  "cases": {
@@ -19,7 +19,7 @@
    "exit": 0
   },
   "html": {
-   "seconds": 0.019,
+   "seconds": 0.02,
    "exit": 0
   },
   "java": {
@@ -27,11 +27,11 @@
    "exit": 0
   },
   "javascript": {
-   "seconds": 0.01,
+   "seconds": 0.011,
    "exit": 0
   },
   "python": {
-   "seconds": 0.015,
+   "seconds": 0.016,
    "exit": 0
   },
   "rust": {
@@ -39,7 +39,7 @@
    "exit": 0
   },
   "sql": {
-   "seconds": 0.014,
+   "seconds": 0.015,
    "exit": 0
   },
   "typescript": {

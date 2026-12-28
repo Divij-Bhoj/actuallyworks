@@ -1,66 +1,62 @@
-$ docker build  (12s, exit 0)
+$ docker build  (13s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
 #1 transferring dockerfile: 638B done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/node:24-trixie-slim
-#2 ...
+#2 [auth] library/node:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/node:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/node:24-trixie-slim
-#2 DONE 0.9s
+#3 [internal] load metadata for docker.io/library/node:24-trixie-slim
+#3 DONE 0.3s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
 #4 DONE 0.0s
 
 #5 [internal] load build context
-#5 transferring context: 1.69kB done
+#5 transferring context: 1.70kB done
 #5 DONE 0.0s
 
 #6 [1/9] FROM docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6
 #6 resolve docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 done
-#6 sha256:a0a58b57ed8a3d1ed139532c1c499ad5aae46d22d6fbc7a6ce37574b7e428054 6.77kB / 6.77kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 5.24MB / 29.93MB 0.1s
-#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 0B / 3.31kB 0.1s
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0B / 51.36MB 0.1s
+#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.05MB / 1.72MB 0.1s
 #6 sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 5.18kB / 5.18kB done
 #6 sha256:b44e0a7ec392495ac86efbc9de372f1924e45c4921257ff8692af039930cd2bb 1.92kB / 1.92kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0B / 1.72MB 0.2s
+#6 sha256:a0a58b57ed8a3d1ed139532c1c499ad5aae46d22d6fbc7a6ce37574b7e428054 6.77kB / 6.77kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 8.39MB / 29.93MB 0.1s
+#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 3.31kB / 3.31kB 0.1s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 7.34MB / 51.36MB 0.1s
+#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.1s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 28.31MB / 29.93MB 0.3s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 27.26MB / 51.36MB 0.3s
+#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 450B / 450B 0.1s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 36.70MB / 51.36MB 0.4s
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 3.31kB / 3.31kB 0.3s done
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 20.97MB / 51.36MB 0.3s
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.3s done
-#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 0B / 450B 0.3s
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 50.33MB / 51.36MB 0.4s
-#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 450B / 450B 0.3s done
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.4s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.9s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 47.19MB / 51.36MB 0.5s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.6s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.5s done
 #6 extracting sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09
 #6 extracting sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 done
-#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5
-#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 1.3s done
-#6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b
+#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0.1s
+#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0.8s done
 #6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0.0s done
 #6 extracting sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 done
-#6 DONE 2.8s
+#6 DONE 1.9s
 
 #7 [2/9] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.369 debconf: unable to initialize frontend: Dialog
-#7 2.369 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.369 debconf: falling back to frontend: Readline
-#7 2.369 debconf: unable to initialize frontend: Readline
-#7 2.369 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
-#7 2.369 debconf: falling back to frontend: Teletype
-#7 2.373 debconf: unable to initialize frontend: Teletype
-#7 2.373 debconf: (This frontend requires a controlling tty.)
-#7 2.373 debconf: falling back to frontend: Noninteractive
-#7 DONE 5.1s
+#7 2.135 debconf: unable to initialize frontend: Dialog
+#7 2.135 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.135 debconf: falling back to frontend: Readline
+#7 2.135 debconf: unable to initialize frontend: Readline
+#7 2.135 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
+#7 2.135 debconf: falling back to frontend: Teletype
+#7 2.138 debconf: unable to initialize frontend: Teletype
+#7 2.138 debconf: (This frontend requires a controlling tty.)
+#7 2.138 debconf: falling back to frontend: Noninteractive
+#7 DONE 4.0s
 
 #8 [3/9] WORKDIR /app
 #8 DONE 0.0s
@@ -69,12 +65,12 @@ $ docker build  (12s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/9] RUN npm init -y >/dev/null && npm install --no-fund --no-audit --loglevel=error 'fuzzball@2.2.6'
-#10 1.228 
-#10 1.228 added 4 packages in 625ms
-#10 DONE 1.3s
+#10 0.840 
+#10 0.840 added 4 packages in 468ms
+#10 DONE 0.9s
 
 #11 [6/9] RUN npm ls --depth=0 > /installed.txt || true
-#11 DONE 0.4s
+#11 DONE 0.3s
 
 #12 [7/9] COPY setup.sh /setup.sh
 #12 DONE 0.0s
@@ -86,58 +82,17 @@ $ docker build  (12s, exit 0)
 #14 DONE 0.0s
 
 #15 exporting to image
-#15 exporting layers
-#15 exporting layers 1.0s done
-#15 writing image sha256:677d2a2c56795577dea852cb97b63835fd2b3d9479f6967e5ecce5909b93468f done
+#15 exporting layers 0.1s done
+#15 writing image sha256:904635ab195ba461f63df3556e4c0fdbf91a2705d61671947e0dac11fa604a59 done
 #15 naming to docker.io/library/aw-match-names-fuzzball done
-#15 DONE 1.0s
+#15 DONE 0.1s
 
 $ docker run --network none  (exit 0)
 
 --- letters
-file:///app/tool.mjs:2
-import fs from "node:fs"; import fuzz from "fuzzball";
-                                 ^^^^
-SyntaxError: The requested module 'fuzzball' does not provide an export named 'default'
-    at #asyncInstantiate (node:internal/modules/esm/module_job:455:21)
-    at async ModuleJob.run (node:internal/modules/esm/module_job:553:5)
-    at async node:internal/modules/esm/loader:647:26
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
-
-Node.js v24.24.0
 
 --- order
-file:///app/tool.mjs:2
-import fs from "node:fs"; import fuzz from "fuzzball";
-                                 ^^^^
-SyntaxError: The requested module 'fuzzball' does not provide an export named 'default'
-    at #asyncInstantiate (node:internal/modules/esm/module_job:455:21)
-    at async ModuleJob.run (node:internal/modules/esm/module_job:553:5)
-    at async node:internal/modules/esm/loader:647:26
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
-
-Node.js v24.24.0
 
 --- partial
-file:///app/tool.mjs:2
-import fs from "node:fs"; import fuzz from "fuzzball";
-                                 ^^^^
-SyntaxError: The requested module 'fuzzball' does not provide an export named 'default'
-    at #asyncInstantiate (node:internal/modules/esm/module_job:455:21)
-    at async ModuleJob.run (node:internal/modules/esm/module_job:553:5)
-    at async node:internal/modules/esm/loader:647:26
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
-
-Node.js v24.24.0
 
 --- typos
-file:///app/tool.mjs:2
-import fs from "node:fs"; import fuzz from "fuzzball";
-                                 ^^^^
-SyntaxError: The requested module 'fuzzball' does not provide an export named 'default'
-    at #asyncInstantiate (node:internal/modules/esm/module_job:455:21)
-    at async ModuleJob.run (node:internal/modules/esm/module_job:553:5)
-    at async node:internal/modules/esm/loader:647:26
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
-
-Node.js v24.24.0

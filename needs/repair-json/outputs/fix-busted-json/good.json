@@ -3,8 +3,8 @@
  "{ \"id\": 12345678901234567, \"rate\": 0.1, \"big\": 1.5e10 }",
  "{ \"text\": \"She said \\\"hi\\\"\\nand left\", \"path\": \"C:\\\\new\\\\table\" }",
  "{ \"text\": \"a, b: {c} [d] // not a comment\", \"true\": \"false\" }",
- "",
+ null,
  "{ \"zip\": \"00420\", \"empty\": \"\", \"none\": null, \"deep\": [[[{  }]]] }",
  "{ \"md\": \"```json {} ```\" }",
- ""
+ null
 ]

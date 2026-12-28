@@ -2,24 +2,24 @@
  "need": "detect-language",
  "tool": "py3langid",
  "version": "0.4.0",
- "inputs_hash": "dd68583533ec70ab",
+ "inputs_hash": "5a2ebc9decaaca78",
  "tool_hash": "bab195614b444a6c",
  "status": "ok",
  "cases": {
   "close": {
-   "seconds": 0.447,
+   "seconds": 0.46,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.462,
+   "seconds": 0.442,
    "exit": 0
   },
   "sentences": {
-   "seconds": 0.437,
+   "seconds": 0.454,
    "exit": 0
   },
   "short": {
-   "seconds": 0.42,
+   "seconds": 0.466,
    "exit": 0
   }
  },

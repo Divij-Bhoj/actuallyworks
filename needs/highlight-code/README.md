@@ -4,7 +4,7 @@
 
 Turn source code into HTML with the comments, strings, keywords and numbers marked, without being fooled by a quote inside a comment.
 
-- **For marking code correctly: [Pygments](https://github.com/pygments/pygments).** Nothing below 96.9% (its weakest: keywords and numbers). The next best, Prism, got 94.8% on keywords and numbers, against 96.9%.
+- **For marking code correctly: [Shiki](https://github.com/shikijs/shiki).** Full marks on every check. The next best, Chroma, got 97.9% on keywords and numbers, against 100%.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 [Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/highlight-code/) on the website.
@@ -13,17 +13,17 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Comments | Text in quotes | Keywords and numbers | Names left alone | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| [Pygments](https://github.com/pygments/pygments) | [2.21.1](outputs/pygments/_log.txt) | 2.2k | 22/22 | 33/34 | 93/96 | 35/36 | 0.05 |
-| [Prism](https://github.com/PrismJS/prism) | [1.30.0](outputs/prism/_log.txt) | 13k | 22/22 | 33/34 | 91/96 | 35/36 | 0.04 |
-| [highlight.js](https://github.com/highlightjs/highlight.js) | [11.13.0](outputs/highlight.js/_log.txt) | 25k | 22/22 | 32/34 | 94/96 | 35/36 | 0.12 |
-| [Shiki](https://github.com/shikijs/shiki) | [4.8.2](outputs/shiki/_log.txt) | 14k | 22/22 | 30/34 | 93/96 | 36/36 | 0.21 |
-| [Chroma](https://github.com/alecthomas/chroma) | [3.1.1](outputs/chroma/_log.txt) | 5.1k | 22/22 | 33/34 | 92/96 | 32/36 | 0.01 |
-| [starry-night](https://github.com/wooorm/starry-night) | [3.12.0](outputs/starry-night/_log.txt) | 1.8k | 22/22 | 29/34 | 92/96 | 33/36 | 0.46 |
+| [Shiki](https://github.com/shikijs/shiki) | [4.8.2](outputs/shiki/_log.txt) | 14k | 22/22 | 33/33 | 94/94 | 36/36 | 0.31 |
+| [Chroma](https://github.com/alecthomas/chroma) | [3.1.1](outputs/chroma/_log.txt) | 5.1k | 22/22 | 33/33 | 92/94 | 36/36 | 0.01 |
+| [Pygments](https://github.com/pygments/pygments) | [2.21.1](outputs/pygments/_log.txt) | 2.2k | 22/22 | 33/33 | 94/94 | 35/36 | 0.06 |
+| [starry-night](https://github.com/wooorm/starry-night) | [3.12.0](outputs/starry-night/_log.txt) | 1.8k | 22/22 | 32/33 | 92/94 | 36/36 | 0.52 |
+| [Prism](https://github.com/PrismJS/prism) | [1.30.0](outputs/prism/_log.txt) | 13k | 22/22 | 32/33 | 92/94 | 35/36 | 0.04 |
+| [highlight.js](https://github.com/highlightjs/highlight.js) | [11.13.0](outputs/highlight.js/_log.txt) | 25k | 22/22 | 32/33 | 93/94 | 35/36 | 0.14 |
 
 – means the tool doesn't offer this. It is not a failure.
 
 - **Comments:** Every character of the comment is marked as a comment, and nothing less.
-- **Text in quotes:** Strings, raw strings, text blocks and regular expressions marked from end to end.
+- **Text in quotes:** Strings, raw strings, text blocks and regular expressions marked as text to the very end.
 - **Keywords and numbers:** Words such as return and numbers such as 0xFF marked as what they are.
 - **Names left alone:** Names such as class_name, and names inside a string's placeholders, aren't marked as keywords or text.
 
@@ -31,12 +31,12 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 The same file, `javascript`, from every tool. [What went in](inputs/javascript.txt).
 
-- [Pygments](outputs/pygments/javascript.html)
-- [Prism](outputs/prism/javascript.html)
-- [highlight.js](outputs/highlight.js/javascript.html)
 - [Shiki](outputs/shiki/javascript.html)
 - [Chroma](outputs/chroma/javascript.html)
+- [Pygments](outputs/pygments/javascript.html)
 - [starry-night](outputs/starry-night/javascript.html)
+- [Prism](outputs/prism/javascript.html)
+- [highlight.js](outputs/highlight.js/javascript.html)
 
 ## How some tools were run
 
@@ -54,6 +54,10 @@ Ten short programs, in Python, JavaScript, TypeScript, Rust, Go, Java, SQL, Bash
 - Only clear cases are marked. Built-in types and functions are left out, because tools fairly disagree on them.
 - Seconds include starting the program, for one short file.
 
+## Changes made after seeing results
+
+- 28 December 2026: the first check read Chroma's wrapper label as a comment, and marked a few things tools fairly disagree on, such as the letters in front of a raw string. Those were taken out or fixed, and everyone was scored again.
+
 ## Not tested
 
 - **[sugar-high](https://github.com/huozhi/sugar-high):** Made for JavaScript, with a few other languages. The test uses ten.
@@ -66,6 +70,6 @@ With Docker and Python 3 installed:
 python3 run.py highlight-code
 ```
 
-Add a tool's name to run only that one, such as `python3 run.py highlight-code pygments`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+Add a tool's name to run only that one, such as `python3 run.py highlight-code shiki`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
 
 <sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>

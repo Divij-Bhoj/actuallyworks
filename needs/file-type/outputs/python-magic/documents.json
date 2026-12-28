@@ -12,6 +12,6 @@
  "11": "application/x-xz",
  "12": "application/x-tar",
  "13": "application/vnd.sqlite3",
- "14": "application/x-executable",
+ "14": "application/x-pie-executable",
  "15": "application/wasm"
 }

@@ -2,20 +2,20 @@
  "need": "highlight-code",
  "tool": "prism",
  "version": "1.30.0",
- "inputs_hash": "220317d0f05c0e1a",
+ "inputs_hash": "c4146c07b3896d45",
  "tool_hash": "85c5f7a7ae3d4544",
  "status": "ok",
  "cases": {
   "bash": {
-   "seconds": 0.047,
+   "seconds": 0.045,
    "exit": 0
   },
   "css": {
-   "seconds": 0.035,
+   "seconds": 0.032,
    "exit": 0
   },
   "go": {
-   "seconds": 0.036,
+   "seconds": 0.033,
    "exit": 0
   },
   "html": {
@@ -23,27 +23,27 @@
    "exit": 0
   },
   "java": {
-   "seconds": 0.034,
-   "exit": 0
-  },
-  "javascript": {
-   "seconds": 0.037,
-   "exit": 0
-  },
-  "python": {
-   "seconds": 0.034,
-   "exit": 0
-  },
-  "rust": {
-   "seconds": 0.034,
-   "exit": 0
-  },
-  "sql": {
    "seconds": 0.036,
    "exit": 0
   },
+  "javascript": {
+   "seconds": 0.036,
+   "exit": 0
+  },
+  "python": {
+   "seconds": 0.031,
+   "exit": 0
+  },
+  "rust": {
+   "seconds": 0.032,
+   "exit": 0
+  },
+  "sql": {
+   "seconds": 0.038,
+   "exit": 0
+  },
   "typescript": {
-   "seconds": 0.037,
+   "seconds": 0.036,
    "exit": 0
   }
  },
