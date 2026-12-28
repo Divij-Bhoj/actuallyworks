@@ -1,0 +1,10 @@
+country: NO
+version: "1.10"
+mode: 0o14
+answer: yes
+nothing: ~
+note: |
+  first line
+  second line
+defaults: &d {colour: blue}
+page: *d

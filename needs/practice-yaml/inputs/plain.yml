@@ -1,0 +1,9 @@
+name: harbour
+port: 8080
+debug: false
+hosts:
+  - north.example.com
+  - south.example.com
+limits:
+  size: 2.5
+  retries: 3
