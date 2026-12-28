@@ -5,7 +5,7 @@
  "sentence": "Cut the main object out of a photo and leave the background transparent, offline.",
  "order": 8,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52304778451",
  "inputs": "Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot and so on) placed in photos of real places, so the exact outline is known.",
  "limits": [
   "The pictures are composed, not taken. There are no people, animals with fur or hair, which are the hardest cases.",
@@ -13,7 +13,7 @@
   "Seconds include loading the model for every picture."
  ],
  "changes": [
-  "28 December 2026: Speed settles a draw only when a tool is at least twice as fast. The first rule said 1.25 times, then 1.5. It was raised for every test after the same tool here took 26 seconds in one run and 39 in the next. With the lower bar withoutbg would have won, but which machine it got could have decided that."
+  "28 December 2026: Speed settles a draw only when a tool is at least ten times as fast. The first rule said 1.25 times, then 1.5, then 2. Each time the winner here depended on which machine a tool got: transparent-background took 17, 26 and 39 seconds in three runs."
  ],
  "measures": [
   {
@@ -42,18 +42,22 @@
     "overlap",
     "worst"
    ],
-   "winner": "transparent-background",
-   "tied": [],
-   "because": "nothing below 96.5% (its weakest: overlap on its worst picture). 2 others did as well but took longer than its 17.08 s per file"
+   "winner": null,
+   "tied": [
+    "rembg",
+    "withoutbg",
+    "transparent-background"
+   ],
+   "because": "3 tools were too close to separate"
   }
  ],
  "most_starred": {
   "tool": "rembg",
-  "stars": 26443,
+  "stars": 26444,
   "won": false,
-  "tied": false,
-  "slower": true,
-  "how": "As good as the winner, but slower (59.61 s against 17.08 s)"
+  "tied": true,
+  "slower": false,
+  "how": "Tied for first"
  },
  "tools": [
   {
@@ -61,7 +65,7 @@
    "name": "rembg",
    "repo": "danielgatis/rembg",
    "version": "2.0.98",
-   "stars": 26443,
+   "stars": 26444,
    "about": "",
    "install": "pip install \"rembg[cpu,cli]\"",
    "command": "rembg i \"$IN\" \"$OUT\"",
@@ -362,7 +366,7 @@
    "name": "BiRefNet",
    "repo": "ZhengPeng7/BiRefNet",
    "why": "No package of its own. Its documented use needs trust_remote_code, which lets a download run any code. rembg offers the same model as an option.",
-   "stars": 4574
+   "stars": 4575
   }
  ]
 }

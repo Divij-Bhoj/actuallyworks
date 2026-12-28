@@ -2,8 +2,8 @@
 
 Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.
 
-- **For photographed receipts: [RapidOCR](https://github.com/RapidAI/RapidOCR).** Nothing below 98.4% (its weakest: items read from photos). 2 others did as well but took longer than its 2.11 s per file.
-- **For clean prints: [RapidOCR](https://github.com/RapidAI/RapidOCR).** 100% items read from clean prints. 2 others did as well but took longer than its 2.11 s per file.
+- **For photographed receipts: no clear winner** between PaddleOCR, RapidOCR, docTR. 3 tools were too close to separate.
+- **For clean prints: no clear winner** between PaddleOCR, RapidOCR, docTR. 3 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -11,8 +11,8 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Items read from clean prints | Items read from photos | Totals | Seconds |
 |---|---|--:|--:|--:|--:|--:|
-| [RapidOCR](https://github.com/RapidAI/RapidOCR) | [3.10.1](outputs/rapidocr/_log.txt) | 8.9k | 62/62 | 61/62 | 16/16 | 2.1 |
 | [docTR](https://github.com/mindee/doctr) | [1.2.0](outputs/doctr/_log.txt) | 6.5k | 61/62 | 62/62 | 16/16 | 6.5 |
+| [RapidOCR](https://github.com/RapidAI/RapidOCR) | [3.10.1](outputs/rapidocr/_log.txt) | 8.9k | 62/62 | 61/62 | 16/16 | 2.1 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | [3.8.0](outputs/paddleocr/_log.txt) | 95k | 62/62 | 61/62 | 16/16 | 11.2 |
 | [Tesseract, one block](https://github.com/tesseract-ocr/tesseract) *(tuned)* | [5.5.0](outputs/tesseract-psm6/_log.txt) | 78k | 57/62 | 56/62 | 15/16 | 0.29 |
 | [ocrs](https://github.com/robertknight/ocrs) | [0.14.0](outputs/ocrs/_log.txt) | 1.9k | 51/62 | 59/62 | 14/16 | 0.60 |
@@ -30,8 +30,8 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 The same file, `receipt2-photo`, from every tool. [What went in](inputs/receipt2-photo.jpg).
 
-- [RapidOCR](outputs/rapidocr/receipt2-photo.txt)
 - [docTR](outputs/doctr/receipt2-photo.txt)
+- [RapidOCR](outputs/rapidocr/receipt2-photo.txt)
 - [PaddleOCR](outputs/paddleocr/receipt2-photo.txt)
 - [Tesseract, one block](outputs/tesseract-psm6/receipt2-photo.txt)
 - [ocrs](outputs/ocrs/receipt2-photo.txt)
@@ -82,6 +82,7 @@ Eight made-up shop receipts in eight typefaces, each once as a clean print and o
 
 ## Changes made after seeing results
 
+- 28 December 2026: RapidOCR was first the pick, on speed alone. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.
 - 28 December 2026: a second Tesseract run with --psm 6 was added after seeing that its default drops the price column of a bent receipt. It is marked as tuned and can't win.
 - 28 December 2026: PaddleOCR crashed on every picture with the newest PaddlePaddle, so it was run again with 3.2.2, the version its maintainers advise.
 
@@ -97,6 +98,6 @@ With Docker and Python 3 installed:
 python3 run.py receipt-ocr
 ```
 
-Add a tool's name to run only that one, such as `python3 run.py receipt-ocr rapidocr`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+Add a tool's name to run only that one, such as `python3 run.py receipt-ocr doctr`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
 
 <sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>

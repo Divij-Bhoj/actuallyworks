@@ -5,7 +5,7 @@
  "sentence": "Turn a recording into text on an ordinary computer with no graphics card and no internet.",
  "order": 7,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52304778451",
  "inputs": "Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.",
  "limits": [
   "Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.",
@@ -14,6 +14,7 @@
   "Seconds are per clip and include loading the model each time. A long recording would only pay that once."
  ],
  "changes": [
+  "28 December 2026: Moonshine Voice was first the pick for speed. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.",
   "28 December 2026: The first scores counted \"dragonflies\", \"can not\" and \"cesium\" as mistakes, because the reference text has \"dragon flies\", \"cannot\" and \"caesium\". Those are spelling, not hearing, so they are free now. Everyone was run again."
  ],
  "measures": [
@@ -53,14 +54,16 @@
    "winner": null,
    "tied": [
     "whisper.cpp",
-    "sherpa-onnx"
+    "faster-whisper",
+    "sherpa-onnx",
+    "moonshine"
    ],
-   "because": "2 tools were too close to separate"
+   "because": "4 tools were too close to separate"
   }
  ],
  "most_starred": {
   "tool": "whisper",
-  "stars": 116604,
+  "stars": 116623,
   "won": true,
   "tied": false,
   "slower": false,
@@ -72,7 +75,7 @@
    "name": "Whisper",
    "repo": "openai/whisper",
    "version": "20250625",
-   "stars": 116604,
+   "stars": 116623,
    "about": "",
    "install": "pip install openai-whisper",
    "command": "whisper \"$IN\" --output_format txt --output_dir \"$FRESH\" && cp \"$FRESH/$CASE.txt\" \"$OUT\" || cp \"$FRESH\"/*.txt \"$OUT\"",
@@ -128,7 +131,7 @@
    "name": "whisper.cpp",
    "repo": "ggml-org/whisper.cpp",
    "version": "1.9.6",
-   "stars": 56534,
+   "stars": 56536,
    "about": "",
    "install": "build from source: https://github.com/ggml-org/whisper.cpp",
    "command": "/opt/w/build/bin/whisper-cli -m /opt/w/models/ggml-base.en.bin -f \"$IN\" -nt -np > \"$OUT\"",
@@ -184,7 +187,7 @@
    "name": "faster-whisper",
    "repo": "SYSTRAN/faster-whisper",
    "version": "1.2.1",
-   "stars": 27896,
+   "stars": 27902,
    "about": "",
    "install": "pip install faster-whisper",
    "command": "from faster_whisper import WhisperModel\ns, _ = WhisperModel(\"small\", device=\"cpu\", compute_type=\"int8\").transcribe(IN, beam_size=5)\nopen(OUT, \"w\").write(\" \".join(x.text for x in s))\n",
@@ -242,7 +245,7 @@
    "name": "sherpa-onnx",
    "repo": "k2-fsa/sherpa-onnx",
    "version": "2.0.4",
-   "stars": 16950,
+   "stars": 16951,
    "about": "",
    "install": "pip install sherpa-onnx",
    "command": "import sherpa_onnx, wave, numpy as np\nm = \"/opt/m/\"; r = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=m + \"encoder.int8.onnx\", decoder=m + \"decoder.int8.onnx\", joiner=m + \"joiner.int8.onnx\", tokens=m + \"tokens.txt\", num_threads=2, model_type=\"nemo_transducer\")\nw = wave.open(IN); s = r.create_stream(); s.accept_waveform(w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), \"<i2\").astype(\"float32\") / 32768)\nr.decode_stream(s); open(OUT, \"w\").write(s.result.text)\n",
@@ -298,7 +301,7 @@
    "name": "Vosk",
    "repo": "alphacep/vosk-api",
    "version": "0.3.45",
-   "stars": 15342,
+   "stars": 15343,
    "about": "",
    "install": "pip install vosk",
    "command": "vosk-transcriber -i \"$IN\" -o \"$OUT\"",
@@ -354,7 +357,7 @@
    "name": "Moonshine Voice",
    "repo": "moonshine-ai/moonshine",
    "version": "0.1.6",
-   "stars": 11788,
+   "stars": 11789,
    "about": "",
    "install": "pip install moonshine-voice",
    "command": "from moonshine_voice import Transcriber, get_model_for_language, load_wav_file\npath, arch = get_model_for_language(\"en\"); audio, rate = load_wav_file(IN)\nt = Transcriber(model_path=path, model_arch=arch).transcribe_without_streaming(audio, sample_rate=rate, flags=0)\nopen(OUT, \"w\").write(\" \".join(l.text for l in t.lines))\n",

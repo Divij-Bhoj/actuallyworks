@@ -3,7 +3,7 @@
 Turn a recording into text on an ordinary computer with no graphics card and no internet.
 
 - **For accuracy: [Whisper](https://github.com/openai/whisper).** Nothing below 97% (its weakest: words right with background noise). The next best, sherpa-onnx, got 95.5% on words right with background noise, against 97%.
-- **For speed with at least 90% of words right: no clear winner** between whisper.cpp, sherpa-onnx. 2 tools were too close to separate.
+- **For speed with at least 90% of words right: no clear winner** between whisper.cpp, faster-whisper, sherpa-onnx, Moonshine Voice. 4 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -80,6 +80,7 @@ Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences
 
 ## Changes made after seeing results
 
+- 28 December 2026: Moonshine Voice was first the pick for speed. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.
 - 28 December 2026: The first scores counted "dragonflies", "can not" and "cesium" as mistakes, because the reference text has "dragon flies", "cannot" and "caesium". Those are spelling, not hearing, so they are free now. Everyone was run again.
 
 ## Not tested

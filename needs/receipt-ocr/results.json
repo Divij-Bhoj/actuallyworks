@@ -5,7 +5,7 @@
  "sentence": "Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.",
  "order": 6,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52304778451",
  "inputs": "Eight made-up shop receipts in eight typefaces, each once as a clean print and once \"photographed\" - bent, tilted, unevenly lit, blurred and noisy.",
  "limits": [
   "The photographs are simulated. Real ones add creases, faded ink, fingers and shadows.",
@@ -14,6 +14,7 @@
   "Seconds include loading the models. A long-running program would be faster per receipt."
  ],
  "changes": [
+  "28 December 2026: RapidOCR was first the pick, on speed alone. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.",
   "28 December 2026: a second Tesseract run with --psm 6 was added after seeing that its default drops the price column of a bent receipt. It is marked as tuned and can't win.",
   "28 December 2026: PaddleOCR crashed on every picture with the newest PaddlePaddle, so it was run again with 3.2.2, the version its maintainers advise."
  ],
@@ -42,26 +43,34 @@
     "photo",
     "totals"
    ],
-   "winner": "rapidocr",
-   "tied": [],
-   "because": "nothing below 98.4% (its weakest: items read from photos). 2 others did as well but took longer than its 2.11 s per file"
+   "winner": null,
+   "tied": [
+    "paddleocr",
+    "rapidocr",
+    "doctr"
+   ],
+   "because": "3 tools were too close to separate"
   },
   {
    "id": "prints",
    "label": "clean prints",
    "most": "clean",
-   "winner": "rapidocr",
-   "tied": [],
-   "because": "100% items read from clean prints. 2 others did as well but took longer than its 2.11 s per file"
+   "winner": null,
+   "tied": [
+    "paddleocr",
+    "rapidocr",
+    "doctr"
+   ],
+   "because": "3 tools were too close to separate"
   }
  ],
  "most_starred": {
   "tool": "paddleocr",
-  "stars": 95086,
+  "stars": 95090,
   "won": false,
-  "tied": false,
-  "slower": true,
-  "how": "As good as the winner, but slower (11.17 s against 2.11 s)"
+  "tied": true,
+  "slower": false,
+  "how": "Tied for first"
  },
  "tools": [
   {
@@ -69,7 +78,7 @@
    "name": "PaddleOCR",
    "repo": "PaddlePaddle/PaddleOCR",
    "version": "3.8.0",
-   "stars": 95086,
+   "stars": 95090,
    "about": "",
    "install": "pip install paddleocr",
    "command": "from paddleocr import PaddleOCR\nr = PaddleOCR(use_doc_orientation_classify=False, use_doc_unwarping=False, use_textline_orientation=False).predict(IN)\nopen(OUT, \"w\").write(\"\\n\".join(t for x in r for t in x[\"rec_texts\"]))\n",
@@ -107,7 +116,7 @@
    "name": "Tesseract",
    "repo": "tesseract-ocr/tesseract",
    "version": "5.5.0",
-   "stars": 78134,
+   "stars": 78136,
    "about": "",
    "install": "apt install tesseract-ocr",
    "command": "tesseract \"$IN\" stdout > \"$OUT\"",
@@ -143,7 +152,7 @@
    "name": "Tesseract, one block",
    "repo": "tesseract-ocr/tesseract",
    "version": "5.5.0",
-   "stars": 78134,
+   "stars": 78136,
    "about": "",
    "install": "apt install tesseract-ocr",
    "command": "tesseract \"$IN\" stdout --psm 6 > \"$OUT\"",
@@ -179,7 +188,7 @@
    "name": "Tesseract.js",
    "repo": "naptha/tesseract.js",
    "version": "7.0.0",
-   "stars": 38916,
+   "stars": 38917,
    "about": "",
    "install": "npm install tesseract.js",
    "command": "import fs from \"node:fs\"; import { createWorker } from \"tesseract.js\";\nconst w = await createWorker(\"eng\", 1, {cachePath: \"/app\"}); const r = await w.recognize(IN);\nfs.writeFileSync(OUT, r.data.text); await w.terminate();\n",
@@ -215,7 +224,7 @@
    "name": "EasyOCR",
    "repo": "JaidedAI/EasyOCR",
    "version": "1.7.2",
-   "stars": 30252,
+   "stars": 30253,
    "about": "",
    "install": "pip install easyocr",
    "command": "import easyocr\nopen(OUT, \"w\").write(\"\\n\".join(easyocr.Reader([\"en\"], gpu=False).readtext(IN, detail=0)))\n",
@@ -251,7 +260,7 @@
    "name": "RapidOCR",
    "repo": "RapidAI/RapidOCR",
    "version": "3.10.1",
-   "stars": 8941,
+   "stars": 8942,
    "about": "",
    "install": "pip install rapidocr",
    "command": "from rapidocr import RapidOCR\nopen(OUT, \"w\").write(\"\\n\".join(RapidOCR()(IN).txts or []))\n",
@@ -287,7 +296,7 @@
    "name": "docTR",
    "repo": "mindee/doctr",
    "version": "1.2.0",
-   "stars": 6481,
+   "stars": 6482,
    "about": "",
    "install": "pip install python-doctr",
    "command": "from doctr.io import DocumentFile; from doctr.models import ocr_predictor\nopen(OUT, \"w\").write(ocr_predictor(pretrained=True)(DocumentFile.from_images(IN)).render())\n",

@@ -2,9 +2,9 @@
 
 Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.
 
-- **For files, exports and packages together: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Knip did as well but took longer than its 0.18 s per file.
-- **For unused exports: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Knip did as well but took longer than its 0.18 s per file.
-- **For unused packages: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Knip did as well but took longer than its 0.18 s per file.
+- **For files, exports and packages together: no clear winner** between Knip, Fallow. 2 tools were too close to separate.
+- **For unused exports: no clear winner** between Knip, Fallow. 2 tools were too close to separate.
+- **For unused packages: no clear winner** between Knip, Fallow. 2 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -45,6 +45,7 @@ One small TypeScript project with 6 dead files, 8 dead exports and 6 unused pack
 
 ## Changes made after seeing results
 
+- 28 December 2026: Fallow was first the pick, on speed alone. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.
 - 28 December 2026: Knip was first marked down for calling @types/express unused. It was right: our stand-in for express wrongly said it came with its own types. The stand-ins now match the real packages, and everyone was run again.
 
 ## Not tested

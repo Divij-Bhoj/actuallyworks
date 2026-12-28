@@ -104,6 +104,7 @@ Seven short PDFs from three producers (Chrome, LibreOffice, ReportLab) - a two-c
 
 ## Changes made after seeing results
 
+- 28 December 2026: marker was first the pick for scanned pages, on speed alone. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.
 - 28 December 2026: the test reused one temporary folder between files, so OpenDataLoader was scored on another file's output. That was our fault. Every run now gets an empty folder, and everyone was run again.
 - 28 December 2026: an earlier three-document version of this test was run before this repo existed. Its order check was changed once after results were seen, because the first version missed shuffled columns, and everyone was re-run.
 - 28 December 2026: four documents and four measures were added, and HTML tables were accepted alongside pipe tables, before any tool was run on them. The rules for picking winners were written knowing the earlier three-document results.

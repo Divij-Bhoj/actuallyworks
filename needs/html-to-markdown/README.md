@@ -3,7 +3,7 @@
 Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.
 
 - **For keeping the whole structure: [Pandoc](https://github.com/jgm/pandoc).** Full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters, against 100%.
-- **For tables: [Pandoc](https://github.com/jgm/pandoc).** 100% table rows. 2 others did as well but took longer than its 0.01 s per file.
+- **For tables: no clear winner** between Pandoc, html-to-markdown (Xberg), node-html-markdown. 3 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -83,6 +83,7 @@ Five small HTML pages - a how-to guide, release notes, a table with no header ro
 
 ## Changes made after seeing results
 
+- 28 December 2026: Pandoc was first the pick for tables, on speed alone. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.
 - 28 December 2026: the first results marked links wrong when their text wrapped onto a new line, and headings wrong when a curly apostrophe became a straight one. Both were faults in the check, found by reading pandoc's and html2text's output. They were fixed and everyone was scored again.
 - 28 December 2026: a second run of the Go html-to-markdown with its table option was added after seeing that the default leaves tables out. It is marked as tuned and can't win.
 
