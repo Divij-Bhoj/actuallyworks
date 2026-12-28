@@ -3,27 +3,27 @@
  "tool": "markitdown",
  "version": "0.1.10",
  "inputs_hash": "79fb4326a5c8dffe",
- "tool_hash": "f875ed6b005aa2f1",
+ "tool_hash": "56a1186d088a7f38",
  "status": "ok",
  "cases": {
   "guide": {
-   "seconds": 0.409,
+   "seconds": 0.312,
    "exit": 0
   },
   "literal": {
-   "seconds": 0.442,
+   "seconds": 0.305,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.438,
+   "seconds": 0.293,
    "exit": 0
   },
   "plain-table": {
-   "seconds": 0.402,
+   "seconds": 0.282,
    "exit": 0
   },
   "release": {
-   "seconds": 0.429,
+   "seconds": 0.293,
    "exit": 0
   }
  },

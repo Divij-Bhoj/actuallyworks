@@ -3,7 +3,7 @@
  "tool": "html-to-markdown-go",
  "version": "2.5.3",
  "inputs_hash": "79fb4326a5c8dffe",
- "tool_hash": "7e03fcf706fb2451",
+ "tool_hash": "47117f986bf2442a",
  "status": "ok",
  "cases": {
   "guide": {

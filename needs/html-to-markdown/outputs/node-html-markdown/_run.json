@@ -3,27 +3,27 @@
  "tool": "node-html-markdown",
  "version": "2.0.0",
  "inputs_hash": "79fb4326a5c8dffe",
- "tool_hash": "58feea492ba5ccab",
+ "tool_hash": "99dce5927bd20152",
  "status": "ok",
  "cases": {
   "guide": {
-   "seconds": 0.051,
+   "seconds": 0.083,
    "exit": 0
   },
   "literal": {
-   "seconds": 0.05,
+   "seconds": 0.088,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.049,
+   "seconds": 0.083,
    "exit": 0
   },
   "plain-table": {
-   "seconds": 0.052,
+   "seconds": 0.083,
    "exit": 0
   },
   "release": {
-   "seconds": 0.051,
+   "seconds": 0.082,
    "exit": 0
   }
  },

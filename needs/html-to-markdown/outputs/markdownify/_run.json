@@ -3,27 +3,27 @@
  "tool": "markdownify",
  "version": "1.2.4",
  "inputs_hash": "79fb4326a5c8dffe",
- "tool_hash": "a3da3d50e79c1184",
+ "tool_hash": "b1bd3833bd145505",
  "status": "ok",
  "cases": {
   "guide": {
-   "seconds": 0.095,
+   "seconds": 0.098,
    "exit": 0
   },
   "literal": {
-   "seconds": 0.106,
+   "seconds": 0.111,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.109,
+   "seconds": 0.113,
    "exit": 0
   },
   "plain-table": {
-   "seconds": 0.094,
+   "seconds": 0.096,
    "exit": 0
   },
   "release": {
-   "seconds": 0.11,
+   "seconds": 0.113,
    "exit": 0
   }
  },

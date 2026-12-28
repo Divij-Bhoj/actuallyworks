@@ -3,27 +3,27 @@
  "tool": "turndown",
  "version": "7.2.5",
  "inputs_hash": "79fb4326a5c8dffe",
- "tool_hash": "8b6cbc81fa957d92",
+ "tool_hash": "9c1cbb537965fa6f",
  "status": "ok",
  "cases": {
   "guide": {
-   "seconds": 0.056,
+   "seconds": 0.077,
    "exit": 0
   },
   "literal": {
-   "seconds": 0.054,
+   "seconds": 0.077,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.056,
+   "seconds": 0.081,
    "exit": 0
   },
   "plain-table": {
-   "seconds": 0.046,
+   "seconds": 0.067,
    "exit": 0
   },
   "release": {
-   "seconds": 0.053,
+   "seconds": 0.076,
    "exit": 0
   }
  },

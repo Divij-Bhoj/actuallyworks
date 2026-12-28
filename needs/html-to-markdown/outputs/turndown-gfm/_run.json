@@ -3,27 +3,27 @@
  "tool": "turndown-gfm",
  "version": "7.2.5",
  "inputs_hash": "79fb4326a5c8dffe",
- "tool_hash": "d327406d26481e4c",
+ "tool_hash": "2ce88a88c0a11b82",
  "status": "ok",
  "cases": {
   "guide": {
-   "seconds": 0.082,
+   "seconds": 0.068,
    "exit": 0
   },
   "literal": {
-   "seconds": 0.08,
+   "seconds": 0.072,
    "exit": 0
   },
   "messy": {
-   "seconds": 0.084,
+   "seconds": 0.072,
    "exit": 0
   },
   "plain-table": {
-   "seconds": 0.073,
+   "seconds": 0.061,
    "exit": 0
   },
   "release": {
-   "seconds": 0.083,
+   "seconds": 0.07,
    "exit": 0
   }
  },
