@@ -1,0 +1,8 @@
+{
+ "need": "command-output",
+ "tool": "tokf",
+ "version": "0.2.55",
+ "inputs_hash": "cc98822b21cd57dc",
+ "tool_hash": "0e342bda0831cbf1",
+ "status": "install failed"
+}

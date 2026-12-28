@@ -1,0 +1,8 @@
+2026-12-14T09:01:36.843Z WARN  disk usage at 91 percent on /var/lib/data
+2026-12-14T09:03:08.993Z ERROR payment upstream timed out after 5032 ms request_id=c0ffee51ab7e
+2026-12-14T09:03:09.625Z ERROR unhandled exception
+raise GatewayError(code)
+app.errors.GatewayError: declined_by_issuer_51
+2026-12-14T09:05:01.818Z WARN  schema migration 0047_add_region skipped: lock held
+2026-12-14T09:06:59.221Z INFO  http request method=GET path=/api/items status=200 duration_ms=11 request_id=c1627d525f5d (x420)
+File "/srv/app/payments.py", line 317, in charge

@@ -1,0 +1,43 @@
+{
+ "need": "command-output",
+ "tool": "headroom",
+ "version": "0.46.0",
+ "inputs_hash": "cc98822b21cd57dc",
+ "tool_hash": "b44cb706dfcfd0db",
+ "status": "failed on git-diff",
+ "cases": {
+  "cargo-build": {
+   "seconds": 0.213,
+   "exit": 0
+  },
+  "cargo-test": {
+   "seconds": 0.182,
+   "exit": 0
+  },
+  "docker-logs": {
+   "seconds": 0.218,
+   "exit": 0
+  },
+  "git-diff": {
+   "seconds": 0.202,
+   "exit": 1
+  },
+  "make": {
+   "seconds": 0.22,
+   "exit": 0
+  },
+  "npm-test": {
+   "seconds": 0.188,
+   "exit": 0
+  },
+  "pytest": {
+   "seconds": 0.186,
+   "exit": 0
+  },
+  "tsc": {
+   "seconds": 0.192,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

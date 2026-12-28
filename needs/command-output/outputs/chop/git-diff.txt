@@ -1,0 +1,211 @@
+diff --git a/README.md b/README.md
+index c08a165..a9b9278 100644
+--- a/README.md
++++ b/README.md
+@@ -1,3 +1,3 @@
+ # Relay
+ 
+-Runs on port 8080.
++Runs on port 8443.
+diff --git a/config/limits.py b/config/limits.py
+index bf257b0..a5b9a4c 100644
+--- a/config/limits.py
++++ b/config/limits.py
+@@ -39,7 +39,7 @@ LIMIT_37 = 259
+ LIMIT_38 = 266
+ LIMIT_39 = 273
+ LIMIT_40 = 280
+-LIMIT_41 = 287
++LIMIT_41 = 9000
+ LIMIT_42 = 294
+ LIMIT_43 = 301
+ LIMIT_44 = 308
+diff --git a/config/regions.py b/config/regions.py
+index 011d517..0eb8cfc 100644
+--- a/config/regions.py
++++ b/config/regions.py
+@@ -8,83 +8,83 @@ REGION_6 = 42
+ REGION_7 = 49
+ REGION_8 = 56
+ REGION_9 = 63
+-REGION_10 = 70
+-REGION_11 = 77
+-REGION_12 = 84
+-REGION_13 = 91
+-REGION_14 = 98
+-REGION_15 = 105
+-REGION_16 = 112
+-REGION_17 = 119
+-REGION_18 = 126
+-REGION_19 = 133
+-REGION_20 = 140
+-REGION_21 = 147
+-REGION_22 = 154
+-REGION_23 = 161
+-REGION_24 = 168
+-REGION_25 = 175
+-REGION_26 = 182
+-REGION_27 = 189
+-REGION_28 = 196
+-REGION_29 = 203
+-REGION_30 = 210
+-REGION_31 = 217
+-REGION_32 = 224
+-REGION_33 = 231
+-REGION_34 = 238
+-REGION_35 = 245
+-REGION_36 = 252
+-REGION_37 = 259
+-REGION_38 = 266
+-REGION_39 = 273
+-REGION_40 = 280
+-REGION_41 = 287
+-REGION_42 = 294
+-REGION_43 = 301
+-REGION_44 = 308
+-REGION_45 = 315
+-REGION_46 = 322
+-REGION_47 = 329
+-REGION_48 = 336
+-REGION_49 = 343
+-REGION_50 = 350
+-REGION_51 = 357
+-REGION_52 = 364
+-REGION_53 = 371
+-REGION_54 = 378
+-REGION_55 = 385
+-REGION_56 = 392
+-REGION_57 = 399
+-REGION_58 = 406
+-REGION_59 = 413
+-REGION_60 = 420
+-REGION_61 = 427
+-REGION_62 = 434
+-REGION_63 = 441
+-REGION_64 = 448
+-REGION_65 = 455
+-REGION_66 = 462
+-REGION_67 = 469
+-REGION_68 = 476
+-REGION_69 = 483
+-REGION_70 = 490
+-REGION_71 = 497
+-REGION_72 = 504
+-REGION_73 = 511
+-REGION_74 = 518
+-REGION_75 = 525
+-REGION_76 = 532
+-REGION_77 = 539
+-REGION_78 = 546
+-REGION_79 = 553
+-REGION_80 = 560
+-REGION_81 = 567
+-REGION_82 = 574
+-REGION_83 = 581
+-REGION_84 = 588
+-REGION_85 = 595
+-REGION_86 = 602
+-REGION_87 = 609
+-REGION_88 = 616
+-REGION_89 = 623
++REGION_10 = 70  # reviewed
++REGION_11 = 77  # reviewed
++REGION_12 = 84  # reviewed
++REGION_13 = 91  # reviewed
++REGION_14 = 98  # reviewed
++REGION_15 = 105  # reviewed
++REGION_16 = 112  # reviewed
++REGION_17 = 119  # reviewed
++REGION_18 = 126  # reviewed
++REGION_19 = 133  # reviewed
++REGION_20 = 140  # reviewed
++REGION_21 = 147  # reviewed
++REGION_22 = 154  # reviewed
++REGION_23 = 161  # reviewed
++REGION_24 = 168  # reviewed
++REGION_25 = 175  # reviewed
++REGION_26 = 182  # reviewed
++REGION_27 = 189  # reviewed
++REGION_28 = 196  # reviewed
++REGION_29 = 203  # reviewed
++REGION_30 = 210  # reviewed
++REGION_31 = 217  # reviewed
++REGION_32 = 224  # reviewed
++REGION_33 = 231  # reviewed
++REGION_34 = 238  # reviewed
++REGION_35 = 245  # reviewed
++REGION_36 = 252  # reviewed
++REGION_37 = 259  # reviewed
++REGION_38 = 266  # reviewed
++REGION_39 = 273  # reviewed
++REGION_40 = 280  # reviewed
++REGION_41 = 287  # reviewed
++REGION_42 = 294  # reviewed
++REGION_43 = 301  # reviewed
++REGION_44 = 308  # reviewed
++REGION_45 = 315  # reviewed
++REGION_46 = 322  # reviewed
++REGION_47 = 329  # reviewed
++REGION_48 = 336  # reviewed
++REGION_49 = 343  # reviewed
++REGION_50 = 350  # reviewed
++REGION_51 = 357  # reviewed
++REGION_52 = 364  # reviewed
++REGION_53 = 371  # reviewed
++REGION_54 = 378  # reviewed
++REGION_55 = 385  # reviewed
++REGION_56 = 392  # reviewed
++REGION_57 = 399  # reviewed
++REGION_58 = 406  # reviewed
++REGION_59 = 413  # reviewed
++REGION_60 = 420  # reviewed
++REGION_61 = 427  # reviewed
++REGION_62 = 434  # reviewed
++REGION_63 = 441  # reviewed
++REGION_64 = 448  # reviewed
++REGION_65 = 455  # reviewed
++REGION_66 = 462  # reviewed
++REGION_67 = 469  # reviewed
++REGION_68 = 476  # reviewed
++REGION_69 = 483  # reviewed
++REGION_70 = 490  # reviewed
++REGION_71 = 497  # reviewed
++REGION_72 = 504  # reviewed
++REGION_73 = 511  # reviewed
++REGION_74 = 518  # reviewed
++REGION_75 = 525  # reviewed
++REGION_76 = 532  # reviewed
++REGION_77 = 539  # reviewed
++REGION_78 = 546  # reviewed
++REGION_79 = 553  # reviewed
++REGION_80 = 560  # reviewed
++REGION_81 = 567  # reviewed
++REGION_82 = 574  # reviewed
++REGION_83 = 581  # reviewed
++REGION_84 = 588  # reviewed
++REGION_85 = 595  # reviewed
++REGION_86 = 602  # reviewed
++REGION_87 = 609  # reviewed
++REGION_88 = 616  # reviewed
++REGION_89 = 623  # reviewed
+diff --git a/src/old_auth.py b/src/old_auth.py
+deleted file mode 100644
+index 5504a4b..0000000
+--- a/src/old_auth.py
++++ /dev/null
+@@ -1,2 +0,0 @@
+-def check(token):
+-    return token == 'x'
+diff --git a/src/retry.py b/src/retry.py
+index 6a1f866..dc64efe 100644
+--- a/src/retry.py
++++ b/src/retry.py
+@@ -1,6 +1,6 @@
+ def wait(n):
+-    return min(2 ** n, 30)
++    return min(2 ** n, 45)
+ 
+ 
+ def should_retry(code):
+-    return code in (502, 503)
++    return code in (429, 502, 503)

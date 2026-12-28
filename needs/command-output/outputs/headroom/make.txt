@@ -1,0 +1,35 @@
+main.c: In function 'main':
+main.c:145:12: warning: format '%d' expects argument of type 'int', but argument 2 has type 'long int' [-Wformat=]
+  145 |   printf("%d\n", total);
+      |           ~^     ~~~~~
+      |            |     |
+      |            int   long int
+      |           %ld
+mod_audio.c: In function 'mod_audio_0':
+mod_audio.c:1:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_audio_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                    ^
+mod_audio.c:1:50: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_audio_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                  ^~~~~~~
+mod_audio.c: In function 'mod_audio_1':
+    5 | int mod_audio_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                  ^~~~~~~
+mod_video.c: In function 'mod_video_0':
+mod_video.c:1:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_video_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                    ^
+mod_video.c:1:50: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_video_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                  ^~~~~~~
+mod_video.c: In function 'mod_video_1':
+      |                                               ^~~~~~~
+/usr/bin/ld: main.o: in function `main':
+main.c:(.text+0x33): undefined reference to `crc32_update'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:5: player] Error 1
+gcc -Wall -Wextra -O1 -c main.c -o main.o
+gcc -Wall -Wextra -O1 -c mod_audio.c -o mod_audio.o
+gcc -Wall -Wextra -O1 -c mod_video.c -o mod_video.o
+[197 lines omitted: 56 WARN]
+[230 lines compressed to 33. Retrieve more: hash=e60686c7715c35796ab1dc01]

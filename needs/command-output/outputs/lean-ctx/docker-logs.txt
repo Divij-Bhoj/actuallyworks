@@ -1,0 +1,7 @@
+[BLOCKED — DO NOT RETRY] 'docker' is not in the shell allowlist. This is a permanent restriction, not a transient error.
+Fix (additive, keeps the defaults): run  lean-ctx allow docker
+Config in effect: /root/.config/lean-ctx/config.toml
+Or disable the allowlist entirely: set  shell_allowlist = []
+Or turn off all shell gating (you own the risk): set  shell_security = "off"  in that file — compression still applies.
+Do NOT reroute through ctx_execute(language="shell"): both tools enforce the same policy. Allow the command explicitly or change shell_security deliberately.
+lean-ctx: command blocked by shell allowlist. To allow it, run `lean-ctx allow <cmd>` in your own terminal (or set shell_security = "warn" in your config.toml).

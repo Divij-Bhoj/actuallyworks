@@ -1,0 +1,6 @@
+failures:
+
+---- ledger::tests::balances_after_transfer stdout ----
+
+thread 'ledger::tests::balances_after_transfer' (2576) panicked at src/ledger.rs:74:9:
+assertion `left == right` failed: ledger drif (unchanged)

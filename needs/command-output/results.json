@@ -1,0 +1,753 @@
+{
+ "need": "command-output",
+ "title": "Shorter command output for coding agents",
+ "short": "shrink command output for coding agents",
+ "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
+ "order": 2,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+ "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
+ "limits": [
+  "Eight outputs of a few hundred lines. Longer logs save more.",
+  "A stand-in command replays the recording, so a tool that asks the real command for a different format gets the recorded one. git is the real git.",
+  "Several tools keep the full output on disk and tell the agent how to fetch it. A fact that needs a second command counts as not kept here.",
+  "Tokens are counted with OpenAI's public o200k_base tokenizer. Other models count a little differently."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "facts",
+   "label": "Planted facts kept",
+   "about": "Error codes, line numbers and names still visible in the output"
+  },
+  {
+   "id": "saved",
+   "label": "Tokens saved",
+   "about": "Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it",
+   "unit": "%"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "safe",
+   "label": "saving tokens while keeping at least 38 of 40 facts",
+   "require": {
+    "facts": 0.95
+   },
+   "most": "saved",
+   "winner": "headroom",
+   "tied": [],
+   "because": "31.9% tokens saved; next was tokenfold at 12.9%"
+  },
+  {
+   "id": "facts",
+   "label": "keeping every fact",
+   "most": "facts",
+   "winner": null,
+   "tied": [
+    "headroom",
+    "tokenfold"
+   ],
+   "because": "2 tools were too close to separate"
+  }
+ ],
+ "most_starred": {
+  "tool": "rtk",
+  "stars": 91446,
+  "won": false,
+  "tied": false,
+  "how": "87.5% on planted facts kept"
+ },
+ "tools": [
+  {
+   "id": "rtk",
+   "name": "rtk",
+   "repo": "rtk-ai/rtk",
+   "version": "1.4.0",
+   "stars": 91446,
+   "about": "",
+   "install": "https://github.com/rtk-ai/rtk/releases",
+   "command": "rtk $CMD > \"$OUT\" 2>&1 || true",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on git-diff",
+   "scores": {
+    "facts": {
+     "value": 35,
+     "of": 40
+    },
+    "saved": {
+     "value": 32.1,
+     "of": 100
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "8e0319d7694a2353",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 254,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 187,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 989,
+      "kept": "5/5",
+      "lost": []
+     },
+     "tsc": {
+      "before": 394,
+      "after": 461,
+      "kept": "5/5",
+      "lost": []
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 967,
+      "kept": "5/5",
+      "lost": []
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 41,
+      "kept": "0/5",
+      "lost": [
+       "91 + /var/lib/data",
+       "5032 + c0ffee51ab7e",
+       "payments.py + 317",
+       "declined_by_issuer_51",
+       "0047_add_region"
+      ]
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 1345,
+      "kept": "5/5",
+      "lost": []
+     },
+     "make": {
+      "before": 4506,
+      "after": 4506,
+      "kept": "5/5",
+      "lost": []
+     }
+    }
+   }
+  },
+  {
+   "id": "headroom",
+   "name": "headroom",
+   "repo": "headroomlabs-ai/headroom",
+   "version": "0.46.0",
+   "stars": 82685,
+   "about": "",
+   "install": "pip install headroom-ai",
+   "command": "import subprocess; from headroom import compress\ncmd = os.environ.get(\"CMD\") or open(os.environ[\"AW_CASE\"] + \"/cmd\").read()\nr = subprocess.run(cmd, shell=True, capture_output=True, text=True); raw = r.stderr + r.stdout\nmsgs = [{\"role\": \"user\", \"content\": \"Run \" + cmd + \" and fix what is wrong.\"},\n        {\"role\": \"assistant\", \"content\": None, \"tool_calls\": [{\"id\": \"c1\", \"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": '{\"command\": \"%s\"}' % cmd}}]},\n        {\"role\": \"tool\", \"tool_call_id\": \"c1\", \"content\": raw}]\nopen(OUT, \"w\").write(compress(msgs, model=\"gpt-4o\").messages[-1][\"content\"])\n",
+   "tuned": false,
+   "note": "Used as a library, with the output passed in as a tool message, as its quick start shows.",
+   "caveats": [],
+   "status": "failed on git-diff",
+   "scores": {
+    "facts": {
+     "value": 38,
+     "of": 40
+    },
+    "saved": {
+     "value": 31.9,
+     "of": 100
+    }
+   },
+   "seconds": 0.2,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "b44cb706dfcfd0db",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 624,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 658,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 314,
+      "kept": "4/5",
+      "lost": [
+       "unused_13"
+      ]
+     },
+     "tsc": {
+      "before": 394,
+      "after": 394,
+      "kept": "5/5",
+      "lost": []
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 979,
+      "kept": "5/5",
+      "lost": []
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 993,
+      "kept": "5/5",
+      "lost": []
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 2061,
+      "kept": "5/5",
+      "lost": []
+     },
+     "make": {
+      "before": 4506,
+      "after": 585,
+      "kept": "4/5",
+      "lost": [
+       "spare_4 + mod_net"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lean-ctx",
+   "name": "LeanCTX",
+   "repo": "yvgude/lean-ctx",
+   "version": "3.12.30",
+   "stars": 4103,
+   "about": "",
+   "install": "npm install lean-ctx-bin",
+   "command": "lean-ctx -c \"$CMD\" > \"$OUT\" 2>&1 || true",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on docker-logs, git-diff",
+   "scores": {
+    "facts": {
+     "value": 35,
+     "of": 40
+    },
+    "saved": {
+     "value": 12.4,
+     "of": 100
+    }
+   },
+   "seconds": 0.06,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "14f20181a516225d",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 624,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 658,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 1044,
+      "kept": "5/5",
+      "lost": []
+     },
+     "tsc": {
+      "before": 394,
+      "after": 394,
+      "kept": "5/5",
+      "lost": []
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 979,
+      "kept": "5/5",
+      "lost": []
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 178,
+      "kept": "0/5",
+      "lost": [
+       "91 + /var/lib/data",
+       "5032 + c0ffee51ab7e",
+       "payments.py + 317",
+       "declined_by_issuer_51",
+       "0047_add_region"
+      ]
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 2135,
+      "kept": "5/5",
+      "lost": []
+     },
+     "make": {
+      "before": 4506,
+      "after": 4506,
+      "kept": "5/5",
+      "lost": []
+     }
+    }
+   }
+  },
+  {
+   "id": "tokenfold",
+   "name": "tokenfold",
+   "repo": "snchimata/tokenfold",
+   "version": "0.7.0",
+   "stars": 925,
+   "about": "",
+   "install": "npm install tokenfold",
+   "command": "($CMD > /tmp/raw.txt 2>&1 || true); tokenfold compress /tmp/raw.txt --format text > \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on git-diff",
+   "scores": {
+    "facts": {
+     "value": 38,
+     "of": 40
+    },
+    "saved": {
+     "value": 12.9,
+     "of": 100
+    }
+   },
+   "seconds": 0.19,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "4f738cf706586f56",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 624,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 658,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 769,
+      "kept": "4/5",
+      "lost": [
+       "unused_13"
+      ]
+     },
+     "tsc": {
+      "before": 394,
+      "after": 394,
+      "kept": "5/5",
+      "lost": []
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 979,
+      "kept": "5/5",
+      "lost": []
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 18778,
+      "kept": "5/5",
+      "lost": []
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 1603,
+      "kept": "5/5",
+      "lost": []
+     },
+     "make": {
+      "before": 4506,
+      "after": 2174,
+      "kept": "4/5",
+      "lost": [
+       "spare_4 + mod_net"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ztk",
+   "name": "ztk",
+   "repo": "codejunkie99/ztk",
+   "version": "0.3.1",
+   "stars": 216,
+   "about": "",
+   "install": "https://github.com/codejunkie99/ztk/releases",
+   "command": "ztk run $CMD > \"$OUT\" 2>&1 || true",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on git-diff",
+   "scores": {
+    "facts": {
+     "value": 13,
+     "of": 40
+    },
+    "saved": {
+     "value": 63.3,
+     "of": 100
+    }
+   },
+   "seconds": 0.02,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "0719cb9645880860",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 20,
+      "kept": "1/5",
+      "lost": [
+       "1049 + 1050",
+       "KeyError + sku-7731",
+       "test_billing.py + 38",
+       "test_refund_negative + -10"
+      ]
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 56,
+      "kept": "2/5",
+      "lost": [
+       "7714 + 7741",
+       "finds_archived_account",
+       "account 5150 missing from archive"
+      ]
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 5,
+      "kept": "0/5",
+      "lost": [
+       "E0308 + 121",
+       "u16 + u64",
+       "E0425 + flush_socket",
+       "wire.rs + 126",
+       "unused_13"
+      ]
+     },
+     "tsc": {
+      "before": 394,
+      "after": 70,
+      "kept": "0/5",
+      "lost": [
+       "session.ts + 215",
+       "TS2345",
+       "TS2307 + ./nowhere",
+       "quantity + TS2339",
+       "router.ts + TS18048"
+      ]
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 979,
+      "kept": "0/5",
+      "lost": [
+       "coupon expires at midnight",
+       "2026-03-29T01:00 + 2026-03-29T00:00",
+       "stock never goes below zero",
+       "RangeError + -6418",
+       "store.test.js + 89"
+      ]
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 18778,
+      "kept": "5/5",
+      "lost": []
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 1289,
+      "kept": "5/5",
+      "lost": []
+     },
+     "make": {
+      "before": 4506,
+      "after": 163,
+      "kept": "0/5",
+      "lost": [
+       "crc32_update",
+       "undefined reference",
+       "main.c + 145",
+       "-Wformat",
+       "spare_4 + mod_net"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tokf",
+   "name": "tokf",
+   "repo": "mpecan/tokf",
+   "version": "0.2.55",
+   "stars": 206,
+   "about": "",
+   "install": "cargo install tokf",
+   "command": "tokf run $CMD > \"$OUT\" 2>&1 || true",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "install failed",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "0e342bda0831cbf1",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "chop",
+   "name": "chop",
+   "repo": "AgusRdz/chop",
+   "version": "1.39.6",
+   "stars": 50,
+   "about": "",
+   "install": "https://github.com/AgusRdz/chop/releases",
+   "command": "chop $CMD > \"$OUT\" 2>&1 || true",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on git-diff",
+   "scores": {
+    "facts": {
+     "value": 37,
+     "of": 40
+    },
+    "saved": {
+     "value": 13.9,
+     "of": 100
+    }
+   },
+   "seconds": 0.02,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "23c03783d38f7856",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 624,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 658,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 1044,
+      "kept": "5/5",
+      "lost": []
+     },
+     "tsc": {
+      "before": 394,
+      "after": 346,
+      "kept": "2/5",
+      "lost": [
+       "TS2345",
+       "TS2307 + ./nowhere",
+       "quantity + TS2339"
+      ]
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 979,
+      "kept": "5/5",
+      "lost": []
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 192,
+      "kept": "5/5",
+      "lost": []
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 2135,
+      "kept": "5/5",
+      "lost": []
+     },
+     "make": {
+      "before": 4506,
+      "after": 4506,
+      "kept": "5/5",
+      "lost": []
+     }
+    }
+   }
+  },
+  {
+   "id": "logstrip",
+   "name": "logstrip",
+   "repo": "mrwogu/logstrip",
+   "version": "2.0.0",
+   "stars": 8,
+   "about": "",
+   "install": "npm install logstrip",
+   "command": "($CMD 2>&1 || true) | logstrip > \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on git-diff",
+   "scores": {
+    "facts": {
+     "value": 28,
+     "of": 40
+    },
+    "saved": {
+     "value": 58.6,
+     "of": 100
+    }
+   },
+   "seconds": 0.13,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "inputs_hash": "cc98822b21cd57dc",
+   "tool_hash": "b920b5018a18bf05",
+   "check_hash": "b9ed1e9b29681620",
+   "too_big": [],
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 335,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 265,
+      "kept": "4/5",
+      "lost": [
+       "account 5150 missing from archive"
+      ]
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 175,
+      "kept": "5/5",
+      "lost": []
+     },
+     "tsc": {
+      "before": 394,
+      "after": 394,
+      "kept": "5/5",
+      "lost": []
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 176,
+      "kept": "4/5",
+      "lost": [
+       "store.test.js + 89"
+      ]
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 91,
+      "kept": "3/5",
+      "lost": [
+       "91 + /var/lib/data",
+       "payments.py + 317"
+      ]
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 2135,
+      "kept": "0/5",
+      "lost": [
+       "LIMIT_41 + 9000",
+       "429",
+       "45",
+       "8443",
+       "old_auth.py"
+      ]
+     },
+     "make": {
+      "before": 4506,
+      "after": 107,
+      "kept": "2/5",
+      "lost": [
+       "main.c + 145",
+       "-Wformat",
+       "spare_4 + mod_net"
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "Tools that change how a model writes",
+   "why": "Their effect can't be measured without paid model runs.",
+   "stars": null
+  },
+  {
+   "name": "RTK pipelines, Headroom proxy, LeanCTX memory",
+   "why": "Extra features that need a live agent session. Only the shrinking of command output is compared here.",
+   "stars": null
+  }
+ ]
+}

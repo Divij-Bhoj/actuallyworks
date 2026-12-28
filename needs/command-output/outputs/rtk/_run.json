@@ -1,0 +1,43 @@
+{
+ "need": "command-output",
+ "tool": "rtk",
+ "version": "1.4.0",
+ "inputs_hash": "cc98822b21cd57dc",
+ "tool_hash": "8e0319d7694a2353",
+ "status": "failed on git-diff",
+ "cases": {
+  "cargo-build": {
+   "seconds": 0.033,
+   "exit": 0
+  },
+  "cargo-test": {
+   "seconds": 0.031,
+   "exit": 0
+  },
+  "docker-logs": {
+   "seconds": 0.029,
+   "exit": 0
+  },
+  "git-diff": {
+   "seconds": 0.041,
+   "exit": 1
+  },
+  "make": {
+   "seconds": 0.051,
+   "exit": 0
+  },
+  "npm-test": {
+   "seconds": 0.025,
+   "exit": 0
+  },
+  "pytest": {
+   "seconds": 0.035,
+   "exit": 0
+  },
+  "tsc": {
+   "seconds": 0.032,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

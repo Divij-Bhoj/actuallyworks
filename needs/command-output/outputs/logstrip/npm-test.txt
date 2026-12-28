@@ -1,0 +1,16 @@
+✖ failing tests:
+test at test/store.test.js:88:1
+✖ coupon expires at midnight (1.7ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  + '2026-03-29T01:00'
+  - '2026-03-29T00:00'
+                 ^
+      at TestContext.<anonymous> (file:///home/dev/app/test/store.test.js:[NN]:[NN])
+      at Test.runInAsyncScope (node:async_hooks:[NN]:[NN])
+[... hidden internal library frames ...]
+  }
+test at test/store.test.js:91:1
+✖ stock never goes below zero (1.7ms)
+  RangeError: stock went negative: -6418
+[... 3 lines repeated from above ...]

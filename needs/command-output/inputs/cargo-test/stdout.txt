@@ -1,0 +1,69 @@
+
+running 44 tests
+test ledger::tests::balances_after_transfer ... FAILED
+test ledger::tests::finds_archived_account ... FAILED
+test tests::index_empty ... ok
+test tests::index_many ... ok
+test tests::index_nested ... ok
+test tests::index_reversed ... ok
+test tests::index_single ... ok
+test tests::index_sorted ... ok
+test tests::index_unicode ... ok
+test tests::merge_empty ... ok
+test tests::merge_many ... ok
+test tests::merge_nested ... ok
+test tests::merge_reversed ... ok
+test tests::merge_single ... ok
+test tests::merge_sorted ... ok
+test tests::merge_unicode ... ok
+test tests::parse_empty ... ok
+test tests::parse_many ... ok
+test tests::parse_nested ... ok
+test tests::parse_reversed ... ok
+test tests::parse_single ... ok
+test tests::parse_sorted ... ok
+test tests::parse_unicode ... ok
+test tests::queue_empty ... ok
+test tests::queue_many ... ok
+test tests::queue_nested ... ok
+test tests::queue_reversed ... ok
+test tests::queue_single ... ok
+test tests::queue_sorted ... ok
+test tests::queue_unicode ... ok
+test tests::round_empty ... ok
+test tests::round_many ... ok
+test tests::round_nested ... ok
+test tests::round_reversed ... ok
+test tests::round_single ... ok
+test tests::round_sorted ... ok
+test tests::round_unicode ... ok
+test tests::split_empty ... ok
+test tests::split_many ... ok
+test tests::split_nested ... ok
+test tests::split_reversed ... ok
+test tests::split_single ... ok
+test tests::split_sorted ... ok
+test tests::split_unicode ... ok
+
+failures:
+
+---- ledger::tests::balances_after_transfer stdout ----
+
+thread 'ledger::tests::balances_after_transfer' (2576) panicked at src/ledger.rs:74:9:
+assertion `left == right` failed: ledger drifted after transfer
+  left: 7714
+ right: 7741
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- ledger::tests::finds_archived_account stdout ----
+
+thread 'ledger::tests::finds_archived_account' (2577) panicked at src/ledger.rs:78:29:
+account 5150 missing from archive
+
+
+failures:
+    ledger::tests::balances_after_transfer
+    ledger::tests::finds_archived_account
+
+test result: FAILED. 42 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+

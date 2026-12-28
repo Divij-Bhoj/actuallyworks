@@ -1,0 +1,43 @@
+{
+ "need": "command-output",
+ "tool": "chop",
+ "version": "1.39.6",
+ "inputs_hash": "cc98822b21cd57dc",
+ "tool_hash": "23c03783d38f7856",
+ "status": "failed on git-diff",
+ "cases": {
+  "cargo-build": {
+   "seconds": 0.021,
+   "exit": 0
+  },
+  "cargo-test": {
+   "seconds": 0.02,
+   "exit": 0
+  },
+  "docker-logs": {
+   "seconds": 0.03,
+   "exit": 0
+  },
+  "git-diff": {
+   "seconds": 0.035,
+   "exit": 1
+  },
+  "make": {
+   "seconds": 0.021,
+   "exit": 0
+  },
+  "npm-test": {
+   "seconds": 0.02,
+   "exit": 0
+  },
+  "pytest": {
+   "seconds": 0.021,
+   "exit": 0
+  },
+  "tsc": {
+   "seconds": 0.02,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

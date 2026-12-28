@@ -1,0 +1,96 @@
+
+> storefront@2.6.0 test
+> node --test --test-reporter=spec
+
+✔ cart starts empty (1.7ms)
+✔ cart adds one (1.7ms)
+✔ cart adds many (1.7ms)
+✔ cart removes (1.7ms)
+✔ cart rejects bad input (1.7ms)
+✔ cart survives reload (1.7ms)
+✔ cart formats price (1.7ms)
+✔ cart ignores case (1.7ms)
+✔ cart sorts (1.7ms)
+✔ coupon starts empty (1.7ms)
+✔ coupon adds one (1.7ms)
+✔ coupon adds many (1.7ms)
+✔ coupon removes (1.7ms)
+✔ coupon rejects bad input (1.7ms)
+✔ coupon survives reload (1.7ms)
+✔ coupon formats price (1.7ms)
+✔ coupon ignores case (1.7ms)
+✔ coupon sorts (1.7ms)
+✔ tax starts empty (1.7ms)
+✔ tax adds one (1.7ms)
+✔ tax adds many (1.7ms)
+✔ tax removes (1.7ms)
+✔ tax rejects bad input (1.7ms)
+✔ tax survives reload (1.7ms)
+✔ tax formats price (1.7ms)
+✔ tax ignores case (1.7ms)
+✔ tax sorts (1.7ms)
+✔ address starts empty (1.7ms)
+✔ address adds one (1.7ms)
+✔ address adds many (1.7ms)
+✔ address removes (1.7ms)
+✔ address rejects bad input (1.7ms)
+✔ address survives reload (1.7ms)
+✔ address formats price (1.7ms)
+✔ address ignores case (1.7ms)
+✔ address sorts (1.7ms)
+✔ stock starts empty (1.7ms)
+✔ stock adds one (1.7ms)
+✔ stock adds many (1.7ms)
+✔ stock removes (1.7ms)
+✔ stock rejects bad input (1.7ms)
+✔ stock survives reload (1.7ms)
+✔ stock formats price (1.7ms)
+✔ stock ignores case (1.7ms)
+✔ stock sorts (1.7ms)
+✖ coupon expires at midnight (1.7ms)
+✖ stock never goes below zero (1.7ms)
+ℹ tests 47
+ℹ suites 0
+ℹ pass 45
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1.7
+
+✖ failing tests:
+
+test at test/store.test.js:88:1
+✖ coupon expires at midnight (1.7ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '2026-03-29T01:00'
+  - '2026-03-29T00:00'
+                 ^
+  
+      at TestContext.<anonymous> (file:///home/dev/app/test/store.test.js:89:10)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1047:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+      at Test.postRun (node:internal/test_runner/test:1173:19)
+      at Test.run (node:internal/test_runner/test:1101:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '2026-03-29T01:00',
+    expected: '2026-03-29T00:00',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/store.test.js:91:1
+✖ stock never goes below zero (1.7ms)
+  RangeError: stock went negative: -6418
+      at TestContext.<anonymous> (file:///home/dev/app/test/store.test.js:93:23)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1047:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+      at Test.postRun (node:internal/test_runner/test:1173:19)
+      at Test.run (node:internal/test_runner/test:1101:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7)

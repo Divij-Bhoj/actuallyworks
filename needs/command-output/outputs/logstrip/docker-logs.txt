@@ -1,0 +1,7 @@
+[TIME] ERROR payment upstream timed out after 5032 ms request_id=c0ffee51ab7e
+[TIME] ERROR unhandled exception
+Traceback (most recent call last):
+  File "/srv/app/payments.py", line [NN], in charge
+    raise GatewayError(code)
+app.errors.GatewayError: declined_by_issuer_51
+[TIME] WARN  schema migration 0047_add_region skipped: lock held

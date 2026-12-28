@@ -1,0 +1,1 @@
+6c95b299e85d4dbec7fb6f04667aaa54e3733d2ac9af55eafb4c8c125bd32bcb  ztk-x86_64-linux-musl.tar.gz

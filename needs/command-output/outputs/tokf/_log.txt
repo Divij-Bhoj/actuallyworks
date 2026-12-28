@@ -1,0 +1,81 @@
+$ docker build  (150s, exit 1)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 556B done
+#1 DONE 0.0s
+
+#2 [auth] library/rust:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/rust:1-slim-trixie
+#3 DONE 0.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 2.28kB done
+#5 DONE 0.0s
+
+#6 [1/7] FROM docker.io/library/rust:1-slim-trixie@sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e
+#6 resolve docker.io/library/rust:1-slim-trixie@sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e done
+#6 sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e 9.07kB / 9.07kB done
+#6 sha256:997d77b94b731f0a9fb2ece9f9f7619dd524f7239b141e6d5d6b39ef1b218a1b 1.36kB / 1.36kB done
+#6 sha256:d7903ec3881ab71dc435dd2d7aaf107767dae67984f8b79af6aaf8df66efb9a4 3.46kB / 3.46kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 0B / 299.50MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 10.49MB / 29.93MB 0.2s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 16.78MB / 299.50MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 124.78MB / 299.50MB 0.4s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 178.26MB / 299.50MB 0.5s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.5s done
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 282.07MB / 299.50MB 0.7s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 0.8s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.7s done
+#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 3.6s done
+#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 3.7s done
+#6 DONE 7.8s
+
+#7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git pkg-config libssl-dev >/dev/null
+#7 8.375 debconf: unable to initialize frontend: Dialog
+#7 8.375 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 8.375 debconf: falling back to frontend: Readline
+#7 8.375 debconf: unable to initialize frontend: Readline
+#7 8.375 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 38.)
+#7 8.375 debconf: falling back to frontend: Teletype
+#7 8.379 debconf: unable to initialize frontend: Teletype
+#7 8.379 debconf: (This frontend requires a controlling tty.)
+#7 8.379 debconf: falling back to frontend: Noninteractive
+#7 DONE 11.9s
+
+#8 [3/7] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [4/7] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [5/7] RUN cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -3 | tee /installed.txt
+#10 128.3 warning: build failed, waiting for other jobs to finish...
+#10 128.3 error: failed to compile `tokf v0.2.55`, intermediate artifacts can be found at `/tmp/cargo-installtW6jjZ`.
+#10 128.3 To reuse those artifacts with a future compilation, set the environment variable `CARGO_BUILD_BUILD_DIR` to that path.
+#10 ERROR: process "/bin/bash -euo pipefail -c cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -3 | tee /installed.txt" did not complete successfully: exit code: 101
+------
+ > [5/7] RUN cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -3 | tee /installed.txt:
+128.3 warning: build failed, waiting for other jobs to finish...
+128.3 error: failed to compile `tokf v0.2.55`, intermediate artifacts can be found at `/tmp/cargo-installtW6jjZ`.
+128.3 To reuse those artifacts with a future compilation, set the environment variable `CARGO_BUILD_BUILD_DIR` to that path.
+------
+Dockerfile:7
+--------------------
+   5 |     WORKDIR /app
+   6 |     COPY adapter/ /adapter/
+   7 | >>> RUN cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -3 | tee /installed.txt
+   8 |     COPY setup.sh /setup.sh
+   9 |     COPY harness/ /harness/
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/bash -euo pipefail -c cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -3 | tee /installed.txt" did not complete successfully: exit code: 101

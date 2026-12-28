@@ -1,0 +1,58 @@
+================================================= test session starts ==================================================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/dev/app
+collected 64 items
+
+tests/test_billing.py FF.F                                                                                       [  6%]
+tests/test_catalog.py ............                                                                               [ 25%]
+tests/test_orders.py ............                                                                                [ 43%]
+tests/test_search.py ............                                                                                [ 62%]
+tests/test_shipping.py ............                                                                              [ 81%]
+tests/test_users.py ............                                                                                 [100%]
+
+======================================================= FAILURES =======================================================
+_________________________________________________ test_refund_rounding _________________________________________________
+
+    def test_refund_rounding():
+        amount = refund(cents=2099, share=0.5)
+>       assert amount == 1050
+E       assert 1049 == 1050
+
+tests/test_billing.py:38: AssertionError
+______________________________________________ test_price_of_unknown_item ______________________________________________
+
+    def test_price_of_unknown_item():
+>       assert price_of("sku-7731") is None
+               ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_billing.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+sku = 'sku-7731'
+
+    def price_of(sku):
+>       return PRICES[sku]
+               ^^^^^^^^^^^
+E       KeyError: 'sku-7731'
+
+app/billing.py:9: KeyError
+_________________________________________________ test_refund_negative _________________________________________________
+
+    def test_refund_negative():
+>       assert refund(cents=-10, share=1) == 0
+E       assert -10 == 0
+E        +  where -10 = refund(cents=-10, share=1)
+
+tests/test_billing.py:51: AssertionError
+=================================================== warnings summary ===================================================
+tests/test_billing.py::test_refund_zero
+  /home/dev/app/tests/test_billing.py:46: DeprecationWarning: refund() will need a currency from version 9.4
+    warnings.warn("refund() will need a currency from version 9.4", DeprecationWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================================== short test summary info ================================================
+FAILED tests/test_billing.py::test_refund_rounding - assert 1049 == 1050
+FAILED tests/test_billing.py::test_price_of_unknown_item - KeyError: 'sku-7731'
+FAILED tests/test_billing.py::test_refund_negative - assert -10 == 0
+ +  where -10 = refund(cents=-10, share=1)
+======================================= 3 failed, 61 passed, 1 warning in 0.42s ========================================

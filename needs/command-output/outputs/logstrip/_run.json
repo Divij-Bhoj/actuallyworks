@@ -1,0 +1,43 @@
+{
+ "need": "command-output",
+ "tool": "logstrip",
+ "version": "2.0.0",
+ "inputs_hash": "cc98822b21cd57dc",
+ "tool_hash": "b920b5018a18bf05",
+ "status": "failed on git-diff",
+ "cases": {
+  "cargo-build": {
+   "seconds": 0.133,
+   "exit": 0
+  },
+  "cargo-test": {
+   "seconds": 0.127,
+   "exit": 0
+  },
+  "docker-logs": {
+   "seconds": 0.121,
+   "exit": 0
+  },
+  "git-diff": {
+   "seconds": 0.145,
+   "exit": 1
+  },
+  "make": {
+   "seconds": 0.158,
+   "exit": 0
+  },
+  "npm-test": {
+   "seconds": 0.141,
+   "exit": 0
+  },
+  "pytest": {
+   "seconds": 0.13,
+   "exit": 0
+  },
+  "tsc": {
+   "seconds": 0.119,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

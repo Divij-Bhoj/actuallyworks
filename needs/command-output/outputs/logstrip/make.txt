@@ -1,0 +1,6 @@
+    5 | int mod_ui_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+/usr/bin/ld: main.o: in function `main':
+main.c:(.text+0x33): undefined reference to `crc32_update'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:5: player] Error 1
+gcc -Wall -Wextra -O1 -c main.c -o main.o

@@ -1,0 +1,97 @@
+$ docker build  (13s, exit 0)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 826B done
+#1 DONE 0.0s
+
+#2 [auth] library/debian:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/debian:trixie-slim
+#3 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 2.28kB done
+#5 DONE 0.0s
+
+#6 [1/8] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
+#6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 done
+#6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
+#6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
+#6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.1s done
+#6 DONE 1.4s
+
+#7 [2/8] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git >/dev/null
+#7 3.025 debconf: unable to initialize frontend: Dialog
+#7 3.025 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 3.025 debconf: falling back to frontend: Readline
+#7 3.026 debconf: unable to initialize frontend: Readline
+#7 3.026 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
+#7 3.026 debconf: falling back to frontend: Teletype
+#7 3.031 debconf: unable to initialize frontend: Teletype
+#7 3.031 debconf: (This frontend requires a controlling tty.)
+#7 3.031 debconf: falling back to frontend: Noninteractive
+#7 DONE 8.9s
+
+#8 [3/8] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [4/8] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [5/8] RUN mkdir -p /opt/tool && cd /opt/tool && curl -fsSL --retry 3 -o 'ztk-x86_64-linux-musl.tar.gz' 'https://github.com/codejunkie99/ztk/releases/download/v0.3.1/ztk-x86_64-linux-musl.tar.gz' && sha256sum 'ztk-x86_64-linux-musl.tar.gz' | tee /installed.txt
+#10 0.322 6c95b299e85d4dbec7fb6f04667aaa54e3733d2ac9af55eafb4c8c125bd32bcb  ztk-x86_64-linux-musl.tar.gz
+#10 DONE 0.3s
+
+#11 [6/8] RUN cd /opt/tool && tar xzf 'ztk-x86_64-linux-musl.tar.gz' && find . -type f -perm -u+x ! -name '*.so*' -exec ln -sf "$PWD/{}" /usr/local/bin/ ;
+#11 0.196 tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+#11 DONE 0.2s
+
+#12 [7/8] COPY setup.sh /setup.sh
+#12 DONE 0.0s
+
+#13 [8/8] COPY harness/ /harness/
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 1.6s done
+#14 writing image sha256:b88458ba3b3663b9dcc814fb90bc667d9cecf9e6a960726bfc38776c753c7ae8 done
+#14 naming to docker.io/library/aw-command-output-ztk done
+#14 DONE 1.6s
+
+$ docker run --network none  (exit 1)
+chmod: changing permissions of '/out': Operation not permitted
+
+--- cargo-build
+stand-in called as: cargo build
+
+--- cargo-test
+stand-in called as: cargo test
+
+--- docker-logs
+stand-in called as: docker logs api
+
+--- git-diff
+
+--- make
+stand-in called as: make 
+
+--- npm-test
+stand-in called as: npm test
+
+--- pytest
+stand-in called as: pytest 
+
+--- tsc
+stand-in called as: tsc --noEmit

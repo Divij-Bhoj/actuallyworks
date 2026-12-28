@@ -1,0 +1,25 @@
+Pytest: 61 passed, 3 failed in 0.42s
+
+Failures:
+1. [FAIL] test_refund_rounding
+     >       assert amount == 1050
+     E       assert 1049 == 1050
+     tests/test_billing.py:38: AssertionError
+
+2. [FAIL] test_price_of_unknown_item
+     tests/test_billing.py:42:
+     E       KeyError: 'sku-7731'
+     app/billing.py:9: KeyError
+
+3. [FAIL] test_refund_negative
+     E       assert -10 == 0
+     E        +  where -10 = refund(cents=-10, share=1)
+     tests/test_billing.py:51: AssertionError
+
+4. [FAIL] tests/test_billing.py::test_refund_rounding
+     assert 1049 == 1050
+5. [FAIL] tests/test_billing.py::test_price_of_unknown_item
+     KeyError: 'sku-7731'
+6. [FAIL] tests/test_billing.py::test_refund_negative
+     assert -10 == 0
+[full output: rtk recall e037a2247aedd3b0]

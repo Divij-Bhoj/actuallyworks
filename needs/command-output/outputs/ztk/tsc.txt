@@ -1,0 +1,4 @@
+src/cart.ts: 2 errors
+  src/cart.ts(11,50): error TS2322: Type 'string' is not assignable to type 'number'.
+  src/cart.ts(12,38): error TS18048: 'x.extra' is possibly 'undefined'.
+src/invoice.ts: 2 er (unchanged)

@@ -1,0 +1,26 @@
+   Compiling relay v0.8.0 (/home/dev/app)
+error[E0308]: mismatched types
+   --> src/wire.rs:121:26
+    |
+121 |     let f = Frame { len: n };
+    |                          ^ expected `u16`, found `u64`
+
+error[E0425]: cannot find function `flush_socket` in this scope
+   --> src/wire.rs:126:5
+    |
+126 |     flush_socket(4096);
+    |     ^^^^^^^^^^^^ not found in this scope
+
+warning: unused variable: `unused_0`
+ --> src/util.rs:2:9
+  |
+2 |     let unused_0 = x * 0;
+  |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_0`
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+warning: unused variable: `unused_1`
+ --> src/util.rs:7:9
+For more information about an error, try `rustc --explain E0308`.
+warning: `relay` (bin "relay") generated 14 warnings
+error: could not compile `relay` (bin "relay") due to 2 previous errors; 14 warnings emitted
+[80 lines omitted: 12 WARN]
+[104 lines compressed to 24. Retrieve more: hash=5fd24c4081a64cdbecf9a982]

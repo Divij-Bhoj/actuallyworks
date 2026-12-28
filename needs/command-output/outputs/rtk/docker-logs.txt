@@ -1,0 +1,5 @@
+[docker] Logs for api:
+Log Summary
+   [error] 0 errors (0 unique)
+   [warn] 0 warnings (0 unique)
+   [info] 100 info messages

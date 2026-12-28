@@ -1,0 +1,28 @@
+2026-12-14T09:01:34.111Z INFO  http request method=GET path=/static/app.js status=200 duration_ms=44 request_id=ceb0a3d1863b
+2026-12-14T09:01:35.377Z INFO  http request method=GET path=/api/items status=200 duration_ms=46 request_id=330832b36d01
+2026-12-14T09:01:36.843Z INFO  http request method=GET path=/api/users/me status=200 duration_ms=19 request_id=b6d72dbe5f3d
+2026-12-14T09:01:36.843Z WARN  disk usage at 91 percent on /var/lib/data
+2026-12-14T09:01:37.011Z INFO  http request method=GET path=/api/users/me status=200 duration_ms=37 request_id=0942b6d3e879
+2026-12-14T09:01:38.183Z INFO  http request method=GET path=/api/cart status=200 duration_ms=20 request_id=5882c751459f
+2026-12-14T09:01:39.552Z INFO  http request method=GET path=/static/app.js status=200 duration_ms=35 request_id=ff2e9d4c712e
+2026-12-14T09:03:06.562Z INFO  http request method=GET path=/static/app.js status=200 duration_ms=45 request_id=f491c25e175d
+2026-12-14T09:03:07.046Z INFO  http request method=GET path=/api/users/me status=200 duration_ms=13 request_id=78c562ca815b
+2026-12-14T09:03:08.993Z INFO  http request method=GET path=/api/cart status=200 duration_ms=57 request_id=8abd7eda7522
+2026-12-14T09:03:08.993Z ERROR payment upstream timed out after 5032 ms request_id=c0ffee51ab7e
+2026-12-14T09:03:09.625Z INFO  http request method=GET path=/static/app.js status=200 duration_ms=6 request_id=f1fd6df8d816
+2026-12-14T09:03:09.625Z ERROR unhandled exception
+Traceback (most recent call last):
+  File "/srv/app/payments.py", line 317, in charge
+    raise GatewayError(code)
+app.errors.GatewayError: declined_by_issuer_51
+2026-12-14T09:03:10.506Z INFO  http request method=GET path=/api/users/me status=200 duration_ms=21 request_id=660886d9a0d3
+2026-12-14T09:03:11.612Z INFO  http request method=GET path=/healthz status=200 duration_ms=26 request_id=492687c8d198
+2026-12-14T09:04:59.243Z INFO  http request method=GET path=/healthz status=200 duration_ms=39 request_id=75451d02d941
+2026-12-14T09:05:00.790Z INFO  http request method=GET path=/api/items status=200 duration_ms=57 request_id=d831fddb1598
+2026-12-14T09:05:01.818Z INFO  http request method=GET path=/api/cart status=200 duration_ms=42 request_id=4a5726f21fce
+2026-12-14T09:05:01.818Z WARN  schema migration 0047_add_region skipped: lock held
+2026-12-14T09:05:02.642Z INFO  http request method=GET path=/api/users/me status=200 duration_ms=37 request_id=4c57bfee52c6
+2026-12-14T09:05:03.976Z INFO  http request method=GET path=/healthz status=200 duration_ms=51 request_id=8e3a64673b00
+2026-12-14T09:05:04.682Z INFO  http request method=GET path=/api/items status=200 duration_ms=19 request_id=332f304bd907
+[403 lines omitted: 402 INFO]
+[429 lines compressed to 26. Retrieve more: hash=c61abe87ea2c03288b6c13d6]

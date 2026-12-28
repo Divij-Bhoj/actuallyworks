@@ -1,0 +1,8 @@
+gcc -Wall -Wextra -O1 -c main.c -o main.o
+gcc -Wall -Wextra -O1 -c mod_audio.c -o mod_audio.o
+gcc -Wall -Wextra -O1 -c mod_video.c -o mod_video.o
+gcc -Wall -Wextra -O1 -c mod_input.c -o mod_input.o
+gcc -Wall -Wextra -O1 -c mod_net.c -o mod_net.o
+gcc -Wall -Wextra -O1 -c mod_store.c -o mod_store.o
+gcc -Wall -Wextra -O1 -c mod_ui.c -o mod_ui.o
+gcc -o player main.o mod_audio.o mod_video.o mod_input.o mod_net.o mod_store.o mod_ui.o

@@ -1,0 +1,103 @@
+   Compiling relay v0.8.0 (/home/dev/app)
+error[E0308]: mismatched types
+   --> src/wire.rs:121:26
+    |
+121 |     let f = Frame { len: n };
+    |                          ^ expected `u16`, found `u64`
+
+error[E0425]: cannot find function `flush_socket` in this scope
+   --> src/wire.rs:126:5
+    |
+126 |     flush_socket(4096);
+    |     ^^^^^^^^^^^^ not found in this scope
+
+warning: unused variable: `unused_0`
+ --> src/util.rs:2:9
+  |
+2 |     let unused_0 = x * 0;
+  |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_0`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `unused_1`
+ --> src/util.rs:7:9
+  |
+7 |     let unused_1 = x * 1;
+  |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_1`
+
+warning: unused variable: `unused_2`
+  --> src/util.rs:12:9
+   |
+12 |     let unused_2 = x * 2;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_2`
+
+warning: unused variable: `unused_3`
+  --> src/util.rs:17:9
+   |
+17 |     let unused_3 = x * 3;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_3`
+
+warning: unused variable: `unused_4`
+  --> src/util.rs:22:9
+   |
+22 |     let unused_4 = x * 4;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_4`
+
+warning: unused variable: `unused_5`
+  --> src/util.rs:27:9
+   |
+27 |     let unused_5 = x * 5;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_5`
+
+warning: unused variable: `unused_6`
+  --> src/util.rs:32:9
+   |
+32 |     let unused_6 = x * 6;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_6`
+
+warning: unused variable: `unused_7`
+  --> src/util.rs:37:9
+   |
+37 |     let unused_7 = x * 7;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_7`
+
+warning: unused variable: `unused_8`
+  --> src/util.rs:42:9
+   |
+42 |     let unused_8 = x * 8;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_8`
+
+warning: unused variable: `unused_9`
+  --> src/util.rs:47:9
+   |
+47 |     let unused_9 = x * 9;
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_9`
+
+warning: unused variable: `unused_10`
+  --> src/util.rs:52:9
+   |
+52 |     let unused_10 = x * 10;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_10`
+
+warning: unused variable: `unused_11`
+  --> src/util.rs:57:9
+   |
+57 |     let unused_11 = x * 11;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_11`
+
+warning: unused variable: `unused_12`
+  --> src/util.rs:62:9
+   |
+62 |     let unused_12 = x * 12;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_12`
+
+warning: unused variable: `unused_13`
+  --> src/util.rs:67:9
+   |
+67 |     let unused_13 = x * 13;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_13`
+
+Some errors have detailed explanations: E0308, E0425.
+For more information about an error, try `rustc --explain E0308`.
+warning: `relay` (bin "relay") generated 14 warnings
+error: could not compile `relay` (bin "relay") due to 2 previous errors; 14 warnings emitted
