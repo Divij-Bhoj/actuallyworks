@@ -30,10 +30,10 @@ Star this so you can find it the next time you're choosing a library.
 ## How testing works
 
 1. Every tool gets the same files and its documented default command, at a pinned version.
-2. We make the files, so the right answers are known first.
+2. The right answers are known before any tool runs.
 3. Each tool runs in its own container, with no network after install.
 4. A script scores the output. It must first pass a perfect answer and fail a broken one.
-5. The pick is the tool whose *weakest* score is best. If scores are level, the clearly faster one wins, or nobody does.
+5. The pick is the tool whose *weakest* score is best. If scores are level, a tool twice as fast as the rest wins. Otherwise nobody does.
 
 [The full rules](METHODOLOGY.md). Every test page has the raw outputs and logs.
 
