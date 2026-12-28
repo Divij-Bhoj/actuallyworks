@@ -37,18 +37,19 @@
 
 
        Inspect the results and run npx unimported -u to update ignore lists
-@@ package	”‚ dotenv
-@@ package	”‚ lodash
-@@ package	”‚ moment
-@@ package	”‚ uuid
-@@ package	”‚ axios
-@@ file	”‚ src/cli-entry.ts
-@@ file	”‚ src/helpers/debounce-copy.ts
-@@ file	”‚ src/legacy-csv-writer.ts
-@@ file	”‚ src/old-session-store.ts
-@@ file	”‚ src/orphan-pair-a.ts
-@@ file	”‚ src/orphan-pair-b.ts
-@@ file	”‚ src/public-api.ts
-@@ file	”‚ src/spawn.ts
-@@ file	”‚ src/ui/abandoned-modal.ts
-@@ file	”‚ src/worker-script.ts
+
+@@ package	dotenv
+@@ package	lodash
+@@ package	moment
+@@ package	uuid
+@@ package	axios
+@@ file	src/cli-entry.ts
+@@ file	src/helpers/debounce-copy.ts
+@@ file	src/legacy-csv-writer.ts
+@@ file	src/old-session-store.ts
+@@ file	src/orphan-pair-a.ts
+@@ file	src/orphan-pair-b.ts
+@@ file	src/public-api.ts
+@@ file	src/spawn.ts
+@@ file	src/ui/abandoned-modal.ts
+@@ file	src/worker-script.ts

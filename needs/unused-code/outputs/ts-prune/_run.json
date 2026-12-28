@@ -2,12 +2,12 @@
  "need": "unused-code",
  "tool": "ts-prune",
  "version": "0.10.3",
- "inputs_hash": "9cd855f68b9b14ff",
+ "inputs_hash": "bab1e50a4e793bb6",
  "tool_hash": "6b75edf32522500c",
  "status": "ok",
  "cases": {
   "app": {
-   "seconds": 0.629,
+   "seconds": 0.776,
    "exit": 0
   }
  },

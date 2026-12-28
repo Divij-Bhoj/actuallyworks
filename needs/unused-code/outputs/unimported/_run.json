@@ -2,12 +2,12 @@
  "need": "unused-code",
  "tool": "unimported",
  "version": "1.31.1",
- "inputs_hash": "9cd855f68b9b14ff",
- "tool_hash": "6d34f91bc823c1d5",
+ "inputs_hash": "bab1e50a4e793bb6",
+ "tool_hash": "0697c798471cfd96",
  "status": "ok",
  "cases": {
   "app": {
-   "seconds": 0.682,
+   "seconds": 0.661,
    "exit": 0
   }
  },

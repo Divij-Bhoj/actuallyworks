@@ -2,13 +2,13 @@
  "need": "unused-code",
  "tool": "knip",
  "version": "6.59.0",
- "inputs_hash": "9cd855f68b9b14ff",
+ "inputs_hash": "bab1e50a4e793bb6",
  "tool_hash": "8c1470d8f0ae4b5d",
- "status": "failed on every input",
+ "status": "ok",
  "cases": {
   "app": {
-   "seconds": 0.556,
-   "exit": 1
+   "seconds": 0.531,
+   "exit": 0
   }
  },
  "network": "none"

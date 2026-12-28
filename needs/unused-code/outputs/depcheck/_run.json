@@ -2,12 +2,12 @@
  "need": "unused-code",
  "tool": "depcheck",
  "version": "1.4.7",
- "inputs_hash": "9cd855f68b9b14ff",
+ "inputs_hash": "bab1e50a4e793bb6",
  "tool_hash": "0a012ff5b8865da3",
  "status": "ok",
  "cases": {
   "app": {
-   "seconds": 0.479,
+   "seconds": 0.512,
    "exit": 0
   }
  },
