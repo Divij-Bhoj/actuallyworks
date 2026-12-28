@@ -39,7 +39,14 @@ Star this so you can find it the next time you're choosing a library.
 
 ## Use it
 
-- **Command line:** `npx actuallyworks pdf to markdown`
+- **Command line** (needs Node 18 or newer):
+
+  ```bash
+  git clone --depth 1 https://github.com/Divij-Bhoj/actuallyworks
+  cd actuallyworks
+  node cli/index.js pdf to markdown
+  ```
+
 - **Coding agents:** [SKILL.md](skill/SKILL.md)
 - **Data:** [one JSON file](DATA.md)
 - **Repeat a test** (needs Docker and Python 3): `python3 run.py html-to-markdown`

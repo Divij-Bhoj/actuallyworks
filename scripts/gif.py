@@ -8,7 +8,7 @@ def font(style):
     p = subprocess.run(["fc-match", "-f", "%{file}", f"Liberation Mono:style={style}"], capture_output=True, text=True, check=True).stdout; return ImageFont.truetype(p, SIZE)
 F = {False: font("Regular"), True: font("Bold")}
 INK, DIM, GREEN, BG = "#e9ecef", "#9aa4ae", "#6fd3ab", "#14171a"
-ASK = "npx actuallyworks pdf to markdown"
+ASK = "node cli/index.js pdf to markdown"
 
 out = subprocess.run(["node", "-e", "process.stdout.isTTY=true;process.stdout.columns=88;process.argv.splice(1,0,'x');await import('./cli/index.js')", "--", *ASK.split()[2:], "--offline"], cwd=ROOT, capture_output=True, text=True, env={**os.environ, "NO_COLOR": ""}).stdout
 assert "\x1b[" in out, "expected the coloured output"

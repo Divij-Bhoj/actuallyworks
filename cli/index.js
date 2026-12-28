@@ -4,8 +4,8 @@ import { readFileSync } from "node:fs";
 const LIVE = process.env.ACTUALLYWORKS_URL ?? "https://raw.githubusercontent.com/Divij-Bhoj/actuallyworks/main/cli/data.json";
 const HELP = `Which open-source tool actually works?
 
-  npx actuallyworks pdf to markdown     the pick for a job, and why
-  npx actuallyworks                     every test
+  node cli/index.js pdf to markdown     the pick for a job, and why
+  node cli/index.js                     every test
 
   --json       print the data instead
   --offline    use the copy that came with this package`;
@@ -79,7 +79,7 @@ if (has("--help") || has("-h")) console.log(HELP);
 else {
   const data = await load(), index = data.index, typed = args.filter((a) => !a.startsWith("-")).join(" ");
   const all = typed.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean), asked = all.filter((w) => !STOP.has(w));
-  if (!all.length) console.log(has("--json") ? JSON.stringify(index, null, 1) : `\n${bold(index.headline.text)}\n\n${list(index.needs)}\n\n${dim("  npx actuallyworks <what you need to do>")}\n`);
+  if (!all.length) console.log(has("--json") ? JSON.stringify(index, null, 1) : `\n${bold(index.headline.text)}\n\n${list(index.needs)}\n\n${dim("  node cli/index.js <what you need to do>")}\n`);
   else {
     const exact = index.needs.find((n) => n.need === typed), hits = exact ? [exact] : find(index, asked.length ? asked : all);
     if (hits.length === 1) {
