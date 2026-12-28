@@ -110,7 +110,7 @@ tools:
     version: 0.1.7
     py: |
       import html2markdown
-      OUT.write_text(html2markdown.convert(IN.read_text()))
+      open(OUT, "w").write(html2markdown.convert(open(IN).read()))
 broke:
   - {tool: markitdown, file: literal.md, find: "^1. is not a list", lines: 5, say: "Text that only looks like Markdown isn't escaped, so a plain sentence turns into a list and another into a heading."}
   - {tool: html-to-markdown-go, file: plain-table.md, find: "^DayOpens", lines: 1, say: "Without its table option, a table collapses into one run of words."}
