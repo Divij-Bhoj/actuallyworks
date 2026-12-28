@@ -5,9 +5,9 @@ Three kinds of job:
   most: a              the highest value of one measure
   fastest: true        the least time
 `require: {a: 0.9}` drops tools below 90% on a measure first. Values within MARGIN count as equal.
-Nobody wins with a zero. If tools are still equal, a tool at least twice as fast as the rest wins. Otherwise: no clear winner."""
+Nobody wins with a zero. If tools are still equal, a tool at least ten times as fast as the rest wins. Otherwise: no clear winner."""
 MARGIN = 0.02
-FASTER = 2   # the same tool has differed by 1.5 times between two of GitHub's machines
+FASTER = 10   # the same tool has differed by 2.6 times between GitHub's machines, so two tools could seem 7 times apart by luck
 
 
 def share(s):
@@ -90,7 +90,7 @@ def judge(job, tools, labels):
         out["tied"] = [t["id"] for t in sorted(left, key=lambda t: -(t["stars"] or 0))]
         out["because"] = f"{len(left)} tools were too close to separate"
         if level and not job.get("fastest"):
-            out["because"] += f". {level[0]['name'] if len(level) == 1 else str(len(level)) + ' others'} did as well but took at least twice as long"
+            out["because"] += f". {level[0]['name'] if len(level) == 1 else str(len(level)) + ' others'} did as well but took at least ten times as long"
         return out
     out["winner"] = left[0]["id"]
     out["because"] = because(left[0], [t for t in ok if t is not left[0]], job, labels, level)
@@ -135,8 +135,8 @@ def self_test():
     assert judge(J, [T("x", 10, None, 1), T("y", 1, 1, 1)], L)["winner"] == "y", "a tool that doesn't offer a measure can't win on it"
     r = judge(J, [T("x", 9, 9, 1), T("y", 9, 9, 1.1)], L)
     assert r["winner"] is None and set(r["tied"]) == {"x", "y"}, "a near tie must be no clear winner"
-    assert judge(J, [T("x", 9, 9, 1), T("y", 9, 9, 2)], L)["winner"] == "x", "twice as fast breaks a tie"
-    assert judge(J, [T("x", 9, 9, 1), T("y", 9, 9, 1.6)], L)["winner"] is None, "a gap the machine could cause must not"
+    assert judge(J, [T("x", 9, 9, 1), T("y", 9, 9, 10)], L)["winner"] == "x", "ten times as fast breaks a tie"
+    assert judge(J, [T("x", 9, 9, 1), T("y", 9, 9, 6)], L)["winner"] is None, "a gap the machine could cause must not"
     assert judge({**J, "require": {"a": 0.95}}, [T("x", 9, 9, 1), T("y", 10, 1, 1)], L)["winner"] == "y", "the bar must be enforced"
     assert judge(J, [T("x", 9, 9, 1, tuned=True), T("y", 1, 1, 1)], L)["winner"] == "y", "tuned runs can't win"
     r = judge(J, [T("x", 0, 9, 1), T("y", 9, 0, 1)], L)
@@ -144,11 +144,11 @@ def self_test():
     ts = [T("x", 10, 5, 1, 99), T("y", 7, 7, 1, 3)]
     m = most_starred(ts, [J], [judge(J, ts, L)], L)
     assert m["tool"] == "x" and not m["won"] and "50%" in m["how"], m
-    ts = [T("x", 9, 9, 5, 99), T("y", 9, 9, 1, 3), T("z", 9, 9, 1.2)]; v = judge(J, ts, L); m = most_starred(ts, [J], [v], L)
+    ts = [T("x", 9, 9, 50, 99), T("y", 9, 9, 1, 3), T("z", 9, 9, 1.2)]; v = judge(J, ts, L); m = most_starred(ts, [J], [v], L)
     assert set(v["tied"]) == {"y", "z"} and m["slower"] and not m["tied"] and "against 1 s" in m["how"], "a level but far slower tool doesn't share the draw"
     F = {"id": "f", "label": "f", "require": {"a": 0.9}, "fastest": True}
     assert judge(F, [T("x", 9, 9, 1), T("y", 9, 9, 1.6), T("z", 9, 9, 40)], L)["tied"] == ["x", "y"], "only the near-fastest can draw on speed"
-    ts = [T("x", 9, 9, 5, 99), T("y", 9, 9, 1, 3)]; m = most_starred(ts, [J], [judge(J, ts, L)], L)
+    ts = [T("x", 9, 9, 50, 99), T("y", 9, 9, 1, 3)]; m = most_starred(ts, [J], [judge(J, ts, L)], L)
     assert m["slower"] and not m["won"], "matching the winner but slower is not a win, and must be said"
 
 

@@ -6,7 +6,7 @@ One line each, newest at the bottom. All dates are 2026.
 
 - 28 Dec: The build brief stays out of this repo. It is planning notes, not part of the product.
 - 28 Dec: The pick for a need is the tool whose *weakest* measure is best ("weakest first"), not the best average. It avoids a made-up overall score, and it matches what people want: no nasty surprise. The rule is in `runner/rank.py`, committed before any tool ran.
-- 28 Dec: Scores within 2 points count as equal. If tools are still equal, one that is at least twice as fast wins; otherwise the answer is "no clear winner".
+- 28 Dec: Scores within 2 points count as equal. If tools are still equal, one that is at least ten times as fast wins; otherwise the answer is "no clear winner".
 - 28 Dec: The headline number counts a win only on each need's first job, and only an outright win. Ties are reported separately.
 - 28 Dec: Every timing includes starting the program and loading its models. It is the one definition that treats a Rust binary and a Python library the same way.
 - 28 Dec: Tools run as root inside the container, but with every Linux capability dropped, no network, no secrets, and limits on memory, processors and time.
@@ -40,6 +40,7 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: Added to the ranking rule: nobody wins with a zero. When it was added it changed no result.
 - 28 Dec: The wording of the reasons was changed so each names the score that decided. Picks weren't affected.
 - 28 Dec: The speed gap that settles a draw was first 1.25 times, then 1.5, and is now 2. We raised it after two runs of the background test: transparent-background took 26 seconds a picture in one and 39 in the next, on the same files. With a smaller gap the pick depended on which machine a tool got. Under the new rule withoutbg no longer wins that test.
+- 28 Dec: The speed gap that settles a draw went from 2 to 10. A full run on new machines gave every tool the same scores but very different times: marker took 6 seconds in one run and 16 in another. Under the old rule transparent-background would have won the background test, on a lucky machine. RapidOCR, Fallow and marker lose picks that rested on speed.
 
 ## Raw outputs we read
 

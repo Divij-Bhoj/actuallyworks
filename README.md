@@ -33,7 +33,7 @@ Star this so you can find it the next time you're choosing a library.
 2. The right answers are known before any tool runs.
 3. Each tool has its own container, with no network after install.
 4. A script scores the output. No AI judges.
-5. The tool whose *weakest* score is best wins. If scores are level, a tool twice as fast as the rest wins, or nobody does.
+5. The tool whose *weakest* score is best wins. If scores are level, a tool ten times as fast as the rest wins, or nobody does.
 
 [Full rules](METHODOLOGY.md). Raw outputs and logs are on every test page.
 

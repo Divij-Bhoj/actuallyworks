@@ -11,6 +11,7 @@ limits:
   - The check asks whether each name and price was read, not whether they were kept on the same line.
   - Seconds include loading the models. A long-running program would be faster per receipt.
 changes:
+  - "28 December 2026: RapidOCR was first the pick, on speed alone. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines."
   - "28 December 2026: a second Tesseract run with --psm 6 was added after seeing that its default drops the price column of a bent receipt. It is marked as tuned and can't win."
   - "28 December 2026: PaddleOCR crashed on every picture with the newest PaddlePaddle, so it was run again with 3.2.2, the version its maintainers advise."
 show: receipt2-photo

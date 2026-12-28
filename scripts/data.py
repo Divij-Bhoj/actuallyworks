@@ -103,10 +103,10 @@ def headline(rs):
     n = {"won": sum(x["won"] for x in m), "tied": sum(x["tied"] for x in m), "slower": sum(x["slower"] for x in m), "of": len(rs)}
     n["text"] = f"The most-starred tool won {n['won']} of {n['of']} tests."
     more = []
-    if n["slower"]:
-        more.append(f"In {n['slower']} more it matched the best scores but took longer.")
     if n["tied"]:
-        more.append(f"In {n['tied']} it tied for first.")
+        more.append(f"In {n['tied']} more it tied for first.")
+    if n["slower"]:
+        more.append(f"In {n['slower']} it matched the best scores but took at least ten times as long.")
     n["more"] = " ".join(more)
     return n
 

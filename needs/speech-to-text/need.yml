@@ -7,6 +7,7 @@ inputs: generated
 big_download: true
 inputs_about: Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.
 changes:
+  - "28 December 2026: Moonshine Voice was first the pick for speed. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines."
   - "28 December 2026: The first scores counted \"dragonflies\", \"can not\" and \"cesium\" as mistakes, because the reference text has \"dragon flies\", \"cannot\" and \"caesium\". Those are spelling, not hearing, so they are free now. Everyone was run again."
 limits:
   - Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.
