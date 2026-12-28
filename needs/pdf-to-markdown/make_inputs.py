@@ -9,10 +9,10 @@ S = ["The river gauge at Marlow failed on the ninth of March.", "Engineers repla
      "The warning reached residents before the towpath flooded.", "Nobody was hurt and the lock reopened on Friday.",
      "Costs stayed below the figure agreed in January.", "A full review will be published before the summer."]
 pad = " Staff described the week as busy but orderly, and thanked neighbours for lending pumps and sandbags."
-INV = [["Item", "Qty", "Unit price", "Tax", "Line total"], ["Desk lamp", "4", "$1,250.00", "18%", "$5,900.00"],
-       ["Office chair", "2", "$7,499.00", "18%", "$17,697.64"], ["Whiteboard", "1", "$3,200.00", "12%", "$3,584.00"],
-       ["Marker set", "10", "$85.00", "12%", "$952.00"], ["HDMI cable", "6", "$340.00", "18%", "$2,407.20"],
-       ["Extension cord", "3", "$610.00", "18%", "$2,159.40"]]
+INV = [["Item", "Qty", "Unit price", "Tax", "Line total"], ["Desk lamp", "4", "$40.00", "10%", "$176.00"],
+       ["Office chair", "12", "$185.00", "10%", "$2,442.00"], ["Laptop", "1", "$1,249.00", "10%", "$1,373.90"],
+       ["Marker set", "10", "$8.50", "5%", "$89.25"], ["HDMI cable", "6", "$12.00", "10%", "$79.20"],
+       ["Extension cord", "3", "$18.00", "10%", "$59.40"]]
 SUR = [["Region", "2024", "2025", "Change"], ["North", "412", "455", "+43"], ["South", "388", "371", "-17"],
        ["Coastal towns", "209", "264", "+55"], ["Highlands", "97", "101", "+4"], ["Islands", "45", "39", "-6"]]
 

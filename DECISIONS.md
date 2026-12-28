@@ -42,7 +42,7 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: The speed gap that settles a draw was first 1.25 times, then 1.5, and is now 2. We raised it after two runs of the background test: transparent-background took 26 seconds a picture in one and 39 in the next, on the same files. With a smaller gap the pick depended on which machine a tool got. Under the new rule withoutbg no longer wins that test.
 - 28 Dec: The speed gap that settles a draw went from 2 to 10. A full run on new machines gave every tool the same scores but very different times: marker took 6 seconds in one run and 16 in another. Under the old rule transparent-background would have won the background test, on a lucky machine. RapidOCR, Fallow and marker lose picks that rested on speed.
 - 28 Dec: The command line runs from a clone, not `npx actuallyworks`. The package isn't on npm, so anyone could take the name and our instructions would run their code.
-- 28 Dec: The invoice in the PDF test is in dollars, not rupees, because the readers are everywhere. The outputs come from a new run, not from editing the old ones.
+- 28 Dec: The invoice in the PDF test is in dollars with everyday prices, not rupees, because the readers are everywhere. The outputs come from a new run, not from editing the old ones.
 
 ## Raw outputs we read
 
