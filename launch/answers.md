@@ -10,10 +10,10 @@ On purpose. Defaults are what most people get. If a tool does better with other 
 Each page shows the exact version and date. A weekly job looks for new releases and runs them once they are three days old. If a result is out of date, open an issue.
 
 **"Speed includes start-up. That's unfair to Java and Python."**
-It is what one conversion costs from a cold start, and it is measured the same way for everyone. A long-running server would look different, and the method page says so. Speed only decides between tools whose scores are level, and it did decide 3 of the 10 main picks.
+It is what one conversion costs from a cold start, and it is measured the same way for everyone. A long-running server would look different, and the method page says so. Speed only decides between tools whose scores are level, and it did decide 1 of the 10 main picks.
 
 **"The headline is misleading. Some most-starred tools were just as good."**
-In 4 more it matched the best scores but took longer. That sentence stands right beside the headline everywhere it appears.
+In 3 more it tied for first. In 1 it matched the best scores but took at least ten times as long. That sentence stands right beside the headline everywhere it appears.
 
 **"Weakest score first is an odd way to rank."**
 It punishes nasty surprises, which is what you want when you can't check every output. If you care about one thing, sort by that column. All the scores are there.

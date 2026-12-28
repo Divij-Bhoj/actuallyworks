@@ -6,7 +6,7 @@ Hello,
 
 actuallyworks runs open-source tools on the same files and publishes the results. Pandoc is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
-**HTML to Markdown** (version 3.15): headings 13/13, list items 13/13, table rows 11/11, code 4/4, links 6/6, literal characters 6/6. It is the pick for keeping the whole structure and tables.
+**HTML to Markdown** (version 3.15): headings 13/13, list items 13/13, table rows 11/11, code 4/4, links 6/6, literal characters 6/6. It is the pick for keeping the whole structure.
 
 How we ran it: `pandoc -f html -t gfm "$IN" -o "$OUT"`
 
