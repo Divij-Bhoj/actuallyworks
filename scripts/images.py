@@ -34,7 +34,7 @@ def picture(rs):
     if a is b:
         return "picture: the most-starred tool is the pick, so there is nothing to compare"
     text = lambda t: "\n".join(l for l in (NEEDS / r["need"] / "outputs" / t["id"] / "invoice.md").read_text(encoding="utf-8").strip().splitlines() if l.strip())
-    left = text(a); m = re.search(r"\|\s*(4 +₹1,250\.00)", left)
+    left = text(a); m = re.search(r"\|\s*(4 +\\?\$1,250\.00)", left)
     if not m:
         return "picture: the squeezed cell is no longer there, so the old picture is out of date. Pick a new example."
     with tempfile.TemporaryDirectory() as d:
@@ -43,7 +43,7 @@ def picture(rs):
         im.crop((max(0, box[0] - 24), max(0, box[1] - 24), min(im.width, box[2] + 24), box[3] + 24)).save(f"{d}/c.png"); page = base64.b64encode(pathlib.Path(f"{d}/c.png").read_bytes()).decode()
     # Short rows are easier to read side by side: runs of spaces that only pad a column are closed up.
     tidy = lambda s: re.sub(r"-{4,}", "---", re.sub(r" {2,}", " ", s))
-    left = tidy(left); m = re.search(r"\|\s*(4 +₹1,250\.00)", left)
+    left = tidy(left); m = re.search(r"\|\s*(4 +\\?\$1,250\.00)", left)
     ringed = e(left[:m.start(1)]) + f"<span class=ring>{e(m[1])}</span>" + e(left[m.end(1):])
     head = lambda t: f"<h2>{e(t['name'])}</h2><p class=s>{stars(t['stars'])} stars</p>"
     body = f"""<main><section><h2>The PDF</h2><p class=s>An invoice with five columns</p><img src="data:image/png;base64,{page}"></section>
