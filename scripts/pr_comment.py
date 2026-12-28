@@ -21,6 +21,20 @@ def table(r):
     return "\n".join(out + [""] + [f"- {clean(j['label'])}: **{names.get(j['winner'], 'no clear winner')}**. {clean(j['because'], 300)}" for j in r["jobs"][:8]])
 
 
+def why(folder, r):
+    """For each tool that didn't run at all, the last error in its log, so nobody has to dig for a small mistake."""
+    out, top = [], pathlib.Path(folder).resolve()
+    for t in r["tools"][:40]:
+        log = (top / "outputs" / str(t["id"]) / "_log.txt").resolve()
+        if t["scores"] or not log.is_relative_to(top) or not log.is_file():
+            continue
+        lines = [l.strip() for l in log.read_text(encoding="utf-8", errors="replace")[-20000:].splitlines() if l.strip()]
+        bad = [l for l in lines if re.search(r"error|not found|no such|denied", l, re.I)] or lines
+        if bad:
+            out.append(f"- {clean(t['name'])} stopped with: `{clean(bad[-1], 200)}`")
+    return "\n".join(["", "**Why it didn't run**", ""] + out[:8]) if out else ""
+
+
 def main(folder, run):
     run = run if re.fullmatch(r"https://github\.com/[\w./-]+", run) else ""
     parts, scored = [], pathlib.Path(folder) / "scored.txt"
@@ -29,7 +43,7 @@ def main(folder, run):
         if p.parent.name not in ran:
             continue
         try:
-            parts.append(table(json.loads(p.read_text(encoding="utf-8"))))
+            r = json.loads(p.read_text(encoding="utf-8")); parts.append(table(r) + "\n" + why(p.parent, r))
         except (KeyError, TypeError, ValueError):
             parts.append(f"Couldn't read the results for {clean(p.parent.name)}.")
     print("\n\n".join(parts) if parts else "The run finished without any scores. The log says why.")

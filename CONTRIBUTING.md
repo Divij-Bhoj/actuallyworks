@@ -24,7 +24,7 @@ Add five lines to `needs/<test>/need.yml`:
 Open a pull request. The tool runs in a container and its score is posted on the pull request.
 
 - `from` is the official source: `pypi:`, `npm:`, `crates:`, `apt:` or `github:` followed by part of the release file's name.
-- `run` is the default command from the project's documentation. `$IN` is the input file and `$OUT` is where the answer goes. For a library, use `py:` or `js:` with a few lines of code.
+- `run` is the default command from the project's documentation. `$IN` is the input file and `$OUT` is where the answer goes. For a library, use `py:` or `js:` with a few lines of code, where `IN` and `OUT` hold the two file names as plain text: `open(OUT, "w").write(convert(open(IN).read()))`.
 - If it downloads a model on first use, add `warm:` with the name of one input file.
 
 We can't take tools that need an account, a paid service, a script piped into a shell, or a security setting turned off.
