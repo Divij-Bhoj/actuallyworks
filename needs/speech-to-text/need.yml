@@ -6,6 +6,8 @@ search: [speech, voice, audio, transcribe, transcription, text, stt, asr, whispe
 inputs: generated
 big_download: true
 inputs_about: Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.
+changes:
+  - "28 December 2026: The first scores counted \"dragonflies\", \"can not\" and \"cesium\" as mistakes, because the reference text has \"dragon flies\", \"cannot\" and \"caesium\". Those are spelling, not hearing, so they are free now. Everyone was run again."
 limits:
   - Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.
   - Each tool ran the model its own quick start uses, or the nearest one that suits a laptop. A bigger model is usually more accurate and slower, so this compares what you get by following the instructions, not the engines.
@@ -64,7 +66,7 @@ tools:
     version: 2.0.4
     with: [numpy]
     apt: [bzip2]
-    note: "It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), from the project's own model page."
+    note: "It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), the first English-only model for whole recordings in its README. That choice was made before any tool ran."
     setup: curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj -C /opt && mv /opt/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 /opt/m && chmod -R a+rX /opt/m && ls /opt/m
     py: |
       import sherpa_onnx, wave, numpy as np
@@ -97,9 +99,12 @@ tools:
     repo: cmusphinx/pocketsphinx
     from: pypi:pocketsphinx
     version: 5.1.1
-    apt: [gcc, libc6-dev]
-    note: "Model: the one it ships with."
-    run: pocketsphinx single "$IN" > /tmp/j && python -c "import json; print(json.load(open('/tmp/j'))['t'])" > "$OUT"
+    apt: [gcc, libc6-dev, libportaudio2]
+    note: "Model: the one it ships with. Run as in its own example, examples/simple.py."
+    py: |
+      import wave; from pocketsphinx import Decoder
+      a = wave.open(IN, "rb"); d = Decoder(samprate=a.getframerate()); d.start_utt(); d.process_raw(a.readframes(a.getnframes()), full_utt=True); d.end_utt()
+      open(OUT, "w").write(d.hyp().hypstr if d.hyp() else "")
 show: clip07-noisy
 broke:
   - {tool: moonshine, file: clip07-noisy.txt, find: "sincerity", lines: 1, say: "Repeats the last word when there is noise."}
