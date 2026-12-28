@@ -1,0 +1,51 @@
+{
+ "need": "background-removal",
+ "tool": "rembg",
+ "version": "2.0.98",
+ "inputs_hash": "39eb72efe7a51dc3",
+ "tool_hash": "c6583c07f422a0b8",
+ "status": "ok",
+ "cases": {
+  "backpack": {
+   "seconds": 85.543,
+   "exit": 0
+  },
+  "basket": {
+   "seconds": 74.335,
+   "exit": 0
+  },
+  "boot": {
+   "seconds": 78.07,
+   "exit": 0
+  },
+  "headset": {
+   "seconds": 74.304,
+   "exit": 0
+  },
+  "horse": {
+   "seconds": 72.647,
+   "exit": 0
+  },
+  "lamp": {
+   "seconds": 74.154,
+   "exit": 0
+  },
+  "lion": {
+   "seconds": 71.261,
+   "exit": 0
+  },
+  "mug": {
+   "seconds": 71.809,
+   "exit": 0
+  },
+  "scissors": {
+   "seconds": 72.589,
+   "exit": 0
+  },
+  "teapot": {
+   "seconds": 71.134,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}
