@@ -1,0 +1,17 @@
+<div class="highlight"><pre><span></span><span class="c1"># Adds up "today's" orders</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">decimal</span><span class="w"> </span><span class="kn">import</span> <span class="n">Decimal</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Order</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One order. # not a comment, def is not a keyword here"""</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">total</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">items</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="mf">0.2</span><span class="p">):</span>
+        <span class="n">link</span> <span class="o">=</span> <span class="s2">"https://example.com/#orders"</span>
+        <span class="n">quote</span> <span class="o">=</span> <span class="s1">'it</span><span class="se">\'</span><span class="s1">s "fine"'</span>
+        <span class="n">raw</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">"C:\new\table"</span>
+        <span class="n">class_name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"Order "</span><span class="sa">f</span><span class="s2">"for "</span>
+        <span class="n">label</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"total: </span><span class="si">{</span><span class="n">rate</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2"> of # all"</span>
+        <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">items</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1_000</span> <span class="o">+</span> <span class="n">rate</span><span class="p">)</span>  <span class="c1"># in cents, "roughly"</span>
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">import_all</span><span class="p">(</span><span class="n">source</span><span class="p">):</span>
+    <span class="k">await</span> <span class="n">source</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="mh">0xFF</span><span class="p">)</span>
+</pre></div>

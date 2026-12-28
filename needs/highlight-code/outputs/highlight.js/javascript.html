@@ -1,0 +1,14 @@
+<pre><code class="hljs"><span class="hljs-comment">// Prices are in cents: &quot;4000&quot; is $40</span>
+<span class="hljs-keyword">import</span> fs <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;node:fs&quot;</span>;
+
+<span class="hljs-comment">/* A regular expression
+   isn&#x27;t a // comment */</span>
+<span class="hljs-keyword">const</span> address = <span class="hljs-regexp">/https?:\/\/[^&quot;&#x27;/]+/gi</span>;
+<span class="hljs-keyword">const</span> half = width / <span class="hljs-number">2</span> / count;
+<span class="hljs-keyword">let</span> text = <span class="hljs-string">`Total <span class="hljs-subst">${price * <span class="hljs-number">1.5</span>}</span> // for &quot;you&quot;`</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">newOrder</span>(<span class="hljs-params">item</span>) {
+  <span class="hljs-keyword">if</span> (!item) <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">&#x27;it\&#x27;s /* empty */&#x27;</span>);
+  <span class="hljs-keyword">return</span> item.<span class="hljs-property">classList</span> ?? <span class="hljs-number">0b1010</span>; <span class="hljs-comment">// return nothing</span>
+}
+</code></pre>

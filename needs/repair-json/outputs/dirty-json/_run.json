@@ -1,0 +1,31 @@
+{
+ "need": "repair-json",
+ "tool": "dirty-json",
+ "version": "0.9.2",
+ "inputs_hash": "851fdc862d88b857",
+ "tool_hash": "9564d816fc812174",
+ "status": "ok",
+ "cases": {
+  "cut": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "good": {
+   "seconds": 0.024,
+   "exit": 0
+  },
+  "strings": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "syntax": {
+   "seconds": 0.026,
+   "exit": 0
+  },
+  "wrapped": {
+   "seconds": 0.025,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

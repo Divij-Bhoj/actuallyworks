@@ -1,0 +1,6 @@
+cffi==2.1.1
+flatbuffers==26.12.11
+numpy==2.5.5
+pycparser==3.12
+timezonefinder==9.2.0
+timezonefinder-data==4.2026.6

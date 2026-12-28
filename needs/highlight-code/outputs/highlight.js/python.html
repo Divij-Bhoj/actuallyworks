@@ -1,0 +1,17 @@
+<pre><code class="hljs"><span class="hljs-comment"># Adds up &quot;today&#x27;s&quot; orders</span>
+<span class="hljs-keyword">from</span> decimal <span class="hljs-keyword">import</span> Decimal
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Order</span>:
+    <span class="hljs-string">&quot;&quot;&quot;One order. # not a comment, def is not a keyword here&quot;&quot;&quot;</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">total</span>(<span class="hljs-params">self, items, rate=<span class="hljs-number">0.2</span></span>):
+        link = <span class="hljs-string">&quot;https://example.com/#orders&quot;</span>
+        quote = <span class="hljs-string">&#x27;it\&#x27;s &quot;fine&quot;&#x27;</span>
+        raw = <span class="hljs-string">r&quot;C:\new\table&quot;</span>
+        class_name = <span class="hljs-string">f&quot;Order &quot;</span><span class="hljs-string">f&quot;for &quot;</span>
+        label = <span class="hljs-string">f&quot;total: <span class="hljs-subst">{rate + <span class="hljs-number">1</span>}</span> of # all&quot;</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-built_in">sum</span>(items) * (<span class="hljs-number">1_000</span> + rate)  <span class="hljs-comment"># in cents, &quot;roughly&quot;</span>
+
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">import_all</span>(<span class="hljs-params">source</span>):
+    <span class="hljs-keyword">await</span> source.<span class="hljs-title function_ invoke__">format</span>(<span class="hljs-number">0xFF</span>)
+</code></pre>

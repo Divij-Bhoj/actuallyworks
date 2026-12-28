@@ -1,0 +1,15 @@
+{
+ "need": "compare-screenshots",
+ "tool": "pixelmatch",
+ "version": "8.0.0",
+ "inputs_hash": "2f237ae031cb5422",
+ "tool_hash": "686f186fba76f2dc",
+ "status": "ok",
+ "cases": {
+  "pairs": {
+   "seconds": 0.292,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

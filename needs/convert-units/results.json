@@ -1,0 +1,361 @@
+{
+ "need": "convert-units",
+ "title": "Convert units",
+ "short": "convert units",
+ "sentence": "Turn one unit into another, from miles and cups to temperatures, speeds and gibibytes.",
+ "order": 15,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "46 conversions: 14 everyday ones, 8 temperatures, 12 with more than one unit such as feet and inches or miles per hour, and 12 where a lookalike unit gives a wrong answer, such as US and imperial gallons.",
+ "limits": [
+  "Units whose size depends on who you ask, such as calories and horsepower, are left out.",
+  "Each tool was given its own names for the units. A unit it doesn't know counts as a missing answer.",
+  "Five significant digits are enough, because some tools round what they print.",
+  "Seconds include starting the program. Command-line tools start once for every conversion."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "everyday",
+   "label": "Everyday units",
+   "about": "Length, weight, volume, area, time and pressure"
+  },
+  {
+   "id": "temperature",
+   "label": "Temperatures",
+   "about": "Celsius, Fahrenheit and kelvin, including below zero"
+  },
+  {
+   "id": "combined",
+   "label": "Combined units",
+   "about": "Sums such as 5 feet 10 inches, and units such as miles per hour"
+  },
+  {
+   "id": "lookalikes",
+   "label": "Lookalike units",
+   "about": "Imperial against US gallons, troy ounces, short tons, megabytes against mebibytes"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "any conversion",
+   "weakest": [
+    "everyday",
+    "temperature",
+    "combined",
+    "lookalikes"
+   ],
+   "winner": null,
+   "tied": [
+    "pint",
+    "gnu-units"
+   ],
+   "because": "2 tools were too close to separate"
+  },
+  {
+   "id": "simple",
+   "label": "simple conversions",
+   "weakest": [
+    "everyday",
+    "temperature"
+   ],
+   "winner": null,
+   "tied": [
+    "pint",
+    "js-quantities",
+    "convert",
+    "gnu-units"
+   ],
+   "because": "4 tools were too close to separate"
+  }
+ ],
+ "most_starred": {
+  "tool": "mathjs",
+  "stars": 15119,
+  "won": false,
+  "tied": false,
+  "slower": false,
+  "how": "No. 6 of the 6 that do all of it. 50% on lookalike units"
+ },
+ "tools": [
+  {
+   "id": "pint",
+   "name": "Pint",
+   "repo": "hgrecco/pint",
+   "version": "0.26.2",
+   "stars": 2852,
+   "about": "",
+   "install": "pip install pint",
+   "command": "import json, pint\nQ = pint.UnitRegistry().Quantity\ndef one(a):\n    try:\n        total = Q(*a[\"from\"][0])\n        for p in a[\"from\"][1:]: total += Q(*p)\n        return float(total.to(a[\"to\"]).magnitude)\n    except Exception: return None\njson.dump([one(a) for a in json.load(open(IN))], open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "everyday": {
+     "value": 14,
+     "of": 14
+    },
+    "temperature": {
+     "value": 8,
+     "of": 8
+    },
+    "combined": {
+     "value": 12,
+     "of": 12
+    },
+    "lookalikes": {
+     "value": 12,
+     "of": 12
+    }
+   },
+   "seconds": 0.27,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "3819ea3303dee8d5",
+   "tool_hash": "158eec26588f293f",
+   "check_hash": "e4443b5ff4754769",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "mathjs",
+   "name": "math.js",
+   "repo": "josdejong/mathjs",
+   "version": "15.3.0",
+   "stars": 15119,
+   "about": "",
+   "install": "npm install mathjs",
+   "command": "import fs from \"node:fs\"; import { create, all } from \"mathjs\";\nconst math = create(all), names = { pound: \"lbm\", fluid_ounce: \"fluidounce\", metric_ton: \"tonne\", short_ton: \"ton\", atmosphere: \"atm\", byte: \"B\", megabyte: \"MB\", gigabyte: \"GB\", mebibyte: \"MiB\", gibibyte: \"GiB\", megabit: \"Mb\" };\nconst u = (s) => s.replace(/[a-z_]+/g, (w) => names[w] ?? w);\nconst one = (a) => { try { return a.from.map(([v, x]) => math.unit(v, u(x))).reduce((p, q) => math.add(p, q)).toNumber(u(a.to)); } catch { return null; } };\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(one), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "everyday": {
+     "value": 13,
+     "of": 14
+    },
+    "temperature": {
+     "value": 8,
+     "of": 8
+    },
+    "combined": {
+     "value": 12,
+     "of": 12
+    },
+    "lookalikes": {
+     "value": 6,
+     "of": 12
+    }
+   },
+   "seconds": 0.53,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "3819ea3303dee8d5",
+   "tool_hash": "f5cab297f0e69890",
+   "check_hash": "e4443b5ff4754769",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "numbat",
+   "name": "Numbat",
+   "repo": "sharkdp/numbat",
+   "version": "1.24.0",
+   "stars": 2892,
+   "about": "",
+   "install": "cargo install numbat-cli",
+   "command": "python3 /adapter/ask.py \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "everyday": {
+     "value": 14,
+     "of": 14
+    },
+    "temperature": {
+     "value": 6,
+     "of": 8
+    },
+    "combined": {
+     "value": 12,
+     "of": 12
+    },
+    "lookalikes": {
+     "value": 11,
+     "of": 12
+    }
+   },
+   "seconds": 0.37,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "3819ea3303dee8d5",
+   "tool_hash": "d0c7adb73f022fd6",
+   "check_hash": "e4443b5ff4754769",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "qalculate",
+   "name": "Qalculate! (qalc)",
+   "repo": "Qalculate/libqalculate",
+   "version": "5.5.2",
+   "stars": 2781,
+   "about": "",
+   "install": "apt install qalc",
+   "command": "python3 /adapter/ask.py \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "The version Debian ships. The project publishes no Linux programs of its own.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "everyday": {
+     "value": 10,
+     "of": 14
+    },
+    "temperature": {
+     "value": 8,
+     "of": 8
+    },
+    "combined": {
+     "value": 12,
+     "of": 12
+    },
+    "lookalikes": {
+     "value": 12,
+     "of": 12
+    }
+   },
+   "seconds": 0.67,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "3819ea3303dee8d5",
+   "tool_hash": "3c32d28b28cd7c3d",
+   "check_hash": "e4443b5ff4754769",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "gnu-units",
+   "name": "GNU Units",
+   "repo": null,
+   "version": "2.24",
+   "stars": null,
+   "about": "",
+   "install": "apt install units",
+   "command": "python3 /adapter/ask.py \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "The version Debian ships. The project isn't on GitHub, so it has no stars to show.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "everyday": {
+     "value": 14,
+     "of": 14
+    },
+    "temperature": {
+     "value": 8,
+     "of": 8
+    },
+    "combined": {
+     "value": 12,
+     "of": 12
+    },
+    "lookalikes": {
+     "value": 12,
+     "of": 12
+    }
+   },
+   "seconds": 0.19,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "3819ea3303dee8d5",
+   "tool_hash": "857e6c3c9325ae25",
+   "check_hash": "e4443b5ff4754769",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "js-quantities",
+   "name": "JS-quantities",
+   "repo": "gentooboontoo/js-quantities",
+   "version": "1.9.0",
+   "stars": 398,
+   "about": "",
+   "install": "npm install js-quantities",
+   "command": "import fs from \"node:fs\"; import Qty from \"js-quantities\";\nconst names = { celsius: \"tempC\", fahrenheit: \"tempF\", kelvin: \"tempK\", imperial_gallon: \"gallon-imp\", imperial_pint: \"pint-imp\", fluid_ounce: \"fluid-ounce\", metric_ton: \"metric-ton\", short_ton: \"short-ton\", nautical_mile: \"naut-mile\", light_year: \"light-year\" };\nconst u = (s) => s.replace(/[a-z_]+/g, (w) => names[w] ?? w);\nconst one = (a) => { try { return a.from.map(([v, x]) => Qty(v, u(x))).reduce((p, q) => p.add(q)).to(u(a.to)).scalar; } catch { return null; } };\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(one), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "everyday": {
+     "value": 14,
+     "of": 14
+    },
+    "temperature": {
+     "value": 8,
+     "of": 8
+    },
+    "combined": {
+     "value": 12,
+     "of": 12
+    },
+    "lookalikes": {
+     "value": 10,
+     "of": 12
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "3819ea3303dee8d5",
+   "tool_hash": "32de0d68d98e2b06",
+   "check_hash": "e4443b5ff4754769",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "convert",
+   "name": "convert",
+   "repo": "jonahsnider/convert",
+   "version": "8.3.0",
+   "stars": 203,
+   "about": "",
+   "install": "npm install convert",
+   "command": "import fs from \"node:fs\"; import { convert } from \"convert\";\nconst names = { fluid_ounce: \"US fluid ounce\", metric_ton: \"tonne\", light_year: \"light-year\" };\nconst u = (s) => names[s] ?? s.replaceAll(\"_\", \" \");\nconst one = (a) => { try { return a.from.length > 1 ? null : convert(a.from[0][0], u(a.from[0][1])).to(u(a.to)); } catch { return null; } };\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(one), null, 1));\n",
+   "tuned": false,
+   "note": "It converts one simple unit at a time and doesn't offer speeds or sums.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "everyday": {
+     "value": 14,
+     "of": 14
+    },
+    "temperature": {
+     "value": 8,
+     "of": 8
+    },
+    "combined": null,
+    "lookalikes": {
+     "value": 11,
+     "of": 12
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "3819ea3303dee8d5",
+   "tool_hash": "12207c69947e424b",
+   "check_hash": "e4443b5ff4754769",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": []
+}

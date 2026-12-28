@@ -1,0 +1,27 @@
+{
+ "need": "convert-units",
+ "tool": "numbat",
+ "version": "1.24.0",
+ "inputs_hash": "3819ea3303dee8d5",
+ "tool_hash": "d0c7adb73f022fd6",
+ "status": "ok",
+ "cases": {
+  "combined": {
+   "seconds": 0.406,
+   "exit": 0
+  },
+  "everyday": {
+   "seconds": 0.47,
+   "exit": 0
+  },
+  "lookalikes": {
+   "seconds": 0.406,
+   "exit": 0
+  },
+  "temperature": {
+   "seconds": 0.216,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

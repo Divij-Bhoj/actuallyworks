@@ -1,0 +1,27 @@
+{
+ "need": "convert-units",
+ "tool": "mathjs",
+ "version": "15.3.0",
+ "inputs_hash": "3819ea3303dee8d5",
+ "tool_hash": "f5cab297f0e69890",
+ "status": "ok",
+ "cases": {
+  "combined": {
+   "seconds": 0.539,
+   "exit": 0
+  },
+  "everyday": {
+   "seconds": 0.524,
+   "exit": 0
+  },
+  "lookalikes": {
+   "seconds": 0.519,
+   "exit": 0
+  },
+  "temperature": {
+   "seconds": 0.523,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

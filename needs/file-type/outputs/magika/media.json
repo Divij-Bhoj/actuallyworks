@@ -1,0 +1,19 @@
+{
+ "01": "image/png",
+ "02": "image/jpeg",
+ "03": "image/gif",
+ "04": "image/webp",
+ "05": "image/bmp",
+ "06": "image/tiff",
+ "07": "image/vnd.microsoft.icon",
+ "08": "video/mp4",
+ "09": "audio/mpeg",
+ "10": "audio/x-wav",
+ "11": "audio/flac",
+ "12": "audio/ogg",
+ "13": "video/mp4",
+ "14": "video/mp4",
+ "15": "video/webm",
+ "16": "video/x-matroska",
+ "17": "application/octet-stream"
+}

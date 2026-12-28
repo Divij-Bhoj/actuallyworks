@@ -1,0 +1,126 @@
+$ docker build  (25s, exit 0)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 466B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/maven:3-eclipse-temurin-21
+#2 ...
+
+#3 [auth] library/maven:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/maven:3-eclipse-temurin-21
+#2 DONE 0.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 2.95kB done
+#5 DONE 0.0s
+
+#6 [1/7] FROM docker.io/library/maven:3-eclipse-temurin-21@sha256:f730a52ec8fe6a7d1de467e7e06f5dc002691ef6c631ef6b7fb166f56b6e1ba2
+#6 resolve docker.io/library/maven:3-eclipse-temurin-21@sha256:f730a52ec8fe6a7d1de467e7e06f5dc002691ef6c631ef6b7fb166f56b6e1ba2 done
+#6 sha256:9a5b281a5d17877b8669dbe2497b47e5e5afdc43e59347bfc361bc48cbf25ca5 0B / 24.06MB 0.1s
+#6 sha256:4216af9a6c1ec933c84f959ddf7a16b4fb0c9b5228605fca50d3be03f80f413c 2.92kB / 2.92kB done
+#6 sha256:364ae831690fefd613ea109cf8cdeb5ad3b3bc46814b68f0027660a5cb3c9dbb 11.80kB / 11.80kB done
+#6 sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 0B / 407B 0.1s
+#6 sha256:f730a52ec8fe6a7d1de467e7e06f5dc002691ef6c631ef6b7fb166f56b6e1ba2 5.37kB / 5.37kB done
+#6 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 1.05MB / 42.17MB 0.1s
+#6 sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 407B / 407B 0.1s done
+#6 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 42.17MB / 42.17MB 0.2s
+#6 sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 0B / 158.45MB 0.2s
+#6 sha256:9a5b281a5d17877b8669dbe2497b47e5e5afdc43e59347bfc361bc48cbf25ca5 24.06MB / 24.06MB 0.3s done
+#6 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 42.17MB / 42.17MB 0.2s done
+#6 sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 34.60MB / 158.45MB 0.3s
+#6 sha256:ef04798806ab313f17cd5684ab8ad0b1f70b70d565a74b28af32e560f82d237e 159B / 159B 0.3s done
+#6 sha256:78e594794b53497d1e5e7807ee23cacca13ec281911cc072be90fd532f61c938 0B / 2.46kB 0.3s
+#6 sha256:619a61a7b2cb25e244ce03eb76b3383d088c985549cf767b8ddddee7e1873ad2 0B / 26.98MB 0.3s
+#6 extracting sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f
+#6 sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 74.45MB / 158.45MB 0.4s
+#6 sha256:78e594794b53497d1e5e7807ee23cacca13ec281911cc072be90fd532f61c938 2.46kB / 2.46kB 0.4s done
+#6 sha256:619a61a7b2cb25e244ce03eb76b3383d088c985549cf767b8ddddee7e1873ad2 9.44MB / 26.98MB 0.4s
+#6 sha256:aa574a547312405047da576a257b8a89eed3306482deb249f1e14056aa190764 0B / 9.40MB 0.4s
+#6 sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 127.93MB / 158.45MB 0.5s
+#6 sha256:619a61a7b2cb25e244ce03eb76b3383d088c985549cf767b8ddddee7e1873ad2 26.98MB / 26.98MB 0.4s done
+#6 sha256:aa574a547312405047da576a257b8a89eed3306482deb249f1e14056aa190764 9.40MB / 9.40MB 0.5s done
+#6 sha256:9f3079cb05583bc7bafa1b729c08ac88777a27c8a93a7cbeacfbbe5595236fdc 0B / 154B 0.5s
+#6 sha256:3da7e7fe2699774076d08b4eff16c40675c5d8a50fb8280cf8acb6a2d1aff124 0B / 881B 0.5s
+#6 sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 158.45MB / 158.45MB 0.6s
+#6 sha256:9f3079cb05583bc7bafa1b729c08ac88777a27c8a93a7cbeacfbbe5595236fdc 154B / 154B 0.6s done
+#6 sha256:3da7e7fe2699774076d08b4eff16c40675c5d8a50fb8280cf8acb6a2d1aff124 881B / 881B 0.5s done
+#6 sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 158.45MB / 158.45MB 0.6s done
+#6 extracting sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 1.3s done
+#6 extracting sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264
+#6 extracting sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 done
+#6 extracting sha256:9a5b281a5d17877b8669dbe2497b47e5e5afdc43e59347bfc361bc48cbf25ca5 0.1s
+#6 extracting sha256:9a5b281a5d17877b8669dbe2497b47e5e5afdc43e59347bfc361bc48cbf25ca5 0.4s done
+#6 extracting sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 0.1s
+#6 extracting sha256:0e20baa97572538fbca11a9f73b56a39b0baccd43066474d400801af39ef6a2e 1.1s done
+#6 extracting sha256:ef04798806ab313f17cd5684ab8ad0b1f70b70d565a74b28af32e560f82d237e done
+#6 extracting sha256:78e594794b53497d1e5e7807ee23cacca13ec281911cc072be90fd532f61c938 done
+#6 extracting sha256:619a61a7b2cb25e244ce03eb76b3383d088c985549cf767b8ddddee7e1873ad2 0.1s
+#6 extracting sha256:619a61a7b2cb25e244ce03eb76b3383d088c985549cf767b8ddddee7e1873ad2 0.5s done
+#6 extracting sha256:aa574a547312405047da576a257b8a89eed3306482deb249f1e14056aa190764 0.0s done
+#6 extracting sha256:3da7e7fe2699774076d08b4eff16c40675c5d8a50fb8280cf8acb6a2d1aff124 done
+#6 extracting sha256:9f3079cb05583bc7bafa1b729c08ac88777a27c8a93a7cbeacfbbe5595236fdc done
+#6 DONE 4.0s
+
+#7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
+#7 5.886 debconf: unable to initialize frontend: Dialog
+#7 5.886 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 5.886 debconf: falling back to frontend: Readline
+#7 5.893 debconf: unable to initialize frontend: Readline
+#7 5.893 debconf: (This frontend requires a controlling tty.)
+#7 5.893 debconf: falling back to frontend: Teletype
+#7 5.898 debconf: unable to initialize frontend: Teletype
+#7 5.898 debconf: (This frontend requires a controlling tty.)
+#7 5.898 debconf: falling back to frontend: Noninteractive
+#7 DONE 8.2s
+
+#8 [3/7] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [4/7] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [5/7] COPY setup.sh /setup.sh
+#10 DONE 0.0s
+
+#11 [6/7] RUN bash -euo pipefail /setup.sh
+#11 DONE 6.4s
+
+#12 [7/7] COPY harness/ /harness/
+#12 DONE 0.0s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 0.2s done
+#13 writing image sha256:316ebbde455275d5338fb650f16d1ffb41468791c1b19277b6e4574414b3e6ef done
+#13 naming to docker.io/library/aw-time-zone-timeshape done
+#13 DONE 0.2s
+
+$ docker run --network none  (exit 0)
+
+--- borders
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+
+--- cities
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+
+--- exceptions
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+
+--- islands
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.

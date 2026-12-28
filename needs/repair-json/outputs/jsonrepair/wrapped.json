@@ -1,0 +1,9 @@
+[
+ "\n{\"name\": \"Ana\", \"age\": 31}\n",
+ "[\n\"Here is the JSON you asked for:\",\n\n\n{\"total\": 218.5, \"currency\": \"EUR\"},\n\"\",\"\\n\\nLet me know if you need anything else!\"\n]",
+ null,
+ "{\"name\": \"Ana\", \"age\": 31}",
+ null,
+ "\n[1, 2, 3]\n",
+ "\n{\"steps\": [\"mix\", \"bake\"]}"
+]

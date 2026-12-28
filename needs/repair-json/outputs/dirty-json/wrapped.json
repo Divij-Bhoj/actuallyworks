@@ -1,0 +1,9 @@
+[
+ "[{\"type\":0,\"key\":\"```json\",\"value\":{\"type\":10,\"value\":[{\"type\":0,\"key\":\"name\",\"value\":\"Ana\"},{\"type\":0,\"key\":[\"age\"],\"value\":31}]}}]",
+ "\"Here is the JSON you asked for\"",
+ "{\"Sure!\":\"[object Object]\\\"Hope this helps\\\"NaN\"}",
+ "[{\"type\":0,\"key\":\"callback(\",\"value\":{\"type\":10,\"value\":[{\"type\":0,\"key\":\"name\",\"value\":\"Ana\"},{\"type\":0,\"key\":[\"age\"],\"value\":31}]}}]",
+ "[{\"type\":0,\"key\":\"var data =\",\"value\":{\"type\":10,\"value\":[{\"type\":0,\"key\":\"name\",\"value\":\"Ana\"},{\"type\":0,\"key\":[\"age\"],\"value\":31}]}}]",
+ "\"```\"",
+ "\"```json\""
+]

@@ -1,0 +1,27 @@
+{
+ "need": "match-names",
+ "tool": "ufuzzy",
+ "version": "1.0.19",
+ "inputs_hash": "9c13daa1e29ff05e",
+ "tool_hash": "3bb6d48a32b8d89e",
+ "status": "ok",
+ "cases": {
+  "letters": {
+   "seconds": 0.043,
+   "exit": 0
+  },
+  "order": {
+   "seconds": 0.044,
+   "exit": 0
+  },
+  "partial": {
+   "seconds": 0.043,
+   "exit": 0
+  },
+  "typos": {
+   "seconds": 0.044,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

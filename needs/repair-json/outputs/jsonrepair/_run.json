@@ -1,0 +1,31 @@
+{
+ "need": "repair-json",
+ "tool": "jsonrepair",
+ "version": "3.15.0",
+ "inputs_hash": "851fdc862d88b857",
+ "tool_hash": "d3bfc387b3fa0a71",
+ "status": "ok",
+ "cases": {
+  "cut": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "good": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "strings": {
+   "seconds": 0.026,
+   "exit": 0
+  },
+  "syntax": {
+   "seconds": 0.026,
+   "exit": 0
+  },
+  "wrapped": {
+   "seconds": 0.026,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

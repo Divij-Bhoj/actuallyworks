@@ -1,0 +1,27 @@
+{
+ "need": "convert-units",
+ "tool": "pint",
+ "version": "0.26.2",
+ "inputs_hash": "3819ea3303dee8d5",
+ "tool_hash": "158eec26588f293f",
+ "status": "ok",
+ "cases": {
+  "combined": {
+   "seconds": 0.269,
+   "exit": 0
+  },
+  "everyday": {
+   "seconds": 0.268,
+   "exit": 0
+  },
+  "lookalikes": {
+   "seconds": 0.265,
+   "exit": 0
+  },
+  "temperature": {
+   "seconds": 0.264,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

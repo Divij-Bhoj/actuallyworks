@@ -1,0 +1,15 @@
+{
+ "need": "compare-screenshots",
+ "tool": "resemble.js",
+ "version": "5.0.0",
+ "inputs_hash": "2f237ae031cb5422",
+ "tool_hash": "5d0b72fbd8ceb624",
+ "status": "failed on every input",
+ "cases": {
+  "pairs": {
+   "seconds": 0.03,
+   "exit": 1
+  }
+ },
+ "network": "none"
+}

@@ -1,0 +1,16 @@
+[
+ "{\"name\": \"Ana\", \"age\": 31}",
+ "[1, 2, 3]",
+ "{\"'city': 'Lisbon', 'open': true}\":null}",
+ "{\"name: \":\"Ana\", \"age: 31}\":null}",
+ "{\"a\": 1 ,\"b\": 2}",
+ "{\"a\": 1,\n \"b\": 2\n ,\"c\": 3}",
+ "[\"red\" ,\"green\" ,\"blue\"]",
+ "{\"'order': 1042, 'paid': True, 'items': ['lamp', 'chair'], 'note': None}\":null}",
+ null,
+ "{\"\u201cname\u201d: \u201cAna\u201d, \u201cage\u201d: 31}\":null}",
+ "{\"\":{\"a\": 1, \"b\": 2}}",
+ "{\"list\": [1, 2, 3, \"done\",{\"\": true}]}",
+ "{\"price\": 40, \"size\" :\"small\"}",
+ "{\"\\\"name\\\": \\\"Ana\\\", \\\"age\\\": 31}\":null}"
+]

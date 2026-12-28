@@ -1,0 +1,27 @@
+{
+ "need": "file-type",
+ "tool": "magika",
+ "version": "1.0.3",
+ "inputs_hash": "34ca502757af88bf",
+ "tool_hash": "72cccf98e9ce832d",
+ "status": "ok",
+ "cases": {
+  "documents": {
+   "seconds": 0.261,
+   "exit": 0
+  },
+  "media": {
+   "seconds": 0.304,
+   "exit": 0
+  },
+  "text": {
+   "seconds": 0.263,
+   "exit": 0
+  },
+  "tricky": {
+   "seconds": 0.246,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

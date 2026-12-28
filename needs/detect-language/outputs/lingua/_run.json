@@ -1,0 +1,27 @@
+{
+ "need": "detect-language",
+ "tool": "lingua",
+ "version": "2.2.0",
+ "inputs_hash": "dd68583533ec70ab",
+ "tool_hash": "3b53ac2f6cf9e3cf",
+ "status": "ok",
+ "cases": {
+  "close": {
+   "seconds": 0.071,
+   "exit": 0
+  },
+  "messy": {
+   "seconds": 0.117,
+   "exit": 0
+  },
+  "sentences": {
+   "seconds": 0.115,
+   "exit": 0
+  },
+  "short": {
+   "seconds": 0.056,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

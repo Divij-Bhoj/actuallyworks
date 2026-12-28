@@ -1,0 +1,11 @@
+commons-codec-1.19.0.jar
+commons-compress-1.28.0.jar
+commons-io-2.20.0.jar
+commons-lang3-3.18.0.jar
+esri-geometry-api-2.2.4.jar
+geojson-proto-1.1.6.jar
+jackson-core-2.22.3.jar
+protobuf-java-4.31.1.jar
+slf4j-api-1.7.30.jar
+timeshape-2026f.30.jar
+zstd-jni-1.5.7-11.jar

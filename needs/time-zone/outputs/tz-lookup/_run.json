@@ -1,0 +1,27 @@
+{
+ "need": "time-zone",
+ "tool": "tz-lookup",
+ "version": "11.8.0",
+ "inputs_hash": "63b6eaa9f5a52e66",
+ "tool_hash": "7e311cfd9a377d08",
+ "status": "ok",
+ "cases": {
+  "borders": {
+   "seconds": 0.028,
+   "exit": 0
+  },
+  "cities": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "exceptions": {
+   "seconds": 0.028,
+   "exit": 0
+  },
+  "islands": {
+   "seconds": 0.027,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

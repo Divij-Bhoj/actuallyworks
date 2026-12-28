@@ -1,0 +1,12 @@
+<pre><code class="hljs"><span class="hljs-comment">/** What a customer &quot;owns&quot;. */</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">interface</span> <span class="hljs-title class_">Account</span>&lt;T <span class="hljs-keyword">extends</span> <span class="hljs-built_in">object</span>&gt; {
+  <span class="hljs-keyword">readonly</span> <span class="hljs-attr">id</span>: <span class="hljs-built_in">number</span>;
+  <span class="hljs-attr">interfaceName</span>?: <span class="hljs-built_in">string</span>; <span class="hljs-comment">// optional</span>
+}
+
+<span class="hljs-keyword">enum</span> <span class="hljs-title class_">Size</span> { <span class="hljs-title class_">Small</span> = <span class="hljs-number">1</span>, <span class="hljs-title class_">Large</span> = <span class="hljs-number">20</span> }
+
+<span class="hljs-keyword">const</span> path = <span class="hljs-string">&quot;/* not a comment */&quot;</span>;
+<span class="hljs-keyword">const</span> line = <span class="hljs-string">`size <span class="hljs-subst">${path}</span> is &quot;ready&quot;`</span>;
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">typed</span>&lt;T&gt;(<span class="hljs-params"><span class="hljs-attr">x</span>: T</span>): T { <span class="hljs-keyword">return</span> x; }
+</code></pre>

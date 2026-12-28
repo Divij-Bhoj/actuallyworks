@@ -1,0 +1,15 @@
+{
+ "need": "compare-screenshots",
+ "tool": "odiff",
+ "version": "4.5.1",
+ "inputs_hash": "2f237ae031cb5422",
+ "tool_hash": "f21c349f0f02f13e",
+ "status": "ok",
+ "cases": {
+  "pairs": {
+   "seconds": 0.121,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

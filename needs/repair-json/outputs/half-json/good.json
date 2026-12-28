@@ -1,0 +1,10 @@
+[
+ "{\"name\": \"Zo\u00eb M\u00fcller\", \"city\": \"\u6771\u4eac\", \"face\": \"\ud83d\ude00\"}",
+ "{\"id\": 12345678901234567, \"rate\": 0.1, \"big\": 1.5e10}",
+ "{\"text\": \"She said \\\"hi\\\"\\nand left\", \"path\": \"C:\\\\new\\\\table\"}",
+ "{\"text\": \"a, b: {c} [d] // not a comment\", \"true\": \"false\"}",
+ "[]",
+ "{\"zip\": \"00420\", \"empty\": \"\", \"none\": null, \"deep\": [[[{}]]]}",
+ "{\"md\": \"```json {} ```\"}",
+ "\"just text\""
+]

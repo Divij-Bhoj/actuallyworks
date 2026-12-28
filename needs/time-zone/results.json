@@ -1,0 +1,268 @@
+{
+ "need": "time-zone",
+ "title": "Find the time zone of a place",
+ "short": "find the time zone of a place on the map",
+ "sentence": "Turn a latitude and longitude into the time zone people there keep, with no network.",
+ "order": 16,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "72 real places as coordinates: 20 large cities, 11 pairs of towns on either side of a time border, 18 islands and coasts, and 12 places that keep a different time from the land around them.",
+ "limits": [
+  "Places where the time itself is disputed are left out.",
+  "An answer counts when its clocks agree with the right ones all through 2027, whatever name it uses. History before that isn't tested, and some tools give up older differences to stay small.",
+  "Seconds include starting the program and loading its map."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "cities",
+   "label": "Large cities",
+   "about": "Right time for 20 cities"
+  },
+  {
+   "id": "borders",
+   "label": "Border towns",
+   "about": "Right time on both sides of 11 time borders, some only a river apart"
+  },
+  {
+   "id": "islands",
+   "label": "Islands and coasts",
+   "about": "Right time on 18 islands and shores"
+  },
+  {
+   "id": "exceptions",
+   "label": "Local exceptions",
+   "about": "Right time in 12 places that differ from the land around them, such as the Hopi and Navajo lands in Arizona"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "anywhere on land",
+   "weakest": [
+    "cities",
+    "borders",
+    "islands",
+    "exceptions"
+   ],
+   "winner": null,
+   "tied": [
+    "timezonefinder",
+    "geo-tz",
+    "tzfpy"
+   ],
+   "because": "3 tools were too close to separate. Timeshape did as well but took at least ten times as long"
+  }
+ ],
+ "most_starred": {
+  "tool": "timezonefinder",
+  "stars": 541,
+  "won": false,
+  "tied": true,
+  "slower": false,
+  "how": "Tied for first"
+ },
+ "tools": [
+  {
+   "id": "timezonefinder",
+   "name": "timezonefinder",
+   "repo": "jannikmi/timezonefinder",
+   "version": "9.2.0",
+   "stars": 541,
+   "about": "",
+   "install": "pip install timezonefinder",
+   "command": "import json; from timezonefinder import TimezoneFinder\ntf = TimezoneFinder()\njson.dump([tf.timezone_at(lng=lng, lat=lat) for lat, lng in json.load(open(IN))], open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "cities": {
+     "value": 20,
+     "of": 20
+    },
+    "borders": {
+     "value": 22,
+     "of": 22
+    },
+    "islands": {
+     "value": 18,
+     "of": 18
+    },
+    "exceptions": {
+     "value": 12,
+     "of": 12
+    }
+   },
+   "seconds": 0.2,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "63b6eaa9f5a52e66",
+   "tool_hash": "89db9e22cc4836f8",
+   "check_hash": "ea91ac5a19ddde7f",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "tzfpy",
+   "name": "tzfpy",
+   "repo": "ringsaturn/tzfpy",
+   "version": "2.2.0",
+   "stars": 143,
+   "about": "",
+   "install": "pip install tzfpy",
+   "command": "import json; from tzfpy import get_tz\njson.dump([get_tz(lng, lat) for lat, lng in json.load(open(IN))], open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "The Python form of tzf, which also comes for Go and Rust.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "cities": {
+     "value": 20,
+     "of": 20
+    },
+    "borders": {
+     "value": 22,
+     "of": 22
+    },
+    "islands": {
+     "value": 18,
+     "of": 18
+    },
+    "exceptions": {
+     "value": 12,
+     "of": 12
+    }
+   },
+   "seconds": 0.06,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "63b6eaa9f5a52e66",
+   "tool_hash": "8ad60e84a21728bb",
+   "check_hash": "ea91ac5a19ddde7f",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "geo-tz",
+   "name": "geo-tz",
+   "repo": "evansiroky/node-geo-tz",
+   "version": "8.1.11",
+   "stars": 461,
+   "about": "",
+   "install": "npm install geo-tz",
+   "command": "import fs from \"node:fs\"; import { find } from \"geo-tz\";\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(([lat, lng]) => find(lat, lng)[0] ?? null), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "cities": {
+     "value": 20,
+     "of": 20
+    },
+    "borders": {
+     "value": 22,
+     "of": 22
+    },
+    "islands": {
+     "value": 18,
+     "of": 18
+    },
+    "exceptions": {
+     "value": 12,
+     "of": 12
+    }
+   },
+   "seconds": 0.05,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "63b6eaa9f5a52e66",
+   "tool_hash": "eaad8fbf3218e4be",
+   "check_hash": "ea91ac5a19ddde7f",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "tz-lookup",
+   "name": "tz-lookup",
+   "repo": "photostructure/tz-lookup",
+   "version": "11.8.0",
+   "stars": 178,
+   "about": "",
+   "install": "npm install @photostructure/tz-lookup",
+   "command": "import fs from \"node:fs\"; import tzlookup from \"@photostructure/tz-lookup\";\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(([lat, lng]) => tzlookup(lat, lng)), null, 1));\n",
+   "tuned": false,
+   "note": "Its README says it trades accuracy near borders for a very small size.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "cities": {
+     "value": 20,
+     "of": 20
+    },
+    "borders": {
+     "value": 20,
+     "of": 22
+    },
+    "islands": {
+     "value": 16,
+     "of": 18
+    },
+    "exceptions": {
+     "value": 10,
+     "of": 12
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "63b6eaa9f5a52e66",
+   "tool_hash": "7e311cfd9a377d08",
+   "check_hash": "ea91ac5a19ddde7f",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "timeshape",
+   "name": "Timeshape",
+   "repo": "RomanIakovlev/timeshape",
+   "version": "2026f.30",
+   "stars": 206,
+   "about": "",
+   "install": "Maven: net.iakovlev:timeshape",
+   "command": "java -cp \"/adapter/target/classes:/adapter/target/lib/*\" Find \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "cities": {
+     "value": 20,
+     "of": 20
+    },
+    "borders": {
+     "value": 22,
+     "of": 22
+    },
+    "islands": {
+     "value": 18,
+     "of": 18
+    },
+    "exceptions": {
+     "value": 12,
+     "of": 12
+    }
+   },
+   "seconds": 1.61,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "63b6eaa9f5a52e66",
+   "tool_hash": "b1dfa361486aa7e8",
+   "check_hash": "ea91ac5a19ddde7f",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": []
+}

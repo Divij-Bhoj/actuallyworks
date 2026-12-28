@@ -1,0 +1,27 @@
+{
+ "need": "match-names",
+ "tool": "rapidfuzz",
+ "version": "4.0.1",
+ "inputs_hash": "9c13daa1e29ff05e",
+ "tool_hash": "02f2fdf20cc47c84",
+ "status": "ok",
+ "cases": {
+  "letters": {
+   "seconds": 0.043,
+   "exit": 0
+  },
+  "order": {
+   "seconds": 0.041,
+   "exit": 0
+  },
+  "partial": {
+   "seconds": 0.042,
+   "exit": 0
+  },
+  "typos": {
+   "seconds": 0.041,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

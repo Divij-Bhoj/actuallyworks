@@ -1,0 +1,10 @@
+[
+ "{\"name\":\"Zoë Müller\",\"city\":\"東京\",\"face\":\"😀\"}",
+ "{\"id\":12345678901234568,\"rate\":0.1,\"big\":15000000000}",
+ "{\"text\":\"She said \\\"hi\\\"\\nand left\",\"path\":\"C:\\\\new\\\\table\"}",
+ "{\"text\":\"a, b: {c} [d] // not a comment\",\"true\":\"false\"}",
+ "[]",
+ "{\"zip\":\"00420\",\"empty\":\"\",\"none\":null,\"deep\":[[[{}]]]}",
+ "{\"md\":\"```json {} ```\"}",
+ "\"just text\""
+]

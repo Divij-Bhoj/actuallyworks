@@ -1,0 +1,17 @@
+{
+ "01": "application/pdf",
+ "02": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+ "03": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "04": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+ "05": "application/vnd.oasis.opendocument.text",
+ "06": "application/epub+zip",
+ "07": "application/rtf",
+ "08": "application/zip",
+ "09": "application/gzip",
+ "10": "application/x-bzip2",
+ "11": "application/x-xz",
+ "12": "application/x-tar",
+ "13": "application/x-sqlite3",
+ "14": "application/x-executable",
+ "15": "application/wasm"
+}

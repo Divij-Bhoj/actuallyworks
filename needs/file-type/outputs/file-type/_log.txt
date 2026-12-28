@@ -1,0 +1,114 @@
+$ docker build  (17s, exit 0)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 641B done
+#1 DONE 0.0s
+
+#2 [auth] library/node:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:24-trixie-slim
+#3 DONE 0.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.69kB done
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6
+#6 resolve docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0B / 51.36MB 0.1s
+#6 sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 5.18kB / 5.18kB done
+#6 sha256:b44e0a7ec392495ac86efbc9de372f1924e45c4921257ff8692af039930cd2bb 1.92kB / 1.92kB done
+#6 sha256:a0a58b57ed8a3d1ed139532c1c499ad5aae46d22d6fbc7a6ce37574b7e428054 6.77kB / 6.77kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
+#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 0B / 3.31kB 0.1s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 5.24MB / 51.36MB 0.2s
+#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 3.31kB / 3.31kB 0.1s done
+#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0B / 1.72MB 0.2s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 24.12MB / 51.36MB 0.4s
+#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.2s done
+#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 450B / 450B 0.3s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 42.99MB / 51.36MB 0.6s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 2.10MB / 29.93MB 0.6s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.8s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.9s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 4.19MB / 29.93MB 1.0s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 6.29MB / 29.93MB 1.3s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 8.39MB / 29.93MB 1.7s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 10.49MB / 29.93MB 2.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 12.58MB / 29.93MB 2.5s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 14.68MB / 29.93MB 3.0s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 16.78MB / 29.93MB 3.4s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 18.87MB / 29.93MB 3.7s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 20.97MB / 29.93MB 4.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 23.07MB / 29.93MB 4.5s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 25.17MB / 29.93MB 5.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 27.26MB / 29.93MB 5.4s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 5.9s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 6.0s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
+#6 extracting sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 done
+#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5
+#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0.9s done
+#6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b
+#6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0.0s done
+#6 extracting sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 done
+#6 DONE 9.5s
+
+#7 [2/9] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
+#7 2.230 debconf: unable to initialize frontend: Dialog
+#7 2.230 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.230 debconf: falling back to frontend: Readline
+#7 2.230 debconf: unable to initialize frontend: Readline
+#7 2.230 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
+#7 2.230 debconf: falling back to frontend: Teletype
+#7 2.234 debconf: unable to initialize frontend: Teletype
+#7 2.234 debconf: (This frontend requires a controlling tty.)
+#7 2.234 debconf: falling back to frontend: Noninteractive
+#7 DONE 4.5s
+
+#8 [3/9] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [4/9] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [5/9] RUN npm init -y >/dev/null && npm install --no-fund --no-audit --loglevel=error 'file-type@22.4.0'
+#10 0.919 
+#10 0.919 added 10 packages in 524ms
+#10 DONE 1.0s
+
+#11 [6/9] RUN npm ls --depth=0 > /installed.txt || true
+#11 DONE 0.3s
+
+#12 [7/9] COPY setup.sh /setup.sh
+#12 DONE 0.0s
+
+#13 [8/9] RUN bash -euo pipefail /setup.sh
+#13 DONE 0.1s
+
+#14 [9/9] COPY harness/ /harness/
+#14 DONE 0.0s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 0.5s done
+#15 writing image sha256:844e886a213798bb13639cd2fc1636f451a1888cad60ddcc2cd808c60e1cfcd0 done
+#15 naming to docker.io/library/aw-file-type-file-type done
+#15 DONE 0.6s
+
+$ docker run --network none  (exit 0)
+
+--- documents
+
+--- media
+
+--- text
+
+--- tricky

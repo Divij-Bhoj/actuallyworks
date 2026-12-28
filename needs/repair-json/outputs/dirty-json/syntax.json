@@ -1,0 +1,16 @@
+[
+ "{\"name\":\"Ana\",\"age\":31}",
+ "[1,2,3]",
+ "{\"city\":\"Lisbon\",\"open\":true}",
+ "{\"name\":\"Ana\",\"age\":31}",
+ "{\"a\":1,\"b\":2}",
+ "{\"a\":1,\"b\":2,\"c\":3}",
+ "\"[\"",
+ "{\"order\":1042,\"paid\":\"True\",\"items\":[\"lamp\",\"chair\"],\"note\":\"None\"}",
+ "{\"// the customername\":\"Ana\",\"/* years */ age\":31}",
+ "{\"“name”\":\"“Ana”\",\"“age”\":31}",
+ null,
+ null,
+ null,
+ null
+]

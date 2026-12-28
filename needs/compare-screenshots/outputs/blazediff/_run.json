@@ -1,0 +1,15 @@
+{
+ "need": "compare-screenshots",
+ "tool": "blazediff",
+ "version": "2.0.3",
+ "inputs_hash": "2f237ae031cb5422",
+ "tool_hash": "047f329e9f11e3ce",
+ "status": "ok",
+ "cases": {
+  "pairs": {
+   "seconds": 0.273,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

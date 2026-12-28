@@ -1,0 +1,51 @@
+{
+ "need": "highlight-code",
+ "tool": "shiki",
+ "version": "4.8.2",
+ "inputs_hash": "220317d0f05c0e1a",
+ "tool_hash": "b30e5463dbc6eace",
+ "status": "ok",
+ "cases": {
+  "bash": {
+   "seconds": 0.163,
+   "exit": 0
+  },
+  "css": {
+   "seconds": 0.234,
+   "exit": 0
+  },
+  "go": {
+   "seconds": 0.198,
+   "exit": 0
+  },
+  "html": {
+   "seconds": 0.297,
+   "exit": 0
+  },
+  "java": {
+   "seconds": 0.172,
+   "exit": 0
+  },
+  "javascript": {
+   "seconds": 0.273,
+   "exit": 0
+  },
+  "python": {
+   "seconds": 0.18,
+   "exit": 0
+  },
+  "rust": {
+   "seconds": 0.156,
+   "exit": 0
+  },
+  "sql": {
+   "seconds": 0.17,
+   "exit": 0
+  },
+  "typescript": {
+   "seconds": 0.246,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

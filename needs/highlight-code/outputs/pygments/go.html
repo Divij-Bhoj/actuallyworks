@@ -1,0 +1,16 @@
+<div class="highlight"><pre><span></span><span class="kn">package</span><span class="w"> </span><span class="nx">main</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="s">"fmt"</span>
+
+<span class="c1">// Query keeps its "quotes" and // slashes</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">Query</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">`select "name"</span>
+<span class="s">from orders -- // not a comment`</span>
+
+<span class="kd">func</span><span class="w"> </span><span class="nx">ranger</span><span class="p">(</span><span class="nx">rows</span><span class="w"> </span><span class="p">[]</span><span class="nx">Row</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="nx">total</span><span class="w"> </span><span class="kt">float64</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">	</span><span class="k">for</span><span class="w"> </span><span class="nx">_</span><span class="p">,</span><span class="w"> </span><span class="nx">row</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">range</span><span class="w"> </span><span class="nx">rows</span><span class="w"> </span><span class="p">{</span>
+<span class="w">		</span><span class="nx">total</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="nx">row</span><span class="p">.</span><span class="nx">funcs</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">1.25</span><span class="w"> </span><span class="cm">/* tax */</span>
+<span class="w">	</span><span class="p">}</span>
+<span class="w">	</span><span class="k">defer</span><span class="w"> </span><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"done: \"%d\""</span><span class="p">,</span><span class="w"> </span><span class="sc">'\''</span><span class="p">,</span><span class="w"> </span><span class="mi">42</span><span class="p">)</span>
+<span class="w">	</span><span class="k">return</span><span class="w"> </span><span class="nx">total</span>
+<span class="p">}</span>
+</pre></div>

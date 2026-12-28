@@ -1,0 +1,295 @@
+{
+ "need": "match-names",
+ "title": "Match misspelled names",
+ "short": "match a misspelled name to the right one in a list",
+ "sentence": "Find the right person or company in a list when the name was typed wrong, cut short or turned around.",
+ "order": 13,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "A list of 50 made-up people and companies, and 68 ways of getting one of them wrong. Most names have a lookalike in the list, such as Harbour Lights Bakery and Harbour View Hotel.",
+ "limits": [
+  "Fifty names. Speed on a list of millions is a different question.",
+  "Every name we ask for is in the list, so this doesn't show how well a tool says \"none of these\".",
+  "Each tool ranks the list the way its own README shows. Most can be tuned further.",
+  "Seconds include starting the program."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "typos",
+   "label": "Typing mistakes",
+   "about": "The right name first when letters are wrong, missing or swapped"
+  },
+  {
+   "id": "order",
+   "label": "Words turned around",
+   "about": "The right name first for last name first, with or without a comma"
+  },
+  {
+   "id": "partial",
+   "label": "Part of the name",
+   "about": "The right name first for initials, titles, short forms and missing words"
+  },
+  {
+   "id": "letters",
+   "label": "Capitals and accents",
+   "about": "The right name first when only capitals, accents or punctuation differ"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "names typed by people",
+   "weakest": [
+    "typos",
+    "order",
+    "partial",
+    "letters"
+   ],
+   "winner": "fuse.js",
+   "tied": [],
+   "because": "full marks on every check. The next best, RapidFuzz, got 94.4% on part of the name, against 100%"
+  }
+ ],
+ "most_starred": {
+  "tool": "fuse.js",
+  "stars": 20570,
+  "won": true,
+  "tied": false,
+  "slower": false,
+  "how": "Won"
+ },
+ "tools": [
+  {
+   "id": "rapidfuzz",
+   "name": "RapidFuzz",
+   "repo": "rapidfuzz/RapidFuzz",
+   "version": "4.0.1",
+   "stars": 4270,
+   "about": "",
+   "install": "pip install rapidfuzz",
+   "command": "import json; from rapidfuzz import process, utils\nx = json.load(open(IN, encoding=\"utf-8\"))\na = [process.extractOne(q, x[\"names\"], processor=utils.default_process) for q in x[\"queries\"]]\njson.dump([r and r[0] for r in a], open(OUT, \"w\", encoding=\"utf-8\"), ensure_ascii=False, indent=1)\n",
+   "tuned": false,
+   "note": "Run with its default_process helper, which its README gives for ignoring capitals and punctuation.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "typos": {
+     "value": 20,
+     "of": 20
+    },
+    "order": {
+     "value": 16,
+     "of": 16
+    },
+    "partial": {
+     "value": 17,
+     "of": 18
+    },
+    "letters": {
+     "value": 14,
+     "of": 14
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "9c13daa1e29ff05e",
+   "tool_hash": "02f2fdf20cc47c84",
+   "check_hash": "8cebd06e75f8cbb8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "thefuzz",
+   "name": "TheFuzz",
+   "repo": "seatgeek/thefuzz",
+   "version": "0.22.1",
+   "stars": 3655,
+   "about": "",
+   "install": "pip install thefuzz",
+   "command": "import json; from thefuzz import process\nx = json.load(open(IN, encoding=\"utf-8\"))\na = [process.extractOne(q, x[\"names\"]) for q in x[\"queries\"]]\njson.dump([r and r[0] for r in a], open(OUT, \"w\", encoding=\"utf-8\"), ensure_ascii=False, indent=1)\n",
+   "tuned": false,
+   "note": "It uses RapidFuzz underneath.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "typos": {
+     "value": 20,
+     "of": 20
+    },
+    "order": {
+     "value": 16,
+     "of": 16
+    },
+    "partial": {
+     "value": 17,
+     "of": 18
+    },
+    "letters": {
+     "value": 14,
+     "of": 14
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "9c13daa1e29ff05e",
+   "tool_hash": "e77e120f33b48e46",
+   "check_hash": "8cebd06e75f8cbb8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "fuse.js",
+   "name": "Fuse.js",
+   "repo": "krisk/Fuse",
+   "version": "7.5.0",
+   "stars": 20570,
+   "about": "",
+   "install": "npm install fuse.js",
+   "command": "import fs from \"node:fs\"; import Fuse from \"fuse.js\";\nconst x = JSON.parse(fs.readFileSync(IN, \"utf8\")), fuse = new Fuse(x.names);\nfs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuse.search(q)[0]?.item ?? null), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "typos": {
+     "value": 20,
+     "of": 20
+    },
+    "order": {
+     "value": 16,
+     "of": 16
+    },
+    "partial": {
+     "value": 18,
+     "of": 18
+    },
+    "letters": {
+     "value": 14,
+     "of": 14
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "9c13daa1e29ff05e",
+   "tool_hash": "107434841e44240f",
+   "check_hash": "8cebd06e75f8cbb8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "fuzzysort",
+   "name": "fuzzysort",
+   "repo": "farzher/fuzzysort",
+   "version": "4.1.0",
+   "stars": 4354,
+   "about": "",
+   "install": "npm install fuzzysort",
+   "command": "import fs from \"node:fs\"; import fuzzysort from \"fuzzysort\";\nconst x = JSON.parse(fs.readFileSync(IN, \"utf8\"));\nfs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuzzysort.go(q, x.names)[0]?.target ?? null), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "typos": {
+     "value": 0,
+     "of": 20
+    },
+    "order": {
+     "value": 10,
+     "of": 16
+    },
+    "partial": {
+     "value": 9,
+     "of": 18
+    },
+    "letters": {
+     "value": 11,
+     "of": 14
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "9c13daa1e29ff05e",
+   "tool_hash": "d6a3f62d9fef7d68",
+   "check_hash": "8cebd06e75f8cbb8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "ufuzzy",
+   "name": "uFuzzy",
+   "repo": "leeoniya/uFuzzy",
+   "version": "1.0.19",
+   "stars": 3050,
+   "about": "",
+   "install": "npm install @leeoniya/ufuzzy",
+   "command": "import fs from \"node:fs\"; import uFuzzy from \"@leeoniya/ufuzzy\";\nconst x = JSON.parse(fs.readFileSync(IN, \"utf8\")), uf = new uFuzzy({ intraMode: 1 }), names = uFuzzy.latinize(x.names);\nconst one = (q) => { const [idxs, info, order] = uf.search(names, uFuzzy.latinize(q), 1); return idxs?.length ? x.names[order ? info.idx[order[0]] : idxs[0]] : null; };\nfs.writeFileSync(OUT, JSON.stringify(x.queries.map(one), null, 1));\n",
+   "tuned": false,
+   "note": "Run with the settings its README gives for typing mistakes (intraMode 1), accents (latinize) and words in any order.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "typos": {
+     "value": 19,
+     "of": 20
+    },
+    "order": {
+     "value": 16,
+     "of": 16
+    },
+    "partial": {
+     "value": 14,
+     "of": 18
+    },
+    "letters": {
+     "value": 14,
+     "of": 14
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "9c13daa1e29ff05e",
+   "tool_hash": "3bb6d48a32b8d89e",
+   "check_hash": "8cebd06e75f8cbb8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "fuzzball",
+   "name": "fuzzball.js",
+   "repo": "nol13/fuzzball.js",
+   "version": "2.2.6",
+   "stars": 652,
+   "about": "",
+   "install": "npm install fuzzball",
+   "command": "import fs from \"node:fs\"; import fuzz from \"fuzzball\";\nconst x = JSON.parse(fs.readFileSync(IN, \"utf8\"));\nfs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuzz.extract(q, x.names, { limit: 1 })[0]?.[0] ?? null), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on every input",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "9c13daa1e29ff05e",
+   "tool_hash": "336eaa400ba8861d",
+   "check_hash": "8cebd06e75f8cbb8",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "SymSpell",
+   "repo": "wolfgarbe/SymSpell",
+   "why": "It corrects single words against a dictionary. It doesn't pick a name from a list.",
+   "stars": 3507
+  }
+ ]
+}

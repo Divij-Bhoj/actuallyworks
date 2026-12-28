@@ -1,0 +1,311 @@
+{
+ "need": "file-type",
+ "title": "Tell what kind of file this is",
+ "short": "tell what kind of file something is",
+ "sentence": "Name a file's type from its contents alone, when it has no name or ending to go by.",
+ "order": 14,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "58 small files with their names taken away: 17 pictures, sounds and videos, 15 documents, archives and programs, 14 kinds of text and code, and 12 made to mislead.",
+ "limits": [
+  "One small file of each kind, made for this test. Real files vary more, and rarer formats aren't here.",
+  "The answer has to be the specific type. Calling a Word file a zip, or Python code plain text, counts as wrong.",
+  "A tool that says it doesn't know a plain text file isn't marked down for it in the misleading files.",
+  "Seconds include starting the program, for all the files in a group together."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "media",
+   "label": "Pictures, sound, video",
+   "about": "Right type for 17 media files"
+  },
+  {
+   "id": "documents",
+   "label": "Documents and archives",
+   "about": "Right type for 15 files such as Word, PDF, zip and SQLite"
+  },
+  {
+   "id": "text",
+   "label": "Text and code",
+   "about": "Right type for 14 kinds of text, such as CSV, Python and Markdown"
+  },
+  {
+   "id": "tricky",
+   "label": "Misleading files",
+   "about": "Right type for text that starts like a picture, a Word file packed in another order, a cut-off picture and nine more"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "any kind of file",
+   "weakest": [
+    "media",
+    "documents",
+    "text",
+    "tricky"
+   ],
+   "winner": "magika",
+   "tied": [],
+   "because": "nothing below 86.7% (its weakest: documents and archives). The next best, libmagic (python-magic), got 78.6% on text and code, against 100%"
+  },
+  {
+   "id": "binary",
+   "label": "pictures, media and documents",
+   "weakest": [
+    "media",
+    "documents",
+    "tricky"
+   ],
+   "winner": "python-magic",
+   "tied": [],
+   "because": "nothing below 91.7% (its weakest: misleading files). The next best, Magika, got 86.7% on documents and archives, against 100%"
+  }
+ ],
+ "most_starred": {
+  "tool": "magika",
+  "stars": 19159,
+  "won": true,
+  "tied": false,
+  "slower": false,
+  "how": "Won"
+ },
+ "tools": [
+  {
+   "id": "magika",
+   "name": "Magika",
+   "repo": "google/magika",
+   "version": "1.0.3",
+   "stars": 19159,
+   "about": "",
+   "install": "pip install magika",
+   "command": "import json, pathlib; from magika import Magika\nm = Magika()\njson.dump({p.name: m.identify_path(p).output.mime_type for p in sorted(pathlib.Path(IN).iterdir())}, open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "A small AI model that comes inside the package.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "media": {
+     "value": 15,
+     "of": 17
+    },
+    "documents": {
+     "value": 13,
+     "of": 15
+    },
+    "text": {
+     "value": 14,
+     "of": 14
+    },
+    "tricky": {
+     "value": 11,
+     "of": 12
+    }
+   },
+   "seconds": 0.27,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "34ca502757af88bf",
+   "tool_hash": "72cccf98e9ce832d",
+   "check_hash": "c9f67b36662ef4c1",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "python-magic",
+   "name": "libmagic (python-magic)",
+   "repo": "ahupp/python-magic",
+   "version": "0.4.27",
+   "stars": 2929,
+   "about": "",
+   "install": "pip install python-magic",
+   "command": "import json, pathlib, magic\njson.dump({p.name: magic.from_file(str(p), mime=True) for p in sorted(pathlib.Path(IN).iterdir())}, open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "The library behind the file command on Linux and macOS, through its best-known Python wrapper.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "media": {
+     "value": 17,
+     "of": 17
+    },
+    "documents": {
+     "value": 15,
+     "of": 15
+    },
+    "text": {
+     "value": 11,
+     "of": 14
+    },
+    "tricky": {
+     "value": 11,
+     "of": 12
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "34ca502757af88bf",
+   "tool_hash": "e354ab90afb22296",
+   "check_hash": "c9f67b36662ef4c1",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "file-type",
+   "name": "file-type",
+   "repo": "sindresorhus/file-type",
+   "version": "22.4.0",
+   "stars": 4347,
+   "about": "",
+   "install": "npm install file-type",
+   "command": "import fs from \"node:fs\"; import { fileTypeFromFile } from \"file-type\";\nconst got = {};\nfor (const f of fs.readdirSync(IN).sort()) got[f] = (await fileTypeFromFile(`${IN}/${f}`))?.mime ?? null;\nfs.writeFileSync(OUT, JSON.stringify(got, null, 1));\n",
+   "tuned": false,
+   "note": "Its README says it is for binary formats, not text.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "media": {
+     "value": 17,
+     "of": 17
+    },
+    "documents": {
+     "value": 15,
+     "of": 15
+    },
+    "text": null,
+    "tricky": {
+     "value": 9,
+     "of": 12
+    }
+   },
+   "seconds": 0.06,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "34ca502757af88bf",
+   "tool_hash": "fec4951808ff1d6e",
+   "check_hash": "c9f67b36662ef4c1",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "filetype",
+   "name": "filetype.py",
+   "repo": "h2non/filetype.py",
+   "version": "1.2.0",
+   "stars": 780,
+   "about": "",
+   "install": "pip install filetype",
+   "command": "import json, pathlib, filetype\njson.dump({p.name: filetype.guess_mime(str(p)) for p in sorted(pathlib.Path(IN).iterdir())}, open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "It only offers binary formats.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "media": {
+     "value": 17,
+     "of": 17
+    },
+    "documents": {
+     "value": 15,
+     "of": 15
+    },
+    "text": null,
+    "tricky": {
+     "value": 8,
+     "of": 12
+    }
+   },
+   "seconds": 0.02,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "34ca502757af88bf",
+   "tool_hash": "179f229f8022a725",
+   "check_hash": "c9f67b36662ef4c1",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "puremagic",
+   "name": "puremagic",
+   "repo": "cdgriffith/puremagic",
+   "version": "2.3.1",
+   "stars": 249,
+   "about": "",
+   "install": "pip install puremagic",
+   "command": "import json, pathlib, puremagic\ndef one(p):\n    try: return puremagic.from_file(p, mime=True) or None\n    except (puremagic.PureError, ValueError): return None\njson.dump({p.name: one(p) for p in sorted(pathlib.Path(IN).iterdir())}, open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "media": {
+     "value": 16,
+     "of": 17
+    },
+    "documents": {
+     "value": 11,
+     "of": 15
+    },
+    "text": {
+     "value": 9,
+     "of": 14
+    },
+    "tricky": {
+     "value": 8,
+     "of": 12
+    }
+   },
+   "seconds": 0.07,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "34ca502757af88bf",
+   "tool_hash": "1b155a9369b6531a",
+   "check_hash": "c9f67b36662ef4c1",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "siegfried",
+   "name": "Siegfried",
+   "repo": "richardlehane/siegfried",
+   "version": "1.11.9",
+   "stars": 280,
+   "about": "",
+   "install": "brew install richardlehane/digipres/siegfried",
+   "command": "sf -json \"$IN\" | jq '[.files[] | {key:(.filename | split(\"/\") | last), value:([.matches[].mime] | map(select(. != \"\")) | first)}] | from_entries' > \"$OUT\"",
+   "tuned": false,
+   "note": "Made for archives and libraries. It uses the UK National Archives' list of formats.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "media": {
+     "value": 13,
+     "of": 17
+    },
+    "documents": {
+     "value": 11,
+     "of": 15
+    },
+    "text": {
+     "value": 4,
+     "of": 14
+    },
+    "tricky": {
+     "value": 10,
+     "of": 12
+    }
+   },
+   "seconds": 0.09,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "34ca502757af88bf",
+   "tool_hash": "8b926cb096c127f8",
+   "check_hash": "c9f67b36662ef4c1",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": []
+}

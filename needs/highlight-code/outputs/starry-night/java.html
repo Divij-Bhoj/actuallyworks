@@ -1,0 +1,15 @@
+<pre><span class="pl-k">package</span> <span class="pl-smi">shop</span>;
+
+<span class="pl-c">/** Holds "one" order. */</span>
+<span class="pl-k">public</span> <span class="pl-k">final</span> <span class="pl-k">class</span> <span class="pl-en">Order</span> <span class="pl-k">extends</span> <span class="pl-e">Base</span> {
+    <span class="pl-k">private</span> <span class="pl-k">static</span> <span class="pl-k">final</span> <span class="pl-smi">String</span> finalPrice <span class="pl-k">=</span> <span class="pl-s"><span class="pl-pds">"</span>40 // dollars<span class="pl-pds">"</span></span>;
+    <span class="pl-k">private</span> <span class="pl-smi">String</span> note <span class="pl-k">=</span> <span class="pl-s"><span class="pl-pds">"""</span></span>
+<span class="pl-s">        Dear <span class="pl-pds">"</span></span><span class="pl-smi">Ana</span><span class="pl-s"><span class="pl-pds">"</span>,</span>
+<span class="pl-s">        /* thank you */</span>
+<span class="pl-s">        <span class="pl-pds">"""</span></span>;
+
+    <span class="pl-k">public</span> <span class="pl-k">long</span> <span class="pl-en">newest</span>(<span class="pl-k">char</span> <span class="pl-v">mark</span>) { <span class="pl-c">// newest first</span>
+        <span class="pl-k">return</span> mark <span class="pl-k">==</span> <span class="pl-s"><span class="pl-pds">'</span>"<span class="pl-pds">'</span></span> <span class="pl-k">?</span> <span class="pl-c1">1_000L</span> <span class="pl-k">:</span> <span class="pl-c1">0x1F</span>;
+    }
+}
+</pre>

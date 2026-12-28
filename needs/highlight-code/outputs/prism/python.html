@@ -1,0 +1,17 @@
+<pre><code><span class="token comment"># Adds up "today's" orders</span>
+<span class="token keyword">from</span> decimal <span class="token keyword">import</span> Decimal
+
+<span class="token keyword">class</span> <span class="token class-name">Order</span><span class="token punctuation">:</span>
+    <span class="token triple-quoted-string string">"""One order. # not a comment, def is not a keyword here"""</span>
+
+    <span class="token keyword">def</span> <span class="token function">total</span><span class="token punctuation">(</span>self<span class="token punctuation">,</span> items<span class="token punctuation">,</span> rate<span class="token operator">=</span><span class="token number">0.2</span><span class="token punctuation">)</span><span class="token punctuation">:</span>
+        link <span class="token operator">=</span> <span class="token string">"https://example.com/#orders"</span>
+        quote <span class="token operator">=</span> <span class="token string">'it\'s "fine"'</span>
+        raw <span class="token operator">=</span> <span class="token string">r"C:\new\table"</span>
+        class_name <span class="token operator">=</span> <span class="token string-interpolation"><span class="token string">f"Order "</span></span><span class="token string-interpolation"><span class="token string">f"for "</span></span>
+        label <span class="token operator">=</span> <span class="token string-interpolation"><span class="token string">f"total: </span><span class="token interpolation"><span class="token punctuation">{</span>rate <span class="token operator">+</span> <span class="token number">1</span><span class="token punctuation">}</span></span><span class="token string"> of # all"</span></span>
+        <span class="token keyword">return</span> <span class="token builtin">sum</span><span class="token punctuation">(</span>items<span class="token punctuation">)</span> <span class="token operator">*</span> <span class="token punctuation">(</span><span class="token number">1_000</span> <span class="token operator">+</span> rate<span class="token punctuation">)</span>  <span class="token comment"># in cents, "roughly"</span>
+
+<span class="token keyword">async</span> <span class="token keyword">def</span> <span class="token function">import_all</span><span class="token punctuation">(</span>source<span class="token punctuation">)</span><span class="token punctuation">:</span>
+    <span class="token keyword">await</span> source<span class="token punctuation">.</span><span class="token builtin">format</span><span class="token punctuation">(</span><span class="token number">0xFF</span><span class="token punctuation">)</span>
+</code></pre>

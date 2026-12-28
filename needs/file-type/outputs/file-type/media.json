@@ -1,0 +1,19 @@
+{
+ "10": "audio/wav",
+ "11": "audio/flac",
+ "12": "audio/ogg",
+ "13": "audio/x-m4a",
+ "14": "video/mp4",
+ "15": "video/webm",
+ "16": "video/matroska",
+ "17": "video/vnd.avi",
+ "01": "image/png",
+ "02": "image/jpeg",
+ "03": "image/gif",
+ "04": "image/webp",
+ "05": "image/bmp",
+ "06": "image/tiff",
+ "07": "image/x-icon",
+ "08": "image/avif",
+ "09": "audio/mpeg"
+}

@@ -1,0 +1,15 @@
+<pre><code class="hljs"><span class="hljs-meta">#!/bin/bash</span>
+<span class="hljs-comment"># Pack what&#x27;s older than a week</span>
+days=7
+<span class="hljs-keyword">for</span> file <span class="hljs-keyword">in</span> *.<span class="hljs-built_in">log</span>; <span class="hljs-keyword">do</span>
+  size=<span class="hljs-variable">${#file}</span>
+  <span class="hljs-keyword">if</span> [[ <span class="hljs-variable">$size</span> <span class="hljs-attr">-gt</span> 3 ]]; <span class="hljs-keyword">then</span>
+    <span class="hljs-built_in">echo</span> <span class="hljs-string">&#x27;no # comment here&#x27;</span> <span class="hljs-comment"># but here</span>
+    done_file=<span class="hljs-string">&quot;<span class="hljs-variable">$HOME</span>/it&#x27;s # fine&quot;</span>
+  <span class="hljs-keyword">fi</span>
+<span class="hljs-keyword">done</span>
+<span class="hljs-built_in">cat</span> &lt;&lt;<span class="hljs-string">&#x27;END&#x27;</span>
+<span class="hljs-keyword">for</span> <span class="hljs-string">&quot;you&quot;</span> <span class="hljs-comment"># still text</span>
+END
+<span class="hljs-built_in">exit</span> 0
+</code></pre>

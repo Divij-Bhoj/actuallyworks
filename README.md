@@ -3,7 +3,7 @@
 Awesome lists tell you what exists. This tells you what works.
 
 <!-- headline:start -->
-**The most-starred tool won 2 of 10 tests.** In 3 more it tied for first. In 1 it matched the best scores but took at least ten times as long.
+**The most-starred tool won 5 of 18 tests.** In 5 more it tied for first. In 1 it matched the best scores but took at least ten times as long.
 <!-- headline:end -->
 
 **[Search the picks and compare the raw answers on the website](https://divij-bhoj.github.io/actuallyworks/)**
@@ -13,7 +13,7 @@ Awesome lists tell you what exists. This tells you what works.
 ## The picks
 
 <!-- table:start -->
-[Documents](#documents) · [Web pages](#web-pages) · [Images](#images) · [Audio and video](#audio-and-video) · [Code](#code) · [Security](#security) · [AI and coding agents](#ai-and-coding-agents) · [and more](#waiting-for-a-first-test)
+[Documents](#documents) · [Web pages](#web-pages) · [Images](#images) · [Audio and video](#audio-and-video) · [Text and language](#text-and-language) · [Data](#data) · [Code](#code) · [Security](#security) · [AI and coding agents](#ai-and-coding-agents) · [Search and databases](#search-and-databases) · [Files and backup](#files-and-backup) · [Maths and science](#maths-and-science) · [Maps and places](#maps-and-places) · [Diagrams and design](#diagrams-and-design) · [Testing and servers](#testing-and-servers)
 
 ### Documents
 
@@ -50,6 +50,22 @@ Awesome lists tell you what exists. This tells you what works.
 
 [10 more tests wanted](WANTED.md#audio-and-video)
 
+### Text and language
+
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Tell which language a text is in](needs/detect-language/) | **[ELD](https://github.com/nitotm/efficient-language-detector-js)** (133) | Full marks. Next best: Lingua, 94.4% on short questions | franc (4.4k): No. 7 of the 8. 58.3% on short questions |
+
+[8 more tests wanted](WANTED.md#text-and-language)
+
+### Data
+
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Fix broken JSON](needs/repair-json/) | **[json_repair](https://github.com/mangiucugna/json_repair)** (5.2k) | At worst 70%, on cut short. Next best: jsonrepair, 57.1% on wrapped in text, against 100% | It is the pick |
+
+[9 more tests wanted](WANTED.md#data)
+
 ### Code
 
 | If you need to… | Use | Because | The most-starred tool |
@@ -74,18 +90,53 @@ Awesome lists tell you what exists. This tells you what works.
 
 [7 more tests wanted](WANTED.md#ai-and-coding-agents)
 
-### Waiting for a first test
+### Search and databases
 
-| Area | Wanted | Such as |
-|---|--:|---|
-| [Text and language](WANTED.md#text-and-language) | 8 | tell which language a text is in; guess a file's text encoding; split a text into sentences |
-| [Data](WANTED.md#data) | 9 | fix broken JSON; turn a messy CSV into JSON; read an Excel file |
-| [Search and databases](WANTED.md#search-and-databases) | 5 | match misspelled names; translate SQL between databases; add search to a small site |
-| [Files and backup](WANTED.md#files-and-backup) | 6 | find duplicate files; tell what kind of file this is; back up a folder and get it back |
-| [Maths and science](WANTED.md#maths-and-science) | 6 | convert units; read a formula from a picture; pull the references out of a paper |
-| [Maps and places](WANTED.md#maps-and-places) | 5 | find the time zone of a place; read a postal address; find the nearest town offline |
-| [Diagrams and design](WANTED.md#diagrams-and-design) | 5 | draw a diagram from text; colour source code for a page; draw formulas on a web page |
-| [Testing and servers](WANTED.md#testing-and-servers) | 6 | compare two screenshots; find mistakes in shell scripts; load-test a web server |
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Match a misspelled name to the right one in a list](needs/match-names/) | **[Fuse.js](https://github.com/krisk/Fuse)** (21k) | Full marks. Next best: RapidFuzz, 94.4% on part of the name | It is the pick |
+
+[5 more tests wanted](WANTED.md#search-and-databases)
+
+### Files and backup
+
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Tell what kind of file something is](needs/file-type/) | **[Magika](https://github.com/google/magika)** (19k) | At worst 86.7%, on documents and archives. Next best: libmagic (python-magic), 78.6% on text and code, against 100% | It is the pick |
+
+[6 more tests wanted](WANTED.md#files-and-backup)
+
+### Maths and science
+
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Convert units](needs/convert-units/) | No clear winner: [Pint](https://github.com/hgrecco/pint) or GNU Units | 2 tools were too close to separate | math.js (15k): No. 6 of the 6 that do all of it. 50% on lookalike units |
+
+[6 more tests wanted](WANTED.md#maths-and-science)
+
+### Maps and places
+
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Find the time zone of a place on the map](needs/time-zone/) | No clear winner: [timezonefinder](https://github.com/jannikmi/timezonefinder), [geo-tz](https://github.com/evansiroky/node-geo-tz) or [tzfpy](https://github.com/ringsaturn/tzfpy) | 3 tools were too close to separate. Timeshape did as well but took at least ten times as long | timezonefinder (541): tied for first |
+
+[5 more tests wanted](WANTED.md#maps-and-places)
+
+### Diagrams and design
+
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Colour source code for a web page](needs/highlight-code/) | **[Pygments](https://github.com/pygments/pygments)** (2.2k) | At worst 96.9%, on keywords and numbers. Next best: Prism, 94.8% on keywords and numbers | highlight.js (25k): No. 3 of the 6. 94.1% on text in quotes |
+
+[5 more tests wanted](WANTED.md#diagrams-and-design)
+
+### Testing and servers
+
+| If you need to… | Use | Because | The most-starred tool |
+|---|---|---|---|
+| [Tell whether two screenshots really differ](needs/compare-screenshots/) | No clear winner: [pixelmatch](https://github.com/mapbox/pixelmatch), [odiff](https://github.com/dmtrKovalenko/odiff), [imgdiff](https://github.com/n7olkachev/imgdiff) or [BlazeDiff](https://github.com/teimurjan/blazediff) | 4 tools were too close to separate | pixelmatch (7.1k): tied for first |
+
+[6 more tests wanted](WANTED.md#testing-and-servers)
 
 Last run 28 December 2026.
 <!-- table:end -->
@@ -119,7 +170,7 @@ Star this so you can find it the next time you're choosing a library.
 ## Help it cover everything
 
 <!-- count:start -->
-10 jobs tested so far, and [112 more wanted](WANTED.md) in 15 areas. Most of them need someone who knows the subject. That could be you.
+18 jobs tested so far, and [112 more wanted](WANTED.md) in 15 areas. Most of them need someone who knows the subject. That could be you.
 <!-- count:end -->
 
 - **1 minute:** vote 👍 on [the tests you want](https://github.com/Divij-Bhoj/actuallyworks/issues?q=is%3Aopen+label%3A%22test+request%22).

@@ -1,0 +1,10 @@
+<pre><code class="hljs"><span class="hljs-comment">-- Orders that aren&#x27;t paid</span>
+<span class="hljs-keyword">SELECT</span> c.selected_name, <span class="hljs-built_in">SUM</span>(o.amount) <span class="hljs-keyword">AS</span> total
+<span class="hljs-keyword">FROM</span> customers c
+<span class="hljs-keyword">JOIN</span> orders o <span class="hljs-keyword">ON</span> o.customer_id <span class="hljs-operator">=</span> c.id
+<span class="hljs-keyword">WHERE</span> c.city <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;St John&#x27;&#x27;s -- north&#x27;</span> <span class="hljs-comment">/* two quotes
+make one */</span>
+  <span class="hljs-keyword">AND</span> o.amount <span class="hljs-operator">&gt;</span> <span class="hljs-number">40.50</span>
+<span class="hljs-keyword">GROUP</span> <span class="hljs-keyword">BY</span> c.group_id
+LIMIT <span class="hljs-number">25</span>;
+</code></pre>

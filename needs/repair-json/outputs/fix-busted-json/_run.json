@@ -1,0 +1,31 @@
+{
+ "need": "repair-json",
+ "tool": "fix-busted-json",
+ "version": "0.0.19",
+ "inputs_hash": "851fdc862d88b857",
+ "tool_hash": "a6cf040faaf96479",
+ "status": "ok",
+ "cases": {
+  "cut": {
+   "seconds": 0.025,
+   "exit": 0
+  },
+  "good": {
+   "seconds": 0.025,
+   "exit": 0
+  },
+  "strings": {
+   "seconds": 0.025,
+   "exit": 0
+  },
+  "syntax": {
+   "seconds": 0.026,
+   "exit": 0
+  },
+  "wrapped": {
+   "seconds": 0.025,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

@@ -1,0 +1,13 @@
+<pre><span class="pl-c">/* Comments /* can sit inside */ one another */</span>
+<span class="pl-k">use</span> <span class="pl-en">std</span><span class="pl-k">::</span>fmt;
+
+<span class="pl-k">pub</span> <span class="pl-k">struct</span> <span class="pl-en">Name</span>&#x3C;'<span class="pl-en">a</span>> { <span class="pl-smi">r#type</span><span class="pl-k">:</span> <span class="pl-k">u8</span>, <span class="pl-smi">text</span><span class="pl-k">:</span> <span class="pl-k">&#x26;</span>'<span class="pl-en">a</span> <span class="pl-k">str</span> }
+
+<span class="pl-k">impl</span>&#x3C;'<span class="pl-en">a</span>> <span class="pl-en">Name</span>&#x3C;'<span class="pl-en">a</span>> {
+    <span class="pl-k">pub</span> <span class="pl-k">fn</span> <span class="pl-en">matcher</span>(<span class="pl-k">&#x26;</span><span class="pl-c1">self</span>) <span class="pl-k">-></span> <span class="pl-k">usize</span> {
+        <span class="pl-k">let</span> <span class="pl-smi">raw</span> <span class="pl-k">=</span> <span class="pl-s">r<span class="pl-pds">#"</span>She said "// hi"<span class="pl-pds">"#</span></span>;
+        <span class="pl-k">let</span> <span class="pl-smi">one</span> <span class="pl-k">=</span> <span class="pl-s">'"'</span>; <span class="pl-c">// a quote on its own</span>
+        <span class="pl-k">match</span> <span class="pl-c1">self</span><span class="pl-k">.</span>r#<span class="pl-k">type</span> { <span class="pl-c1">0</span> <span class="pl-k">=></span> <span class="pl-c1">1_024</span>, <span class="pl-smi">_</span> <span class="pl-k">=></span> <span class="pl-smi">raw</span><span class="pl-k">.</span><span class="pl-en">len</span>() <span class="pl-k">+</span> <span class="pl-c1">0x1f</span> }
+    }
+}
+</pre>

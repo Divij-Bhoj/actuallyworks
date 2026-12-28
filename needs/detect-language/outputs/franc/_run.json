@@ -1,0 +1,27 @@
+{
+ "need": "detect-language",
+ "tool": "franc",
+ "version": "6.2.0",
+ "inputs_hash": "dd68583533ec70ab",
+ "tool_hash": "d5987eccd7deb972",
+ "status": "ok",
+ "cases": {
+  "close": {
+   "seconds": 0.067,
+   "exit": 0
+  },
+  "messy": {
+   "seconds": 0.078,
+   "exit": 0
+  },
+  "sentences": {
+   "seconds": 0.074,
+   "exit": 0
+  },
+  "short": {
+   "seconds": 0.062,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

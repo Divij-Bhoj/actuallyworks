@@ -1,0 +1,14 @@
+<pre><span class="pl-c">// Prices are in cents: "4000" is $40</span>
+<span class="pl-k">import</span> <span class="pl-smi">fs</span> <span class="pl-k">from</span> <span class="pl-s"><span class="pl-pds">"</span>node:fs<span class="pl-pds">"</span></span>;
+
+<span class="pl-c">/* A regular expression</span>
+<span class="pl-c">   isn't a // comment */</span>
+<span class="pl-k">const</span> <span class="pl-c1">address</span> <span class="pl-k">=</span><span class="pl-s"><span class="pl-sr"> <span class="pl-pds">/</span>https<span class="pl-k">?</span>:<span class="pl-cce">\/\/</span><span class="pl-c1">[</span><span class="pl-k">^</span><span class="pl-c1">"'/]</span><span class="pl-k">+</span><span class="pl-pds">/</span>gi</span></span>;
+<span class="pl-k">const</span> <span class="pl-c1">half</span> <span class="pl-k">=</span> width <span class="pl-k">/</span> <span class="pl-c1">2</span> <span class="pl-k">/</span> count;
+<span class="pl-k">let</span> text <span class="pl-k">=</span> <span class="pl-s"><span class="pl-pds">`</span>Total <span class="pl-pse"><span class="pl-s1">${</span></span><span class="pl-s1">price </span><span class="pl-k">*</span><span class="pl-s1"> </span><span class="pl-c1">1.5</span><span class="pl-pse"><span class="pl-s1">}</span></span> // for "you"<span class="pl-pds">`</span></span>;
+
+<span class="pl-k">export</span> <span class="pl-smi">async</span> <span class="pl-k">function</span> <span class="pl-en">newOrder</span>(<span class="pl-smi">item</span>) {
+  <span class="pl-k">if</span> (<span class="pl-k">!</span>item) <span class="pl-k">throw</span> <span class="pl-k">new</span> <span class="pl-en">Error</span>(<span class="pl-s"><span class="pl-pds">'</span>it<span class="pl-cce">\'</span>s /* empty */<span class="pl-pds">'</span></span>);
+  <span class="pl-k">return</span> <span class="pl-smi">item</span>.<span class="pl-smi">classList</span> <span class="pl-k">??</span> <span class="pl-c1">0b1010</span>; <span class="pl-c">// return nothing</span>
+}
+</pre>

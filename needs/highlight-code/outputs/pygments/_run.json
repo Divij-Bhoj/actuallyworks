@@ -1,0 +1,51 @@
+{
+ "need": "highlight-code",
+ "tool": "pygments",
+ "version": "2.21.1",
+ "inputs_hash": "220317d0f05c0e1a",
+ "tool_hash": "04dbb0d34783437d",
+ "status": "ok",
+ "cases": {
+  "bash": {
+   "seconds": 0.034,
+   "exit": 0
+  },
+  "css": {
+   "seconds": 0.061,
+   "exit": 0
+  },
+  "go": {
+   "seconds": 0.034,
+   "exit": 0
+  },
+  "html": {
+   "seconds": 0.074,
+   "exit": 0
+  },
+  "java": {
+   "seconds": 0.035,
+   "exit": 0
+  },
+  "javascript": {
+   "seconds": 0.041,
+   "exit": 0
+  },
+  "python": {
+   "seconds": 0.05,
+   "exit": 0
+  },
+  "rust": {
+   "seconds": 0.036,
+   "exit": 0
+  },
+  "sql": {
+   "seconds": 0.043,
+   "exit": 0
+  },
+  "typescript": {
+   "seconds": 0.047,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

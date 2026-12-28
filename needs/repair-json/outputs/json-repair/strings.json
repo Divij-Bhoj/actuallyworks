@@ -1,0 +1,12 @@
+[
+ "{\"title\": \"The \\\"best\\\" lamp\", \"price\": 40}",
+ "{\"text\": \"first line\\nsecond line\", \"n\": 2}",
+ "{\"path\": \"C:\\\\Users\\\\ana\", \"ok\": true}",
+ "{\"html\": \"<a href=\\\"/home\\\">Home</a>\", \"n\": 1}",
+ "{\"say\": \"it's fine\", \"n\": 1}",
+ "{\"say\": \"it's 5 o'clock\", \"n\": 1}",
+ "{\"link\": \"https://example.com/a//b\", \"n\": 1}",
+ "{\"code\": \"if (a) { b[0] = 1, c }\", \"n\": 1}",
+ "{\"size\": \"5\\\" wide\", \"n\": 1}",
+ "{\"tab\": \"a\\tb\", \"n\": 1}"
+]

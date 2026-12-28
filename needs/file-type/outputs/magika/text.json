@@ -1,0 +1,16 @@
+{
+ "01": "text/plain",
+ "02": "text/html",
+ "03": "application/json",
+ "04": "text/csv",
+ "05": "text/xml",
+ "06": "image/svg+xml",
+ "07": "text/x-python",
+ "08": "application/javascript",
+ "09": "text/x-shellscript",
+ "10": "text/css",
+ "11": "text/markdown",
+ "12": "text/x-c",
+ "13": "message/rfc822",
+ "14": "application/x-yaml"
+}

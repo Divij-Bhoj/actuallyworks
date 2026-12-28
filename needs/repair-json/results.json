@@ -1,0 +1,361 @@
+{
+ "need": "repair-json",
+ "title": "Fix broken JSON",
+ "short": "fix broken JSON",
+ "sentence": "Get the data back from JSON that was cut short, typed by hand or wrapped in chat by an AI model.",
+ "order": 12,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "49 short pieces of text: 41 pieces of JSON we broke in known ways, and 8 good ones that must come back unchanged.",
+ "limits": [
+  "We chose the ways to break it from what people type and what AI models return. It isn't a count of what goes wrong most often.",
+  "When a text is cut in the middle of a word, keeping the half word and dropping it both count.",
+  "Seconds include starting the program."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "syntax",
+   "label": "Typing mistakes",
+   "about": "Missing or extra commas, single or curly quotes, bare names, comments and Python's True and None"
+  },
+  {
+   "id": "cut",
+   "label": "Cut short",
+   "about": "Text that stops in the middle keeps everything that was complete"
+  },
+  {
+   "id": "wrapped",
+   "label": "Wrapped in text",
+   "about": "The JSON is found inside chat, a code fence or a line of code"
+  },
+  {
+   "id": "strings",
+   "label": "Awkward text",
+   "about": "Stray quotes, line breaks and backslashes inside values, with every character kept"
+  },
+  {
+   "id": "good",
+   "label": "Good JSON kept",
+   "about": "Correct JSON comes back with the same data"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "anything that might be wrong",
+   "weakest": [
+    "syntax",
+    "cut",
+    "wrapped",
+    "strings",
+    "good"
+   ],
+   "winner": "json-repair",
+   "tied": [],
+   "because": "nothing below 70% (its weakest: cut short). The next best, jsonrepair, got 57.1% on wrapped in text, against 100%"
+  },
+  {
+   "id": "cut",
+   "label": "text that was cut short",
+   "weakest": [
+    "cut",
+    "good"
+   ],
+   "winner": null,
+   "tied": [
+    "jsonrepair",
+    "half-json"
+   ],
+   "because": "2 tools were too close to separate"
+  }
+ ],
+ "most_starred": {
+  "tool": "json-repair",
+  "stars": 5152,
+  "won": true,
+  "tied": false,
+  "slower": false,
+  "how": "Won"
+ },
+ "tools": [
+  {
+   "id": "json-repair",
+   "name": "json_repair",
+   "repo": "mangiucugna/json_repair",
+   "version": "0.64.10",
+   "stars": 5152,
+   "about": "",
+   "install": "pip install json-repair",
+   "command": "import json; from json_repair import repair_json\ndef one(t):\n    try: return repair_json(t)\n    except Exception: return None\njson.dump([one(t) for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "syntax": {
+     "value": 14,
+     "of": 14
+    },
+    "cut": {
+     "value": 7,
+     "of": 10
+    },
+    "wrapped": {
+     "value": 7,
+     "of": 7
+    },
+    "strings": {
+     "value": 10,
+     "of": 10
+    },
+    "good": {
+     "value": 8,
+     "of": 8
+    }
+   },
+   "seconds": 0.05,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "851fdc862d88b857",
+   "tool_hash": "07475fba00612840",
+   "check_hash": "09dec24f31c98cfe",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "jsonrepair",
+   "name": "jsonrepair",
+   "repo": "josdejong/jsonrepair",
+   "version": "3.15.0",
+   "stars": 2426,
+   "about": "",
+   "install": "npm install jsonrepair",
+   "command": "import fs from \"node:fs\"; import { jsonrepair } from \"jsonrepair\";\nconst one = (t) => { try { return jsonrepair(t); } catch { return null; } };\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(one), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "syntax": {
+     "value": 13,
+     "of": 14
+    },
+    "cut": {
+     "value": 9,
+     "of": 10
+    },
+    "wrapped": {
+     "value": 4,
+     "of": 7
+    },
+    "strings": {
+     "value": 8,
+     "of": 10
+    },
+    "good": {
+     "value": 8,
+     "of": 8
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "851fdc862d88b857",
+   "tool_hash": "d3bfc387b3fa0a71",
+   "check_hash": "09dec24f31c98cfe",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "dirty-json",
+   "name": "dirty-json",
+   "repo": "RyanMarcus/dirty-json",
+   "version": "0.9.2",
+   "stars": 331,
+   "about": "",
+   "install": "npm install dirty-json",
+   "command": "import fs from \"node:fs\"; import dJSON from \"dirty-json\";\nconst one = (t) => { try { return JSON.stringify(dJSON.parse(t)) ?? null; } catch { return null; } };\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(one), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "syntax": {
+     "value": 6,
+     "of": 14
+    },
+    "cut": {
+     "value": 4,
+     "of": 10
+    },
+    "wrapped": {
+     "value": 0,
+     "of": 7
+    },
+    "strings": {
+     "value": 9,
+     "of": 10
+    },
+    "good": {
+     "value": 7,
+     "of": 8
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "851fdc862d88b857",
+   "tool_hash": "9564d816fc812174",
+   "check_hash": "09dec24f31c98cfe",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "best-effort-json-parser",
+   "name": "best-effort-json-parser",
+   "repo": "beenotung/best-effort-json-parser",
+   "version": "1.5.1",
+   "stars": 282,
+   "about": "",
+   "install": "npm install best-effort-json-parser",
+   "command": "import fs from \"node:fs\"; import { parse } from \"best-effort-json-parser\";\nconst one = (t) => { try { return JSON.stringify(parse(t)) ?? null; } catch { return null; } };\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map(one), null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "syntax": {
+     "value": 9,
+     "of": 14
+    },
+    "cut": {
+     "value": 10,
+     "of": 10
+    },
+    "wrapped": {
+     "value": 4,
+     "of": 7
+    },
+    "strings": {
+     "value": 5,
+     "of": 10
+    },
+    "good": {
+     "value": 7,
+     "of": 8
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "851fdc862d88b857",
+   "tool_hash": "918d89e9aefaa17e",
+   "check_hash": "09dec24f31c98cfe",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "fix-busted-json",
+   "name": "fix-busted-json",
+   "repo": "Qarj/fix-busted-json",
+   "version": "0.0.19",
+   "stars": 25,
+   "about": "",
+   "install": "pip install fix-busted-json",
+   "command": "import json; from fix_busted_json import first_json\ndef one(t):\n    try: return first_json(t)\n    except Exception: return None\njson.dump([one(t) for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "Uses first_json, which its README gives for JSON inside other text.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "syntax": {
+     "value": 9,
+     "of": 14
+    },
+    "cut": {
+     "value": 0,
+     "of": 10
+    },
+    "wrapped": {
+     "value": 5,
+     "of": 7
+    },
+    "strings": {
+     "value": 5,
+     "of": 10
+    },
+    "good": {
+     "value": 6,
+     "of": 8
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "851fdc862d88b857",
+   "tool_hash": "a6cf040faaf96479",
+   "check_hash": "09dec24f31c98cfe",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "half-json",
+   "name": "half-json",
+   "repo": "half-pie/half-json",
+   "version": "0.2.2",
+   "stars": 64,
+   "about": "",
+   "install": "pip install jsonfixer",
+   "command": "import json; from half_json.core import JSONFixer\ndef one(t):\n    try: r = JSONFixer().fix(t); return r.line if r.success else None\n    except Exception: return None\njson.dump([one(t) for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"), indent=1)\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "syntax": {
+     "value": 6,
+     "of": 14
+    },
+    "cut": {
+     "value": 9,
+     "of": 10
+    },
+    "wrapped": {
+     "value": 0,
+     "of": 7
+    },
+    "strings": {
+     "value": 3,
+     "of": 10
+    },
+    "good": {
+     "value": 8,
+     "of": 8
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "851fdc862d88b857",
+   "tool_hash": "5e3935e0ce087e24",
+   "check_hash": "09dec24f31c98cfe",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "JSON5",
+   "repo": "json5/json5",
+   "why": "It reads a looser kind of JSON with its own rules. It doesn't repair.",
+   "stars": 7187
+  },
+  {
+   "name": "partial-json",
+   "repo": "promplate/partial-json-parser-js",
+   "why": "It only finishes JSON that was cut short, and the test asks for more than that.",
+   "stars": 249
+  }
+ ]
+}

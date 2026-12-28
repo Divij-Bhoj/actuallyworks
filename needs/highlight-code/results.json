@@ -1,0 +1,312 @@
+{
+ "need": "highlight-code",
+ "title": "Colour source code",
+ "short": "colour source code for a web page",
+ "sentence": "Turn source code into HTML with the comments, strings, keywords and numbers marked, without being fooled by a quote inside a comment.",
+ "order": 17,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "Ten short programs, in Python, JavaScript, TypeScript, Rust, Go, Java, SQL, Bash, CSS and HTML. They are full of awkward spots: quotes inside comments, comment signs inside links, code inside strings, and names that contain a keyword.",
+ "limits": [
+  "Ten languages out of the hundreds these tools know, and one short program in each.",
+  "It checks the labels a tool gives, not how a theme looks. A tool can label a name in more detail than we ask, and that isn't scored.",
+  "Only clear cases are marked. Built-in types and functions are left out, because tools fairly disagree on them.",
+  "Seconds include starting the program, for one short file."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "comments",
+   "label": "Comments",
+   "about": "Every character of the comment is marked as a comment, and nothing less"
+  },
+  {
+   "id": "strings",
+   "label": "Text in quotes",
+   "about": "Strings, raw strings, text blocks and regular expressions marked from end to end"
+  },
+  {
+   "id": "words",
+   "label": "Keywords and numbers",
+   "about": "Words such as return and numbers such as 0xFF marked as what they are"
+  },
+  {
+   "id": "plain",
+   "label": "Names left alone",
+   "about": "Names such as class_name, and names inside a string's placeholders, aren't marked as keywords or text"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "marking code correctly",
+   "weakest": [
+    "comments",
+    "strings",
+    "words",
+    "plain"
+   ],
+   "winner": "pygments",
+   "tied": [],
+   "because": "nothing below 96.9% (its weakest: keywords and numbers). The next best, Prism, got 94.8% on keywords and numbers, against 96.9%"
+  }
+ ],
+ "most_starred": {
+  "tool": "highlight.js",
+  "stars": 25039,
+  "won": false,
+  "tied": false,
+  "slower": false,
+  "how": "No. 3 of the 6. 94.1% on text in quotes"
+ },
+ "tools": [
+  {
+   "id": "highlight.js",
+   "name": "highlight.js",
+   "repo": "highlightjs/highlight.js",
+   "version": "11.13.0",
+   "stars": 25039,
+   "about": "",
+   "install": "npm install highlight.js",
+   "command": "import fs from \"node:fs\"; import hljs from \"highlight.js\";\nconst code = fs.readFileSync(IN, \"utf8\"), language = process.env.CASE === \"html\" ? \"xml\" : process.env.CASE;\nfs.writeFileSync(OUT, `<pre><code class=\"hljs\">${hljs.highlight(code, { language }).value}</code></pre>`);\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "comments": {
+     "value": 22,
+     "of": 22
+    },
+    "strings": {
+     "value": 32,
+     "of": 34
+    },
+    "words": {
+     "value": 94,
+     "of": 96
+    },
+    "plain": {
+     "value": 35,
+     "of": 36
+    }
+   },
+   "seconds": 0.12,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "220317d0f05c0e1a",
+   "tool_hash": "aa2382b2de2aa9c0",
+   "check_hash": "39cad9372e8c00e8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "prism",
+   "name": "Prism",
+   "repo": "PrismJS/prism",
+   "version": "1.30.0",
+   "stars": 13163,
+   "about": "",
+   "install": "npm install prismjs",
+   "command": "import fs from \"node:fs\"; import Prism from \"prismjs\"; import load from \"prismjs/components/index.js\";\nconst code = fs.readFileSync(IN, \"utf8\"), language = process.env.CASE; load([language]);\nfs.writeFileSync(OUT, `<pre><code>${Prism.highlight(code, Prism.languages[language], language)}</code></pre>`);\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "comments": {
+     "value": 22,
+     "of": 22
+    },
+    "strings": {
+     "value": 33,
+     "of": 34
+    },
+    "words": {
+     "value": 91,
+     "of": 96
+    },
+    "plain": {
+     "value": 35,
+     "of": 36
+    }
+   },
+   "seconds": 0.04,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "220317d0f05c0e1a",
+   "tool_hash": "85c5f7a7ae3d4544",
+   "check_hash": "39cad9372e8c00e8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "shiki",
+   "name": "Shiki",
+   "repo": "shikijs/shiki",
+   "version": "4.8.2",
+   "stars": 13996,
+   "about": "",
+   "install": "npm install shiki",
+   "command": "import fs from \"node:fs\"; import { codeToTokens } from \"shiki\";\nconst esc = (s) => s.replaceAll(\"&\", \"&amp;\").replaceAll(\"<\", \"&lt;\").replaceAll(\">\", \"&gt;\");\nconst { tokens } = await codeToTokens(fs.readFileSync(IN, \"utf8\"), { lang: process.env.CASE, theme: \"github-light\", includeExplanation: true });\nconst span = (x) => `<span class=\"${x.scopes.map((s) => s.scopeName.split(\" \").map((n) => \"tm:\" + n).join(\" \")).reverse().join(\" \")}\">${esc(x.content)}</span>`;\nfs.writeFileSync(OUT, \"<pre>\" + tokens.map((line) => line.flatMap((t) => t.explanation.map(span)).join(\"\")).join(\"\\n\") + \"</pre>\");\n",
+   "tuned": false,
+   "note": "Shiki writes colours, not labels. Its own explanation of each piece is used, which is what its colours are chosen from.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "comments": {
+     "value": 22,
+     "of": 22
+    },
+    "strings": {
+     "value": 30,
+     "of": 34
+    },
+    "words": {
+     "value": 93,
+     "of": 96
+    },
+    "plain": {
+     "value": 36,
+     "of": 36
+    }
+   },
+   "seconds": 0.21,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "220317d0f05c0e1a",
+   "tool_hash": "b30e5463dbc6eace",
+   "check_hash": "39cad9372e8c00e8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pygments",
+   "name": "Pygments",
+   "repo": "pygments/pygments",
+   "version": "2.21.1",
+   "stars": 2239,
+   "about": "",
+   "install": "pip install Pygments",
+   "command": "pygmentize -l \"$CASE\" -f html -O encoding=utf-8 -o \"$OUT\" \"$IN\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "comments": {
+     "value": 22,
+     "of": 22
+    },
+    "strings": {
+     "value": 33,
+     "of": 34
+    },
+    "words": {
+     "value": 93,
+     "of": 96
+    },
+    "plain": {
+     "value": 35,
+     "of": 36
+    }
+   },
+   "seconds": 0.05,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "220317d0f05c0e1a",
+   "tool_hash": "04dbb0d34783437d",
+   "check_hash": "39cad9372e8c00e8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "chroma",
+   "name": "Chroma",
+   "repo": "alecthomas/chroma",
+   "version": "3.1.1",
+   "stars": 5111,
+   "about": "",
+   "install": "go install github.com/alecthomas/chroma/v3/cmd/chroma@latest",
+   "command": "chroma --lexer=\"$CASE\" --html --html-only \"$IN\" > \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "comments": {
+     "value": 22,
+     "of": 22
+    },
+    "strings": {
+     "value": 33,
+     "of": 34
+    },
+    "words": {
+     "value": 92,
+     "of": 96
+    },
+    "plain": {
+     "value": 32,
+     "of": 36
+    }
+   },
+   "seconds": 0.01,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "220317d0f05c0e1a",
+   "tool_hash": "73c8b4ee0572d177",
+   "check_hash": "39cad9372e8c00e8",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "starry-night",
+   "name": "starry-night",
+   "repo": "wooorm/starry-night",
+   "version": "3.12.0",
+   "stars": 1824,
+   "about": "",
+   "install": "npm install @wooorm/starry-night",
+   "command": "import fs from \"node:fs\"; import { common, createStarryNight } from \"@wooorm/starry-night\"; import { toHtml } from \"hast-util-to-html\";\nconst night = await createStarryNight(common);\nfs.writeFileSync(OUT, `<pre>${toHtml(night.highlight(fs.readFileSync(IN, \"utf8\"), night.flagToScope(process.env.CASE)))}</pre>`);\n",
+   "tuned": false,
+   "note": "An open version of the highlighter GitHub uses. It gives numbers and other constants the same label, so its constants count as numbers here.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "comments": {
+     "value": 22,
+     "of": 22
+    },
+    "strings": {
+     "value": 29,
+     "of": 34
+    },
+    "words": {
+     "value": 92,
+     "of": 96
+    },
+    "plain": {
+     "value": 33,
+     "of": 36
+    }
+   },
+   "seconds": 0.46,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "220317d0f05c0e1a",
+   "tool_hash": "2873f024d89f7041",
+   "check_hash": "39cad9372e8c00e8",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "sugar-high",
+   "repo": "huozhi/sugar-high",
+   "why": "Made for JavaScript, with a few other languages. The test uses ten.",
+   "stars": 1421
+  }
+ ]
+}

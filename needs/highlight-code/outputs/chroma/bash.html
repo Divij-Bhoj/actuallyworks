@@ -1,0 +1,15 @@
+<pre class="chroma"><code><span class="line"><span class="cl"><span class="cp">#!/bin/bash
+</span></span></span><span class="line"><span class="cl"><span class="c1"># Pack what&#39;s older than a week</span>
+</span></span><span class="line"><span class="cl"><span class="nv">days</span><span class="o">=</span><span class="m">7</span>
+</span></span><span class="line"><span class="cl"><span class="k">for</span> file in *.log<span class="p">;</span> <span class="k">do</span>
+</span></span><span class="line"><span class="cl">  <span class="nv">size</span><span class="o">=</span><span class="si">${#</span><span class="nv">file</span><span class="si">}</span>
+</span></span><span class="line"><span class="cl">  <span class="k">if</span> <span class="o">[[</span> <span class="nv">$size</span> -gt <span class="m">3</span> <span class="o">]]</span><span class="p">;</span> <span class="k">then</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">echo</span> <span class="s1">&#39;no # comment here&#39;</span> <span class="c1"># but here</span>
+</span></span><span class="line"><span class="cl">    <span class="nv">done_file</span><span class="o">=</span><span class="s2">&#34;</span><span class="nv">$HOME</span><span class="s2">/it&#39;s # fine&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">fi</span>
+</span></span><span class="line"><span class="cl"><span class="k">done</span>
+</span></span><span class="line"><span class="cl">cat <span class="s">&lt;&lt;&#39;END&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s">for &#34;you&#34; # still text
+</span></span></span><span class="line"><span class="cl"><span class="s">END</span>
+</span></span><span class="line"><span class="cl"><span class="nb">exit</span> <span class="m">0</span>
+</span></span></code></pre>

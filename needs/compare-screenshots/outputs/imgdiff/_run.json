@@ -1,0 +1,15 @@
+{
+ "need": "compare-screenshots",
+ "tool": "imgdiff",
+ "version": "1.0.2",
+ "inputs_hash": "2f237ae031cb5422",
+ "tool_hash": "b3883797aa4123a3",
+ "status": "ok",
+ "cases": {
+  "pairs": {
+   "seconds": 0.403,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

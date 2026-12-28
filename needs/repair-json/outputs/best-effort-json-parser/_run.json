@@ -1,0 +1,31 @@
+{
+ "need": "repair-json",
+ "tool": "best-effort-json-parser",
+ "version": "1.5.1",
+ "inputs_hash": "851fdc862d88b857",
+ "tool_hash": "918d89e9aefaa17e",
+ "status": "ok",
+ "cases": {
+  "cut": {
+   "seconds": 0.032,
+   "exit": 0
+  },
+  "good": {
+   "seconds": 0.031,
+   "exit": 0
+  },
+  "strings": {
+   "seconds": 0.031,
+   "exit": 0
+  },
+  "syntax": {
+   "seconds": 0.035,
+   "exit": 0
+  },
+  "wrapped": {
+   "seconds": 0.033,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

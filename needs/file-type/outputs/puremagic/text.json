@@ -1,0 +1,16 @@
+{
+ "01": "text/plain",
+ "02": "text/html",
+ "03": "application/json",
+ "04": "text/csv",
+ "05": "application/xml",
+ "06": "image/svg+xml",
+ "07": "text/x-python",
+ "08": "text/plain",
+ "09": "application/x-sh",
+ "10": "text/plain",
+ "11": "text/plain",
+ "12": "text/plain",
+ "13": "message/rfc822",
+ "14": "text/csv"
+}

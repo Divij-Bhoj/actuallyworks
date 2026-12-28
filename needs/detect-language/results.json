@@ -1,0 +1,400 @@
+{
+ "need": "detect-language",
+ "title": "Tell which language a text is in",
+ "short": "tell which language a text is in",
+ "sentence": "Name the language of a text, from two full sentences down to three words.",
+ "order": 11,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "136 texts in 36 languages, in four lists. Every language has two everyday sentences, one very short question, and the first sentence again in capitals with a link, a name and an emoji around it. Fourteen languages that are easy to take for one another, such as Danish and Norwegian, have two more sentences each.",
+ "limits": [
+  "We wrote the sentences ourselves, about everyday things, and native speakers haven't checked all 36 languages. If one reads wrong to you, please open an issue.",
+  "Only languages that every tool lists are used, so tools get no credit here for covering more. franc and py3langid cover far more than 36.",
+  "No text mixes two languages.",
+  "Seconds include starting the program and loading its data."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "sentences",
+   "label": "Two sentences",
+   "about": "Right language for two full sentences, in 36 languages"
+  },
+  {
+   "id": "short",
+   "label": "Short questions",
+   "about": "Right language for a question of about three words, in 36 languages"
+  },
+  {
+   "id": "messy",
+   "label": "Messy posts",
+   "about": "Right language for a sentence in capitals with a link, a name and an emoji around it"
+  },
+  {
+   "id": "close",
+   "label": "Close relatives",
+   "about": "Right language among lookalikes such as Danish and Norwegian, Czech and Slovak, or Russian and Bulgarian"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "any kind of text",
+   "weakest": [
+    "sentences",
+    "short",
+    "messy",
+    "close"
+   ],
+   "winner": "eld",
+   "tied": [],
+   "because": "full marks on every check. The next best, Lingua, got 94.4% on short questions, against 100%"
+  },
+  {
+   "id": "short",
+   "label": "very short texts",
+   "most": "short",
+   "winner": "eld",
+   "tied": [],
+   "because": "100% short questions. The next best, Lingua, got 94.4%"
+  }
+ ],
+ "most_starred": {
+  "tool": "franc",
+  "stars": 4429,
+  "won": false,
+  "tied": false,
+  "slower": false,
+  "how": "No. 7 of the 8. 58.3% on short questions"
+ },
+ "tools": [
+  {
+   "id": "lingua",
+   "name": "Lingua",
+   "repo": "pemistahl/lingua-py",
+   "version": "2.2.0",
+   "stars": 1828,
+   "about": "",
+   "install": "pip install lingua-language-detector",
+   "command": "import json; from lingua import LanguageDetectorBuilder\nd = LanguageDetectorBuilder.from_all_languages().build()\na = [d.detect_language_of(t) for t in json.load(open(IN, encoding=\"utf-8\"))]\njson.dump([x and x.iso_code_639_1.name for x in a], open(OUT, \"w\"))\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 36,
+     "of": 36
+    },
+    "short": {
+     "value": 34,
+     "of": 36
+    },
+    "messy": {
+     "value": 35,
+     "of": 36
+    },
+    "close": {
+     "value": 28,
+     "of": 28
+    }
+   },
+   "seconds": 0.09,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "3b53ac2f6cf9e3cf",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "langdetect",
+   "name": "langdetect",
+   "repo": "Mimino666/langdetect",
+   "version": "1.0.9",
+   "stars": 1906,
+   "about": "",
+   "install": "pip install langdetect",
+   "command": "import json; from langdetect import DetectorFactory, detect\nDetectorFactory.seed = 0\ndef one(t):\n    try: return detect(t)\n    except Exception: return None\njson.dump([one(t) for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"))\n",
+   "tuned": false,
+   "note": "Its answers can change from run to run, so the seed is fixed the way its README says.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 36,
+     "of": 36
+    },
+    "short": {
+     "value": 33,
+     "of": 36
+    },
+    "messy": {
+     "value": 18,
+     "of": 36
+    },
+    "close": {
+     "value": 28,
+     "of": 28
+    }
+   },
+   "seconds": 0.38,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "23e9ae90c75842be",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "franc",
+   "name": "franc",
+   "repo": "wooorm/franc",
+   "version": "6.2.0",
+   "stars": 4429,
+   "about": "",
+   "install": "npm install franc",
+   "command": "import fs from \"node:fs\"; import { franc } from \"franc\";\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map((t) => franc(t))));\n",
+   "tuned": false,
+   "note": "It answers \"undetermined\" for texts under ten characters unless told otherwise. Its README warns that short texts are unreliable.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 33,
+     "of": 36
+    },
+    "short": {
+     "value": 21,
+     "of": 36
+    },
+    "messy": {
+     "value": 23,
+     "of": 36
+    },
+    "close": {
+     "value": 21,
+     "of": 28
+    }
+   },
+   "seconds": 0.07,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "d5987eccd7deb972",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "py3langid",
+   "name": "py3langid",
+   "repo": "adbar/py3langid",
+   "version": "0.4.0",
+   "stars": 71,
+   "about": "",
+   "install": "pip install py3langid",
+   "command": "import json, py3langid as langid\njson.dump([langid.classify(t)[0] for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"))\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 36,
+     "of": 36
+    },
+    "short": {
+     "value": 33,
+     "of": 36
+    },
+    "messy": {
+     "value": 22,
+     "of": 36
+    },
+    "close": {
+     "value": 28,
+     "of": 28
+    }
+   },
+   "seconds": 0.44,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "bab195614b444a6c",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "fast-langdetect",
+   "name": "fast-langdetect",
+   "repo": "LlmKira/fast-langdetect",
+   "version": "1.2.0",
+   "stars": 327,
+   "about": "",
+   "install": "pip install fast-langdetect",
+   "command": "import json; from fast_langdetect import detect\njson.dump([detect(t, model=\"auto\", k=1)[0][\"lang\"] for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"))\n",
+   "tuned": false,
+   "note": "Uses Facebook's fastText language model, the full one, fetched before the network is cut.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 35,
+     "of": 36
+    },
+    "short": {
+     "value": 33,
+     "of": 36
+    },
+    "messy": {
+     "value": 31,
+     "of": 36
+    },
+    "close": {
+     "value": 27,
+     "of": 28
+    }
+   },
+   "seconds": 0.51,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "13ea0df7ccf2cd39",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pycld2",
+   "name": "CLD2 (pycld2)",
+   "repo": "aboSamoor/pycld2",
+   "version": "0.42",
+   "stars": 179,
+   "about": "",
+   "install": "pip install pycld2",
+   "command": "import json, pycld2\njson.dump([pycld2.detect(t, isPlainText=True)[2][0][1] for t in json.load(open(IN, encoding=\"utf-8\"))], open(OUT, \"w\"))\n",
+   "tuned": false,
+   "note": "The detector from Google's Chrome browser, through its Python wrapper.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 36,
+     "of": 36
+    },
+    "short": {
+     "value": 25,
+     "of": 36
+    },
+    "messy": {
+     "value": 33,
+     "of": 36
+    },
+    "close": {
+     "value": 28,
+     "of": 28
+    }
+   },
+   "seconds": 0.03,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "47204583eafb5282",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "eld",
+   "name": "ELD",
+   "repo": "nitotm/efficient-language-detector-js",
+   "version": "2.1.1",
+   "stars": 133,
+   "about": "",
+   "install": "npm install eld",
+   "command": "import fs from \"node:fs\"; import { eld } from \"eld/large\";\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map((t) => eld.detect(t).language)));\n",
+   "tuned": false,
+   "note": "Uses its large database, the first one its README imports.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 36,
+     "of": 36
+    },
+    "short": {
+     "value": 36,
+     "of": 36
+    },
+    "messy": {
+     "value": 36,
+     "of": 36
+    },
+    "close": {
+     "value": 28,
+     "of": 28
+    }
+   },
+   "seconds": 0.66,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "a1b19a59dd35482c",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "tinyld",
+   "name": "TinyLD",
+   "repo": "komodojp/tinyld",
+   "version": "1.3.4",
+   "stars": 483,
+   "about": "",
+   "install": "npm install tinyld",
+   "command": "import fs from \"node:fs\"; import { detect } from \"tinyld\";\nfs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, \"utf8\")).map((t) => detect(t))));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "sentences": {
+     "value": 36,
+     "of": 36
+    },
+    "short": {
+     "value": 33,
+     "of": 36
+    },
+    "messy": {
+     "value": 36,
+     "of": 36
+    },
+    "close": {
+     "value": 28,
+     "of": 28
+    }
+   },
+   "seconds": 0.14,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "dd68583533ec70ab",
+   "tool_hash": "34802325196694ca",
+   "check_hash": "d09e43f9689ea534",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "Google CLD3",
+   "repo": "google/cld3",
+   "why": "Its own Python package has had no build for current Python versions since 2020.",
+   "stars": 887
+  }
+ ]
+}

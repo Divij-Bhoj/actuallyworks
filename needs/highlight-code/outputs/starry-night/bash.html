@@ -1,0 +1,15 @@
+<pre><span class="pl-c">#!/bin/bash</span>
+<span class="pl-c"># Pack what's older than a week</span>
+days=7
+<span class="pl-k">for</span> <span class="pl-smi">file</span> <span class="pl-k">in</span> <span class="pl-k">*</span>.log<span class="pl-k">;</span> <span class="pl-k">do</span>
+  size=<span class="pl-smi">${</span><span class="pl-k">#</span><span class="pl-smi">file}</span>
+  <span class="pl-k">if</span> [[ <span class="pl-smi">$size</span> <span class="pl-k">-gt</span> 3 ]]<span class="pl-k">;</span> <span class="pl-k">then</span>
+    <span class="pl-c1">echo</span> <span class="pl-s"><span class="pl-pds">'</span>no # comment here<span class="pl-pds">'</span></span> <span class="pl-c"># but here</span>
+    done_file=<span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$HOME</span>/it's # fine<span class="pl-pds">"</span></span>
+  <span class="pl-k">fi</span>
+<span class="pl-k">done</span>
+cat <span class="pl-s"><span class="pl-k">&#x3C;&#x3C;</span>'<span class="pl-k">END</span>'</span>
+<span class="pl-s">for "you" # still text</span>
+<span class="pl-s"><span class="pl-k">END</span></span>
+<span class="pl-c1">exit</span> 0
+</pre>

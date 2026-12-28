@@ -1,0 +1,27 @@
+{
+ "need": "match-names",
+ "tool": "fuzzball",
+ "version": "2.2.6",
+ "inputs_hash": "9c13daa1e29ff05e",
+ "tool_hash": "336eaa400ba8861d",
+ "status": "failed on every input",
+ "cases": {
+  "letters": {
+   "seconds": 0.034,
+   "exit": 1
+  },
+  "order": {
+   "seconds": 0.034,
+   "exit": 1
+  },
+  "partial": {
+   "seconds": 0.034,
+   "exit": 1
+  },
+  "typos": {
+   "seconds": 0.036,
+   "exit": 1
+  }
+ },
+ "network": "none"
+}

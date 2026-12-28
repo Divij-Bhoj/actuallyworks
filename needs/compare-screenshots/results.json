@@ -1,0 +1,256 @@
+{
+ "need": "compare-screenshots",
+ "title": "Compare two screenshots",
+ "short": "tell whether two screenshots really differ",
+ "sentence": "Spot what changed between two screenshots of a page, without raising the alarm when only the font smoothing differs.",
+ "order": 18,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+ "inputs": "20 pairs of screenshots of a made-up shop. In 12 of them something changed, such as one digit of a price or a thin line. In 8 the page is the same and only the drawing differs, as it does between two computers.",
+ "limits": [
+  "The pages are drawn by a script, not a browser, so the font smoothing is a stand-in for the real thing.",
+  "Every tool runs with its default settings, plus its own switch for ignoring smoothed edges when that is off. Real projects tune the limits to their pages.",
+  "A tool passes a pair when it reports no difference at all.",
+  "Seconds are for all 20 pairs and include starting the program. Command-line tools start once for every pair."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "found",
+   "label": "Real changes found",
+   "about": "Reports a difference when something on the page changed"
+  },
+  {
+   "id": "passed",
+   "label": "Same page passed",
+   "about": "Reports no difference when only smoothing, rounding or slight noise differs"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "catching changes without false alarms",
+   "weakest": [
+    "found",
+    "passed"
+   ],
+   "winner": null,
+   "tied": [
+    "pixelmatch",
+    "odiff",
+    "imgdiff",
+    "blazediff"
+   ],
+   "because": "4 tools were too close to separate"
+  },
+  {
+   "id": "found",
+   "label": "missing nothing",
+   "most": "found",
+   "winner": "looks-same",
+   "tied": [],
+   "because": "100% real changes found. The next best, pixelmatch, got 91.7%"
+  }
+ ],
+ "most_starred": {
+  "tool": "pixelmatch",
+  "stars": 7059,
+  "won": false,
+  "tied": true,
+  "slower": false,
+  "how": "Tied for first"
+ },
+ "tools": [
+  {
+   "id": "pixelmatch",
+   "name": "pixelmatch",
+   "repo": "mapbox/pixelmatch",
+   "version": "8.0.0",
+   "stars": 7059,
+   "about": "",
+   "install": "npm install pixelmatch",
+   "command": "import fs from \"node:fs\"; import pixelmatch from \"pixelmatch\"; import { PNG } from \"pngjs\";\nconst read = (f) => PNG.sync.read(fs.readFileSync(`${IN}/${f}`)), got = {};\nfor (const f of fs.readdirSync(IN).filter((f) => f.endsWith(\"-before.png\")).sort()) {\n  const p = f.slice(0, 2), a = read(f), b = read(`${p}-after.png`);\n  got[p] = pixelmatch(a.data, b.data, null, a.width, a.height) > 0;\n}\nfs.writeFileSync(OUT, JSON.stringify(got, null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 11,
+     "of": 12
+    },
+    "passed": {
+     "value": 6,
+     "of": 8
+    }
+   },
+   "seconds": 0.29,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "2f237ae031cb5422",
+   "tool_hash": "686f186fba76f2dc",
+   "check_hash": "31c444bdcddf8af4",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "odiff",
+   "name": "odiff",
+   "repo": "dmtrKovalenko/odiff",
+   "version": "4.5.1",
+   "stars": 3336,
+   "about": "",
+   "install": "npm install odiff-bin",
+   "command": "import fs from \"node:fs\"; import { compare } from \"odiff-bin\";\nconst got = {};\nfor (const f of fs.readdirSync(IN).filter((f) => f.endsWith(\"-before.png\")).sort()) {\n  const p = f.slice(0, 2); got[p] = !(await compare(`${IN}/${f}`, `${IN}/${p}-after.png`, `/tmp/${p}.png`, { antialiasing: true })).match;\n}\nfs.writeFileSync(OUT, JSON.stringify(got, null, 1));\n",
+   "tuned": false,
+   "note": "Run with its antialiasing option on.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 11,
+     "of": 12
+    },
+    "passed": {
+     "value": 6,
+     "of": 8
+    }
+   },
+   "seconds": 0.12,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "2f237ae031cb5422",
+   "tool_hash": "f21c349f0f02f13e",
+   "check_hash": "31c444bdcddf8af4",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "resemble.js",
+   "name": "Resemble.js",
+   "repo": "rsmbl/Resemble.js",
+   "version": "5.0.0",
+   "stars": 4607,
+   "about": "",
+   "install": "npm install resemblejs",
+   "command": "import fs from \"node:fs\"; import compareImages from \"resemblejs/compareImages.js\";\nconst got = {};\nfor (const f of fs.readdirSync(IN).filter((f) => f.endsWith(\"-before.png\")).sort()) {\n  const p = f.slice(0, 2), r = await compareImages(fs.readFileSync(`${IN}/${f}`), fs.readFileSync(`${IN}/${p}-after.png`), { ignore: \"antialiasing\" });\n  got[p] = r.rawMisMatchPercentage > 0;\n}\nfs.writeFileSync(OUT, JSON.stringify(got, null, 1));\n",
+   "tuned": false,
+   "note": "Run with its antialiasing setting, which ignores smoothed edges.",
+   "caveats": [],
+   "status": "failed on every input",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "2f237ae031cb5422",
+   "tool_hash": "5d0b72fbd8ceb624",
+   "check_hash": "31c444bdcddf8af4",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "imgdiff",
+   "name": "imgdiff",
+   "repo": "n7olkachev/imgdiff",
+   "version": "1.0.2",
+   "stars": 1698,
+   "about": "",
+   "install": "https://github.com/n7olkachev/imgdiff/releases",
+   "command": "{ printf '{'; sep=''; for a in \"$IN\"/*-before.png; do p=$(basename \"$a\" -before.png)\n  said=$(imgdiff \"$a\" \"$IN/$p-after.png\" \"/tmp/$p.png\" 2>&1 || true); echo \"$p $said\" >&2\n  case \"$said\" in *[Ss]uccess*) d=false;; *[Ff]ail*|*[Dd]ifferent*) d=true;; *) d=null;; esac\n  printf '%s\\n \"%s\": %s' \"$sep\" \"$p\" \"$d\"; sep=','; done; printf '\\n}\\n'; } > \"$OUT\"\n",
+   "tuned": false,
+   "note": "It has no setting for smoothed edges. It says in words whether two images match, and that is what is read here.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 11,
+     "of": 12
+    },
+    "passed": {
+     "value": 6,
+     "of": 8
+    }
+   },
+   "seconds": 0.4,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "2f237ae031cb5422",
+   "tool_hash": "b3883797aa4123a3",
+   "check_hash": "31c444bdcddf8af4",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "looks-same",
+   "name": "looks-same",
+   "repo": "gemini-testing/looks-same",
+   "version": "10.0.1",
+   "stars": 826,
+   "about": "",
+   "install": "npm install looks-same",
+   "command": "import fs from \"node:fs\"; import looksSame from \"looks-same\";\nconst got = {};\nfor (const f of fs.readdirSync(IN).filter((f) => f.endsWith(\"-before.png\")).sort()) {\n  const p = f.slice(0, 2); got[p] = !(await looksSame(`${IN}/${f}`, `${IN}/${p}-after.png`)).equal;\n}\nfs.writeFileSync(OUT, JSON.stringify(got, null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 12,
+     "of": 12
+    },
+    "passed": {
+     "value": 3,
+     "of": 8
+    }
+   },
+   "seconds": 0.38,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "2f237ae031cb5422",
+   "tool_hash": "32df845986789617",
+   "check_hash": "31c444bdcddf8af4",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "blazediff",
+   "name": "BlazeDiff",
+   "repo": "teimurjan/blazediff",
+   "version": "2.0.3",
+   "stars": 361,
+   "about": "",
+   "install": "npm install @blazediff/core",
+   "command": "import fs from \"node:fs\"; import { diff } from \"@blazediff/core\"; import { PNG } from \"pngjs\";\nconst read = (f) => PNG.sync.read(fs.readFileSync(`${IN}/${f}`)), got = {};\nfor (const f of fs.readdirSync(IN).filter((f) => f.endsWith(\"-before.png\")).sort()) {\n  const p = f.slice(0, 2); got[p] = !diff(read(f), read(`${p}-after.png`)).identical;\n}\nfs.writeFileSync(OUT, JSON.stringify(got, null, 1));\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 11,
+     "of": 12
+    },
+    "passed": {
+     "value": 6,
+     "of": 8
+    }
+   },
+   "seconds": 0.27,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52314873104",
+   "inputs_hash": "2f237ae031cb5422",
+   "tool_hash": "047f329e9f11e3ce",
+   "check_hash": "31c444bdcddf8af4",
+   "too_big": [],
+   "details": {}
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "dssim",
+   "repo": "kornelski/dssim",
+   "why": "It gives a number for how alike two pictures look and leaves the limit to you. It doesn't say yes or no.",
+   "stars": 1214
+  }
+ ]
+}

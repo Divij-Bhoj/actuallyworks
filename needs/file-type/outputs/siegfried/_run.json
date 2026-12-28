@@ -1,0 +1,27 @@
+{
+ "need": "file-type",
+ "tool": "siegfried",
+ "version": "1.11.9",
+ "inputs_hash": "34ca502757af88bf",
+ "tool_hash": "8b926cb096c127f8",
+ "status": "ok",
+ "cases": {
+  "documents": {
+   "seconds": 0.085,
+   "exit": 0
+  },
+  "media": {
+   "seconds": 0.081,
+   "exit": 0
+  },
+  "text": {
+   "seconds": 0.082,
+   "exit": 0
+  },
+  "tricky": {
+   "seconds": 0.095,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

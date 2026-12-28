@@ -1,0 +1,15 @@
+<pre><code class="hljs"><span class="hljs-keyword">package</span> shop;
+
+<span class="hljs-comment">/** Holds &quot;one&quot; order. */</span>
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">final</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Order</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Base</span> {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">String</span> <span class="hljs-variable">finalPrice</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;40 // dollars&quot;</span>;
+    <span class="hljs-keyword">private</span> <span class="hljs-type">String</span> <span class="hljs-variable">note</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;&quot;&quot;
+        Dear &quot;Ana&quot;,
+        /* thank you */
+        &quot;&quot;&quot;</span>;
+
+    <span class="hljs-keyword">public</span> <span class="hljs-type">long</span> <span class="hljs-title function_">newest</span><span class="hljs-params">(<span class="hljs-type">char</span> mark)</span> { <span class="hljs-comment">// newest first</span>
+        <span class="hljs-keyword">return</span> mark == <span class="hljs-string">&#x27;&quot;&#x27;</span> ? <span class="hljs-number">1_000L</span> : <span class="hljs-number">0x1F</span>;
+    }
+}
+</code></pre>

@@ -1,0 +1,17 @@
+<pre class="chroma"><code><span class="line"><span class="cl"><span class="c1"># Adds up &#34;today&#39;s&#34; orders</span>
+</span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">decimal</span> <span class="kn">import</span> <span class="n">Decimal</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Order</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;&#34;&#34;One order. # not a comment, def is not a keyword here&#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">total</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">items</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="mf">0.2</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="n">link</span> <span class="o">=</span> <span class="s2">&#34;https://example.com/#orders&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">quote</span> <span class="o">=</span> <span class="s1">&#39;it</span><span class="se">\&#39;</span><span class="s1">s &#34;fine&#34;&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">raw</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">&#34;C:\new\table&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">class_name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&#34;Order &#34;</span><span class="sa">f</span><span class="s2">&#34;for &#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">label</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&#34;total: </span><span class="si">{</span><span class="n">rate</span> <span class="o">+</span> <span class="mi">1</span><span class="si">}</span><span class="s2"> of # all&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">items</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1_000</span> <span class="o">+</span> <span class="n">rate</span><span class="p">)</span>  <span class="c1"># in cents, &#34;roughly&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">async</span> <span class="k">def</span> <span class="nf">import_all</span><span class="p">(</span><span class="n">source</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="k">await</span> <span class="n">source</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="mh">0xFF</span><span class="p">)</span>
+</span></span></code></pre>

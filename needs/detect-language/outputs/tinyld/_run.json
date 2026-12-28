@@ -1,0 +1,27 @@
+{
+ "need": "detect-language",
+ "tool": "tinyld",
+ "version": "1.3.4",
+ "inputs_hash": "dd68583533ec70ab",
+ "tool_hash": "34802325196694ca",
+ "status": "ok",
+ "cases": {
+  "close": {
+   "seconds": 0.141,
+   "exit": 0
+  },
+  "messy": {
+   "seconds": 0.151,
+   "exit": 0
+  },
+  "sentences": {
+   "seconds": 0.146,
+   "exit": 0
+  },
+  "short": {
+   "seconds": 0.142,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

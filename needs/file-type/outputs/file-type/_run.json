@@ -1,0 +1,27 @@
+{
+ "need": "file-type",
+ "tool": "file-type",
+ "version": "22.4.0",
+ "inputs_hash": "34ca502757af88bf",
+ "tool_hash": "fec4951808ff1d6e",
+ "status": "ok",
+ "cases": {
+  "documents": {
+   "seconds": 0.065,
+   "exit": 0
+  },
+  "media": {
+   "seconds": 0.054,
+   "exit": 0
+  },
+  "text": {
+   "seconds": 0.051,
+   "exit": 0
+  },
+  "tricky": {
+   "seconds": 0.063,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

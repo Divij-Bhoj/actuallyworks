@@ -1,0 +1,13 @@
+<pre><code class="hljs"><span class="hljs-comment">/* Comments <span class="hljs-comment">/* can sit inside */</span> one another */</span>
+<span class="hljs-keyword">use</span> std::fmt;
+
+<span class="hljs-keyword">pub</span> <span class="hljs-keyword">struct</span> <span class="hljs-title class_">Name</span>&lt;<span class="hljs-symbol">&#x27;a</span>&gt; { r#<span class="hljs-keyword">type</span>: <span class="hljs-type">u8</span>, text: &amp;<span class="hljs-symbol">&#x27;a</span> <span class="hljs-type">str</span> }
+
+<span class="hljs-keyword">impl</span>&lt;<span class="hljs-symbol">&#x27;a</span>&gt; Name&lt;<span class="hljs-symbol">&#x27;a</span>&gt; {
+    <span class="hljs-keyword">pub</span> <span class="hljs-keyword">fn</span> <span class="hljs-title function_">matcher</span>(&amp;<span class="hljs-keyword">self</span>) <span class="hljs-punctuation">-&gt;</span> <span class="hljs-type">usize</span> {
+        <span class="hljs-keyword">let</span> <span class="hljs-variable">raw</span> = <span class="hljs-string">r#&quot;She said &quot;// hi&quot;&quot;#</span>;
+        <span class="hljs-keyword">let</span> <span class="hljs-variable">one</span> = <span class="hljs-string">&#x27;&quot;&#x27;</span>; <span class="hljs-comment">// a quote on its own</span>
+        <span class="hljs-keyword">match</span> <span class="hljs-keyword">self</span>.r#<span class="hljs-keyword">type</span> { <span class="hljs-number">0</span> =&gt; <span class="hljs-number">1_024</span>, _ =&gt; <span class="hljs-keyword">raw</span>.<span class="hljs-title function_ invoke__">len</span>() + <span class="hljs-number">0x1f</span> }
+    }
+}
+</code></pre>
