@@ -31,6 +31,9 @@ tools:
     from: pypi:backgroundremover
     version: 0.4.5
     torch: true
+    with: ["torch<2.16"]
+    note: "Run with PyTorch 2.15. Version 2.16, released this month, no longer opens its default model file (backgroundremover pull request 192)."
+    caveats: ["With PyTorch 2.16 a plain install can't open its default model (backgroundremover pull request 192). PyTorch 2.15 works."]
     apt: [ffmpeg, libgl1, libglib2.0-0]
     warm: mug.jpg
     run: backgroundremover -i "$IN" -o "$OUT"
@@ -41,6 +44,7 @@ tools:
     version: 1.4.5
     note: The Node version. The browser version is newer.
     js: |
+      process.chdir("/app");   // it looks for its model files in the folder it is started from
       import fs from "node:fs"; import { pathToFileURL } from "node:url"; import { removeBackground } from "@imgly/background-removal-node";
       const b = await removeBackground(pathToFileURL(IN).href); fs.writeFileSync(OUT, Buffer.from(await b.arrayBuffer()));
   - id: transparent-background

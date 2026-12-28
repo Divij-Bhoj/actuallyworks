@@ -1,0 +1,31 @@
+# Post 2: PDF to Markdown, for people feeding documents to models
+
+**Where it fits:** r/LocalLLaMA or r/Rag. Check the rules first.
+
+**Title:** 12 PDF tools, 7 small PDFs with known answers: where the tables, headings and footnotes go
+
+I made seven short PDFs with known text: a two-column article, a ruled invoice, a table without lines, a scan, footnotes across a page break, merged cells and a page of Hindi. Then I ran 12 open-source tools on them with default settings, on two processor cores.
+
+| Tool | Sentence order | Table rows right | Headings | Scan | Hindi | Seconds |
+|---|--:|--:|--:|--:|--:|--:|
+| markitdown | 66/66 | 0/13 | 0/7 | – | 3/6 | 0.32 |
+| docling | 66/66 | 13/13 | 7/7 | 8/8 | 6/6 | 12.9 |
+| MinerU | 66/66 | 13/13 | 4/7 | 8/8 | 6/6 | 15.6 |
+| marker | 66/66 | 13/13 | 6/7 | 8/8 | 6/6 | 6.2 |
+| OpenDataLoader PDF | 66/66 | 7/13 | 6/7 | – | 3/6 | 0.85 |
+| LiteParse | 66/66 | 13/13 | 7/7 | 3/8 | 6/6 | 0.14 |
+| PyMuPDF4LLM | 49/66 | 13/13 | 7/7 | – | 3/6 | 0.80 |
+| pdfplumber | 25/66 | – | – | – | 2/6 | 0.12 |
+| pypdf | 66/66 | – | – | – | 3/6 | 0.14 |
+| pdfminer.six | 66/66 | – | – | – | 3/6 | 0.14 |
+| pypdfium2 | 66/66 | – | – | – | 6/6 | 0.05 |
+| pdftotext | 60/66 | – | – | – | 6/6 | 0.01 |
+
+"–" means the tool doesn't offer that, which isn't a failure.
+
+- docling lost the least overall, but takes 12.9 seconds a file, model loading included.
+- LiteParse comes close in 0.14 seconds. Its weak spot is scans (3 of 8 sentences).
+- markitdown, the most-starred at 205k, keeps the words in order but got 0 of 13 table rows fully right. It put quantity and price in one cell.
+- For plain text, pypdfium2 takes 0.05 seconds and had the order and the Hindi right.
+
+Seven short files is a small sample, so try the top two on your own documents. Outputs side by side: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/

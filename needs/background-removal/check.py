@@ -29,14 +29,23 @@ def truth(inputs):
     return {p.stem: arr(alpha(p)) for p in sorted((inputs / "truth").glob("*.png"))}
 
 
+def pictures(out):
+    """An empty or broken file is no answer, so it counts as missing."""
+    for p in sorted(out.glob("*.png")):
+        try:
+            yield p, alpha(p)
+        except OSError:
+            pass
+
+
 def score(out, inputs):
-    return score_masks({p.stem: arr(alpha(p)) for p in out.glob("*.png")}, truth(inputs))
+    return score_masks({p.stem: arr(m) for p, m in pictures(out)}, truth(inputs))
 
 
 def publish(out, inputs):
     """The full pictures stay on the CI run. The repo keeps the mask, which is all the score uses."""
-    for p in out.glob("*.png"):
-        alpha(p).save(p, optimize=True)
+    for p, m in pictures(out):
+        m.save(p, optimize=True)
 
 
 def self_test():

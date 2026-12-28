@@ -8,6 +8,6 @@ packages=$(python -c "import sys; sys.path.insert(0, 'runner'); from common impo
 [ -z "$packages" ] || { apt-get update -qq; apt-get install -y -qq --no-install-recommends $packages >/dev/null; }
 NEEDS=$need python runner/make_inputs.py
 tools=${*:-$(python -c "import sys; sys.path.insert(0, 'runner'); from common import *; print(*(t['id'] for t in load_need('$need')['tools']))")}
-rm -rf "work/out/$need"
+mkdir -p work; rm -rf "work/out/$need"
 for t in $tools; do echo; echo "== $t"; python runner/run_tool.py "$need" "$t" > "work/$t.log" || { tail -20 "work/$t.log"; exit 1; }; tail -3 "work/$t.log"; done
 AW_FLAGS=--partial python runner/score.py "$need"

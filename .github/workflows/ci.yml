@@ -41,6 +41,7 @@ jobs:
         with: {node-version: 24}
       - run: cd cli && npm test
       - name: Install the packed file in an empty folder and use it
+        shell: bash
         run: |
           file=$(cd cli && npm pack --silent); empty=$(mktemp -d); mv "cli/$file" "$empty/"; cd "$empty"
           npx --yes "./$file" pdf to markdown | tee out.txt; grep -q "Tested 20" out.txt
@@ -51,4 +52,5 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: {persist-credentials: false}
-      - run: python3 run.py html-to-markdown markdownify | tee /tmp/out.txt; grep -q "markdownify  *ok" /tmp/out.txt
+      - shell: bash
+        run: python3 run.py html-to-markdown markdownify | tee /tmp/out.txt; grep -q "markdownify  *ok" /tmp/out.txt
