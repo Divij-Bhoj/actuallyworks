@@ -5,7 +5,7 @@
  "sentence": "Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.",
  "order": 3,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376855",
  "inputs": "Six Word files - a letter, an invoice with merged cells, a report with lists and page numbers, a two-column brochure with a picture, a timetable that turns landscape and runs over a page, and a page in four alphabets.",
  "limits": [
   "LibreOffice's rendering is the reference. It is not the truth, and Word may lay the same file out differently. A tool that copies Word more closely than LibreOffice does can lose points here.",
@@ -48,7 +48,7 @@
    ],
    "winner": "docxide-pdf",
    "tied": [],
-   "because": "nothing below 96.9% (its weakest: looks like the reference), and the quickest of those that tied, at 0.02 s per file"
+   "because": "nothing below 96.9% (its weakest: looks like the reference). Others matched it, and it was the quickest at 0.02 s per file"
   }
  ],
  "most_starred": {
@@ -56,7 +56,8 @@
   "stars": 2389,
   "won": false,
   "tied": false,
-  "how": "No. 2 of 7. 96.7% on looks like the reference"
+  "slower": true,
+  "how": "As good as the winner, but slower (4.02 s against 0.02 s)"
  },
  "tools": [
   {
@@ -507,18 +508,68 @@
    "install": "cargo install ream-cli",
    "command": "ream convert \"$IN\" \"$OUT\"",
    "tuned": false,
-   "note": "",
+   "note": "On Linux it needs a Chinese font installed before it will start, as its README says. It got one.",
    "caveats": [],
-   "status": "failed on every input",
-   "scores": null,
-   "seconds": null,
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 5,
+     "of": 6
+    },
+    "look": {
+     "value": 39.9,
+     "of": 100
+    }
+   },
+   "seconds": 0.07,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376855",
    "inputs_hash": "288e095d416023f1",
-   "tool_hash": "bb5825a6119e32fc",
+   "tool_hash": "de71d25136c52b21",
    "check_hash": "74f804d8a59a96a4",
    "too_big": [],
-   "details": {}
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 39.4,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 18.0,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "4 (reference 3)",
+      "look": 14.2,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 38.6,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "3 (reference 3)",
+      "look": 29.3,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 99.9,
+      "text": "6/6"
+     }
+    }
+   }
   },
   {
    "id": "reamkit",
