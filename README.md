@@ -29,24 +29,24 @@ Star this so you can find it the next time you're choosing a library.
 
 ## How testing works
 
-1. Every tool gets the same files and its documented default command, at a pinned version.
+1. Every tool gets the same files and runs its documented default command.
 2. The right answers are known before any tool runs.
-3. Each tool runs in its own container, with no network after install.
-4. A script scores the output. It must first pass a perfect answer and fail a broken one.
-5. The pick is the tool whose *weakest* score is best. If scores are level, a tool twice as fast as the rest wins. Otherwise nobody does.
+3. Each tool has its own container, with no network after install.
+4. A script scores the output. No AI judges.
+5. The tool whose *weakest* score is best wins. If scores are level, a tool twice as fast as the rest wins, or nobody does.
 
-[The full rules](METHODOLOGY.md). Every test page has the raw outputs and logs.
+[Full rules](METHODOLOGY.md). Raw outputs and logs are on every test page.
 
 ## Use it
 
 - **Command line:** `npx actuallyworks pdf to markdown`
-- **Coding agents:** give yours [SKILL.md](skill/SKILL.md).
-- **Website:** [compare outputs side by side](https://divij-bhoj.github.io/actuallyworks/), or get the [JSON](site/api.md).
-- **Repeat a test**, with Docker and Python 3: `python3 run.py html-to-markdown`
+- **Coding agents:** [SKILL.md](skill/SKILL.md)
+- **Website:** [compare outputs side by side](https://divij-bhoj.github.io/actuallyworks/), or get the [JSON](site/api.md)
+- **Repeat a test** (needs Docker and Python 3): `python3 run.py html-to-markdown`
 
 ## Ask for a test
 
-[Open a request](https://github.com/Divij-Bhoj/actuallyworks/issues/new?template=request-a-test.yml). The one with the most 👍 goes next. [Adding a tool](CONTRIBUTING.md) takes five lines.
+[Open a request](https://github.com/Divij-Bhoj/actuallyworks/issues/new?template=request-a-test.yml). The most 👍 goes next. Or [add a tool](CONTRIBUTING.md) in five lines.
 
 <!-- requests:start -->
 No requests yet.
@@ -54,8 +54,8 @@ No requests yet.
 
 ## Known limits
 
-- The samples are small. A win means "did best on these files".
-- Defaults only, on two processor cores with no graphics card. Maintainers can [send better settings](CONTRIBUTING.md).
-- A tool that isn't listed hasn't been tested. It hasn't failed.
+- Samples are small. A win means "best on these files".
+- Defaults only, on two processor cores. Maintainers can [send better settings](CONTRIBUTING.md).
+- Not listed means not tested, not failed.
 
 No sponsors, affiliate links or paid places. [MIT](LICENSE).
