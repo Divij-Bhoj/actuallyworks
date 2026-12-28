@@ -111,7 +111,7 @@ I made seven short PDFs with known text: a two-column article, a ruled invoice, 
 
 - {pick(n)} lost the least overall, but takes {seconds(tool(rs[n], rs[n]['jobs'][0]['winner']))} seconds a file, model loading included.
 - LiteParse comes close in {seconds(tool(rs[n], 'liteparse'))} seconds. Its weak spot is scans ({of(n, 'liteparse', 'scan')} sentences).
-- markitdown, the most-starred at {star(n, 'markitdown')}, keeps the words in order but got {of(n, 'markitdown', 'cells')} table rows fully right. It put quantity and price in one cell.
+- MarkItDown, the most-starred at {star(n, 'markitdown')}, keeps the words in order but got {of(n, 'markitdown', 'cells')} table rows fully right. It put quantity and price in one cell.
 - For plain text, pypdfium2 takes {seconds(tool(rs[n], 'pypdfium2'))} seconds and had the order and the Hindi right.
 
 Seven short files is a small sample, so try the top two on your own documents. Outputs side by side: {SITE}/{n}/

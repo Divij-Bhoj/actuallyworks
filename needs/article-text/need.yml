@@ -50,12 +50,14 @@ tools:
       const r = new Readability(new JSDOM(fs.readFileSync(IN, "utf8"), {url: "https://example.com/story"}).window.document).parse();
       fs.writeFileSync(OUT, r?.content ?? "");
   - id: defuddle
+    name: Defuddle
     repo: kepano/defuddle
     from: npm:defuddle
     version: 0.19.13
     with: ["jsdom@31.3.0"]
     run: defuddle parse "$IN" > "$OUT"
   - id: trafilatura
+    name: Trafilatura
     repo: adbar/trafilatura
     from: pypi:trafilatura
     version: 2.4.0

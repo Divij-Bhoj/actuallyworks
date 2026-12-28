@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from markdown_it import MarkdownIt                          # noqa: E402
 from PIL import Image                                       # noqa: E402
-from data import HOME, NEEDS, REPO, SITE, all_results, broke, dump, headline, in_order, index, load_need, public, ran, rank, score, seconds, stars, tool, use   # noqa: E402
+from data import HOME, NEEDS, REPO, SITE, all_results, brief, broke, dump, headline, in_order, index, load_need, public, ran, rank, score, seconds, stars, tool, use   # noqa: E402
 
 OUT = ROOT / "site" / "public"
 e = lambda s: html.escape(str(s), quote=True)
@@ -46,7 +46,7 @@ def front(rs):
         find = " ".join([r["title"], r["short"], *load_need(r["need"])["search"], *(t["name"] for t in r["tools"])]).lower()
         top = tool(r, m["tool"])["name"]
         how = "Won" if m["won"] else f"{e(top)} ({stars(m['stars'])}). {e(cap(m['how']))}"
-        rows.append(f"""<tr data-find="{e(find)}"><td><a href="{r['need']}/index.html">{e(cap(r['short']))}</a></td><td data-l="Use" class="{'pick' if w else ''}">{e(use(r))}</td><td data-l="Because">{e(cap(j['because']))}</td>
+        rows.append(f"""<tr data-find="{e(find)}"><td><a href="{r['need']}/index.html">{e(cap(r['short']))}</a></td><td data-l="Use" class="{'pick' if w else ''}">{e(use(r))}</td><td data-l="Because">{e(brief(j['because']))}</td>
 <td data-l="Tools run" class="n">{sum(ran(t) and not t['tuned'] for t in r['tools'])}</td><td data-l="Its stars" class="n">{stars(w['stars']) if w else '–'}</td><td data-l="Most-starred">{how}</td></tr>""")
     body = f"""<h1>{e(h['text'])}</h1>
 <p class="lead">{e(h['more'])} Awesome lists tell you what exists. This runs the tools on the same files and tells you what works.</p>

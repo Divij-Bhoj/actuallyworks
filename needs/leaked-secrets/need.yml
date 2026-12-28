@@ -22,6 +22,7 @@ jobs:
   - {id: files, label: scanning current files only, weakest: [found, quiet]}
 tools:
   - id: gitleaks
+    name: Gitleaks
     repo: gitleaks/gitleaks
     from: github:gitleaks_{version}_linux_x64.tar.gz
     version: 8.30.1

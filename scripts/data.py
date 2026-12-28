@@ -52,6 +52,18 @@ def in_order(r):
     return sorted(r["tools"], key=key)
 
 
+def brief(why):
+    """The reason, cut to fit a table cell. The test page has it in full."""
+    why = re.sub(r"[Nn]othing below ([\d.]+%) \(its weakest: ([^)]+)\)", r"At worst \1, on \2", why).replace("Full marks on every check", "Full marks").replace("full marks on every check", "Full marks")
+    why = re.sub(r"The next best, (.+?), got ([\d.]+%)", r"Next best: \1, \2", why)
+    worst = re.match(r"At worst ([\d.]+%)", why); known = worst[1] if worst else "100%"
+    return cap(re.sub(rf", against {re.escape(known)}$| than its [\d.]+ s per file$", "", why))
+
+
+def cap(s):
+    return s[0].upper() + s[1:]
+
+
 def falls_short(r, t):
     """What the test saw this tool get wrong, worst first. The 'tokens saved' kind of measure isn't a mistake."""
     if not ran(t):

@@ -50,6 +50,7 @@ tools:
     env: {RTK_TELEMETRY_DISABLED: "1"}
     run: (rtk $CMD 2>&1 || true) | cat > "$OUT"
   - id: headroom
+    name: Headroom
     repo: headroomlabs-ai/headroom
     from: pypi:headroom-ai
     version: 0.46.0
@@ -73,6 +74,7 @@ tools:
     setup: lean-ctx allow docker
     run: (lean-ctx -c "$CMD" 2>&1 || true) | cat > "$OUT"
   - id: tokenfold
+    name: Tokenfold
     repo: snchimata/tokenfold
     from: npm:tokenfold
     version: 0.7.0
@@ -94,6 +96,7 @@ tools:
     version: 1.39.6
     run: (chop $CMD 2>&1 || true) | cat > "$OUT"
   - id: logstrip
+    name: LogStrip
     repo: mrwogu/logstrip
     from: npm:logstrip
     version: 2.0.0

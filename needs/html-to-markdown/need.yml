@@ -26,11 +26,13 @@ jobs:
   - {id: tables, label: tables, most: tables}
 tools:
   - id: markitdown
+    name: MarkItDown
     repo: microsoft/markitdown
     from: pypi:markitdown
     version: 0.1.10
     run: markitdown "$IN" -o "$OUT"
   - id: pandoc
+    name: Pandoc
     repo: jgm/pandoc
     from: github:pandoc-{version}-1-amd64.deb
     tag: "{version}"
@@ -39,6 +41,7 @@ tools:
     note: Asked for GitHub-style Markdown (gfm), because its own Markdown dialect isn't what most readers mean by Markdown.
     run: pandoc -f html -t gfm "$IN" -o "$OUT"
   - id: turndown
+    name: Turndown
     repo: mixmark-io/turndown
     from: npm:turndown
     version: 7.2.5

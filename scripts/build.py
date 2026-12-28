@@ -3,7 +3,7 @@
     python scripts/build.py           write the files
     python scripts/build.py --check   fail if any of them is out of date"""
 import datetime, json, re, sys
-from data import HOME, NEEDS, REPO, ROOT, SITE, all_results, broke, dump, headline, in_order, index, missing, public, ran, score, seconds, stars, tool, use
+from data import HOME, NEEDS, REPO, ROOT, SITE, all_results, brief, broke, dump, headline, in_order, index, missing, public, ran, score, seconds, stars, tool, use
 
 CHECK = "--check" in sys.argv
 stale = []
@@ -44,7 +44,7 @@ def readme(rs):
         page = f"needs/{r['need']}/"
         n = sum(ran(t) and not t["tuned"] for t in r["tools"])
         how = m["how"] if w and m["tool"] == w["id"] else f"{tool(r, m['tool'])['name']} ({stars(m['stars'])}): {m['how'][0].lower() + m['how'][1:] if not m['how'].startswith('No.') else m['how']}"
-        rows.append("| " + " | ".join(cell(x) for x in (f"[{r['short'][0].upper() + r['short'][1:]}]({page})", f"**{link(w)}**" if w else "No clear winner", j["because"][0].upper() + j["because"][1:], n, stars(w["stars"]) if w else "–", how)) + " |")
+        rows.append("| " + " | ".join(cell(x) for x in (f"[{r['short'][0].upper() + r['short'][1:]}]({page})", f"**{link(w)}**" if w else "No clear winner", brief(j["because"]), n, stars(w["stars"]) if w else "–", how)) + " |")
     text = (ROOT / "README.md").read_text(encoding="utf-8")
     text = between(text, "headline", f"**{h['text']}**" + (f" {h['more']}" if h["more"] else ""))
     text = between(text, "table", "\n".join(rows) + f"\n\nLast run {day(max(r['date'] for r in rs))}.")
