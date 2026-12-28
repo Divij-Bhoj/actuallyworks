@@ -1,0 +1,31 @@
+{
+ "need": "html-to-markdown",
+ "tool": "pandoc",
+ "version": "3.15",
+ "inputs_hash": "79fb4326a5c8dffe",
+ "tool_hash": "104651278ded25d3",
+ "status": "ok",
+ "cases": {
+  "guide": {
+   "seconds": 0.024,
+   "exit": 0
+  },
+  "literal": {
+   "seconds": 0.022,
+   "exit": 0
+  },
+  "messy": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "plain-table": {
+   "seconds": 0.018,
+   "exit": 0
+  },
+  "release": {
+   "seconds": 0.024,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

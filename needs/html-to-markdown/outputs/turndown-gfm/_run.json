@@ -1,0 +1,31 @@
+{
+ "need": "html-to-markdown",
+ "tool": "turndown-gfm",
+ "version": "7.2.5",
+ "inputs_hash": "79fb4326a5c8dffe",
+ "tool_hash": "d327406d26481e4c",
+ "status": "ok",
+ "cases": {
+  "guide": {
+   "seconds": 0.082,
+   "exit": 0
+  },
+  "literal": {
+   "seconds": 0.08,
+   "exit": 0
+  },
+  "messy": {
+   "seconds": 0.084,
+   "exit": 0
+  },
+  "plain-table": {
+   "seconds": 0.073,
+   "exit": 0
+  },
+  "release": {
+   "seconds": 0.083,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

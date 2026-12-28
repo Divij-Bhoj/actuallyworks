@@ -1,0 +1,92 @@
+$ docker build  (11s, exit 0)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 800B done
+#1 DONE 0.0s
+
+#2 [auth] library/debian:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/debian:trixie-slim
+#3 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.27kB done
+#5 DONE 0.0s
+
+#6 [1/8] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
+#6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 done
+#6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
+#6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
+#6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 25.17MB / 29.93MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.1s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.3s done
+#6 DONE 1.5s
+
+#7 [2/8] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
+#7 2.710 debconf: unable to initialize frontend: Dialog
+#7 2.710 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.710 debconf: falling back to frontend: Readline
+#7 2.710 debconf: unable to initialize frontend: Readline
+#7 2.710 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
+#7 2.710 debconf: falling back to frontend: Teletype
+#7 2.715 debconf: unable to initialize frontend: Teletype
+#7 2.715 debconf: (This frontend requires a controlling tty.)
+#7 2.715 debconf: falling back to frontend: Noninteractive
+#7 DONE 6.1s
+
+#8 [3/8] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [4/8] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [5/8] RUN mkdir -p /opt/tool && cd /opt/tool && curl -fsSL --retry 3 -o 'html2markdown_2.5.3_linux_amd64.deb' 'https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.3/html2markdown_2.5.3_linux_amd64.deb' && sha256sum 'html2markdown_2.5.3_linux_amd64.deb' | tee /installed.txt
+#10 0.316 9f1de160e00fde15676d4078be7bc2adc724e1596329f3fcb5b8e073eab35032  html2markdown_2.5.3_linux_amd64.deb
+#10 DONE 0.3s
+
+#11 [6/8] RUN apt-get install -y -qq '/opt/tool/html2markdown_2.5.3_linux_amd64.deb' >/dev/null
+#11 1.065 debconf: unable to initialize frontend: Dialog
+#11 1.065 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#11 1.065 debconf: falling back to frontend: Readline
+#11 1.066 debconf: unable to initialize frontend: Readline
+#11 1.066 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 1.)
+#11 1.066 debconf: falling back to frontend: Teletype
+#11 1.071 debconf: unable to initialize frontend: Teletype
+#11 1.071 debconf: (This frontend requires a controlling tty.)
+#11 1.071 debconf: falling back to frontend: Noninteractive
+#11 DONE 1.7s
+
+#12 [7/8] COPY setup.sh /setup.sh
+#12 DONE 0.0s
+
+#13 [8/8] COPY harness/ /harness/
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.9s done
+#14 writing image sha256:dfe2ae89f583143833a7f77c03721926396d21a854b998e736478ba4ee61fef7
+#14 writing image sha256:dfe2ae89f583143833a7f77c03721926396d21a854b998e736478ba4ee61fef7 done
+#14 naming to docker.io/library/aw-html-to-markdown-html-to-markdown-go done
+#14 DONE 0.9s
+
+$ docker run --network none  (exit 1)
+chmod: changing permissions of '/out': Operation not permitted
+
+--- guide
+
+--- literal
+
+--- messy
+
+--- plain-table
+
+--- release

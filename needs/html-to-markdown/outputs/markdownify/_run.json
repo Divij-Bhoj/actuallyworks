@@ -1,0 +1,31 @@
+{
+ "need": "html-to-markdown",
+ "tool": "markdownify",
+ "version": "1.2.4",
+ "inputs_hash": "79fb4326a5c8dffe",
+ "tool_hash": "a3da3d50e79c1184",
+ "status": "ok",
+ "cases": {
+  "guide": {
+   "seconds": 0.095,
+   "exit": 0
+  },
+  "literal": {
+   "seconds": 0.106,
+   "exit": 0
+  },
+  "messy": {
+   "seconds": 0.109,
+   "exit": 0
+  },
+  "plain-table": {
+   "seconds": 0.094,
+   "exit": 0
+  },
+  "release": {
+   "seconds": 0.11,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}
