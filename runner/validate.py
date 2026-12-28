@@ -54,7 +54,7 @@ def check(need):
             say(f"{n}: a tuned run needs a `note` that says what's different")
         if "network" in t:
             say(f"{n}: tools run with the network off. Fetch what it needs with `warm` or `setup`")
-        if PIPED.search(t.get("setup", "") + t.get("run", "")):
+        if PIPED.search("\n".join((t.get("setup", ""), t.get("run", "")))):
             say(f"{n}: pipes a download into a shell. Install it from a package registry or the project's releases")
     for p in (d / "inputs").rglob("*"):
         if p.is_file() and p.stat().st_size > BIG:
