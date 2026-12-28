@@ -59,4 +59,6 @@ tools:
     install_hint: "Maven: net.iakovlev:timeshape"
     setup: cd /adapter && mvn -q -B package dependency:copy-dependencies -DoutputDirectory=target/lib && ls target/lib > /installed.txt
     run: java -cp "/adapter/target/classes:/adapter/target/lib/*" Find "$IN" "$OUT"
+broke:
+  - {tool: tz-lookup, file: borders.json, find: "Europe/Stockholm", lines: 2, say: "The second line is Tornio, a town in Finland. It gets the time of Sweden, across the river, which is an hour off."}
 not_tested: []

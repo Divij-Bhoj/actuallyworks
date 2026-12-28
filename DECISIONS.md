@@ -29,6 +29,11 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: LeanCTX refuses to run `docker` until it is allowed once. We allowed it, as its message asks.
 - 28 Dec: Surya, Gotenberg, docx2pdf, git-secrets and others were skipped. The reason is on each test's page.
 - 28 Dec: No need had to be swapped for one from the reserve list.
+- 28 Dec: Eight more tests, one for each area that had none: language, broken JSON, names, file kinds, units, time zones, code colouring and screenshots. An empty area tells a visitor the project isn't for them.
+- 28 Dec: Tools for a different job were left out: JSON5 parsers read a looser format and don't repair, partial-json only reads JSON that is still arriving, SymSpell corrects words rather than finding a name in a list, and dssim and SSIM tools give a likeness score instead of an answer.
+- 28 Dec: Unit questions avoid units that differ between countries or have several definitions, such as cups, spoons, calories and horsepower.
+- 28 Dec: For time zones, two zones count as the same if their clocks agree all through 2027. That is what a person asking the time cares about.
+- 28 Dec: Code colouring is scored only on words everyone agrees about, such as a comment or a keyword. How a theme colours the rest is taste.
 
 ## Changed after seeing results
 
@@ -46,6 +51,13 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: The invoice in the PDF test is in dollars with everyday prices, not rupees, because the readers are everywhere. The outputs come from a new run, not from editing the old ones.
 - 28 Dec: Tests are grouped by area, and the wanted ones are listed in `wanted.yml`. The folders stay flat under `needs/`, so moving a test to another area never breaks a link.
 - 28 Dec: A merged pull request starts its own run, and the pages are rebuilt after it. Contributors never have to build pages, so a pull request with old ones isn't an error.
+- 28 Dec, languages: Turkish and Greek capitals had been written the English way. Fixed.
+- 28 Dec, broken JSON: two answers our own rule about half words allows were marked wrong, and fix-busted-json was run with the wrong function. Fixed.
+- 28 Dec, names: one query out of 68 decided the pick, which is too thin. We added 46 before running again. fuzzball had failed because our script loaded it the wrong way.
+- 28 Dec, file kinds: some files were too small or bare to be fair, and some tools need a few real bytes to go on. They are real files now.
+- 28 Dec, units: cups and tablespoons were replaced. Qalculate! had answered "165 lb + 5.5 oz" and we read 165. Numbat had taken "-40" for an option.
+- 28 Dec, code colouring: a wrapper that Chroma puts around all code was read as a comment, and a few marks were ones tools can fairly disagree about. The pick went from Pygments to Shiki.
+- 28 Dec, screenshots: one pair out of 20 decided the pick, so there are 36 now. Resemble.js couldn't start until it got a newer canvas package.
 
 ## Raw outputs we read
 
@@ -61,3 +73,10 @@ Best, worst and most-starred for each test, opened by hand.
 - 28 Dec, unused code: Fallow and Knip (most-starred) both got everything, so they tie for first. unimported flags a worker, a command and a public entry point that are in use, and ts-unused-exports (worst) flags three live exports.
 - 28 Dec, speech: Whisper (best on accuracy and most-starred) gets nearly every word, and its mistakes are small ("a customer's needs" for "the customer's need"). PocketSphinx (worst) turns "understand speech" into "understand beach" once there is noise. Its own README calls it far from the state of the art. Reading the outputs showed that our checker counted "dragonflies", "can not" and "cesium" as mistakes. That is fixed, and everyone was run again.
 - 28 Dec, backgrounds: withoutbg, transparent-background and rembg (most-starred) all cut out all ten pictures cleanly, and we can't tell them apart by eye at normal size. IMG.LY and backgroundremover (worst) and CarveKit all fail on the same picture, scissors in front of patterned armchairs, and do well on the other nine.
+- 28 Dec, languages: ELD (best) got every line. franc (most-starred) goes wrong on short questions: "Wo ist der Bahnhof?" comes back as Afrikaans.
+- 28 Dec, broken JSON: json-repair (best and most-starred) slips only on a list cut off inside a name. half-json (worst) closes what was cut short but can't take single quotes or text around the JSON.
+- 28 Dec, names: Fuse.js (best and most-starred) got every name. fuzzysort (worst) looks for the typed letters in order, so any wrong letter finds nothing. That suits a search box, not a typo.
+- 28 Dec, file kinds: Magika (best overall and most-starred) is the only one that tells CSS, Markdown and YAML from plain text. It calls an AVIF picture a video. Siegfried (worst on text) says plain text for most code, by design: it is built for archives.
+- 28 Dec, units: Pint, GNU Units and Qalculate! got every answer. math.js (most-starred) doesn't know knots, nautical miles, light years or troy ounces.
+- 28 Dec, time zones: three tools got every place. tz-lookup trades borders for size, and puts Tornio in Sweden.
+- 28 Dec, code colouring: Shiki (best) got every mark. highlight.js (most-starred) misses LIMIT in SQL and takes a # inside a Bash string for a comment. The gaps are small.

@@ -83,5 +83,7 @@ tools:
       import fs from "node:fs"; import * as fuzz from "fuzzball";
       const x = JSON.parse(fs.readFileSync(IN, "utf8"));
       fs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuzz.extract(q, x.names, { limit: 1 })[0]?.[0] ?? null), null, 1));
+broke:
+  - {tool: fuzzball, file: order.json, find: "Harbour Lights", lines: 1, say: "Asked for \"Thornbury Elizabeth\", it returns a bakery instead of Elizabeth Thornbury."}
 not_tested:
   - {name: SymSpell, repo: wolfgarbe/SymSpell, why: "It corrects single words against a dictionary. It doesn't pick a name from a list."}

@@ -80,6 +80,9 @@ tools:
           try: r = JSONFixer().fix(t); return r.line if r.success else None
           except Exception: return None
       json.dump([one(t) for t in json.load(open(IN, encoding="utf-8"))], open(OUT, "w"), indent=1)
+broke:
+  - {tool: jsonrepair, file: strings.json, find: "Usersana", lines: 1, say: "The folder C:\\Users\\ana loses its backslashes. The JSON is valid, but the path is wrong."}
+  - {tool: dirty-json, file: wrapped.json, find: "Sure!", lines: 1, say: "Words around the JSON become part of the data, and the object itself is lost."}
 not_tested:
   - {name: JSON5, repo: json5/json5, why: "It reads a looser kind of JSON with its own rules. It doesn't repair."}
   - {name: partial-json, repo: promplate/partial-json-parser-js, why: "It only finishes JSON that was cut short, and the test asks for more than that."}

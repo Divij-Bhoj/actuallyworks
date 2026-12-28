@@ -76,5 +76,7 @@ tools:
       import fs from "node:fs"; import { common, createStarryNight } from "@wooorm/starry-night"; import { toHtml } from "hast-util-to-html";
       const night = await createStarryNight(common);
       fs.writeFileSync(OUT, `<pre>${toHtml(night.highlight(fs.readFileSync(IN, "utf8"), night.flagToScope(process.env.CASE)))}</pre>`);
+broke:
+  - {tool: prism, file: css.html, find: "important > a", lines: 1, say: "The quoted address inside a CSS selector isn't marked as text."}
 not_tested:
   - {name: sugar-high, repo: huozhi/sugar-high, why: "Made for JavaScript, with a few other languages. The test uses ten."}
