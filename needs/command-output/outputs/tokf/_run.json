@@ -3,6 +3,41 @@
  "tool": "tokf",
  "version": "0.2.55",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "35f5be0f745e4ed2",
- "status": "install failed"
+ "tool_hash": "7d9309d1c19928fe",
+ "status": "ok",
+ "cases": {
+  "cargo-build": {
+   "seconds": 0.035,
+   "exit": 0
+  },
+  "cargo-test": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "docker-logs": {
+   "seconds": 0.022,
+   "exit": 0
+  },
+  "git-diff": {
+   "seconds": 0.037,
+   "exit": 0
+  },
+  "make": {
+   "seconds": 0.022,
+   "exit": 0
+  },
+  "npm-test": {
+   "seconds": 0.025,
+   "exit": 0
+  },
+  "pytest": {
+   "seconds": 0.028,
+   "exit": 0
+  },
+  "tsc": {
+   "seconds": 0.025,
+   "exit": 0
+  }
+ },
+ "network": "none"
 }

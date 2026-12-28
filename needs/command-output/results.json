@@ -5,7 +5,7 @@
  "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
  "order": 2,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277636872",
  "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
  "limits": [
   "Eight outputs of a few hundred lines. Longer logs save more.",
@@ -27,7 +27,8 @@
    "id": "saved",
    "label": "Tokens saved",
    "about": "Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it",
-   "unit": "%"
+   "unit": "%",
+   "amount": true
   }
  ],
  "jobs": [
@@ -44,7 +45,7 @@
   },
   {
    "id": "facts",
-   "label": "keeping every fact",
+   "label": "keeping the most facts",
    "most": "facts",
    "winner": "lean-ctx",
    "tied": [],
@@ -53,7 +54,7 @@
  ],
  "most_starred": {
   "tool": "rtk",
-  "stars": 91446,
+  "stars": 91449,
   "won": false,
   "tied": false,
   "slower": false,
@@ -65,7 +66,7 @@
    "name": "rtk",
    "repo": "rtk-ai/rtk",
    "version": "1.4.0",
-   "stars": 91446,
+   "stars": 91449,
    "about": "",
    "install": "https://github.com/rtk-ai/rtk/releases",
    "command": "(rtk $CMD 2>&1 || true) | cat > \"$OUT\"",
@@ -324,7 +325,7 @@
    "name": "tokenfold",
    "repo": "snchimata/tokenfold",
    "version": "0.7.0",
-   "stars": 925,
+   "stars": 926,
    "about": "",
    "install": "npm install tokenfold",
    "command": "($CMD > /tmp/raw.log 2>&1 || true); tokenfold compress /tmp/raw.log > \"$OUT\"",
@@ -521,16 +522,91 @@
    "tuned": false,
    "note": "",
    "caveats": [],
-   "status": "install failed",
-   "scores": null,
-   "seconds": null,
+   "status": "ok",
+   "scores": {
+    "facts": {
+     "value": 29,
+     "of": 40
+    },
+    "saved": {
+     "value": 45.7,
+     "of": 100
+    }
+   },
+   "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277636872",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "35f5be0f745e4ed2",
+   "tool_hash": "7d9309d1c19928fe",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
-   "details": {}
+   "details": {
+    "cases": {
+     "pytest": {
+      "before": 624,
+      "after": 193,
+      "kept": "4/5",
+      "lost": [
+       "test_billing.py + 38"
+      ]
+     },
+     "cargo-test": {
+      "before": 658,
+      "after": 234,
+      "kept": "5/5",
+      "lost": []
+     },
+     "cargo-build": {
+      "before": 1044,
+      "after": 342,
+      "kept": "1/5",
+      "lost": [
+       "E0308 + 121",
+       "u16 + u64",
+       "E0425 + flush_socket",
+       "wire.rs + 126"
+      ]
+     },
+     "tsc": {
+      "before": 394,
+      "after": 407,
+      "kept": "5/5",
+      "lost": []
+     },
+     "npm-test": {
+      "before": 979,
+      "after": 276,
+      "kept": "3/5",
+      "lost": [
+       "coupon expires at midnight",
+       "store.test.js + 89"
+      ]
+     },
+     "docker-logs": {
+      "before": 18778,
+      "after": 18778,
+      "kept": "5/5",
+      "lost": []
+     },
+     "git-diff": {
+      "before": 2135,
+      "after": 71,
+      "kept": "1/5",
+      "lost": [
+       "LIMIT_41 + 9000",
+       "429",
+       "45",
+       "8443"
+      ]
+     },
+     "make": {
+      "before": 4506,
+      "after": 4513,
+      "kept": "5/5",
+      "lost": []
+     }
+    }
+   }
   },
   {
    "id": "chop",

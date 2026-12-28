@@ -1,0 +1,23 @@
+Error: Exit code 101
+🗜️#2 ✗ cargo test: 42 passed, 2 failed (1 suites)
+
+FAILURES (4):
+
+── 1. ──
+---- ledger::tests::balances_after_transfer stdout ----
+
+── 2. ──
+thread 'ledger::tests::balances_after_transfer' (2576) panicked at src/ledger.rs:74:9:
+assertion `left == right` failed: ledger drifted after transfer
+  left: 7714
+ right: 7741
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+── 3. ──
+---- ledger::tests::finds_archived_account stdout ----
+
+── 4. ──
+thread 'ledger::tests::finds_archived_account' (2577) panicked at src/ledger.rs:78:29:
+account 5150 missing from archive
+
+test result: FAILED. 42 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s

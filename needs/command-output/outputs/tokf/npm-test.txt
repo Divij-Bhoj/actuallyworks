@@ -1,0 +1,21 @@
+Error: Exit code 1
+🗜️#4       at Test.run (node:internal/test_runner/test:1101:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '2026-03-29T01:00',
+    expected: '2026-03-29T00:00',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/store.test.js:91:1
+✖ stock never goes below zero (1.7ms)
+  RangeError: stock went negative: -6418
+      at TestContext.<anonymous> (file:///home/dev/app/test/store.test.js:93:23)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1047:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+      at Test.postRun (node:internal/test_runner/test:1173:19)
+      at Test.run (node:internal/test_runner/test:1101:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7)

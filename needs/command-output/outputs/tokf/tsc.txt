@@ -1,0 +1,17 @@
+Error: Exit code 2
+🗜️#6 src/cart.ts(11,50): error TS2322: Type 'string' is not assignable to type 'number'.
+src/cart.ts(12,38): error TS18048: 'x.extra' is possibly 'undefined'.
+src/invoice.ts(37,56): error TS2322: Type 'string' is not assignable to type 'number'.
+src/invoice.ts(38,44): error TS18048: 'x.extra' is possibly 'undefined'.
+src/profile.ts(24,56): error TS2322: Type 'string' is not assignable to type 'number'.
+src/profile.ts(25,44): error TS18048: 'x.extra' is possibly 'undefined'.
+src/report.ts(50,54): error TS2322: Type 'string' is not assignable to type 'number'.
+src/report.ts(51,42): error TS18048: 'x.extra' is possibly 'undefined'.
+src/router.ts(76,54): error TS2322: Type 'string' is not assignable to type 'number'.
+src/router.ts(77,42): error TS18048: 'x.extra' is possibly 'undefined'.
+src/session.ts(2,25): error TS2307: Cannot find module './nowhere' or its corresponding type declarations.
+src/session.ts(215,14): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+src/session.ts(216,1): error TS2554: Expected 2 arguments, but got 1.
+src/session.ts(218,3): error TS2339: Property 'quantity' does not exist on type 'Cart'.
+src/theme.ts(63,52): error TS2322: Type 'string' is not assignable to type 'number'.
+src/theme.ts(64,40): error TS18048: 'x.extra' is possibly 'undefined'.

@@ -1,0 +1,46 @@
+Error: Exit code 1
+🗜️#5 
+
+
+
+>       assert amount == 1050
+E       assert 1049 == 1050
+
+
+
+
+
+>       assert price_of("sku-7731") is None
+
+
+
+
+
+
+
+
+>       return PRICES[sku]
+
+E       KeyError: 'sku-7731'
+
+
+
+
+
+>       assert refund(cents=-10, share=1) == 0
+E       assert -10 == 0
+E        +  where -10 = refund(cents=-10, share=1)
+
+
+
+
+
+
+
+
+
+
+FAILED tests/test_billing.py::test_refund_rounding - assert 1049 == 1050
+FAILED tests/test_billing.py::test_price_of_unknown_item - KeyError: 'sku-7731'
+FAILED tests/test_billing.py::test_refund_negative - assert -10 == 0
+3 failed, 61 passed, 1 warning in 0.42s

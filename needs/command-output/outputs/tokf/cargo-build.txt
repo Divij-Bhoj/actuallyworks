@@ -1,0 +1,31 @@
+Error: Exit code 101
+🗜️#1    |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_9`
+
+warning: unused variable: `unused_10`
+  --> src/util.rs:52:9
+   |
+52 |     let unused_10 = x * 10;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_10`
+
+warning: unused variable: `unused_11`
+  --> src/util.rs:57:9
+   |
+57 |     let unused_11 = x * 11;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_11`
+
+warning: unused variable: `unused_12`
+  --> src/util.rs:62:9
+   |
+62 |     let unused_12 = x * 12;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_12`
+
+warning: unused variable: `unused_13`
+  --> src/util.rs:67:9
+   |
+67 |     let unused_13 = x * 13;
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_unused_13`
+
+Some errors have detailed explanations: E0308, E0425.
+For more information about an error, try `rustc --explain E0308`.
+warning: `relay` (bin "relay") generated 14 warnings
+error: could not compile `relay` (bin "relay") due to 2 previous errors; 14 warnings emitted

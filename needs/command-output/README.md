@@ -3,22 +3,22 @@
 Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.
 
 - **For saving tokens while keeping at least 38 of 40 facts: [headroom](https://github.com/headroomlabs-ai/headroom).** 31.9% tokens saved. The next best, tokenfold, got 9.8%.
-- **For keeping every fact: [LeanCTX](https://github.com/yvgude/lean-ctx).** 100% planted facts kept. The next best, headroom, got 95%.
+- **For keeping the most facts: [LeanCTX](https://github.com/yvgude/lean-ctx).** 100% planted facts kept. The next best, headroom, got 95%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/command-output/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/command-output/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277636872).
 
 ## Scores
 
 | Tool | Version | Stars | Planted facts kept | Tokens saved | Seconds |
 |---|---|--:|--:|--:|--:|
 | [headroom](https://github.com/headroomlabs-ai/headroom) | 0.46.0 | 83k | 38/40 | 31.9% | 0.51 |
-| [tokenfold](https://github.com/snchimata/tokenfold) | 0.7.0 | 925 | 38/40 | 9.8% | 0.22 |
+| [tokenfold](https://github.com/snchimata/tokenfold) | 0.7.0 | 926 | 38/40 | 9.8% | 0.22 |
 | [LeanCTX](https://github.com/yvgude/lean-ctx) | 3.12.30 | 4.1k | 40/40 | 7.9% | 0.16 |
 | [logstrip](https://github.com/mrwogu/logstrip) | 2.0.0 | 8 | 28/40 | 58.6% | 0.12 |
 | [rtk](https://github.com/rtk-ai/rtk) | 1.4.0 | 91k | 35/40 | 32.1% | 0.04 |
+| [tokf](https://github.com/mpecan/tokf) | 0.2.55 | 206 | 29/40 | 45.7% | 0.03 |
 | [chop](https://github.com/AgusRdz/chop) | 1.39.6 | 50 | 37/40 | 13.9% | 0.02 |
 | [ztk](https://github.com/codejunkie99/ztk) | 0.3.1 | 216 | 24/40 | 39.2% | 0.02 |
-| [tokf](https://github.com/mpecan/tokf) | 0.2.55 | 206 |  |  | install failed |
 
 – means the tool doesn't offer this. It is not a failure.
 

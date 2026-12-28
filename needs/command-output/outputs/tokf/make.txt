@@ -1,0 +1,230 @@
+Error: Exit code 2
+main.c: In function 'main':
+main.c:145:12: warning: format '%d' expects argument of type 'int', but argument 2 has type 'long int' [-Wformat=]
+  145 |   printf("%d\n", total);
+      |           ~^     ~~~~~
+      |            |     |
+      |            int   long int
+      |           %ld
+mod_audio.c: In function 'mod_audio_0':
+mod_audio.c:1:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_audio_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                    ^
+mod_audio.c:1:50: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_audio_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                  ^~~~~~~
+mod_audio.c: In function 'mod_audio_1':
+mod_audio.c:2:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    2 | int mod_audio_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                                    ^
+mod_audio.c:2:50: warning: unused variable 'spare_1' [-Wunused-variable]
+    2 | int mod_audio_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                  ^~~~~~~
+mod_audio.c: In function 'mod_audio_2':
+mod_audio.c:3:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    3 | int mod_audio_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                                    ^
+mod_audio.c:3:50: warning: unused variable 'spare_2' [-Wunused-variable]
+    3 | int mod_audio_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                  ^~~~~~~
+mod_audio.c: In function 'mod_audio_3':
+mod_audio.c:4:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    4 | int mod_audio_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                                    ^
+mod_audio.c:4:50: warning: unused variable 'spare_3' [-Wunused-variable]
+    4 | int mod_audio_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                  ^~~~~~~
+mod_audio.c: In function 'mod_audio_4':
+mod_audio.c:5:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    5 | int mod_audio_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                                    ^
+mod_audio.c:5:50: warning: unused variable 'spare_4' [-Wunused-variable]
+    5 | int mod_audio_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                  ^~~~~~~
+mod_video.c: In function 'mod_video_0':
+mod_video.c:1:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_video_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                    ^
+mod_video.c:1:50: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_video_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                  ^~~~~~~
+mod_video.c: In function 'mod_video_1':
+mod_video.c:2:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    2 | int mod_video_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                                    ^
+mod_video.c:2:50: warning: unused variable 'spare_1' [-Wunused-variable]
+    2 | int mod_video_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                  ^~~~~~~
+mod_video.c: In function 'mod_video_2':
+mod_video.c:3:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    3 | int mod_video_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                                    ^
+mod_video.c:3:50: warning: unused variable 'spare_2' [-Wunused-variable]
+    3 | int mod_video_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                  ^~~~~~~
+mod_video.c: In function 'mod_video_3':
+mod_video.c:4:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    4 | int mod_video_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                                    ^
+mod_video.c:4:50: warning: unused variable 'spare_3' [-Wunused-variable]
+    4 | int mod_video_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                  ^~~~~~~
+mod_video.c: In function 'mod_video_4':
+mod_video.c:5:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    5 | int mod_video_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                                    ^
+mod_video.c:5:50: warning: unused variable 'spare_4' [-Wunused-variable]
+    5 | int mod_video_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                  ^~~~~~~
+mod_input.c: In function 'mod_input_0':
+mod_input.c:1:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_input_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                    ^
+mod_input.c:1:50: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_input_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                  ^~~~~~~
+mod_input.c: In function 'mod_input_1':
+mod_input.c:2:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    2 | int mod_input_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                                    ^
+mod_input.c:2:50: warning: unused variable 'spare_1' [-Wunused-variable]
+    2 | int mod_input_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                  ^~~~~~~
+mod_input.c: In function 'mod_input_2':
+mod_input.c:3:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    3 | int mod_input_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                                    ^
+mod_input.c:3:50: warning: unused variable 'spare_2' [-Wunused-variable]
+    3 | int mod_input_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                  ^~~~~~~
+mod_input.c: In function 'mod_input_3':
+mod_input.c:4:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    4 | int mod_input_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                                    ^
+mod_input.c:4:50: warning: unused variable 'spare_3' [-Wunused-variable]
+    4 | int mod_input_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                  ^~~~~~~
+mod_input.c: In function 'mod_input_4':
+mod_input.c:5:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    5 | int mod_input_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                                    ^
+mod_input.c:5:50: warning: unused variable 'spare_4' [-Wunused-variable]
+    5 | int mod_input_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                  ^~~~~~~
+mod_net.c: In function 'mod_net_0':
+mod_net.c:1:66: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_net_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                  ^
+mod_net.c:1:48: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_net_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                ^~~~~~~
+mod_net.c: In function 'mod_net_1':
+mod_net.c:2:66: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    2 | int mod_net_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                                  ^
+mod_net.c:2:48: warning: unused variable 'spare_1' [-Wunused-variable]
+    2 | int mod_net_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                ^~~~~~~
+mod_net.c: In function 'mod_net_2':
+mod_net.c:3:66: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    3 | int mod_net_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                                  ^
+mod_net.c:3:48: warning: unused variable 'spare_2' [-Wunused-variable]
+    3 | int mod_net_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                ^~~~~~~
+mod_net.c: In function 'mod_net_3':
+mod_net.c:4:66: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    4 | int mod_net_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                                  ^
+mod_net.c:4:48: warning: unused variable 'spare_3' [-Wunused-variable]
+    4 | int mod_net_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                ^~~~~~~
+mod_net.c: In function 'mod_net_4':
+mod_net.c:5:66: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    5 | int mod_net_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                                  ^
+mod_net.c:5:48: warning: unused variable 'spare_4' [-Wunused-variable]
+    5 | int mod_net_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                ^~~~~~~
+mod_store.c: In function 'mod_store_0':
+mod_store.c:1:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_store_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                    ^
+mod_store.c:1:50: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_store_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                  ^~~~~~~
+mod_store.c: In function 'mod_store_1':
+mod_store.c:2:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    2 | int mod_store_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                                    ^
+mod_store.c:2:50: warning: unused variable 'spare_1' [-Wunused-variable]
+    2 | int mod_store_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                  ^~~~~~~
+mod_store.c: In function 'mod_store_2':
+mod_store.c:3:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    3 | int mod_store_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                                    ^
+mod_store.c:3:50: warning: unused variable 'spare_2' [-Wunused-variable]
+    3 | int mod_store_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                  ^~~~~~~
+mod_store.c: In function 'mod_store_3':
+mod_store.c:4:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    4 | int mod_store_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                                    ^
+mod_store.c:4:50: warning: unused variable 'spare_3' [-Wunused-variable]
+    4 | int mod_store_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                  ^~~~~~~
+mod_store.c: In function 'mod_store_4':
+mod_store.c:5:68: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    5 | int mod_store_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                                    ^
+mod_store.c:5:50: warning: unused variable 'spare_4' [-Wunused-variable]
+    5 | int mod_store_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                  ^~~~~~~
+mod_ui.c: In function 'mod_ui_0':
+mod_ui.c:1:65: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    1 | int mod_ui_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                                                 ^
+mod_ui.c:1:47: warning: unused variable 'spare_0' [-Wunused-variable]
+    1 | int mod_ui_0(int a) { unsigned int b = 3; int spare_0; return a < b; }
+      |                                               ^~~~~~~
+mod_ui.c: In function 'mod_ui_1':
+mod_ui.c:2:65: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    2 | int mod_ui_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                                                 ^
+mod_ui.c:2:47: warning: unused variable 'spare_1' [-Wunused-variable]
+    2 | int mod_ui_1(int a) { unsigned int b = 3; int spare_1; return a < b; }
+      |                                               ^~~~~~~
+mod_ui.c: In function 'mod_ui_2':
+mod_ui.c:3:65: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    3 | int mod_ui_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                                                 ^
+mod_ui.c:3:47: warning: unused variable 'spare_2' [-Wunused-variable]
+    3 | int mod_ui_2(int a) { unsigned int b = 3; int spare_2; return a < b; }
+      |                                               ^~~~~~~
+mod_ui.c: In function 'mod_ui_3':
+mod_ui.c:4:65: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    4 | int mod_ui_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                                                 ^
+mod_ui.c:4:47: warning: unused variable 'spare_3' [-Wunused-variable]
+    4 | int mod_ui_3(int a) { unsigned int b = 3; int spare_3; return a < b; }
+      |                                               ^~~~~~~
+mod_ui.c: In function 'mod_ui_4':
+mod_ui.c:5:65: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+    5 | int mod_ui_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                                                 ^
+mod_ui.c:5:47: warning: unused variable 'spare_4' [-Wunused-variable]
+    5 | int mod_ui_4(int a) { unsigned int b = 3; int spare_4; return a < b; }
+      |                                               ^~~~~~~
+/usr/bin/ld: main.o: in function `main':
+main.c:(.text+0x33): undefined reference to `crc32_update'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:5: player] Error 1
+gcc -Wall -Wextra -O1 -c main.c -o main.o
+gcc -Wall -Wextra -O1 -c mod_audio.c -o mod_audio.o
+gcc -Wall -Wextra -O1 -c mod_video.c -o mod_video.o
+gcc -Wall -Wextra -O1 -c mod_input.c -o mod_input.o
+gcc -Wall -Wextra -O1 -c mod_net.c -o mod_net.o
+gcc -Wall -Wextra -O1 -c mod_store.c -o mod_store.o
+gcc -Wall -Wextra -O1 -c mod_ui.c -o mod_ui.o
+gcc -o player main.o mod_audio.o mod_video.o mod_input.o mod_net.o mod_store.o mod_ui.o

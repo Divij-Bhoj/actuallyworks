@@ -1,8 +1,8 @@
-$ docker build  (211s, exit 1)
+$ docker build  (422s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
-#1 transferring dockerfile: 557B done
+#1 transferring dockerfile: 566B done
 #1 DONE 0.0s
 
 #2 [internal] load metadata for docker.io/library/rust:1-slim-trixie
@@ -12,7 +12,7 @@ $ docker build  (211s, exit 1)
 #3 DONE 0.0s
 
 #2 [internal] load metadata for docker.io/library/rust:1-slim-trixie
-#2 DONE 0.8s
+#2 DONE 0.9s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -24,107 +24,123 @@ $ docker build  (211s, exit 1)
 
 #6 [1/7] FROM docker.io/library/rust:1-slim-trixie@sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e
 #6 resolve docker.io/library/rust:1-slim-trixie@sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e done
-#6 sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e 9.07kB / 9.07kB done
 #6 sha256:997d77b94b731f0a9fb2ece9f9f7619dd524f7239b141e6d5d6b39ef1b218a1b 1.36kB / 1.36kB done
 #6 sha256:d7903ec3881ab71dc435dd2d7aaf107767dae67984f8b79af6aaf8df66efb9a4 3.46kB / 3.46kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 7.34MB / 29.93MB 0.1s
 #6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 0B / 299.50MB 0.1s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 40.89MB / 299.50MB 0.4s
+#6 sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e 9.07kB / 9.07kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 17.83MB / 299.50MB 0.2s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 49.28MB / 299.50MB 0.3s
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 76.55MB / 299.50MB 0.5s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 111.15MB / 299.50MB 0.6s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 146.80MB / 299.50MB 0.7s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 178.26MB / 299.50MB 0.8s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 217.06MB / 299.50MB 0.9s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 250.61MB / 299.50MB 1.0s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 291.50MB / 299.50MB 1.1s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.6s done
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 2.3s done
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 87.03MB / 299.50MB 0.4s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 125.83MB / 299.50MB 0.5s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 164.63MB / 299.50MB 0.6s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 240.12MB / 299.50MB 0.8s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 277.87MB / 299.50MB 0.9s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 1.0s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 2.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 2.0s done
 #6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520
-#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 5.0s
-#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 5.7s done
+#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 5.1s
+#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 5.6s done
 #6 DONE 11.2s
 
-#7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git pkg-config libssl-dev >/dev/null
-#7 3.176 debconf: unable to initialize frontend: Dialog
-#7 3.176 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 3.176 debconf: falling back to frontend: Readline
-#7 3.176 debconf: unable to initialize frontend: Readline
-#7 3.176 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 38.)
-#7 3.176 debconf: falling back to frontend: Teletype
-#7 3.182 debconf: unable to initialize frontend: Teletype
-#7 3.182 debconf: (This frontend requires a controlling tty.)
-#7 3.182 debconf: falling back to frontend: Noninteractive
-#7 DONE 6.5s
+#7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git pkg-config libssl-dev g++ make >/dev/null
+#7 2.645 debconf: unable to initialize frontend: Dialog
+#7 2.645 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.645 debconf: falling back to frontend: Readline
+#7 2.645 debconf: unable to initialize frontend: Readline
+#7 2.645 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 44.)
+#7 2.645 debconf: falling back to frontend: Teletype
+#7 2.650 debconf: unable to initialize frontend: Teletype
+#7 2.650 debconf: (This frontend requires a controlling tty.)
+#7 2.650 debconf: falling back to frontend: Noninteractive
+#7 DONE 6.7s
 
 #8 [3/7] WORKDIR /app
-#8 DONE 0.0s
+#8 DONE 0.1s
 
 #9 [4/7] COPY adapter/ /adapter/
 #9 DONE 0.0s
 
 #10 [5/7] RUN cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -40 | tee /installed.txt
-#10 192.3    Compiling scopeguard v1.2.0
-#10 192.3    Compiling clap_lex v1.1.2
-#10 192.3    Compiling unicase v2.10.0
-#10 192.3    Compiling strsim v0.11.1
-#10 192.3    Compiling clap_builder v4.6.10
-#10 192.3    Compiling mime_guess v2.0.5
-#10 192.3    Compiling lock_api v0.4.14
-#10 192.3    Compiling zbus v5.19.0
-#10 192.3    Compiling serde_json_path_core v0.2.2
-#10 192.3    Compiling clap_derive v4.6.9
-#10 192.3    Compiling aes v0.9.4
-#10 192.3    Compiling libsqlite3-sys v0.40.0
-#10 192.3    Compiling num v0.4.3
-#10 192.3    Compiling hkdf v0.13.0
-#10 192.3    Compiling hyper v1.13.1
-#10 192.3    Compiling idna v1.1.0
-#10 192.3    Compiling rancor v0.1.3
-#10 192.3    Compiling regex v1.13.2
-#10 192.3 warning: mlua-sys@0.14.0: Compiler family detection failed due to error: ToolNotFound: failed to find tool "c++": No such file or directory (os error 2)
-#10 192.3 warning: mlua-sys@0.14.0: Compiler family detection failed due to error: ToolNotFound: failed to find tool "c++": No such file or directory (os error 2)
-#10 192.3 error: failed to run custom build command for `mlua-sys v0.14.0`
-#10 192.3 
-#10 192.3 Caused by:
-#10 192.3   process didn't exit successfully: `/tmp/cargo-installmZLd7T/release/build/mlua-sys/a3e2d6f08ad27c8a/out/build_script_main` (exit status: 1)
-#10 192.3   --- stdout
-#10 192.3   cargo:rerun-if-changed=build
-#10 192.3   cargo:rerun-if-env-changed=LUAU_CXXFLAGS
-#10 192.3   cargo:rerun-if-env-changed=LUAU_INCLUDE_DIRS
-#10 192.3   cargo:warning=Compiler family detection failed due to error: ToolNotFound: failed to find tool "c++": No such file or directory (os error 2)
-#10 192.3   cargo:warning=Compiler family detection failed due to error: ToolNotFound: failed to find tool "c++": No such file or directory (os error 2)
-#10 192.3 
-#10 192.3   --- stderr
-#10 192.3 
-#10 192.3 
-#10 192.3   error occurred in cc-rs: failed to find tool "c++": No such file or directory (os error 2)
-#10 192.3 
-#10 192.3 
-#10 192.3 warning: build failed, waiting for other jobs to finish...
-#10 192.3 error: failed to compile `tokf v0.2.55`, intermediate artifacts can be found at `/tmp/cargo-installmZLd7T`.
-#10 192.3 To reuse those artifacts with a future compilation, set the environment variable `CARGO_BUILD_BUILD_DIR` to that path.
-#10 ERROR: process "/bin/bash -euo pipefail -c cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -40 | tee /installed.txt" did not complete successfully: exit code: 101
-------
- > [5/7] RUN cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -40 | tee /installed.txt:
-192.3 
-192.3   --- stderr
-192.3 
-192.3 
-192.3   error occurred in cc-rs: failed to find tool "c++": No such file or directory (os error 2)
-192.3 
-192.3 
-192.3 warning: build failed, waiting for other jobs to finish...
-192.3 error: failed to compile `tokf v0.2.55`, intermediate artifacts can be found at `/tmp/cargo-installmZLd7T`.
-192.3 To reuse those artifacts with a future compilation, set the environment variable `CARGO_BUILD_BUILD_DIR` to that path.
-------
-Dockerfile:7
---------------------
-   5 |     WORKDIR /app
-   6 |     COPY adapter/ /adapter/
-   7 | >>> RUN cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -40 | tee /installed.txt
-   8 |     COPY setup.sh /setup.sh
-   9 |     COPY harness/ /harness/
---------------------
-ERROR: failed to build: failed to solve: process "/bin/bash -euo pipefail -c cargo install 'tokf' --version '0.2.55' --locked --root /usr/local 2>&1 | tail -40 | tee /installed.txt" did not complete successfully: exit code: 101
+#10 397.7    Compiling mlua v0.12.3
+#10 397.7    Compiling dirs-sys v0.5.0
+#10 397.7    Compiling serde_urlencoded v0.7.1
+#10 397.7    Compiling console v0.16.8
+#10 397.7    Compiling munge v0.4.7
+#10 397.7    Compiling is-wsl v0.4.0
+#10 397.7    Compiling zbus-secret-service-keyring-store v1.0.1
+#10 397.7    Compiling hyper-rustls v0.27.10
+#10 397.7    Compiling clap_complete v4.6.12
+#10 397.7    Compiling tower-http v0.6.11
+#10 397.7    Compiling serde_json_path v0.7.2
+#10 397.7    Compiling rend v0.5.4
+#10 397.7    Compiling rustls-platform-verifier v0.7.1
+#10 397.7    Compiling tokf-common v0.2.55
+#10 397.7    Compiling hashlink v0.12.2
+#10 397.7    Compiling http-body-util v0.1.5
+#10 397.7    Compiling rkyv_derive v0.8.18
+#10 397.7    Compiling include_dir_macros v0.7.4
+#10 397.7    Compiling shell-words v1.1.1
+#10 397.7    Compiling fallible-iterator v0.3.0
+#10 397.7    Compiling fallible-streaming-iterator v0.1.9
+#10 397.7    Compiling glob v0.3.4
+#10 397.7    Compiling include_dir v0.7.4
+#10 397.7    Compiling rusqlite v0.43.0
+#10 397.7    Compiling dialoguer v0.12.1
+#10 397.7    Compiling rkyv v0.8.18
+#10 397.7    Compiling tokf-filter v0.2.55
+#10 397.7    Compiling reqwest v0.13.5
+#10 397.7    Compiling clap_complete_nushell v4.6.3
+#10 397.7    Compiling keyring v4.2.0
+#10 397.7    Compiling open v5.4.5
+#10 397.7    Compiling dirs v7.0.0
+#10 397.7    Compiling rable v0.2.2
+#10 397.7    Compiling tempfile v3.27.0
+#10 397.7    Compiling gethostname v1.1.0
+#10 397.7    Compiling tokf-hook-types v0.2.55
+#10 397.7    Compiling tokf v0.2.55
+#10 397.7     Finished `release` profile [optimized] target(s) in 6m 37s
+#10 397.7   Installing /usr/local/bin/tokf
+#10 397.7    Installed package `tokf v0.2.55` (executable `tokf`)
+#10 DONE 397.8s
+
+#11 [6/7] COPY setup.sh /setup.sh
+#11 DONE 0.0s
+
+#12 [7/7] COPY harness/ /harness/
+#12 DONE 0.0s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 5.2s done
+#13 writing image sha256:24a5ed05b9428db89a42b4485358359e4cb4e0bd9f5774782cbdb736387d427b done
+#13 naming to docker.io/library/aw-command-output-tokf done
+#13 DONE 5.2s
+
+$ docker run --network none  (exit 0)
+
+--- cargo-build
+stand-in called as: cargo build
+
+--- cargo-test
+stand-in called as: cargo test
+
+--- docker-logs
+stand-in called as: docker logs api
+
+--- git-diff
+
+--- make
+stand-in called as: make 
+
+--- npm-test
+stand-in called as: npm test
+
+--- pytest
+stand-in called as: pytest 
+
+--- tsc
+stand-in called as: tsc --noEmit
