@@ -1,0 +1,94 @@
+title: Read a photographed receipt
+short: read the text on a receipt
+sentence: Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.
+order: 6
+search: [ocr, receipt, photo, image, scan, text, invoice, picture]
+make_apt: [fonts-dejavu, fonts-liberation]
+inputs_about: Eight made-up shop receipts in eight typefaces, each once as a clean print and once "photographed" - bent, tilted, unevenly lit, blurred and noisy.
+limits:
+  - The photographs are simulated. Real ones add creases, faded ink, fingers and shadows.
+  - All receipts are in English with Latin letters.
+  - The check asks whether each name and price was read, not whether they were kept on the same line.
+  - Seconds include loading the models. A long-running program would be faster per receipt.
+cases: ["*.jpg"]
+output: txt
+timeout: 180
+repeats: 1
+measures:
+  - {id: clean, label: Items read from clean prints, about: "Name and price both exactly right"}
+  - {id: photo, label: Items read from photos, about: "The same receipts after bending, tilt, blur and noise"}
+  - {id: totals, label: Totals, about: "Total and card payment both right, prints and photos"}
+jobs:
+  - {id: photos, label: photographed receipts, weakest: [photo, totals]}
+  - {id: prints, label: clean prints, most: clean}
+tools:
+  - id: paddleocr
+    name: PaddleOCR
+    repo: PaddlePaddle/PaddleOCR
+    from: pypi:paddleocr
+    version: 3.8.0
+    with: [paddlepaddle]
+    apt: [libgl1, libglib2.0-0, libgomp1]
+    warm: receipt1-print.jpg
+    py: |
+      from paddleocr import PaddleOCR
+      r = PaddleOCR(use_doc_orientation_classify=False, use_doc_unwarping=False, use_textline_orientation=False).predict(IN)
+      open(OUT, "w").write("\n".join(t for x in r for t in x["rec_texts"]))
+  - id: tesseract
+    name: Tesseract
+    repo: tesseract-ocr/tesseract
+    from: apt:tesseract-ocr
+    version: "5.5.0"
+    note: The version Debian ships. The project publishes no Linux binaries of its own.
+    run: tesseract "$IN" stdout > "$OUT"
+  - id: tesseract.js
+    name: Tesseract.js
+    repo: naptha/tesseract.js
+    from: npm:tesseract.js
+    version: 7.0.0
+    warm: receipt1-print.jpg
+    js: |
+      import fs from "node:fs"; import { createWorker } from "tesseract.js";
+      const w = await createWorker("eng", 1, {cachePath: "/app"}); const r = await w.recognize(IN);
+      fs.writeFileSync(OUT, r.data.text); await w.terminate();
+  - id: easyocr
+    name: EasyOCR
+    repo: JaidedAI/EasyOCR
+    from: pypi:easyocr
+    version: 1.7.2
+    torch: true
+    apt: [libgl1, libglib2.0-0]
+    warm: receipt1-print.jpg
+    py: |
+      import easyocr
+      open(OUT, "w").write("\n".join(easyocr.Reader(["en"], gpu=False).readtext(IN, detail=0)))
+  - id: rapidocr
+    name: RapidOCR
+    repo: RapidAI/RapidOCR
+    from: pypi:rapidocr
+    version: 3.10.1
+    with: [onnxruntime]
+    apt: [libgl1, libglib2.0-0]
+    warm: receipt1-print.jpg
+    py: |
+      from rapidocr import RapidOCR
+      open(OUT, "w").write("\n".join(RapidOCR()(IN).txts or []))
+  - id: doctr
+    name: docTR
+    repo: mindee/doctr
+    from: pypi:python-doctr
+    version: 1.2.0
+    torch: true
+    apt: [libgl1, libglib2.0-0, libpango-1.0-0, libpangoft2-1.0-0]
+    warm: receipt1-print.jpg
+    py: |
+      from doctr.io import DocumentFile; from doctr.models import ocr_predictor
+      open(OUT, "w").write(ocr_predictor(pretrained=True)(DocumentFile.from_images(IN)).render())
+  - id: ocrs
+    repo: robertknight/ocrs
+    from: crates:ocrs-cli
+    version: 0.14.0
+    warm: receipt1-print.jpg
+    run: ocrs "$IN" -o "$OUT"
+not_tested:
+  - {name: Surya, repo: datalab-to/surya, why: "Needs a separate model server (llama.cpp or vLLM) and a 1.4 GB vision model, too slow to compare fairly on two CPU cores."}

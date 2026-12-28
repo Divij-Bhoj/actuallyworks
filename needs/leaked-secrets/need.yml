@@ -1,0 +1,79 @@
+title: Find leaked secrets in a repo
+short: find leaked keys and passwords in a git repo
+sentence: Find the keys, tokens and passwords committed to a git repo, including deleted ones, without crying wolf.
+order: 9
+search: [secret, secrets, leak, leaked, keys, api, token, password, git, scan, credentials, security]
+inputs: generated
+inputs_about: One small git repo with 24 fake keys in its files, 6 more that were deleted but are still in the history, and 24 harmless files that look a little like secrets (checksums, public keys, documentation examples).
+limits:
+  - The keys are fake and random. Several tools can check with the service whether a key works; with the network off, that is not tested.
+  - One small repo. Speed on a large history is not measured.
+  - A documentation example such as AKIAIOSFODNN7EXAMPLE counts as harmless, although some teams would rather hear about it.
+  - Key-shaped strings are masked in the published outputs.
+cases: ["repo"]
+output: txt
+apt: [git]
+measures:
+  - {id: found, label: Planted keys found, about: "Fake keys in current files"}
+  - {id: history, label: Deleted keys found, about: "Fake keys that were removed but remain in the git history"}
+  - {id: quiet, label: Look-alikes left alone, about: "Harmless files that were not flagged"}
+jobs:
+  - {id: repo, label: scanning a repo and its history, weakest: [found, history, quiet]}
+  - {id: files, label: scanning current files only, weakest: [found, quiet]}
+tools:
+  - id: gitleaks
+    repo: gitleaks/gitleaks
+    from: github:gitleaks_{version}_linux_x64.tar.gz
+    version: 8.30.1
+    install_hint: brew install gitleaks
+    run: cd "$IN" && gitleaks git --no-banner --report-format json --report-path "$OUT" --exit-code 0 .
+  - id: trufflehog
+    name: TruffleHog
+    repo: trufflesecurity/trufflehog
+    from: github:trufflehog_{version}_linux_amd64.tar.gz
+    version: 3.101.0
+    install_hint: brew install trufflehog
+    note: Its strength is checking whether a key still works. That needs the network, so every finding here is "unverified".
+    run: trufflehog git "file://$IN" --json --no-update > "$OUT"
+  - id: betterleaks
+    name: Betterleaks
+    repo: betterleaks/betterleaks
+    from: github:betterleaks_{version}_linux_x64.tar.gz
+    version: 2.0.3
+    install_hint: brew install betterleaks
+    run: betterleaks git "$IN" --report-format json --report-path "$OUT" --exit-code 0
+  - id: detect-secrets
+    repo: Yelp/detect-secrets
+    from: pypi:detect-secrets
+    version: 1.5.0
+    skips: [history]
+    note: Scans the current files by design, not the history.
+    run: cd "$IN" && detect-secrets scan > "$OUT"
+  - id: kingfisher
+    name: Kingfisher
+    repo: mongodb/kingfisher
+    from: github:kingfisher-linux-x64.tgz
+    version: 2.25.0
+    install_hint: brew install kingfisher
+    run: kingfisher scan "$IN" --format json --no-validate > "$OUT" || [ $? -ge 200 ]
+  - id: secretlint
+    repo: secretlint/secretlint
+    from: npm:secretlint
+    version: 15.4.0
+    with: ["@secretlint/secretlint-rule-preset-recommend@15.4.0"]
+    skips: [history]
+    note: Scans the current files by design, not the history.
+    run: |
+      cd "$IN"; echo '{"rules":[{"id":"@secretlint/secretlint-rule-preset-recommend"}]}' > /app/.secretlintrc.json
+      secretlint --secretlintrc /app/.secretlintrc.json "**/*" > "$OUT" || [ $? -eq 1 ]
+  - id: ripsecrets
+    repo: sirwart/ripsecrets
+    from: github:ripsecrets-{version}-x86_64-unknown-linux-gnu.tar.gz
+    version: 0.1.11
+    install_hint: brew install ripsecrets
+    skips: [history]
+    note: Scans the current files by design, not the history.
+    run: ripsecrets "$IN" > "$OUT" || [ $? -eq 1 ]
+not_tested:
+  - {name: git-secrets, repo: awslabs/git-secrets, why: "Has no release to pin, and out of the box it knows no patterns until you add them."}
+  - {name: Nosey Parker, repo: praetorian-inc/noseyparker, why: "The project is archived."}

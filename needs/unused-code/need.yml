@@ -1,0 +1,97 @@
+title: Unused code and packages in TypeScript
+short: find unused code and packages in a TypeScript project
+sentence: Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.
+order: 10
+search: [unused, dead, code, typescript, javascript, exports, dependencies, packages, npm, lint, cleanup]
+inputs: generated
+inputs_about: One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.
+limits:
+  - One small project with no framework. Tools that know many frameworks can't show that here.
+  - No configuration was written for any tool. Most of them get better with a few lines of it.
+  - The installed packages are empty stand-ins with the right names, so nothing had to be downloaded.
+cases: ["app"]
+output: txt
+prelude: |
+  cd "$IN"
+measures:
+  - {id: files, label: Dead files found, about: "Files nothing reaches, including two that only import each other"}
+  - {id: exports, label: Dead exports found, about: "Functions, constants and types exported but never imported"}
+  - {id: packages, label: Unused packages found, about: "Listed in package.json, used nowhere"}
+  - {id: quiet, label: Live code left alone, about: "Things in use that were not flagged"}
+jobs:
+  - {id: all, label: "files, exports and packages together", weakest: [files, exports, packages, quiet]}
+  - {id: exports, label: unused exports, weakest: [exports, quiet]}
+  - {id: packages, label: unused packages, weakest: [packages, quiet]}
+tools:
+  - id: knip
+    name: Knip
+    repo: webpro-nl/knip
+    from: npm:knip
+    version: 6.59.0
+    with: ["typescript@5.9.3"]
+    run: |
+      knip --no-progress --reporter json > "$OUT" || [ $? -eq 1 ]
+      node -e '
+        const fs = require("fs"), j = JSON.parse(fs.readFileSync(process.env.OUT)), o = new Set(), n = (x) => typeof x === "string" ? x : x.name ?? x.symbol ?? x.path;
+        for (const f of j.files ?? []) o.add("file\t" + n(f));
+        for (const i of j.issues ?? []) { for (const f of i.files ?? []) o.add("file\t" + n(f));
+          for (const k of ["exports", "types", "nsExports", "nsTypes"]) for (const x of i[k] ?? []) o.add("export\t" + n(x));
+          for (const k of ["dependencies", "devDependencies"]) for (const x of i[k] ?? []) o.add("package\t" + n(x)); }
+        fs.appendFileSync(process.env.OUT, "\n" + [...o].map((x) => "@@ " + x).join("\n") + "\n");'
+  - id: fallow
+    name: Fallow
+    repo: fallow-rs/fallow
+    from: npm:fallow
+    version: 4.1.0
+    run: |
+      fallow dead-code --format json > "$OUT" || [ $? -eq 1 ]
+      node -e '
+        const fs = require("fs"), j = JSON.parse(fs.readFileSync(process.env.OUT)), o = new Set();
+        const walk = (v, key) => { if (Array.isArray(v)) { for (const x of v) { if (x && typeof x === "object") {
+            if (/unused_files/.test(key)) o.add("file\t" + (x.path ?? x.file));
+            else if (/unused_(exports|types)/.test(key)) o.add("export\t" + (x.export_name ?? x.name));
+            else if (/unused_.*dependencies/.test(key)) o.add("package\t" + (x.package_name ?? x.name)); } } }
+          else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, k); };
+        walk(j, ""); fs.appendFileSync(process.env.OUT, "\n" + [...o].map((x) => "@@ " + x).join("\n") + "\n");'
+  - id: ts-prune
+    repo: nadeesha/ts-prune
+    from: npm:ts-prune
+    version: 0.10.3
+    skips: [files, packages]
+    note: Looks at exports only, by design. The last release is from 2021.
+    run: |
+      ts-prune > "$OUT"
+      sed -nE 's/^[^ ]+:[0-9]+ - ([^ ]+).*$/@@ export\t\1/p' "$OUT" > /tmp/f && cat /tmp/f >> "$OUT"
+  - id: ts-unused-exports
+    repo: pzavolinsky/ts-unused-exports
+    from: npm:ts-unused-exports
+    version: 11.0.1
+    with: ["typescript@5.9.3"]
+    skips: [files, packages]
+    note: Looks at exports only in its default mode.
+    run: |
+      ts-unused-exports tsconfig.json > "$OUT" 2>&1 || true
+      sed -nE 's/^[^ ]+\.tsx?: (.*)$/\1/p' "$OUT" | tr ',' '\n' | sed -E 's/^ *//; /^$/d; s/^/@@ export\t/' > /tmp/f; cat /tmp/f >> "$OUT"
+  - id: depcheck
+    repo: depcheck/depcheck
+    from: npm:depcheck
+    version: 1.4.7
+    with: ["typescript@5.9.3"]
+    skips: [files, exports]
+    note: Looks at packages only, by design. The project is archived, and still widely installed.
+    run: |
+      depcheck --json > "$OUT" || true
+      node -e '
+        const fs = require("fs"), j = JSON.parse(fs.readFileSync(process.env.OUT));
+        fs.appendFileSync(process.env.OUT, "\n" + [...j.dependencies, ...j.devDependencies].map((x) => "@@ package\t" + x).join("\n") + "\n");'
+  - id: unimported
+    repo: smeijer/unimported
+    from: npm:unimported
+    version: 1.31.1
+    skips: [exports]
+    note: Looks at files and packages, not exports. The project is archived.
+    run: |
+      (unimported || true) 2>&1 | sed -E 's/\x1b\[[0-9;]*m//g' > "$OUT"
+      awk '/unused dependencies/{k="package"} /unimported files/{k="file"} /unresolved/{k=""} k && /^ *[0-9]+ *[│|]/{sub(/^ *[0-9]+ *[│|] */,""); sub(/ *$/,""); if ($0 !~ /unused|unimported/) print "@@ " k "\t" $0}' "$OUT" > /tmp/f; cat /tmp/f >> "$OUT"
+not_tested:
+  - {name: tsr, repo: line/tsr, why: "Has to be told every entry point by hand, and the project is archived."}
