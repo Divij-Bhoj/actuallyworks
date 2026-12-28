@@ -1,82 +1,146 @@
 {
  "01": {
-  "what": "the red dot gone",
+  "what": "a capital letter",
   "changed": true
  },
  "02": {
-  "what": "a thin line gone",
+  "what": "the hint a shade paler",
   "changed": true
  },
  "03": {
-  "what": "a pale hint gone",
-  "changed": true
- },
- "04": {
   "what": "a slightly different green",
   "changed": true
  },
- "05": {
-  "what": "round corners drawn more coarsely",
+ "04": {
+  "what": "text edges smoothed a little darker",
   "changed": false
  },
+ "05": {
+  "what": "a full stop added",
+  "changed": true
+ },
  "06": {
-  "what": "colours off by one",
+  "what": "text drawn three eighths of a pixel over",
   "changed": false
  },
  "07": {
-  "what": "a missing row",
+  "what": "a swapped order of rows",
   "changed": true
  },
  "08": {
-  "what": "the same page saved twice",
-  "changed": false
+  "what": "the button moved down by three pixels",
+  "changed": true
  },
  "09": {
-  "what": "one digit of a price",
+  "what": "a missing letter",
   "changed": true
  },
  "10": {
-  "what": "a missing letter",
-  "changed": true
+  "what": "text and corners both redrawn",
+  "changed": false
  },
  "11": {
   "what": "text drawn a quarter of a pixel over",
   "changed": false
  },
  "12": {
-  "what": "a decimal comma",
-  "changed": true
+  "what": "colours off by one",
+  "changed": false
  },
  "13": {
-  "what": "colours off by two",
+  "what": "text drawn an eighth of a pixel over",
   "changed": false
  },
  "14": {
-  "what": "a full stop added",
+  "what": "a decimal comma",
   "changed": true
  },
  "15": {
-  "what": "text edges smoothed a little darker",
-  "changed": false
- },
- "16": {
-  "what": "the hint a shade paler",
+  "what": "a thin line gone",
   "changed": true
  },
- "17": {
+ "16": {
   "what": "the button moved by one pixel",
   "changed": true
  },
+ "17": {
+  "what": "a different word on the button",
+  "changed": true
+ },
  "18": {
-  "what": "a photo with a little noise",
+  "what": "text edges smoothed much darker",
   "changed": false
  },
  "19": {
-  "what": "text and corners both redrawn",
+  "what": "colours off by two",
   "changed": false
  },
  "20": {
+  "what": "round corners drawn very coarsely",
+  "changed": false
+ },
+ "21": {
+  "what": "a photo with a little noise",
+  "changed": false
+ },
+ "22": {
+  "what": "a pale hint gone",
+  "changed": true
+ },
+ "23": {
   "what": "a ticked box",
+  "changed": true
+ },
+ "24": {
+  "what": "a minus sign",
+  "changed": true
+ },
+ "25": {
+  "what": "a photo with less noise",
+  "changed": false
+ },
+ "26": {
+  "what": "darker text edges and a noisy photo",
+  "changed": false
+ },
+ "27": {
+  "what": "one digit of a price",
+  "changed": true
+ },
+ "28": {
+  "what": "another thin line gone",
+  "changed": true
+ },
+ "29": {
+  "what": "a missing row",
+  "changed": true
+ },
+ "30": {
+  "what": "the button a brighter green",
+  "changed": true
+ },
+ "31": {
+  "what": "the same page saved twice",
+  "changed": false
+ },
+ "32": {
+  "what": "text edges smoothed a little lighter",
+  "changed": false
+ },
+ "33": {
+  "what": "round corners drawn more coarsely",
+  "changed": false
+ },
+ "34": {
+  "what": "the red dot gone",
+  "changed": true
+ },
+ "35": {
+  "what": "colours off by one lower down",
+  "changed": false
+ },
+ "36": {
+  "what": "one more of an item",
   "changed": true
  }
 }

@@ -53,10 +53,14 @@ CHANGED = {
     "one digit of a price": page(cart=swap(0, ("Desk lamp", "1", "$46.00"))), "a missing letter": page(cart=swap(1, ("Ofice chair", "2", "$370.00"))), "a missing row": page(cart=CART[:2]),
     "a thin line gone": page(no_line=1), "the button moved by one pixel": page(button_at=(401, 310)), "a slightly different green": page(button="#0b6e6a"), "a pale hint gone": page(hint=False), "a ticked box": page(ticked=True),
     "the red dot gone": page(badge=False), "a full stop added": page(title="Your basket."), "a decimal comma": page(total="$446,00"), "the hint a shade paler": page(hint_ink="#c3cad5"),
+    "a different word on the button": page(label="Pay later"), "a swapped order of rows": page(cart=[CART[1], CART[0], CART[2]]), "a capital letter": page(title="Your Basket"), "one more of an item": page(cart=swap(2, ("HDMI cable", "4", "$36.00"))),
+    "the button moved down by three pixels": page(button_at=(400, 313)), "a minus sign": page(total="-$446.00"), "the button a brighter green": page(button="#0b8a4f"), "another thin line gone": page(no_line=2),
 }
 SAME = {
     "the same page saved twice": page(), "text drawn a quarter of a pixel over": page(shift=.25), "text edges smoothed a little darker": page(bold=.8), "round corners drawn more coarsely": page(smooth=3),
     "colours off by one": nudged(page(), 1, (0, 0, W, 116)), "a photo with a little noise": nudged(page(), 4, (536, 122, 616, 182)), "text and corners both redrawn": page(shift=.125, bold=.9, smooth=4), "colours off by two": nudged(page(), 2, (0, 116, 400, 250)),
+    "text drawn an eighth of a pixel over": page(shift=.125), "text drawn three eighths of a pixel over": page(shift=.375), "text edges smoothed a little lighter": page(bold=1.25), "text edges smoothed much darker": page(bold=.65),
+    "round corners drawn very coarsely": page(smooth=2), "a photo with less noise": nudged(page(), 2, (536, 122, 616, 182)), "colours off by one lower down": nudged(page(), 1, (0, 300, W, H)), "darker text edges and a noisy photo": nudged(page(bold=.85), 3, (536, 122, 616, 182)),
 }
 pairs = [(k, True, v) for k, v in CHANGED.items()] + [(k, False, v) for k, v in SAME.items()]; random.Random(3).shuffle(pairs); base = page(); truth = {}
 for i, (what, changed, im) in enumerate(pairs, 1):

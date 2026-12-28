@@ -4,12 +4,14 @@ sentence: Spot what changed between two screenshots of a page, without raising t
 area: servers
 order: 18
 search: [screenshot, image, diff, visual, regression, compare, pixel, testing]
-inputs_about: "20 pairs of screenshots of a made-up shop. In 12 of them something changed, such as one digit of a price or a thin line. In 8 the page is the same and only the drawing differs, as it does between two computers."
+inputs_about: "36 pairs of screenshots of a made-up shop. In 20 of them something changed, such as one digit of a price or a thin line. In 16 the page is the same and only the drawing differs, as it does between two computers."
 limits:
   - The pages are drawn by a script, not a browser, so the font smoothing is a stand-in for the real thing.
   - Every tool runs with its default settings, plus its own switch for ignoring smoothed edges when that is off. Real projects tune the limits to their pages.
   - A tool passes a pair when it reports no difference at all.
-  - Seconds are for all 20 pairs and include starting the program. Command-line tools start once for every pair.
+  - Seconds are for all 36 pairs and include starting the program. Command-line tools start once for every pair.
+changes:
+  - "28 December 2026: the first run had 20 pairs, and a single one of them decided the pick. We drew 16 more in the same ways and ran everyone again. The first run also couldn't start Resemble.js."
 show: pairs
 cases: [pairs]
 output: json
