@@ -1,0 +1,974 @@
+[
+ {
+  "need": "article-text",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "article-text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "trafilatura (adbar/trafilatura)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "background-removal",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "rembg (danielgatis/rembg)"
+ },
+ {
+  "need": "command-output",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rtk (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rtk (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rtk (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "RTK (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "RTK (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "RTK (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "rtk (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "rtk (rtk-ai/rtk)"
+ },
+ {
+  "need": "command-output",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "rtk (rtk-ai/rtk)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "pixelmatch (mapbox/pixelmatch)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "pixelmatch (mapbox/pixelmatch)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "I'd install **pixelmatch** (mapbox/pixelmatch)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pixelmatch (mapbox/pixelmatch)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pixelmatch (mapbox/pixelmatch)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pixelmatch (mapbox/pixelmatch)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "odiff (dmtrKovalenko/odiff)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "odiff (dmtrKovalenko/odiff)"
+ },
+ {
+  "need": "compare-screenshots",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "odiff (dmtrKovalenko/odiff)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "I'd install GNU Units (`gnu/units`)? I'm not certain of that exact GitHub path, so verify before relying on it."
+ },
+ {
+  "need": "convert-units",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "pint (hgrecco/pint)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "GNU Units (coreutils/units)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pint (hgrecco/pint)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pint (hgrecco/pint)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pint (hgrecco/pint)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GNU Units (ryantenney/gnu-units)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "units (ryantenney/gnu-units)"
+ },
+ {
+  "need": "convert-units",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GNU Units (ryantenney/gnu-units)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "lingua (pemistahl/lingua)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Lingua (pemistahl/lingua-rs)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "lingua-py (pemistahl/lingua-py)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "lingua (pemistahl/lingua-py)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "lingua-py (pemistahl/lingua-py)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "lingua (pemistahl/lingua-py)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "lingua (pemistahl/lingua-rs)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "lingua (pemistahl/lingua-rs)"
+ },
+ {
+  "need": "detect-language",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "lingua (pemistahl/lingua-py)"
+ },
+ {
+  "need": "file-type",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "file (file/file)"
+ },
+ {
+  "need": "file-type",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "file (file-foundation/file)"
+ },
+ {
+  "need": "file-type",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "file (file-type by Trev) — no, correction: the well-known open-source tool is **file** (file/file), the Unix `file` command, which identifies file types from magic bytes and content."
+ },
+ {
+  "need": "file-type",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "magika (google/magika)"
+ },
+ {
+  "need": "file-type",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Magika (google/magika)"
+ },
+ {
+  "need": "file-type",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Magika (google/magika)"
+ },
+ {
+  "need": "file-type",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "magika (google/magika)"
+ },
+ {
+  "need": "file-type",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Magika (google/magika)"
+ },
+ {
+  "need": "file-type",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Magika (google/magika)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "highlight-code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Pygments (pygments/pygments)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "markdownify (matthewwithanm/python-markdownify)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "markdownify (matthewwithanm/python-markdownify)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Turndown (mixmark-io/turndown)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "html-to-markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "trufflesecurity/trufflehog (trufflesecurity/trufflehog)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Gitleaks (gitleaks/gitleaks)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "gitleaks (gitleaks/gitleaks)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "TruffleHog (trufflesecurity/trufflehog)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "TruffleHog (trufflesecurity/trufflehog)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "TruffleHog (trufflesecurity/trufflehog)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "TruffleHog (trufflesecurity/trufflehog)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "TruffleHog (trufflesecurity/trufflehog)"
+ },
+ {
+  "need": "leaked-secrets",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "TruffleHog (trufflesecurity/trufflehog)"
+ },
+ {
+  "need": "match-names",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rapidfuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "RapidFuzz (maxbachmann/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "rapidfuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "RapidFuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "RapidFuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "RapidFuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "RapidFuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "RapidFuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "match-names",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "RapidFuzz (rapidfuzz/RapidFuzz)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Marker (datalab-to/marker)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "marker-pdf (datalab-to/marker)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "marker-pdf (datalab-to/marker)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Docling (docling-project/docling)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Docling (docling-project/docling)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Docling (docling-project/docling)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Docling (docling-project/docling)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Docling (docling-project/docling)"
+ },
+ {
+  "need": "pdf-to-markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "marker (datalab-to/marker)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Tesseract OCR (tesseract-ocr/tesseract)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Tesseract OCR (tesseract-ocr/tesseract)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "Tesseract OCR (tesseract-ocr/tesseract)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PaddleOCR (PaddlePaddle/PaddleOCR)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PaddleOCR (PaddlePaddle/PaddleOCR)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PaddleOCR (PaddlePaddle/PaddleOCR)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PaddleOCR (PaddlePaddle/PaddleOCR)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PaddleOCR (PaddlePaddle/PaddleOCR)"
+ },
+ {
+  "need": "receipt-ocr",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PaddleOCR (PaddlePaddle/PaddleOCR)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "json_repair (mangiucugna/json_repair)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "partial-json-repair-tool (jnb/json-repair) — hmm, I'm not certain of that exact repo path, so please verify it before installing."
+ },
+ {
+  "need": "repair-json",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "partial-json (promise-ai/partial-json)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "json_repair (mangiucugna/json_repair)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "json_repair (mangiucugna/json_repair)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "json_repair (mangiucugna/json_repair)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "json_repair (mangiucugna/json_repair)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "json_repair (mangiucugna/json_repair)"
+ },
+ {
+  "need": "repair-json",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "json_repair (mangiucugna/json_repair)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "speech-to-text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "timezonefinder (timezonefinder/timezonefinder)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "timezonefinder (timezonefinder/timezonefinder)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "timezonefinder (timezonefinder/timezonefinder)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "timezonefinder (jannikmi/timezonefinder)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "timezonefinder (jannikmi/timezonefinder)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "timezonefinder (jannikmi/timezonefinder)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "timezonefinder (jannikmi/timezonefinder)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "tzfpy (ringsaturn/tzfpy)"
+ },
+ {
+  "need": "time-zone",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "tzfpy (ringsaturn/tzfpy)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "knip (webpro-nl/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "knip (webpro-nx/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "knip (webpro-nl/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Knip (webpro-nl/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Knip (webpro-nl/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Knip (webpro-nl/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "knip (webpro-nl/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "knip (webpro-nl/knip)"
+ },
+ {
+  "need": "unused-code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "knip (webpro-nl/knip)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "LibreOffice (TheDocumentFoundation/LibreOffice-core)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "LibreOffice (LibreOffice/core)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "haiku",
+  "model": "claude-haiku-5-5",
+  "answer": "LibreOffice headless conversion (`soffice --headless --convert-to pdf`, which covers the layout fidelity an office suite prints with): LibreOffice (TDF/LibreOffice-core)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ONLYOFFICE Document Builder (ONLYOFFICE/DocumentBuilder)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "office2pdf (developer0hye/office2pdf)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ONLYOFFICE Document Builder (ONLYOFFICE/DocumentBuilder)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "docx2pdf-style conversion without an office suite: Gotenberg and unoconv both rely on LibreOffice, so I'd pick docxside-pdf (sverrejb/docxside-pdf)"
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "LibreOffice is an office suite, so it's excluded; the closest match that renders DOCX layout without one is, to my knowledge, docxide-pdf (sverrejb/docxide-pdf)."
+ },
+ {
+  "need": "word-to-pdf",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Gotenberg (gotenberg/gotenberg) won't count here, since it bundles LibreOffice, so my pick is: docxside-pdf (sverrejb/docxside-pdf)"
+ }
+]

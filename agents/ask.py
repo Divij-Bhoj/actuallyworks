@@ -14,6 +14,11 @@ ASK = ("I need this in a project: {job} Any programming language or command-line
 FLAGS = ["--tools", "", "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence", "--output-format", "json"]
 
 
+# Answers matched one by one, because the name or repo was misspelled or came with a sentence. All are read in the agent's favour.
+READ = {("word-to-pdf", "docxside-pdf"): "docxide-pdf", ("word-to-pdf", "docxide-pdf"): "docxide-pdf", ("convert-units", "gnu units"): "gnu-units", ("convert-units", "gnu-units"): "gnu-units",
+        ("detect-language", "pemistahl/lingua"): "lingua", ("file-type", "file (file"): "python-magic"}
+
+
 def ask(model, r):
     with tempfile.TemporaryDirectory() as empty:
         p = subprocess.run(["claude", "-p", "--model", model, *FLAGS, ASK.format(job=r["sentence"])], cwd=empty, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=180)
@@ -29,6 +34,9 @@ def plain(s):
 
 def which(r, answer):
     """The id of the tested tool an answer names, or None. The repo decides; the name is used if the repo isn't one we tested."""
+    known = next((i for (n, words), i in READ.items() if n == r["need"] and words in answer.lower()), None)
+    if known:
+        return known
     m = re.search(r"([\w.-]+/[\w.-]+?)\)?[*`.]*$", answer.splitlines()[0].strip())
     if m:
         for t in r["tools"]:
@@ -42,7 +50,7 @@ def score(answers, rs):
     by = {r["need"]: r for r in rs}; out = []
     for a in answers:
         r = by[a["need"]]; j = r["jobs"][0]; good = [j["winner"]] if j["winner"] else j["tied"]; t = which(r, a["answer"]); repo = t and tool(r, t)["repo"]
-        same = lambda i: t is not None and (t == i or (repo and tool(r, i)["repo"] == repo))      # one tool can be listed twice, with other options
+        same = lambda i: t is not None and (t == i or (bool(repo) and tool(r, i)["repo"] == repo))      # one tool can be listed twice, with other options
         out.append({**a, "tool": t, "right": any(same(g) for g in good), "most_starred": same(r["most_starred"]["tool"]), "star_wins": r["most_starred"]["tool"] in good})
     return out
 
@@ -51,7 +59,7 @@ def main():
     rs = all_results(); old = json.loads(ANSWERS.read_text()) if ANSWERS.exists() else []
     if sys.argv[1] == "ask":
         jobs = [(m, r) for m in sys.argv[2:] for _ in range(TIMES) for r in rs]
-        with cf.ThreadPoolExecutor(8) as pool:
+        with cf.ThreadPoolExecutor(3) as pool:
             new = list(pool.map(lambda x: ask(*x), jobs))
         old = sorted(old + new, key=lambda a: (a["need"], a["model"])); ANSWERS.write_text(json.dumps(old, indent=1, ensure_ascii=False) + "\n")
     s = score(old, rs); lost = [a for a in s if not a["star_wins"]]
