@@ -10,8 +10,11 @@ limits:
   - A stand-in command replays the recording, so a tool that asks the real command for a different format gets the recorded one. git is the real git.
   - Several tools keep the full output on disk and tell the agent how to fetch it. A fact that needs a second command counts as not kept here.
   - Tokens are counted with OpenAI's public o200k_base tokenizer. Other models count a little differently.
+changes:
+  - "28 December 2026: the first run repeated every command three times. ztk answers a repeat with '(unchanged)', so it was scored on the wrong text, and LeanCTX refused docker until it was allowed. Both were faults in how the test ran them. They were fixed after those outputs were read, and everyone was run again. The scoring didn't change."
 cases: ["pytest", "cargo-test", "cargo-build", "tsc", "npm-test", "docker-logs", "git-diff", "make"]
 output: txt
+repeats: 1
 apt: [git]
 prelude: |
   cd "$IN"; CMD=$(cat cmd); BIN=${CMD%% *}; export AW_CASE="$PWD"
@@ -30,7 +33,7 @@ prelude: |
   SH
     chmod +x "/tmp/shim/$BIN"; export PATH="/tmp/shim:$PATH"
   fi
-  trap 'cat /tmp/calls 2>/dev/null; rm -f /tmp/calls /tmp/shim/*' EXIT
+  trap 'cat /tmp/calls 2>/dev/null || true; rm -f /tmp/calls /tmp/shim/*' EXIT
 measures:
   - {id: facts, label: Planted facts kept, about: "Error codes, line numbers and names still visible in the output"}
   - {id: saved, label: Tokens saved, about: "Share of tokens removed, averaged over the eight outputs so that one long log doesn't decide it", unit: "%"}
@@ -48,7 +51,8 @@ tools:
     repo: headroomlabs-ai/headroom
     from: pypi:headroom-ai
     version: 0.46.0
-    env: {HEADROOM_OFFLINE: "1"}
+    env: {HEADROOM_OFFLINE: "1", TIKTOKEN_CACHE_DIR: /root/tiktoken}
+    setup: python -c "import tiktoken; tiktoken.get_encoding('o200k_base')"
     note: Used as a library, with the output passed in as a tool message, as its quick start shows.
     py: |
       import subprocess; from headroom import compress
@@ -63,12 +67,14 @@ tools:
     repo: yvgude/lean-ctx
     from: npm:lean-ctx-bin
     version: 3.12.30
+    note: It refuses commands that aren't on its list. docker had to be allowed first, with the command its own message gives.
+    setup: lean-ctx allow docker
     run: lean-ctx -c "$CMD" > "$OUT" 2>&1 || true
   - id: tokenfold
     repo: snchimata/tokenfold
     from: npm:tokenfold
     version: 0.7.0
-    run: ($CMD > /tmp/raw.txt 2>&1 || true); tokenfold compress /tmp/raw.txt --format text > "$OUT"
+    run: ($CMD > /tmp/raw.log 2>&1 || true); tokenfold compress /tmp/raw.log > "$OUT"
   - id: ztk
     repo: codejunkie99/ztk
     from: github:ztk-x86_64-linux-musl.tar.gz

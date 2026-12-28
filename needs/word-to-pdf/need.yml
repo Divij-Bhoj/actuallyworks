@@ -3,6 +3,7 @@ short: convert Word files to PDF without an office suite
 sentence: Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.
 order: 3
 search: [word, docx, pdf, convert, office, document, libreoffice]
+check_apt: [poppler-utils]
 make_apt: [libreoffice-writer, fonts-dejavu, fonts-liberation]
 inputs_about: Six Word files - a letter, an invoice with merged cells, a report with lists and page numbers, a two-column brochure with a picture, a timetable that turns landscape and runs over a page, and a page in four alphabets.
 limits:
