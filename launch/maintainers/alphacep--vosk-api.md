@@ -6,7 +6,7 @@ Hello,
 
 actuallyworks runs open-source tools on the same files and publishes the results. Vosk is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
-**Speech to text on a laptop** (version 0.3.45): words right in clear audio 84.3%, words right with background noise 70.7%.
+**Speech to text on a laptop** (version 0.3.45): words right in clear audio 85.4%, words right with background noise 71.2%.
 
 How we ran it: `vosk-transcriber -i "$IN" -o "$OUT"`
 

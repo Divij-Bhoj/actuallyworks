@@ -6,7 +6,7 @@ Hello,
 
 actuallyworks runs open-source tools on the same files and publishes the results. whisper.cpp is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
-**Speech to text on a laptop** (version 1.9.6): words right in clear audio 93.9%, words right with background noise 87.9%.
+**Speech to text on a laptop** (version 1.9.6): words right in clear audio 94.9%, words right with background noise 88.9%.
 
 How we ran it: `/opt/w/build/bin/whisper-cli -m /opt/w/models/ggml-base.en.bin -f "$IN" -nt -np > "$OUT"`
 

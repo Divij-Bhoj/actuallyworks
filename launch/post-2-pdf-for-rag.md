@@ -8,10 +8,10 @@ I made seven short PDFs with known text: a two-column article, a ruled invoice, 
 
 | Tool | Sentence order | Table rows right | Headings | Scan | Hindi | Seconds |
 |---|--:|--:|--:|--:|--:|--:|
-| markitdown | 66/66 | 0/13 | 0/7 | – | 3/6 | 0.32 |
-| docling | 66/66 | 13/13 | 7/7 | 8/8 | 6/6 | 12.9 |
+| MarkItDown | 66/66 | 0/13 | 0/7 | – | 3/6 | 0.32 |
+| Docling | 66/66 | 13/13 | 7/7 | 8/8 | 6/6 | 12.9 |
 | MinerU | 66/66 | 13/13 | 4/7 | 8/8 | 6/6 | 15.6 |
-| marker | 66/66 | 13/13 | 6/7 | 8/8 | 6/6 | 6.2 |
+| Marker | 66/66 | 13/13 | 6/7 | 8/8 | 6/6 | 6.2 |
 | OpenDataLoader PDF | 66/66 | 7/13 | 6/7 | – | 3/6 | 0.85 |
 | LiteParse | 66/66 | 13/13 | 7/7 | 3/8 | 6/6 | 0.14 |
 | PyMuPDF4LLM | 49/66 | 13/13 | 7/7 | – | 3/6 | 0.80 |
@@ -23,7 +23,7 @@ I made seven short PDFs with known text: a two-column article, a ruled invoice, 
 
 "–" means the tool doesn't offer that, which isn't a failure.
 
-- docling lost the least overall, but takes 12.9 seconds a file, model loading included.
+- Docling lost the least overall, but takes 12.9 seconds a file, model loading included.
 - LiteParse comes close in 0.14 seconds. Its weak spot is scans (3 of 8 sentences).
 - MarkItDown, the most-starred at 205k, keeps the words in order but got 0 of 13 table rows fully right. It put quantity and price in one cell.
 - For plain text, pypdfium2 takes 0.05 seconds and had the order and the Hindi right.

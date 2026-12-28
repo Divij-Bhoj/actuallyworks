@@ -6,7 +6,7 @@ Hello,
 
 actuallyworks runs open-source tools on the same files and publishes the results. Whisper is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
-**Speech to text on a laptop** (version 20250625): words right in clear audio 97%, words right with background noise 96%. It is the pick for accuracy.
+**Speech to text on a laptop** (version 20250625): words right in clear audio 98%, words right with background noise 97%. It is the pick for accuracy.
 
 How we ran it: `whisper "$IN" --output_format txt --output_dir "$FRESH" && cp "$FRESH/$CASE.txt" "$OUT" || cp "$FRESH"/*.txt "$OUT"`
 

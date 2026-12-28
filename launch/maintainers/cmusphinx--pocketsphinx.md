@@ -6,11 +6,11 @@ Hello,
 
 actuallyworks runs open-source tools on the same files and publishes the results. PocketSphinx is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
-**Speech to text on a laptop** (version 5.1.1): it didn't run: failed on every input.
+**Speech to text on a laptop** (version 5.1.1): words right in clear audio 62.1%, words right with background noise 18.2%.
 
-How we ran it: `pocketsphinx single "$IN" > /tmp/j && python -c "import json; print(json.load(open('/tmp/j'))['t'])" > "$OUT"`
+How we ran it: [need.yml](https://github.com/Divij-Bhoj/actuallyworks/blob/main/needs/speech-to-text/need.yml)
 
-Note: Model: the one it ships with.
+Note: Model: the one it ships with. Run as in its own example, examples/simple.py.
 
 To repeat it: `python3 run.py speech-to-text pocketsphinx`
 

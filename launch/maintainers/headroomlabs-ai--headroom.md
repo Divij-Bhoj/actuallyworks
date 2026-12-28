@@ -1,10 +1,10 @@
 To: https://github.com/headroomlabs-ai/headroom
 
-Subject: headroom in a comparison we're about to publish
+Subject: Headroom in a comparison we're about to publish
 
 Hello,
 
-actuallyworks runs open-source tools on the same files and publishes the results. headroom is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
+actuallyworks runs open-source tools on the same files and publishes the results. Headroom is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
 **Shorter command output for coding agents** (version 0.46.0): planted facts kept 38/40, tokens saved 31.9%. It is the pick for saving tokens while keeping at least 38 of 40 facts.
 
@@ -16,10 +16,10 @@ To repeat it: `python3 run.py command-output headroom`
 
 Outputs: https://divij-bhoj.github.io/actuallyworks/command-output/
 
-If this isn't how headroom should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
+If this isn't how Headroom should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
 If you'd like a badge, this one links to the test page and changes if the pick does:
 
 `[![actuallyworks](https://divij-bhoj.github.io/actuallyworks/badges/command-output--safe.svg)](https://divij-bhoj.github.io/actuallyworks/command-output/)`
 
-Thank you for making headroom.
+Thank you for making Headroom.

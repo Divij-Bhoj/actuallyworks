@@ -6,7 +6,7 @@ Hello,
 
 actuallyworks runs open-source tools on the same files and publishes the results. faster-whisper is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
-**Speech to text on a laptop** (version 1.2.1): words right in clear audio 94.4%, words right with background noise 89.4%.
+**Speech to text on a laptop** (version 1.2.1): words right in clear audio 95.5%, words right with background noise 90.4%.
 
 How we ran it: [need.yml](https://github.com/Divij-Bhoj/actuallyworks/blob/main/needs/speech-to-text/need.yml)
 

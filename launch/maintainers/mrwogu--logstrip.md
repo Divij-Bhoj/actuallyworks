@@ -1,10 +1,10 @@
 To: https://github.com/mrwogu/logstrip
 
-Subject: logstrip in a comparison we're about to publish
+Subject: LogStrip in a comparison we're about to publish
 
 Hello,
 
-actuallyworks runs open-source tools on the same files and publishes the results. logstrip is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
+actuallyworks runs open-source tools on the same files and publishes the results. LogStrip is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
 **Shorter command output for coding agents** (version 2.0.0): planted facts kept 28/40, tokens saved 58.6%.
 
@@ -16,6 +16,6 @@ To repeat it: `python3 run.py command-output logstrip`
 
 Outputs: https://divij-bhoj.github.io/actuallyworks/command-output/
 
-If this isn't how logstrip should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
+If this isn't how LogStrip should be run, tell us the better command and we'll run it again. Default and tuned results are shown side by side. If the check itself is unfair, we'd like to know that even more.
 
-Thank you for making logstrip.
+Thank you for making LogStrip.
