@@ -10,7 +10,7 @@ def one(a):
         (v, u), = a["from"]; ask = f"{v} {SIGN[u]} -> {SIGN[a['to']]}"
     else:
         ask = "(" + " + ".join(f"{v} {unit(u)}" for v, u in a["from"]) + f") -> {unit(a['to'])}"
-    r = subprocess.run(["numbat", "--no-config", "-e", ask], capture_output=True, text=True); print(ask, "=>", (r.stdout + r.stderr).strip()[:200])
+    r = subprocess.run(["numbat", "--no-config", f"--expression={ask}"], capture_output=True, text=True); print(ask, "=>", (r.stdout + r.stderr).strip()[:200])
     m = re.search(r"-?\d[\d_]*(\.\d+)?(e[+-]?\d+)?", r.stdout)
     return float(m[0].replace("_", "")) if r.returncode == 0 and m else None
 

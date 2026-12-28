@@ -1,5 +1,6 @@
 """Writes one short program in each of ten languages. In the text below, ⟦kind:words⟧ marks what the words are:
-c comment, s text in quotes, k keyword, n number, p a plain name that only looks like one of those.
+c comment, s text in quotes, k keyword, n number, r a regular expression,
+p a plain name that only looks like one of those.
 The marks are taken out of the files and kept in truth.txt as positions."""
 import json, pathlib, re
 out = pathlib.Path(__file__).parent / "inputs"; out.mkdir(exist_ok=True)
@@ -14,7 +15,7 @@ CODE = {
     ⟦k:def⟧ ⟦p:total⟧(self, items, rate=⟦n:0.2⟧):
         link = ⟦s:"https://example.com/#orders"⟧
         quote = ⟦s:'it\\'s "fine"'⟧
-        raw = ⟦s:r"C:\\new\\table"⟧
+        raw = r⟦s:"C:\\new\\table"⟧
         ⟦p:class_name⟧ = f⟦s:"Order "⟧f⟦s:"for "⟧
         label = f"⟦s:total: ⟧{⟦p:rate⟧ + 1}⟦s: of # all⟧"
         ⟦k:return⟧ sum(items) * (⟦n:1_000⟧ + rate)  ⟦c:# in cents, "roughly"⟧
@@ -27,7 +28,7 @@ CODE = {
 
 ⟦c:/* A regular expression
    isn't a // comment */⟧
-⟦k:const⟧ address = ⟦s:/https?:\\/\\/[^"'/]+/gi⟧;
+⟦k:const⟧ address = ⟦r:/https?:\\/\\/[^"'/]+/⟧gi;
 ⟦k:const⟧ half = ⟦p:width⟧ / 2 / ⟦p:count⟧;
 ⟦k:let⟧ text = `⟦s:Total ⟧${⟦p:price⟧ * ⟦n:1.5⟧}⟦s: // for "you"⟧`;
 
@@ -55,7 +56,7 @@ CODE = {
 
 ⟦k:impl⟧<'a> Name<'a> {
     ⟦k:pub⟧ ⟦k:fn⟧ ⟦p:matcher⟧(&self) -> usize {
-        ⟦k:let⟧ raw = ⟦s:r#"She said "// hi""#⟧;
+        ⟦k:let⟧ raw = r⟦s:#"She said "// hi""#⟧;
         ⟦k:let⟧ one = ⟦s:'"'⟧; ⟦c:// a quote on its own⟧
         ⟦k:match⟧ self.r#type { 0 => ⟦n:1_024⟧, _ => raw.⟦p:len⟧() + ⟦n:0x1f⟧ }
     }
@@ -63,7 +64,7 @@ CODE = {
 ''',
     "go": '''⟦k:package⟧ main
 
-⟦k:import⟧ ⟦s:"fmt"⟧
+⟦k:import⟧ "fmt"
 
 ⟦c:// Query keeps its "quotes" and // slashes⟧
 ⟦k:const⟧ Query = ⟦s:`select "name"
@@ -73,7 +74,7 @@ from orders -- // not a comment`⟧
 	⟦k:for⟧ _, row := ⟦k:range⟧ rows {
 		total += row.⟦p:funcs⟧ * ⟦n:1.25⟧ ⟦c:/* tax */⟧
 	}
-	⟦k:defer⟧ fmt.⟦p:Println⟧(⟦s:"done: \\"%d\\""⟧, ⟦s:'\\''⟧, ⟦n:42⟧)
+	⟦k:defer⟧ fmt.⟦p:Println⟧(⟦s:"done: \\"now\\""⟧, ⟦s:'\\''⟧, ⟦n:42⟧)
 	⟦k:return⟧ total
 }
 ''',
@@ -109,13 +110,13 @@ days=7
   size=${#⟦p:file⟧}
   ⟦k:if⟧ [[ $size -gt 3 ]]; ⟦k:then⟧
     echo ⟦s:'no # comment here'⟧ ⟦c:# but here⟧
-    ⟦p:done_file⟧=⟦s:"$HOME/it's # fine"⟧
+    ⟦p:done_file⟧="$HOME⟦s:/it's # fine"⟧
   ⟦k:fi⟧
 ⟦k:done⟧
 cat <<'END'
 ⟦s:for "you" # still text⟧
 END
-⟦k:exit⟧ 0
+exit 0
 ''',
     "css": '''⟦c:/* The shop's "main" colours */⟧
 .⟦p:important⟧ > a[href^=⟦s:"https://"⟧] {
@@ -123,7 +124,7 @@ END
   background: url(⟦s:"/* lamp */.png"⟧);
 }
 
-@media (max-width: ⟦n:700⟧px) {
+@media (max-width: 700px) {
   .card::after { content: ⟦s:"it's } here"⟧; } ⟦c:/* } */⟧
 }
 ''',
@@ -144,7 +145,7 @@ END
 truth = {}
 for lang, marked in CODE.items():
     plain, marks, at = "", [], 0
-    for m in re.finditer(r"⟦([csknp]):(.*?)⟧", marked, re.S):
+    for m in re.finditer(r"⟦([csknpr]):(.*?)⟧", marked, re.S):
         plain += marked[at:m.start()]; marks.append([m[1], len(plain), len(plain) + len(m[2])]); plain += m[2]; at = m.end()
     plain += marked[at:]; assert "⟦" not in plain and "⟧" not in plain, lang
     (out / f"{lang}.txt").write_text(plain, encoding="utf-8"); truth[lang] = marks

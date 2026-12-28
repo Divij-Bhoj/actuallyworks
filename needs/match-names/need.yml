@@ -4,12 +4,14 @@ sentence: Find the right person or company in a list when the name was typed wro
 area: search
 order: 13
 search: [fuzzy, match, search, names, typo, spelling, dedupe, levenshtein, similar]
-inputs_about: "A list of 50 made-up people and companies, and 68 ways of getting one of them wrong. Most names have a lookalike in the list, such as Harbour Lights Bakery and Harbour View Hotel."
+inputs_about: "A list of 50 made-up people and companies, and 114 ways of getting one of them wrong. Most names have a lookalike in the list, such as Harbour Lights Bakery and Harbour View Hotel."
 limits:
   - Fifty names. Speed on a list of millions is a different question.
   - Every name we ask for is in the list, so this doesn't show how well a tool says "none of these".
   - Each tool ranks the list the way its own README shows. Most can be tuned further.
   - Seconds include starting the program.
+changes:
+  - "28 December 2026: the first run had 68 queries, and a single one of them decided the pick. We wrote 46 more in the same four ways, about names that hadn't been used yet, and ran everyone again."
 show: typos
 cases: ["*.json"]
 output: json
@@ -56,6 +58,7 @@ tools:
     repo: farzher/fuzzysort
     from: npm:fuzzysort
     version: 4.1.0
+    note: It looks for the letters you typed in the order you typed them, so one wrong letter means no match.
     js: |
       import fs from "node:fs"; import fuzzysort from "fuzzysort";
       const x = JSON.parse(fs.readFileSync(IN, "utf8"));
@@ -77,7 +80,7 @@ tools:
     from: npm:fuzzball
     version: 2.2.6
     js: |
-      import fs from "node:fs"; import fuzz from "fuzzball";
+      import fs from "node:fs"; import * as fuzz from "fuzzball";
       const x = JSON.parse(fs.readFileSync(IN, "utf8"));
       fs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuzz.extract(q, x.names, { limit: 1 })[0]?.[0] ?? null), null, 1));
 not_tested:

@@ -10,12 +10,14 @@ limits:
   - It checks the labels a tool gives, not how a theme looks. A tool can label a name in more detail than we ask, and that isn't scored.
   - Only clear cases are marked. Built-in types and functions are left out, because tools fairly disagree on them.
   - Seconds include starting the program, for one short file.
+changes:
+  - "28 December 2026: the first check read Chroma's wrapper label as a comment, and marked a few things tools fairly disagree on, such as the letters in front of a raw string. Those were taken out or fixed, and everyone was scored again."
 show: javascript
 cases: ["*.txt"]
 output: html
 measures:
   - {id: comments, label: Comments, about: "Every character of the comment is marked as a comment, and nothing less"}
-  - {id: strings, label: Text in quotes, about: "Strings, raw strings, text blocks and regular expressions marked from end to end"}
+  - {id: strings, label: Text in quotes, about: "Strings, raw strings, text blocks and regular expressions marked as text to the very end"}
   - {id: words, label: Keywords and numbers, about: "Words such as return and numbers such as 0xFF marked as what they are"}
   - {id: plain, label: Names left alone, about: "Names such as class_name, and names inside a string's placeholders, aren't marked as keywords or text"}
 jobs:

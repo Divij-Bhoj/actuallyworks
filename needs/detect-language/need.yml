@@ -10,6 +10,8 @@ limits:
   - "Only languages that every tool lists are used, so tools get no credit here for covering more. franc and py3langid cover far more than 36."
   - No text mixes two languages.
   - Seconds include starting the program and loading its data.
+changes:
+  - "28 December 2026: the first run wrote Turkish and Greek capitals the English way. That is fixed, and everyone was run again."
 show: short
 cases: ["*.json"]
 output: json

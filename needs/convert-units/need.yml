@@ -1,15 +1,17 @@
 title: Convert units
 short: convert units
-sentence: Turn one unit into another, from miles and cups to temperatures, speeds and gibibytes.
+sentence: Turn one unit into another, from miles and pounds to temperatures, speeds and gibibytes.
 area: science
 order: 15
 search: [units, convert, measurement, metric, imperial, temperature, miles, kilometres, calculator]
 inputs_about: "46 conversions: 14 everyday ones, 8 temperatures, 12 with more than one unit such as feet and inches or miles per hour, and 12 where a lookalike unit gives a wrong answer, such as US and imperial gallons."
 limits:
-  - Units whose size depends on who you ask, such as calories and horsepower, are left out.
+  - Units whose size depends on who you ask, such as cups, spoons, calories and horsepower, are left out.
   - Each tool was given its own names for the units. A unit it doesn't know counts as a missing answer.
   - Five significant digits are enough, because some tools round what they print.
   - Seconds include starting the program. Command-line tools start once for every conversion.
+changes:
+  - "28 December 2026: the first run asked about cups and tablespoons, which differ between countries, and misread how Qalculate! and Numbat print or take some values. Those questions were replaced, both readers were fixed, and everyone was run again."
 show: lookalikes
 cases: ["*.json"]
 output: json

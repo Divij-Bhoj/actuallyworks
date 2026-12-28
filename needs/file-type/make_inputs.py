@@ -1,11 +1,11 @@
 """Makes one small file of each kind, then takes its name away. truth.txt lists the answers that count for each.
-Sound and video need ffmpeg. Without it, the files already in the folder are kept."""
-import bz2, gzip, io, json, lzma, pathlib, shutil, sqlite3, struct, subprocess, tarfile, tempfile, zipfile
+Sound and video need ffmpeg, and the program needs gcc. Without them, the files already in the folder are kept."""
+import bz2, gzip, io, json, lzma, pathlib, shutil, sqlite3, subprocess, tarfile, tempfile, zipfile
 from PIL import Image, ImageDraw
 out = pathlib.Path(__file__).parent / "inputs"; out.mkdir(exist_ok=True)
 DAY = (2026, 12, 28, 0, 0, 0)
 
-pic = Image.new("RGB", (64, 48), "#f4d35e"); ImageDraw.Draw(pic).ellipse((12, 8, 52, 40), fill="#0a4d39")
+pic = Image.radial_gradient("L").resize((240, 180)).convert("RGB"); ImageDraw.Draw(pic).ellipse((45, 30, 195, 150), fill="#0a4d39", outline="#f4d35e", width=6)
 
 
 def img(fmt, **k):
@@ -30,7 +30,7 @@ def tarred(fmt):
 
 def database():
     with tempfile.TemporaryDirectory() as d:
-        c = sqlite3.connect(f"{d}/x"); c.execute("create table orders (id integer, item text)"); c.execute("insert into orders values (1, 'lamp')"); c.commit(); c.close()
+        c = sqlite3.connect(f"{d}/x"); c.execute("create table orders (id integer primary key, item text, price real)"); c.executemany("insert into orders values (?, ?, ?)", [(i, ["lamp", "chair", "desk"][i % 3], i * 1.5) for i in range(400)]); c.commit(); c.close()
         return pathlib.Path(d, "x").read_bytes()
 
 
@@ -39,8 +39,16 @@ def media(*args):
         return None
     with tempfile.TemporaryDirectory() as d:
         f = f"{d}/x.{args[0]}"
-        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", args[1], "-t", "1", "-map_metadata", "-1", "-fflags", "+bitexact", *args[2:], f], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", args[1], "-t", "2", "-map_metadata", "-1", "-fflags", "+bitexact", *args[2:], f], check=True)
         return pathlib.Path(f).read_bytes()
+
+
+def program():
+    if not shutil.which("gcc"):
+        return None
+    with tempfile.TemporaryDirectory() as d:
+        pathlib.Path(d, "x.c").write_text('#include <stdio.h>\nint main(void) { puts("Water the plants."); return 0; }\n')
+        subprocess.run(["gcc", "-Os", "-s", "-o", f"{d}/x", f"{d}/x.c"], check=True); return pathlib.Path(d, "x").read_bytes()
 
 
 OOXML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
@@ -58,7 +66,6 @@ DOCX = lambda flip=False: office("word/document.xml", "wordprocessingml.document
 XLSX = office("xl/workbook.xml", "spreadsheetml.sheet", '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheets/></workbook>')
 PPTX = office("ppt/presentation.xml", "presentationml.presentation", '<p:presentation xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main"/>')
 PDF = b"%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 200 200]>>endobj\ntrailer<</Root 1 0 R>>\n%%EOF\n"
-ELF = b"\x7fELF\x02\x01\x01" + b"\0" * 9 + struct.pack("<HHIQQQIHHHHHH", 2, 62, 1, 0x400078, 64, 0, 0, 64, 56, 1, 64, 0, 0) + struct.pack("<IIQQQQQQ", 1, 5, 0, 0x400000, 0x400000, 132, 132, 4096) + bytes.fromhex("b83c0000000f0531c00f05")
 PY = '''import csv
 from pathlib import Path
 
@@ -98,18 +105,18 @@ FILES = {
         ("tiff", img("TIFF"), ["image/tiff"]), ("ico", img("ICO", sizes=[(32, 32)]), ["image/x-icon", "image/vnd.microsoft.icon", "image/ico"]), ("avif", img("AVIF"), ["image/avif"]),
         ("mp3", media("mp3", "sine", "-id3v2_version", "3", "-metadata", "title=Tone"), ["audio/mpeg", "audio/mp3"]), ("wav", media("wav", "sine", "-ar", "8000"), ["audio/wav", "audio/x-wav", "audio/vnd.wave", "audio/wave"]),
         ("flac", media("flac", "sine", "-ar", "8000"), ["audio/flac", "audio/x-flac"]), ("ogg", media("ogg", "sine", "-c:a", "libvorbis"), ["audio/ogg", "application/ogg", "audio/vorbis"]),
-        ("m4a", media("m4a", "sine", "-c:a", "aac"), ["audio/mp4", "audio/x-m4a", "audio/m4a", "video/mp4"]), ("mp4", media("mp4", "testsrc=size=64x48:rate=5", "-pix_fmt", "yuv420p"), ["video/mp4"]),
-        ("webm", media("webm", "testsrc=size=64x48:rate=5", "-c:v", "libvpx"), ["video/webm"]), ("mkv", media("mkv", "testsrc=size=64x48:rate=5", "-pix_fmt", "yuv420p"), ["video/x-matroska", "video/matroska", "application/x-matroska"]),
-        ("avi", media("avi", "testsrc=size=64x48:rate=5"), ["video/x-msvideo", "video/avi", "video/vnd.avi", "video/msvideo"])],
+        ("m4a", media("m4a", "sine", "-c:a", "aac"), ["audio/mp4", "audio/x-m4a", "audio/m4a", "video/mp4"]), ("mp4", media("mp4", "testsrc=size=320x240:rate=10", "-pix_fmt", "yuv420p"), ["video/mp4", "application/mp4"]),
+        ("webm", media("webm", "testsrc=size=320x240:rate=10", "-c:v", "libvpx"), ["video/webm"]), ("mkv", media("mkv", "testsrc=size=320x240:rate=10", "-pix_fmt", "yuv420p"), ["video/x-matroska", "video/matroska", "application/x-matroska"]),
+        ("avi", media("avi", "testsrc=size=320x240:rate=10"), ["video/x-msvideo", "video/avi", "video/vnd.avi", "video/msvideo"])],
     "documents": [
         ("pdf", PDF, ["application/pdf"]), ("docx", DOCX(), [X + "wordprocessingml.document"]), ("xlsx", XLSX, [X + "spreadsheetml.sheet"]), ("pptx", PPTX, [X + "presentationml.presentation"]),
-        ("odt", zipped({"content.xml": "<office:document-content/>", "META-INF/manifest.xml": "<manifest:manifest/>"}, ("mimetype", "application/vnd.oasis.opendocument.text")), ["application/vnd.oasis.opendocument.text"]),
+        ("odt", zipped({"content.xml": '<?xml version="1.0" encoding="UTF-8"?>\n<office:document-content xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" office:version="1.3"><office:body><office:text><text:p>Meeting notes</text:p></office:text></office:body></office:document-content>', "META-INF/manifest.xml": '<?xml version="1.0" encoding="UTF-8"?>\n<manifest:manifest xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0" manifest:version="1.3"><manifest:file-entry manifest:full-path="/" manifest:media-type="application/vnd.oasis.opendocument.text"/></manifest:manifest>'}, ("mimetype", "application/vnd.oasis.opendocument.text")), ["application/vnd.oasis.opendocument.text"]),
         ("epub", zipped({"META-INF/container.xml": "<container/>", "book.opf": "<package/>"}, ("mimetype", "application/epub+zip")), ["application/epub+zip"]),
         ("rtf", b"{\\rtf1\\ansi\\deff0{\\fonttbl{\\f0 Arial;}}\\f0\\fs24 Meeting notes\\par}\n", ["text/rtf", "application/rtf"]),
         ("zip", zipped({"notes/today.txt": "Water the plants.\n", "notes/later.txt": "Buy a lamp.\n"}), ZIP), ("gz", gzip.compress(b"Water the plants.\n" * 9, mtime=0), ["application/gzip", "application/x-gzip"]),
         ("bz2", bz2.compress(b"Water the plants.\n" * 9), ["application/x-bzip2", "application/bzip2", "application/x-bzip"]), ("xz", lzma.compress(b"Water the plants.\n" * 9), ["application/x-xz", "application/xz"]),
         ("tar", tarred(tarfile.GNU_FORMAT), ["application/x-tar", "application/tar", "application/x-gtar"]), ("sqlite", database(), ["application/vnd.sqlite3", "application/x-sqlite3", "application/sqlite3", "application/x-sqlite"]),
-        ("elf", ELF, ["application/x-executable", "application/x-elf", "application/x-executable-elf", "application/x-sharedlib", "application/x-pie-executable"]), ("wasm", b"\0asm\1\0\0\0\x01\x04\x01\x60\0\0\x03\x02\x01\0\x0a\x04\x01\x02\0\x0b", ["application/wasm"])],
+        ("elf", program(), ["application/x-executable", "application/x-elf", "application/x-executable-elf", "application/x-sharedlib", "application/x-pie-executable"]), ("wasm", b"\0asm\1\0\0\0\x01\x04\x01\x60\0\0\x03\x02\x01\0\x0a\x04\x01\x02\0\x0b", ["application/wasm"])],
     "text": [
         ("txt", PLAIN, T), ("html", HTML, ["text/html"]), ("json", json.dumps({"name": "lamp", "price": 40, "tags": ["new", "home"], "stock": {"north": 3, "south": 0}}, indent=2), ["application/json"]),
         ("csv", "customer,item,amount,date\nAna,lamp,40.00,2026-03-01\nBen,chair,185.00,2026-03-02\nCho,desk,320.50,2026-03-02\nDev,cable,12.00,2026-03-05\n", ["text/csv", "application/csv"]),
@@ -140,5 +147,5 @@ for group, rows in FILES.items():
         data = bytes(old) if what == "old-tar" else data.encode("utf-16-le" if what == "utf16" else "utf-8") if isinstance(data, str) else data
         if data is not None:
             f.write_bytes(data)
-        assert f.exists(), f"{what} needs ffmpeg"
+        assert f.exists(), f"{what} needs ffmpeg or gcc"
 (out / "truth.txt").write_text(json.dumps(truth, indent=1) + "\n")

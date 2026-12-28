@@ -1,5 +1,5 @@
 """Writes four lists of texts, and truth.json with each text's language. We wrote the sentences for this test, so no tool learned from them."""
-import json, pathlib
+import json, pathlib, unicodedata
 out = pathlib.Path(__file__).parent / "inputs"; out.mkdir(exist_ok=True)
 
 # language: (two everyday sentences, "where is the station" or something as short)
@@ -60,12 +60,18 @@ CLOSE = {
 }
 
 
+def capitals(lang, s):
+    """Turkish has its own capital for i, and Greek leaves its accents off in capitals."""
+    s = (s.replace("i", "İ") if lang == "tr" else s).upper()
+    return "".join(c for c in unicodedata.normalize("NFD", s) if c != "\u0301") if lang == "el" else s
+
+
 def first(s):
     return next(s[:i] for i, c in enumerate(s) if c in ".。।۔") if any(c in s for c in ".。।۔") else s
 
 
 lists = {"sentences": [(k, v[0]) for k, v in TEXTS.items()], "short": [(k, v[1]) for k, v in TEXTS.items()],
-         "messy": [(k, f"@anna_k {first(v[0]).upper()}!!! 😀 https://example.com/watch?v=3fK9 #4521") for k, v in TEXTS.items()],
+         "messy": [(k, f"@anna_k {capitals(k, first(v[0]))}!!! 😀 https://example.com/watch?v=3fK9 #4521") for k, v in TEXTS.items()],
          "close": [(k, s) for i in (0, 1) for k, v in CLOSE.items() for s in [v[i]]]}
 for name, rows in lists.items():
     (out / f"{name}.json").write_text(json.dumps([t for _, t in rows], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

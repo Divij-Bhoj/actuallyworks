@@ -3,13 +3,13 @@ Each tool has its own names for the labels, so they are first turned into the sa
 import html.parser, json, pathlib, re
 
 # Pygments and Chroma share short names. The first match wins, so the longer names come first.
-SHORT = [(r"si|n[a-z]?|nv.|[opgw]|gh|err|esc", "p"), (r"ow", "k"), (r"cp|cpf", "k"), (r"c[a-z0-9]?", "c"), (r"s[a-z0-9]?|dl|ld", "s"), (r"m[a-z]?|il", "n"), (r"k[a-z]?", "k")]
+SHORT = [(r"si|n[a-z]?|nv.|[opgw]|gh|err|esc", "p"), (r"ow", "k"), (r"cp|cpf", "k"), (r"c|ch|cm|c1|cs|cd", "c"), (r"s[a-z0-9]?|dl|ld", "s"), (r"m[a-z]?|il", "n"), (r"k[a-z]?", "k")]
 PRISM = {"comment": "c", "prolog": "c", "string": "s", "char": "s", "template-string": "s", "triple-quoted-string": "s", "string-interpolation": "s", "regex": "s", "attr-value": "s", "url": None, "raw-string": "s", "text-block": "s",
-         "interpolation": "p", "number": "n", "keyword": "k", "boolean": "k", "atrule": None, "rule": "k", "function": "p", "class-name": "p", "property": "p", "variable": "p", "lifetime-annotation": "p", "parameter": "p", "selector": "p"}
+         "interpolation": "p", "number": "n", "keyword": "k", "operator": "k", "boolean": "k", "atrule": None, "rule": "k", "function": "p", "class-name": "p", "property": "p", "variable": "p", "lifetime-annotation": "p", "parameter": "p", "selector": "p"}
 HLJS = {"comment": "c", "doctag": "c", "quote": "c", "string": "s", "regexp": "s", "char": "s", "subst": "p", "number": "n", "keyword": "k", "literal": "k", "title": "p", "attr": "p", "attribute": "p", "variable": "p", "property": "p", "params": "p",
         "built_in": "p", "symbol": "p", "selector-class": "p", "meta": None, "type": "p"}
 STARRY = {"c": "c", "s": "s", "pds": "s", "sr": "s", "cce": "s", "sre": "s", "k": "k", "kos": "p", "c1": "n", "s1": "p", "en": "p", "v": "p", "smi": "p", "smw": "p", "e": "p", "ent": "p", "pse": None}
-SCOPES = [("comment", "c"), ("punctuation.definition.comment", "c"), ("string", "s"), ("constant.character", "s"), ("constant.numeric", "n"), ("keyword.other.unit", "n"), ("keyword", "k"), ("storage", "k"), ("constant.language", "k"),
+SCOPES = [("comment", "c"), ("punctuation.definition.comment", "c"), ("string", "s"), ("constant.character", "s"), ("constant.numeric", "n"), ("storage.type.number", "n"), ("keyword.other.unit", "n"), ("keyword", "k"), ("storage", "k"), ("constant.language", "k"),
           ("meta.template.expression", "p"), ("meta.interpolation", "p"), ("meta.embedded", "p"), ("meta.fstring", None), ("variable", "p"), ("entity", "p"), ("support", "p")]
 
 
@@ -52,8 +52,11 @@ def right(page, code, marks):
     r = Reader(); r.feed(page); r.close(); text = "".join(r.text); at = text.find(code.strip("\n")); skip = len(code) - len(code.lstrip("\n"))
     got = {k: [0, 0] for k in "cskp"}
     for k, a, b in marks:
-        seen = {r.kinds[at + i - skip] for i in range(a, b) if not code[i].isspace()} if at >= 0 else {"?"}
-        box = got["k" if k == "n" else k]; box[1] += 1; box[0] += seen == {k} or (k == "k" and seen <= {"k"})
+        at_ = [i for i in range(a, b) if not code[i].isspace() and (k != "n" or code[i].isalnum())]
+        seen = [r.kinds[at + i - skip] for i in at_] if at >= 0 else ["?"]
+        # Tools rightly colour the parts of a regular expression, so only its slashes have to be text. A plain name may be shown as a constant.
+        ok = seen[0] == seen[-1] == "s" and "c" not in seen if k == "r" else set(seen) <= {"p", "n"} if k == "p" else set(seen) == {k}
+        box = got[{"n": "k", "r": "s"}.get(k, k)]; box[1] += 1; box[0] += ok
     return got
 
 
@@ -68,8 +71,8 @@ def score(out, inputs):
 
 def self_test():
     d = pathlib.Path(__file__).parent / "inputs"; T = json.loads((d / "truth.json").read_text()); esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-    styles = {"hljs": {"c": "hljs-comment", "s": "hljs-string", "k": "hljs-keyword", "n": "hljs-number"}, "prism": {"c": "token comment", "s": "token string", "k": "token keyword", "n": "token number"},
-              "pygments": {"c": "c1", "s": "s2", "k": "kd", "n": "mi"}, "starry": {"c": "pl-c", "s": "pl-s", "k": "pl-k", "n": "pl-c1"}, "shiki": {"c": "tm:comment.line", "s": "tm:string.quoted", "k": "tm:storage.type", "n": "tm:constant.numeric"}}
+    styles = {"hljs": {"c": "hljs-comment", "r": "hljs-regexp", "s": "hljs-string", "k": "hljs-keyword", "n": "hljs-number"}, "prism": {"c": "token comment", "r": "token regex", "s": "token string", "k": "token keyword", "n": "token number"},
+              "pygments": {"c": "c1", "r": "sr", "s": "s2", "k": "kd", "n": "mi"}, "starry": {"c": "pl-c", "r": "pl-sr", "s": "pl-s", "k": "pl-k", "n": "pl-c1"}, "shiki": {"c": "tm:comment.line", "r": "tm:string.regexp", "s": "tm:string.quoted", "k": "tm:storage.type", "n": "tm:constant.numeric"}}
     for lang, marks in T.items():
         code = (d / f"{lang}.txt").read_text(encoding="utf-8")
 

@@ -10,6 +10,8 @@ limits:
   - The answer has to be the specific type. Calling a Word file a zip, or Python code plain text, counts as wrong.
   - A tool that says it doesn't know a plain text file isn't marked down for it in the misleading files.
   - Seconds include starting the program, for all the files in a group together.
+changes:
+  - "28 December 2026: several files in the first run were too small or bare to be fair, such as a 64-pixel picture, an OpenDocument file with no version and a hand-written program. They are now real ones, and application/mp4 counts for MP4. Everyone was run again."
 show: tricky
 cases: [media, documents, text, tricky]
 output: json

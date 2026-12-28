@@ -18,7 +18,6 @@ measures:
   - {id: passed, label: Same page passed, about: "Reports no difference when only smoothing, rounding or slight noise differs"}
 jobs:
   - {id: all, label: catching changes without false alarms, weakest: [found, passed]}
-  - {id: found, label: missing nothing, most: found}
 tools:
   - id: pixelmatch
     repo: mapbox/pixelmatch
@@ -50,7 +49,8 @@ tools:
     repo: rsmbl/Resemble.js
     from: npm:resemblejs
     version: 5.0.0
-    note: Run with its antialiasing setting, which ignores smoothed edges.
+    with: ["canvas@3.2.5"]
+    note: Run with its antialiasing setting, which ignores smoothed edges. The canvas package it asks for didn't install on Node 24, so a newer one is used.
     js: |
       import fs from "node:fs"; import compareImages from "resemblejs/compareImages.js";
       const got = {};

@@ -10,6 +10,6 @@ func ranger(rows []Row) (total float64) {
 	for _, row := range rows {
 		total += row.funcs * 1.25 /* tax */
 	}
-	defer fmt.Println("done: \"%d\"", '\'', 42)
+	defer fmt.Println("done: \"now\"", '\'', 42)
 	return total
 }

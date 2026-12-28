@@ -7,8 +7,10 @@ search: [json, repair, fix, broken, invalid, parse, llm, truncated]
 inputs_about: "49 short pieces of text: 41 pieces of JSON we broke in known ways, and 8 good ones that must come back unchanged."
 limits:
   - We chose the ways to break it from what people type and what AI models return. It isn't a count of what goes wrong most often.
-  - When a text is cut in the middle of a word, keeping the half word and dropping it both count.
+  - When a text is cut in the middle of a word, keeping the half word and dropping it both count. So does leaving a missing value empty.
   - Seconds include starting the program.
+changes:
+  - "28 December 2026: reading the first answers showed two cases where the check was stricter than its own rule about half words, and that fix-busted-json was run with the wrong one of its functions. Both are fixed, and everyone was run again."
 show: strings
 cases: ["*.json"]
 output: json
@@ -61,11 +63,11 @@ tools:
     repo: Qarj/fix-busted-json
     from: pypi:fix-busted-json
     version: 0.0.19
-    note: Uses first_json, which its README gives for JSON inside other text.
+    note: Uses repair_json, and for JSON inside other text first_json, as its README shows.
     py: |
-      import json; from fix_busted_json import first_json
+      import json; import os; from fix_busted_json import first_json, repair_json
       def one(t):
-          try: return first_json(t)
+          try: return (first_json if os.environ["CASE"] == "wrapped" else repair_json)(t)
           except Exception: return None
       json.dump([one(t) for t in json.load(open(IN, encoding="utf-8"))], open(OUT, "w"), indent=1)
   - id: half-json

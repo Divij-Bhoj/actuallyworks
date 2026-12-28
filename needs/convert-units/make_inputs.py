@@ -9,12 +9,12 @@ SIZE = {   # each unit in metres, kilograms, seconds, litres or bytes
     "meter": 1, "kilometer": 1000, "centimeter": F(1, 100), "inch": IN, "foot": 12 * IN, "yard": 36 * IN, "mile": 63360 * IN, "nautical_mile": 1852, "light_year": 299792458 * F("31557600"),
     "kilogram": 1, "gram": F(1, 1000), "pound": LB, "ounce": LB / 16, "stone": 14 * LB, "short_ton": 2000 * LB, "metric_ton": 1000, "troy_ounce": F("0.0311034768"),
     "second": 1, "minute": 60, "hour": 3600, "day": 86400, "knot": F(1852, 3600),
-    "liter": F(1, 1000), "milliliter": F(1, 10**6), "gallon": GAL / 1000, "cup": GAL / 16000, "tablespoon": GAL / 256000, "fluid_ounce": GAL / 128000, "imperial_gallon": UKGAL / 1000, "imperial_pint": UKGAL / 8000,
+    "liter": F(1, 1000), "milliliter": F(1, 10**6), "gallon": GAL / 1000, "fluid_ounce": GAL / 128000, "imperial_gallon": UKGAL / 1000, "imperial_pint": UKGAL / 8000,
     "acre": 43560 * (12 * IN) ** 2, "hectare": 10000, "bar": 10**5, "psi": LB * G / IN**2, "atmosphere": 101325, "watt": 1, "kilowatt": 1000, "megajoule": 10**6,
     "byte": 1, "megabyte": 10**6, "gigabyte": 10**9, "mebibyte": 2**20, "gibibyte": 2**30, "megabit": F(10**6, 8)}
 
 ASK = {
-    "everyday": ["5 mile > kilometer", "26.2 mile > kilometer", "180 pound > kilogram", "75 kilogram > pound", "8 ounce > gram", "2 gallon > liter", "500 milliliter > cup", "3 tablespoon > milliliter", "10 acre > hectare",
+    "everyday": ["5 mile > kilometer", "26.2 mile > kilometer", "180 pound > kilogram", "75 kilogram > pound", "8 ounce > gram", "2 gallon > liter", "6 foot > meter", "250 gram > ounce", "10 acre > hectare",
                  "90 minute > hour", "100 yard > meter", "12 inch > centimeter", "32 psi > bar", "2 atmosphere > psi"],
     "temperature": ["98.6 fahrenheit > celsius", "350 fahrenheit > celsius", "-40 fahrenheit > celsius", "20 celsius > fahrenheit", "0 kelvin > celsius", "37 celsius > kelvin", "-10 celsius > fahrenheit", "451 fahrenheit > kelvin"],
     "combined": ["5 foot + 10 inch > centimeter", "8 pound + 6 ounce > kilogram", "2 hour + 45 minute > minute", "9 stone + 4 pound > kilogram", "65 mile/hour > kilometer/hour", "10 meter/second > mile/hour", "120 foot^2 > meter^2", "3 meter^3 > liter",

@@ -95,7 +95,8 @@
   "14": {
    "what": "mp4",
    "ok": [
-    "video/mp4"
+    "video/mp4",
+    "application/mp4"
    ]
   },
   "15": {

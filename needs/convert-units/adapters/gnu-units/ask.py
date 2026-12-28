@@ -1,7 +1,6 @@
 """Asks GNU Units one conversion at a time and reads the number it prints."""
 import json, re, subprocess, sys
-NAMES = {"imperial_gallon": "brgallon", "imperial_pint": "brpint", "fluid_ounce": "usfloz", "troy_ounce": "troyounce", "short_ton": "shortton", "metric_ton": "tonne", "light_year": "lightyear", "nautical_mile": "nauticalmile",
-         "cup": "uscup", "tablespoon": "ustablespoon", "atmosphere": "atm"}
+NAMES = {"imperial_gallon": "brgallon", "imperial_pint": "brpint", "fluid_ounce": "usfloz", "troy_ounce": "troyounce", "short_ton": "shortton", "metric_ton": "tonne", "light_year": "lightyear", "nautical_mile": "nauticalmile", "atmosphere": "atm"}
 unit = lambda s: re.sub(r"[a-z_]+", lambda m: NAMES.get(m[0], m[0]), s)
 TEMP = {"celsius": "tempC", "fahrenheit": "tempF", "kelvin": "tempK"}
 
