@@ -3,39 +3,39 @@
  "tool": "chop",
  "version": "1.39.6",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "f8610fbde080948a",
+ "tool_hash": "e4d259587c9a2728",
  "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.099,
+   "seconds": 0.023,
    "exit": 0
   },
   "cargo-test": {
-   "seconds": 0.02,
+   "seconds": 0.017,
    "exit": 0
   },
   "docker-logs": {
-   "seconds": 0.03,
+   "seconds": 0.027,
    "exit": 0
   },
   "git-diff": {
-   "seconds": 0.143,
+   "seconds": 0.024,
    "exit": 0
   },
   "make": {
-   "seconds": 0.022,
+   "seconds": 0.018,
    "exit": 0
   },
   "npm-test": {
-   "seconds": 0.019,
+   "seconds": 0.016,
    "exit": 0
   },
   "pytest": {
-   "seconds": 0.021,
+   "seconds": 0.017,
    "exit": 0
   },
   "tsc": {
-   "seconds": 0.02,
+   "seconds": 0.016,
    "exit": 0
   }
  },

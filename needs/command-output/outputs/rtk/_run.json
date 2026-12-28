@@ -3,39 +3,39 @@
  "tool": "rtk",
  "version": "1.4.0",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "972ccd5eb563a4d7",
+ "tool_hash": "ce5ff7c71c6d0301",
  "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.034,
+   "seconds": 0.055,
    "exit": 0
   },
   "cargo-test": {
-   "seconds": 0.034,
-   "exit": 0
-  },
-  "docker-logs": {
-   "seconds": 0.025,
-   "exit": 0
-  },
-  "git-diff": {
    "seconds": 0.033,
    "exit": 0
   },
+  "docker-logs": {
+   "seconds": 0.038,
+   "exit": 0
+  },
+  "git-diff": {
+   "seconds": 0.044,
+   "exit": 0
+  },
   "make": {
-   "seconds": 0.045,
+   "seconds": 0.056,
    "exit": 0
   },
   "npm-test": {
-   "seconds": 0.024,
+   "seconds": 0.035,
    "exit": 0
   },
   "pytest": {
-   "seconds": 0.023,
+   "seconds": 0.041,
    "exit": 0
   },
   "tsc": {
-   "seconds": 0.025,
+   "seconds": 0.03,
    "exit": 0
   }
  },

@@ -3,39 +3,39 @@
  "tool": "lean-ctx",
  "version": "3.12.30",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "c60dfe1219ee1dbb",
+ "tool_hash": "ea1ecd46c5befa1e",
  "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.051,
+   "seconds": 0.179,
    "exit": 0
   },
   "cargo-test": {
-   "seconds": 0.052,
+   "seconds": 0.178,
    "exit": 0
   },
   "docker-logs": {
-   "seconds": 0.058,
+   "seconds": 0.035,
    "exit": 0
   },
   "git-diff": {
-   "seconds": 0.059,
+   "seconds": 0.184,
    "exit": 0
   },
   "make": {
-   "seconds": 0.054,
+   "seconds": 0.195,
    "exit": 0
   },
   "npm-test": {
-   "seconds": 0.054,
+   "seconds": 0.176,
    "exit": 0
   },
   "pytest": {
-   "seconds": 0.058,
+   "seconds": 0.18,
    "exit": 0
   },
   "tsc": {
-   "seconds": 0.054,
+   "seconds": 0.176,
    "exit": 0
   }
  },

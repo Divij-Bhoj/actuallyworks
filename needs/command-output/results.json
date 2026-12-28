@@ -5,7 +5,7 @@
  "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
  "order": 2,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
  "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
  "limits": [
   "Eight outputs of a few hundred lines. Longer logs save more.",
@@ -14,7 +14,8 @@
   "Tokens are counted with OpenAI's public o200k_base tokenizer. Other models count a little differently."
  ],
  "changes": [
-  "28 December 2026: the first run repeated every command three times. ztk answers a repeat with '(unchanged)', so it was scored on the wrong text, and LeanCTX refused docker until it was allowed. Both were faults in how the test ran them. They were fixed after those outputs were read, and everyone was run again. The scoring didn't change."
+  "28 December 2026: the first run repeated every command three times. ztk answers a repeat with '(unchanged)', so it was scored on the wrong text, and LeanCTX refused docker until it was allowed. Both were faults in how the test ran them. They were fixed after those outputs were read, and everyone was run again. The scoring didn't change.",
+  "28 December 2026: LeanCTX leaves output alone when it is written straight to a file, which is how it was first captured. Every wrapped command now goes through a pipe, as it would to an agent, and everyone was run again."
  ],
  "measures": [
   {
@@ -39,7 +40,7 @@
    "most": "saved",
    "winner": "headroom",
    "tied": [],
-   "because": "31.9% tokens saved; next was tokenfold at 9.8%"
+   "because": "31.9% tokens saved. The next best, tokenfold, got 9.8%"
   },
   {
    "id": "facts",
@@ -47,7 +48,7 @@
    "most": "facts",
    "winner": "lean-ctx",
    "tied": [],
-   "because": "100% planted facts kept; next was headroom at 95%"
+   "because": "100% planted facts kept. The next best, headroom, got 95%"
   }
  ],
  "most_starred": {
@@ -55,6 +56,7 @@
   "stars": 91446,
   "won": false,
   "tied": false,
+  "slower": false,
   "how": "87.5% on planted facts kept"
  },
  "tools": [
@@ -66,7 +68,7 @@
    "stars": 91446,
    "about": "",
    "install": "https://github.com/rtk-ai/rtk/releases",
-   "command": "rtk $CMD > \"$OUT\" 2>&1 || true",
+   "command": "(rtk $CMD 2>&1 || true) | cat > \"$OUT\"",
    "tuned": false,
    "note": "",
    "caveats": [],
@@ -81,11 +83,11 @@
      "of": 100
     }
    },
-   "seconds": 0.03,
+   "seconds": 0.04,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "972ccd5eb563a4d7",
+   "tool_hash": "ce5ff7c71c6d0301",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -242,7 +244,7 @@
    "stars": 4103,
    "about": "",
    "install": "npm install lean-ctx-bin",
-   "command": "lean-ctx -c \"$CMD\" > \"$OUT\" 2>&1 || true",
+   "command": "(lean-ctx -c \"$CMD\" 2>&1 || true) | cat > \"$OUT\"",
    "tuned": false,
    "note": "It refuses commands that aren't on its list. docker had to be allowed first, with the command its own message gives.",
    "caveats": [],
@@ -253,15 +255,15 @@
      "of": 40
     },
     "saved": {
-     "value": 0,
+     "value": 7.9,
      "of": 100
     }
    },
-   "seconds": 0.06,
+   "seconds": 0.16,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "c60dfe1219ee1dbb",
+   "tool_hash": "ea1ecd46c5befa1e",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -274,7 +276,7 @@
      },
      "cargo-test": {
       "before": 658,
-      "after": 658,
+      "after": 662,
       "kept": "5/5",
       "lost": []
      },
@@ -304,13 +306,13 @@
      },
      "git-diff": {
       "before": 2135,
-      "after": 2135,
+      "after": 2061,
       "kept": "5/5",
       "lost": []
      },
      "make": {
       "before": 4506,
-      "after": 4506,
+      "after": 1769,
       "kept": "5/5",
       "lost": []
      }
@@ -412,7 +414,7 @@
    "stars": 216,
    "about": "",
    "install": "https://github.com/codejunkie99/ztk/releases",
-   "command": "ztk run $CMD > \"$OUT\" 2>&1 || true",
+   "command": "(ztk run $CMD 2>&1 || true) | cat > \"$OUT\"",
    "tuned": false,
    "note": "",
    "caveats": [],
@@ -429,9 +431,9 @@
    },
    "seconds": 0.02,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "7009c2dbbe53b9a7",
+   "tool_hash": "bd2cb10e8f4e0540",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -515,7 +517,7 @@
    "stars": 206,
    "about": "",
    "install": "cargo install tokf",
-   "command": "tokf run $CMD > \"$OUT\" 2>&1 || true",
+   "command": "(tokf run $CMD 2>&1 || true) | cat > \"$OUT\"",
    "tuned": false,
    "note": "",
    "caveats": [],
@@ -523,9 +525,9 @@
    "scores": null,
    "seconds": null,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "8128704ca20af177",
+   "tool_hash": "35f5be0f745e4ed2",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {}
@@ -538,7 +540,7 @@
    "stars": 50,
    "about": "",
    "install": "https://github.com/AgusRdz/chop/releases",
-   "command": "chop $CMD > \"$OUT\" 2>&1 || true",
+   "command": "(chop $CMD 2>&1 || true) | cat > \"$OUT\"",
    "tuned": false,
    "note": "",
    "caveats": [],
@@ -553,11 +555,11 @@
      "of": 100
     }
    },
-   "seconds": 0.05,
+   "seconds": 0.02,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "f8610fbde080948a",
+   "tool_hash": "e4d259587c9a2728",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {

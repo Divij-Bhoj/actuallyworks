@@ -3,23 +3,23 @@
  "tool": "ztk",
  "version": "0.3.1",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "7009c2dbbe53b9a7",
+ "tool_hash": "bd2cb10e8f4e0540",
  "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.017,
-   "exit": 0
-  },
-  "cargo-test": {
-   "seconds": 0.017,
-   "exit": 0
-  },
-  "docker-logs": {
    "seconds": 0.016,
    "exit": 0
   },
+  "cargo-test": {
+   "seconds": 0.016,
+   "exit": 0
+  },
+  "docker-logs": {
+   "seconds": 0.015,
+   "exit": 0
+  },
   "git-diff": {
-   "seconds": 0.03,
+   "seconds": 0.027,
    "exit": 0
   },
   "make": {
@@ -27,11 +27,11 @@
    "exit": 0
   },
   "npm-test": {
-   "seconds": 0.015,
+   "seconds": 0.017,
    "exit": 0
   },
   "pytest": {
-   "seconds": 0.016,
+   "seconds": 0.015,
    "exit": 0
   },
   "tsc": {

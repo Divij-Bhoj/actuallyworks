@@ -1,70 +1,64 @@
-$ docker build  (53s, exit 0)
+$ docker build  (48s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
 #1 transferring dockerfile: 650B done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/node:24-trixie-slim
-#2 ...
+#2 [auth] library/node:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/node:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/node:24-trixie-slim
-#2 DONE 0.7s
+#3 [internal] load metadata for docker.io/library/node:24-trixie-slim
+#3 DONE 0.3s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
 #4 DONE 0.0s
 
 #5 [internal] load build context
-#5 transferring context: 2.48kB done
+#5 transferring context: 2.49kB done
 #5 DONE 0.0s
 
 #6 [1/9] FROM docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6
-#6 resolve docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 0.0s done
+#6 resolve docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 done
 #6 sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 5.18kB / 5.18kB done
 #6 sha256:b44e0a7ec392495ac86efbc9de372f1924e45c4921257ff8692af039930cd2bb 1.92kB / 1.92kB done
 #6 sha256:a0a58b57ed8a3d1ed139532c1c499ad5aae46d22d6fbc7a6ce37574b7e428054 6.77kB / 6.77kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
-#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 0B / 3.31kB 0.1s
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0B / 51.36MB 0.1s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 25.17MB / 29.93MB 0.2s
-#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 3.31kB / 3.31kB 0.1s done
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 4.19MB / 51.36MB 0.2s
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0B / 1.72MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 36.70MB / 51.36MB 0.3s
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.3s
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.5s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 1.1s done
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 1.1s done
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 1.1s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 450B / 450B 1.2s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 8.39MB / 29.93MB 0.1s
+#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 3.31kB / 3.31kB 0.0s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 7.34MB / 51.36MB 0.1s
+#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0B / 1.72MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 18.87MB / 29.93MB 0.2s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 16.78MB / 51.36MB 0.2s
+#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.1s done
+#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 450B / 450B 0.2s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 28.31MB / 29.93MB 0.3s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 27.26MB / 51.36MB 0.3s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 37.75MB / 51.36MB 0.4s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 47.19MB / 51.36MB 0.5s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.6s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
 #6 extracting sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09
 #6 extracting sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 done
-#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5
-#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 1.2s done
-#6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b
+#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0.1s
+#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 0.8s done
 #6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0.0s done
-#6 extracting sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284
 #6 extracting sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 done
-#6 DONE 6.5s
+#6 DONE 1.9s
 
 #7 [2/9] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git >/dev/null
-#7 3.145 debconf: unable to initialize frontend: Dialog
-#7 3.145 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 3.145 debconf: falling back to frontend: Readline
-#7 3.146 debconf: unable to initialize frontend: Readline
-#7 3.146 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
-#7 3.146 debconf: falling back to frontend: Teletype
-#7 3.150 debconf: unable to initialize frontend: Teletype
-#7 3.150 debconf: (This frontend requires a controlling tty.)
-#7 3.150 debconf: falling back to frontend: Noninteractive
-#7 DONE 9.1s
+#7 2.031 debconf: unable to initialize frontend: Dialog
+#7 2.031 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.031 debconf: falling back to frontend: Readline
+#7 2.031 debconf: unable to initialize frontend: Readline
+#7 2.031 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
+#7 2.031 debconf: falling back to frontend: Teletype
+#7 2.034 debconf: unable to initialize frontend: Teletype
+#7 2.034 debconf: (This frontend requires a controlling tty.)
+#7 2.034 debconf: falling back to frontend: Noninteractive
+#7 DONE 7.0s
 
 #8 [3/9] WORKDIR /app
 #8 DONE 0.0s
@@ -73,36 +67,36 @@ $ docker build  (53s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/9] RUN npm init -y >/dev/null && npm install --no-fund --no-audit --loglevel=error 'lean-ctx-bin@3.12.30'
-#10 33.11 
-#10 33.11 added 1 package in 33s
-#10 DONE 33.2s
+#10 31.84 
+#10 31.84 added 1 package in 31s
+#10 DONE 31.9s
 
 #11 [6/9] RUN npm ls --depth=0 > /installed.txt || true
-#11 DONE 0.4s
+#11 DONE 0.3s
 
 #12 [7/9] COPY setup.sh /setup.sh
 #12 DONE 0.0s
 
 #13 [8/9] RUN bash -euo pipefail /setup.sh
-#13 0.156 Allowed (additive): docker
-#13 0.156 These are merged on top of the defaults — nothing else was removed.
-#13 0.156 Takes effect immediately; no MCP/daemon restart needed.
-#13 0.156 
-#13 0.156 Shell allowlist (enforced by the MCP tools):
-#13 0.156   Config: /root/.config/lean-ctx/config.toml
-#13 0.156   Mode: restricted — 229 command(s) permitted
-#13 0.157   Extra (additive, via `lean-ctx allow`): docker
-#13 DONE 0.2s
+#13 0.117 Allowed (additive): docker
+#13 0.117 These are merged on top of the defaults — nothing else was removed.
+#13 0.117 Takes effect immediately; no MCP/daemon restart needed.
+#13 0.117 
+#13 0.117 Shell allowlist (enforced by the MCP tools):
+#13 0.117   Config: /root/.config/lean-ctx/config.toml
+#13 0.117   Mode: restricted — 229 command(s) permitted
+#13 0.118   Extra (additive, via `lean-ctx allow`): docker
+#13 DONE 0.1s
 
 #14 [9/9] COPY harness/ /harness/
-#14 DONE 0.1s
+#14 DONE 0.0s
 
 #15 exporting to image
 #15 exporting layers
-#15 exporting layers 1.8s done
-#15 writing image sha256:d20c927fcca996aaee0a6af5aa5710c25b8f4ca120d2f831e1cc6e5107bfd563 done
+#15 exporting layers 0.3s done
+#15 writing image sha256:41e589c540364c59c965d93da4743b8451367d30a49f7a5bc288f9c73847ed77 done
 #15 naming to docker.io/library/aw-command-output-lean-ctx done
-#15 DONE 1.8s
+#15 DONE 0.4s
 
 $ docker run --network none  (exit 0)
 
