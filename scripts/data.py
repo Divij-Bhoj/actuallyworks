@@ -80,6 +80,12 @@ def missing(r, t):
     return [m["label"] for m in r["measures"] if ran(t) and t["scores"][m["id"]] is None]
 
 
+def drew(r, fmt=lambda t: t["name"]):
+    """The tools that share first place in the main job: "A, B or C"."""
+    xs = [fmt(tool(r, i)) for i in r["jobs"][0]["tied"]]
+    return " or ".join([", ".join(xs[:-1]), xs[-1]] if len(xs) > 1 else xs)
+
+
 def use(r, job=None):
     """The pick for a job in words, or an honest 'no clear winner'."""
     job = job or r["jobs"][0]
@@ -94,7 +100,7 @@ def headline(rs):
     n["text"] = f"The most-starred tool won {n['won']} of {n['of']} tests."
     more = []
     if n["slower"]:
-        more.append(f"In {n['slower']} more it matched the winner's scores but took longer.")
+        more.append(f"In {n['slower']} more it matched the best scores but took longer.")
     if n["tied"]:
         more.append(f"In {n['tied']} it tied for first.")
     n["more"] = " ".join(more)

@@ -19,7 +19,7 @@ All addresses start with `https://divij-bhoj.github.io/actuallyworks`.
 - `needs`: a list with `need` (the id), `title`, `short`, `search` words, `tested` date, `tools_run`, `page` and `json`.
   - `use`: the pick's `id`, `name`, `install`, `repo` and `stars`, or `null` when there is no clear winner. Then `tied` lists the ids that were too close to separate.
   - `because`: the reason, in words.
-  - `most_starred`: `tool`, `stars`, `won`, `tied`, `slower` (matched the winner's scores but took longer) and `how` it did.
+  - `most_starred`: `tool`, `stars`, `won`, `tied`, `slower` (matched the best scores but took longer) and `how` it did.
 
 ## One test
 

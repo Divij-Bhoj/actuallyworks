@@ -35,7 +35,7 @@ def show_hn():
     title = f"Show HN: The most-starred tool won {h['won']} of {h['of']} tests I ran"
     assert len(title) <= 80, title
     slow = [tool(r, r["most_starred"]["tool"])["name"] for r in rs.values() if r["most_starred"]["slower"]]
-    fair = f"In {h['slower']} of the others the most-starred tool ({', '.join(slow)}) scored as well as the winner and lost only on speed. So stars aren't useless. They just don't tell you which tool to install." if slow else "So stars aren't useless, but they don't tell you which tool to install."
+    fair = f"In {h['slower']} of the others the most-starred tool ({', '.join(slow)}) scored as well as the best and lost only on speed. So stars aren't useless. They just don't tell you which tool to install." if slow else "So stars aren't useless, but they don't tell you which tool to install."
     write("show-hn.md", f"""
 # Show HN
 

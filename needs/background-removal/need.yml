@@ -5,7 +5,7 @@ order: 8
 search: [image, photo, background, remove, cutout, transparent, png, mask, segmentation]
 inputs_about: Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot and so on) placed in photos of real places, so the exact outline is known.
 changes:
-  - "28 December 2026: Speed settles a draw only when a tool is at least 1.5 times faster. The first rule said 1.25 times. It was raised for every test after we saw the same tool here differ by 1.3 times between two runs."
+  - "28 December 2026: Speed settles a draw only when a tool is at least twice as fast. The first rule said 1.25 times, then 1.5. It was raised for every test after the same tool here took 26 seconds in one run and 39 in the next. With the lower bar withoutbg would have won, but which machine it got could have decided that."
 limits:
   - The pictures are composed, not taken. There are no people, animals with fur or hair, which are the hardest cases.
   - Each tool ran the model it picks by default. Most of them offer others.
