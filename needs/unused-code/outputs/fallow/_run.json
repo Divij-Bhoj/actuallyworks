@@ -2,12 +2,12 @@
  "need": "unused-code",
  "tool": "fallow",
  "version": "4.1.0",
- "inputs_hash": "bab1e50a4e793bb6",
+ "inputs_hash": "36bf2d924ddc33f4",
  "tool_hash": "c7c69d4081473ed7",
  "status": "ok",
  "cases": {
   "app": {
-   "seconds": 0.189,
+   "seconds": 0.209,
    "exit": 0
   }
  },

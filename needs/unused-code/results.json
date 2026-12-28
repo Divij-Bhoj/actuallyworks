@@ -5,14 +5,16 @@
  "sentence": "Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.",
  "order": 10,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376742",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
  "inputs": "One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.",
  "limits": [
   "One small project with no framework. Tools that know many frameworks can't show that here.",
   "No configuration was written for any tool. Most of them get better with a few lines of it.",
   "The installed packages are empty stand-ins with the right names, so nothing had to be downloaded."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: Knip was first marked down for calling @types/express unused. It was right: our stand-in for express wrongly said it came with its own types. The stand-ins now match the real packages, and everyone was run again."
+ ],
  "measures": [
   {
    "id": "files",
@@ -47,7 +49,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. The next best, Knip, got 94.4% on live code left alone"
+   "because": "full marks on every check. Others matched it, and it was the quickest at 0.21 s per file"
   },
   {
    "id": "exports",
@@ -58,7 +60,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. The next best, Knip, got 94.4% on live code left alone"
+   "because": "full marks on every check. Others matched it, and it was the quickest at 0.21 s per file"
   },
   {
    "id": "packages",
@@ -69,7 +71,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. The next best, Knip, got 94.4% on live code left alone"
+   "because": "full marks on every check. Others matched it, and it was the quickest at 0.21 s per file"
   }
  ],
  "most_starred": {
@@ -77,8 +79,8 @@
   "stars": 12919,
   "won": false,
   "tied": false,
-  "slower": false,
-  "how": "No. 2 of 2. 94.4% on live code left alone"
+  "slower": true,
+  "how": "As good as the winner, but slower (0.62 s against 0.21 s)"
  },
  "tools": [
   {
@@ -108,22 +110,20 @@
      "of": 6
     },
     "quiet": {
-     "value": 17,
+     "value": 18,
      "of": 18
     }
    },
-   "seconds": 0.53,
+   "seconds": 0.62,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376742",
-   "inputs_hash": "bab1e50a4e793bb6",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "8c1470d8f0ae4b5d",
    "check_hash": "2e5d5b13fcad1732",
    "too_big": [],
    "details": {
     "missed": [],
-    "false_alarms": [
-     "@types/express"
-    ]
+    "false_alarms": []
    }
   },
   {
@@ -157,10 +157,10 @@
      "of": 18
     }
    },
-   "seconds": 0.19,
+   "seconds": 0.21,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376742",
-   "inputs_hash": "bab1e50a4e793bb6",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "c7c69d4081473ed7",
    "check_hash": "2e5d5b13fcad1732",
    "too_big": [],
@@ -194,10 +194,10 @@
      "of": 18
     }
    },
-   "seconds": 0.78,
+   "seconds": 0.75,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376742",
-   "inputs_hash": "bab1e50a4e793bb6",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "6b75edf32522500c",
    "check_hash": "2e5d5b13fcad1732",
    "too_big": [],
@@ -247,10 +247,10 @@
      "of": 18
     }
    },
-   "seconds": 0.2,
+   "seconds": 0.28,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376742",
-   "inputs_hash": "bab1e50a4e793bb6",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "15e75fdd5d7e1f4d",
    "check_hash": "2e5d5b13fcad1732",
    "too_big": [],
@@ -302,10 +302,10 @@
      "of": 18
     }
    },
-   "seconds": 0.51,
+   "seconds": 0.5,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376742",
-   "inputs_hash": "bab1e50a4e793bb6",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "0a012ff5b8865da3",
    "check_hash": "2e5d5b13fcad1732",
    "too_big": [],
@@ -359,10 +359,10 @@
      "of": 18
     }
    },
-   "seconds": 0.66,
+   "seconds": 0.68,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376742",
-   "inputs_hash": "bab1e50a4e793bb6",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "0697c798471cfd96",
    "check_hash": "2e5d5b13fcad1732",
    "too_big": [],

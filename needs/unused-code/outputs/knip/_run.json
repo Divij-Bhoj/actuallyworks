@@ -2,12 +2,12 @@
  "need": "unused-code",
  "tool": "knip",
  "version": "6.59.0",
- "inputs_hash": "bab1e50a4e793bb6",
+ "inputs_hash": "36bf2d924ddc33f4",
  "tool_hash": "8c1470d8f0ae4b5d",
  "status": "ok",
  "cases": {
   "app": {
-   "seconds": 0.531,
+   "seconds": 0.618,
    "exit": 0
   }
  },
