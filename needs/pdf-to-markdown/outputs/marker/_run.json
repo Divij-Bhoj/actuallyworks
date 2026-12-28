@@ -3,35 +3,35 @@
  "tool": "marker",
  "version": "2.2.1",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "2bb9284ccc697243",
+ "tool_hash": "f75d050b9e3dd472",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 6.492,
+   "seconds": 6.679,
    "exit": 0
   },
   "hindi": {
-   "seconds": 6.197,
+   "seconds": 6.306,
    "exit": 0
   },
   "invoice": {
-   "seconds": 6.061,
+   "seconds": 6.082,
    "exit": 0
   },
   "merged": {
-   "seconds": 5.831,
+   "seconds": 5.886,
    "exit": 0
   },
   "paper": {
-   "seconds": 5.605,
+   "seconds": 5.818,
    "exit": 0
   },
   "scan": {
-   "seconds": 5.904,
+   "seconds": 6.066,
    "exit": 0
   },
   "survey": {
-   "seconds": 5.886,
+   "seconds": 6.204,
    "exit": 0
   }
  },

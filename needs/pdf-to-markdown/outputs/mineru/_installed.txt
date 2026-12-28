@@ -23,10 +23,10 @@ ftfy==6.3.1
 h11==0.16.0
 hf-xet==1.8.2
 httpcore==1.0.9
-httpcore2==2.18.2
+httpcore2==2.18.3
 httpx==0.29.0
 httpx-retries==0.6.0
-httpx2==2.18.2
+httpx2==2.18.3
 huggingface_hub==2.8.0
 idna==3.22
 jieba==0.42.1
@@ -65,7 +65,7 @@ pycparser==3.12
 pydantic==2.14.4
 pydantic_core==2.50.5
 Pygments==2.21.1
-pylatexenc==2.11
+pylatexenc==2.12
 pypdf==7.2.0
 pypdfium2==5.16.1
 pypptx-with-oxml==1.0.3

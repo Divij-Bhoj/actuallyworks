@@ -3,35 +3,35 @@
  "tool": "pymupdf4llm",
  "version": "2.3",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "3b2a4e73f161577d",
+ "tool_hash": "a39d61915169584c",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 0.798,
+   "seconds": 1.04,
    "exit": 0
   },
   "hindi": {
-   "seconds": 0.552,
+   "seconds": 0.726,
    "exit": 0
   },
   "invoice": {
-   "seconds": 0.604,
+   "seconds": 0.801,
    "exit": 0
   },
   "merged": {
-   "seconds": 0.599,
+   "seconds": 0.813,
    "exit": 0
   },
   "paper": {
-   "seconds": 0.569,
+   "seconds": 0.701,
    "exit": 0
   },
   "scan": {
-   "seconds": 0.55,
+   "seconds": 0.677,
    "exit": 0
   },
   "survey": {
-   "seconds": 0.6,
+   "seconds": 0.816,
    "exit": 0
   }
  },

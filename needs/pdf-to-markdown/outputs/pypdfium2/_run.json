@@ -3,35 +3,35 @@
  "tool": "pypdfium2",
  "version": "5.16.1",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "baad8f354125616f",
+ "tool_hash": "db44146795846761",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 0.069,
+   "seconds": 0.054,
    "exit": 0
   },
   "hindi": {
-   "seconds": 0.062,
+   "seconds": 0.053,
    "exit": 0
   },
   "invoice": {
-   "seconds": 0.062,
+   "seconds": 0.053,
    "exit": 0
   },
   "merged": {
-   "seconds": 0.06,
+   "seconds": 0.053,
    "exit": 0
   },
   "paper": {
-   "seconds": 0.063,
+   "seconds": 0.055,
    "exit": 0
   },
   "scan": {
-   "seconds": 0.062,
+   "seconds": 0.052,
    "exit": 0
   },
   "survey": {
-   "seconds": 0.062,
+   "seconds": 0.053,
    "exit": 0
   }
  },

@@ -3,35 +3,35 @@
  "tool": "pdfminer.six",
  "version": "20260107",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "dc83f3961724e0b8",
+ "tool_hash": "0317b06f9550a248",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 0.115,
+   "seconds": 0.133,
    "exit": 0
   },
   "hindi": {
-   "seconds": 0.115,
+   "seconds": 0.135,
    "exit": 0
   },
   "invoice": {
-   "seconds": 0.118,
+   "seconds": 0.135,
    "exit": 0
   },
   "merged": {
-   "seconds": 0.117,
+   "seconds": 0.133,
    "exit": 0
   },
   "paper": {
-   "seconds": 0.146,
+   "seconds": 0.18,
    "exit": 0
   },
   "scan": {
-   "seconds": 0.102,
+   "seconds": 0.118,
    "exit": 0
   },
   "survey": {
-   "seconds": 0.116,
+   "seconds": 0.134,
    "exit": 0
   }
  },

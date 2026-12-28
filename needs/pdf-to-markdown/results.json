@@ -5,7 +5,7 @@
  "sentence": "Turn a PDF into Markdown that keeps the text in order, the tables as tables and the headings as headings.",
  "order": 1,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274715638",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
  "inputs": "Seven short PDFs from three producers (Chrome, LibreOffice, ReportLab) - a two-column article, a ruled invoice, a table without lines, a scan, footnotes across a page break, merged cells and a page of Hindi.",
  "limits": [
   "Seven short documents is a small sample. Long, messy, real-world PDFs will behave differently.",
@@ -70,9 +70,9 @@
     "merged",
     "footnotes"
    ],
-   "winner": "opendataloader-pdf",
+   "winner": "docling",
    "tied": [],
-   "because": "nothing below 53.8% (its weakest: rows with every cell right); next was docling at 0% on rows beside merged cells"
+   "because": "nothing below 87.5% (its weakest: footnotes and page breaks). The next best, LiteParse, got 75% on footnotes and page breaks"
   },
   {
    "id": "text",
@@ -84,25 +84,79 @@
    ],
    "winner": "docling",
    "tied": [],
-   "because": "nothing below 87.5% (its weakest: footnotes and page breaks); next was OpenDataLoader PDF at 75% on footnotes and page breaks"
+   "because": "nothing below 87.5% (its weakest: footnotes and page breaks). The next best, markitdown, got 75% on footnotes and page breaks"
   },
   {
    "id": "scans",
    "label": "scanned pages",
    "most": "scan",
-   "winner": "docling",
+   "winner": "marker",
    "tied": [],
-   "because": "0% scanned sentences"
+   "because": "100% scanned sentences. Others matched it, and it was the quickest at 6.15 s per file"
   }
  ],
  "most_starred": {
-  "tool": "docling",
-  "stars": 72523,
+  "tool": "markitdown",
+  "stars": 204966,
   "won": false,
   "tied": false,
-  "how": "No. 2 of 2. 0% on rows beside merged cells"
+  "slower": false,
+  "how": "No. 7 of 7. 0% on rows with every cell right"
  },
  "tools": [
+  {
+   "id": "markitdown",
+   "name": "markitdown",
+   "repo": "microsoft/markitdown",
+   "version": "0.1.10",
+   "stars": 204966,
+   "about": "",
+   "install": "pip install \"markitdown[pdf]\"",
+   "command": "markitdown \"$IN\" -o \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 0,
+     "of": 13
+    },
+    "headings": {
+     "value": 0,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.32,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "afd4b0c66c119a72",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
   {
    "id": "docling",
    "name": "docling",
@@ -113,9 +167,11 @@
    "install": "pip install docling",
    "command": "docling \"$IN\" --to md --image-export-mode placeholder --output $FRESH && cp \"$FRESH/$(basename \"${IN%.pdf}\").md\" \"$OUT\"",
    "tuned": false,
-   "note": "",
-   "caveats": [],
-   "status": "failed on merged, scan",
+   "note": "Run with PyTorch 2.15. With 2.16, released this month, a plain install can't load its default OCR model (docling issue 6013).",
+   "caveats": [
+    "With PyTorch 2.16 a plain install fails on scans (docling issue 6013). PyTorch 2.15 works."
+   ],
+   "status": "ok",
    "scores": {
     "order": {
      "value": 66,
@@ -134,7 +190,7 @@
      "of": 7
     },
     "merged": {
-     "value": 0,
+     "value": 8,
      "of": 8
     },
     "footnotes": {
@@ -142,7 +198,7 @@
      "of": 8
     },
     "scan": {
-     "value": 0,
+     "value": 8,
      "of": 8
     },
     "hindi": {
@@ -150,11 +206,123 @@
      "of": 6
     }
    },
-   "seconds": 13.24,
+   "seconds": 12.92,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274715638",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
    "inputs_hash": "5a8df43123e8c4b3",
-   "tool_hash": "d15ee5b10783f3b2",
+   "tool_hash": "ab951273911c0aee",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "mineru",
+   "name": "MinerU",
+   "repo": "opendatalab/MinerU",
+   "version": "4.5.6",
+   "stars": 87719,
+   "about": "",
+   "install": "pip install mineru",
+   "command": "mineru-kit parse \"$IN\" -o \"$OUT\" --tier standard",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 4,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": {
+     "value": 8,
+     "of": 8
+    },
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 15.62,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "4ec36c591f1cc581",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "marker",
+   "name": "marker",
+   "repo": "datalab-to/marker",
+   "version": "2.2.1",
+   "stars": 41361,
+   "about": "",
+   "install": "pip install marker-pdf",
+   "command": "marker_single \"$IN\" --output_dir \"$FRESH\" && cp \"$FRESH\"/*/\"$(basename \"${IN%.pdf}\").md\" \"$OUT\"",
+   "tuned": false,
+   "note": "Runs in its documented default mode for a machine without a graphics card (\"fast\").",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 6,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": {
+     "value": 8,
+     "of": 8
+    },
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 6.15,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "f75d050b9e3dd472",
    "check_hash": "bb49c7d728023813",
    "too_big": [],
    "details": {}
@@ -208,6 +376,335 @@
    "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274715638",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "e6e1c7464f9b4fb8",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "liteparse",
+   "name": "LiteParse",
+   "repo": "run-llama/liteparse",
+   "version": "2.26.0",
+   "stars": 13808,
+   "about": "",
+   "install": "pip install liteparse",
+   "command": "lit parse \"$IN\" --format markdown -o \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 7,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": {
+     "value": 3,
+     "of": 8
+    },
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 0.14,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "f72e693a93393394",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pymupdf4llm",
+   "name": "PyMuPDF4LLM",
+   "repo": "pymupdf/pymupdf4llm",
+   "version": "2.3",
+   "stars": 2326,
+   "about": "",
+   "install": "pip install pymupdf4llm",
+   "command": "import pathlib, pymupdf4llm\npathlib.Path(OUT).write_text(pymupdf4llm.to_markdown(IN), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "Can read scans when Tesseract is installed as well. The plain install tested here can't.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 49,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": {
+     "value": 13,
+     "of": 13
+    },
+    "headings": {
+     "value": 7,
+     "of": 7
+    },
+    "merged": {
+     "value": 8,
+     "of": 8
+    },
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.8,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "a39d61915169584c",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pdfplumber",
+   "name": "pdfplumber",
+   "repo": "jsvine/pdfplumber",
+   "version": "0.11.11",
+   "stars": 11001,
+   "about": "",
+   "install": "pip install pdfplumber",
+   "command": "import pathlib, pdfplumber\nwith pdfplumber.open(IN) as pdf:\n    pathlib.Path(OUT).write_text(\"\\n\".join(p.extract_text() or \"\" for p in pdf.pages), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 25,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 2,
+     "of": 6
+    }
+   },
+   "seconds": 0.12,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "1c584728c98f66e8",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pypdf",
+   "name": "pypdf",
+   "repo": "py-pdf/pypdf",
+   "version": "7.4.2",
+   "stars": 10352,
+   "about": "",
+   "install": "pip install pypdf",
+   "command": "import pathlib; from pypdf import PdfReader\npathlib.Path(OUT).write_text(\"\\n\".join(p.extract_text() for p in PdfReader(IN).pages), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.14,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "c337f5c45371972e",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pdfminer.six",
+   "name": "pdfminer.six",
+   "repo": "pdfminer/pdfminer.six",
+   "version": "20260107",
+   "stars": 7066,
+   "about": "",
+   "install": "pip install pdfminer.six",
+   "command": "pdf2txt.py --outfile \"$OUT\" \"$IN\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 4,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 3,
+     "of": 6
+    }
+   },
+   "seconds": 0.14,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "0317b06f9550a248",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pypdfium2",
+   "name": "pypdfium2",
+   "repo": "pypdfium2-team/pypdfium2",
+   "version": "5.16.1",
+   "stars": 891,
+   "about": "",
+   "install": "pip install pypdfium2",
+   "command": "import pathlib, pypdfium2\npathlib.Path(OUT).write_text(\"\\n\".join(p.get_textpage().get_text_range() for p in pypdfium2.PdfDocument(IN)), encoding=\"utf-8\")\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 66,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 0.05,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "db44146795846761",
+   "check_hash": "bb49c7d728023813",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "pdftotext",
+   "name": "pdftotext",
+   "repo": null,
+   "version": "25.03",
+   "stars": null,
+   "about": "",
+   "install": "apt install poppler-utils",
+   "command": "pdftotext \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "Part of Poppler, which isn't hosted on GitHub, so it has no star count.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "order": {
+     "value": 60,
+     "of": 66
+    },
+    "rows": {
+     "value": 13,
+     "of": 13
+    },
+    "cells": null,
+    "headings": null,
+    "merged": null,
+    "footnotes": {
+     "value": 6,
+     "of": 8
+    },
+    "scan": null,
+    "hindi": {
+     "value": 6,
+     "of": 6
+    }
+   },
+   "seconds": 0.01,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "inputs_hash": "5a8df43123e8c4b3",
+   "tool_hash": "58f17739180f6fb8",
    "check_hash": "bb49c7d728023813",
    "too_big": [],
    "details": {}

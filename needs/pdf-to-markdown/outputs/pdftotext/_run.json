@@ -3,7 +3,7 @@
  "tool": "pdftotext",
  "version": "25.03",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "1157ecc7bc2a57f9",
+ "tool_hash": "58f17739180f6fb8",
  "status": "ok",
  "cases": {
   "footnotes": {

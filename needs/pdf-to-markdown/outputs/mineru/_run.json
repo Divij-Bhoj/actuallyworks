@@ -3,35 +3,35 @@
  "tool": "mineru",
  "version": "4.5.6",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "9736a861bd1675d2",
+ "tool_hash": "4ec36c591f1cc581",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 13.122,
+   "seconds": 9.104,
    "exit": 0
   },
   "hindi": {
-   "seconds": 7.75,
+   "seconds": 6.202,
    "exit": 0
   },
   "invoice": {
-   "seconds": 7.683,
+   "seconds": 6.211,
    "exit": 0
   },
   "merged": {
-   "seconds": 7.5,
+   "seconds": 5.91,
    "exit": 0
   },
   "paper": {
-   "seconds": 8.171,
+   "seconds": 6.522,
    "exit": 0
   },
   "scan": {
-   "seconds": 64.845,
+   "seconds": 50.644,
    "exit": 0
   },
   "survey": {
-   "seconds": 33.706,
+   "seconds": 24.736,
    "exit": 0
   }
  },

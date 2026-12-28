@@ -3,35 +3,35 @@
  "tool": "docling",
  "version": "2.159.2",
  "inputs_hash": "5a8df43123e8c4b3",
- "tool_hash": "d15ee5b10783f3b2",
- "status": "failed on merged, scan",
+ "tool_hash": "ab951273911c0aee",
+ "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 15.389,
+   "seconds": 13.56,
    "exit": 0
   },
   "hindi": {
-   "seconds": 10.861,
+   "seconds": 9.624,
    "exit": 0
   },
   "invoice": {
-   "seconds": 14.955,
+   "seconds": 13.245,
    "exit": 0
   },
   "merged": {
-   "seconds": 11.243,
-   "exit": 1
+   "seconds": 16.35,
+   "exit": 0
   },
   "paper": {
-   "seconds": 11.037,
+   "seconds": 9.537,
    "exit": 0
   },
   "scan": {
-   "seconds": 11.184,
-   "exit": 1
+   "seconds": 15.753,
+   "exit": 0
   },
   "survey": {
-   "seconds": 13.955,
+   "seconds": 12.369,
    "exit": 0
   }
  },
