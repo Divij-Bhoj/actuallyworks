@@ -136,6 +136,10 @@ def viewer(r):
             raw.mkdir(parents=True, exist_ok=True); (raw / f"{n}.said.txt").write_text(said[n] + "\n"); inp = {"kind": "text", "src": f"raw/{n}.said.txt"}
         elif p is None:
             inp = {"note": "This input is made afresh for every run, because it can't be stored in a public repo. make_inputs.py shows exactly what goes in." if need == "leaked-secrets" else "This input is made afresh for every run by make_inputs.py."}
+        elif p.is_dir() and list(p.glob("*.png")):   # a folder of pictures is shown as pictures
+            shutil.copytree(p, made / "in" / n, dirs_exist_ok=True); inp = {"kind": "images", "src": [f"in/{n}/{x.name}" for x in sorted(p.glob("*.png"))]}
+        elif p.is_dir() and not any(is_text(x) for x in p.rglob("*") if x.is_file()):
+            inp = {"note": f"{len(list(p.iterdir()))} small files that aren't text. They are in the repo, in this test's inputs folder, and truth.txt there says what each one is."}
         elif p.is_dir():
             raw.mkdir(parents=True, exist_ok=True); (raw / f"{n}.in.txt").write_text("".join(f"{'' if x.name in ('stderr.txt', 'stdout.txt') else '=== ' + x.relative_to(p).as_posix() + chr(10)}{x.read_text(encoding='utf-8')}{'' if x.name in ('stderr.txt', 'stdout.txt') else chr(10)}" for x in sorted(p.rglob("*")) if x.is_file() and is_text(x)), encoding="utf-8"); inp = {"kind": "text", "src": f"raw/{n}.in.txt"}
         else:

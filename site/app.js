@@ -26,7 +26,7 @@ if (data) {
     pane.replaceChildren(); pane.scrollTop = 0;
     if (!item) return pane.append(el("p", { textContent: "No output for this file." }));
     if (item.note) return pane.append(el("p", { textContent: item.note }));
-    if (item.kind === "images") return pane.append(...item.src.map((s, i) => el("img", { src: s, loading: "lazy", alt: `${title}, page ${i + 1}`, className: item.cut ? "cut" : "" })));
+    if (item.kind === "images") return pane.append(...item.src.map((s, i) => el("img", { src: s, loading: "lazy", alt: item.src.length > 1 ? `${title}, ${s.split("/").pop()}` : title, className: item.cut ? "cut" : "" })));
     if (item.kind === "page") {   // test pages come from anyone, so they are shown with scripts off and cut off from this site
       const frame = el("iframe", { title, sandbox: "" }); pane.append(frame);
       try { frame.srcdoc = await (await fetch(item.src)).text(); } catch { frame.remove(); pane.append(el("p", { textContent: "Couldn't load this file. Try the raw link." })); }

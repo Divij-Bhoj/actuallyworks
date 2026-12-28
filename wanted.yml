@@ -54,7 +54,6 @@
 - id: language
   title: Text and language
   wanted:
-    - {job: Tell which language a text is in, check: "Right answer on long, short and mixed texts", tools: [pemistahl/lingua-py, Mimino666/langdetect, wooorm/franc], start: true, issue: 9}
     - {job: Guess a file's text encoding, check: "The text decodes to exactly what was written", tools: [jawah/charset_normalizer, chardet/chardet, runk/node-chardet, hsivonen/chardetng, PyYoshi/cChardet], start: true, issue: 10}
     - {job: Split a text into sentences, check: "Breaks in the right place around abbreviations, quotes and lists", tools: [nipunsadvilkar/pySBD, segment-any-text/wtpsplit, explosion/spaCy, nltk/nltk, stanfordnlp/stanza], start: true, issue: 11}
     - {job: Translate offline, check: "Names, numbers and set phrases right, plus a standard score", tools: [argosopentech/argos-translate, LibreTranslate/LibreTranslate, OpenNMT/CTranslate2, Helsinki-NLP/Opus-MT, browsermt/bergamot-translator]}
@@ -65,7 +64,6 @@
 - id: data
   title: Data
   wanted:
-    - {job: Fix broken JSON, check: "The repaired file equals the one we broke", tools: [mangiucugna/json_repair, josdejong/jsonrepair, json5/json5, RyanMarcus/dirty-json], start: true, issue: 12}
     - {job: Turn a messy CSV into JSON, check: "Every value right through quotes, line breaks and odd separators", tools: [johnkerl/miller, wireservice/csvkit, dathere/qsv, mholt/PapaParse, adaltas/node-csv], start: true, issue: 13}
     - {job: Read an Excel file, check: "Values, dates, formulas and merged cells", tools: [tafia/calamine, dimastbk/python-calamine, exceljs/exceljs, qax-os/excelize, pola-rs/polars]}
     - {job: Ask a CSV questions in SQL, check: "The answers match, including dates and empty values", tools: [duckdb/duckdb, harelba/q, cube2222/octosql, simonw/sqlite-utils, dathere/qsv]}
@@ -110,7 +108,6 @@
 - id: search
   title: Search and databases
   wanted:
-    - {job: Match misspelled names, check: "The right name first, across typos and word order", tools: [rapidfuzz/RapidFuzz, seatgeek/thefuzz, krisk/Fuse, farzher/fuzzysort, wolfgarbe/SymSpell], start: true, issue: 21}
     - {job: Translate SQL between databases, check: "The translated query gives the same rows", tools: [tobymao/sqlglot, jOOQ/jOOQ, apache/calcite, apache/datafusion-sqlparser-rs]}
     - {job: Add search to a small site, check: "The right page first, with typos and half-typed words", tools: [meilisearch/meilisearch, typesense/typesense, lucaong/minisearch, nextapps-de/flexsearch, oramasearch/orama, valeriansaliou/sonic]}
     - {job: Format SQL, check: "Same meaning, and a second run changes nothing", tools: [sqlfluff/sqlfluff, sql-formatter-org/sql-formatter, andialbrecht/sqlparse, darold/pgFormatter], start: true, issue: 22}
@@ -119,7 +116,6 @@
   title: Files and backup
   wanted:
     - {job: Find duplicate files, check: "Exact copies found, near copies and links left alone", tools: [pkolaczk/fclones, sahib/rmlint, qarmin/czkawka, adrianlopezroche/fdupes, arsenetar/dupeguru], start: true, issue: 23}
-    - {job: Tell what kind of file this is, check: "Right type with the name and ending removed", tools: [google/magika, ahupp/python-magic, sindresorhus/file-type, h2non/filetype.py, richardlehane/siegfried], start: true, issue: 24}
     - {job: Back up a folder and get it back, check: "Every byte, date, link and permission after a restore", tools: [restic/restic, borgbackup/borg, kopia/kopia, gilbertchen/duplicacy, bup/bup]}
     - {job: Compress a folder, check: "Size and time, across text, code and photos", tools: [meta/zstd, google/brotli, lz4/lz4, tukaani-project/xz, mcmilk/7-Zip-zstd]}
     - {job: Keep two folders the same, check: "Right result after edits, renames and deletions on both sides", tools: [rclone/rclone, bcpierce00/unison, RsyncProject/rsync, deajan/osync]}
@@ -127,7 +123,6 @@
 - id: science
   title: Maths and science
   wanted:
-    - {job: Convert units, check: "Right to the last digit, with temperatures and mixed units", tools: [hgrecco/pint, josdejong/mathjs, sharkdp/numbat, Qalculate/libqalculate], start: true, issue: 25}
     - {job: Read a formula from a picture, check: "The LaTeX draws the same formula", tools: [lukas-blecher/LaTeX-OCR, breezedeus/Pix2Text, OleehyO/TexTeller, PaddlePaddle/PaddleOCR, datalab-to/surya]}
     - {job: Pull the references out of a paper, check: "Authors, titles, years and DOIs", tools: [grobidOrg/grobid, inukshuk/anystyle, allenai/science-parse, docling-project/docling]}
     - {job: Solve a planning problem, check: "Known best answers, and how long it took", tools: [ERGO-Code/HiGHS, coin-or/Cbc, google/or-tools, scipopt/scip]}
@@ -136,7 +131,6 @@
 - id: maps
   title: Maps and places
   wanted:
-    - {job: Find the time zone of a place, check: "Right zone at borders, coasts and islands", tools: [jannikmi/timezonefinder, ringsaturn/tzf, evansiroky/node-geo-tz, RomanIakovlev/timeshape], start: true, issue: 26}
     - {job: Read a postal address, check: "Street, town and code from thirty countries", tools: [openvenues/libpostal, datamade/usaddress, GreenBuildingRegistry/usaddress-scourgify, OpenCageData/address-formatting]}
     - {job: Find the nearest town offline, check: "Right town and country for known points", tools: [thampiman/reverse-geocoder, komoot/photon, osm-search/Nominatim, richardpenman/reverse_geocode]}
     - {job: Plan a route, check: "Legal turns and known shortest times on a small map", tools: [Project-OSRM/osrm-backend, valhalla/valhalla, graphhopper/graphhopper, GIScience/openrouteservice, abrensch/brouter]}
@@ -145,14 +139,12 @@
   title: Diagrams and design
   wanted:
     - {job: Draw a diagram from text, check: "Every box, label and arrow there, and none overlapping", tools: [mermaid-js/mermaid, plantuml/plantuml, d2lang/d2, skanaar/nomnoml, blockdiag/blockdiag]}
-    - {job: Colour source code for a page, check: "Known words, strings and comments marked right", tools: [highlightjs/highlight.js, PrismJS/prism, shikijs/shiki, pygments/pygments, alecthomas/chroma], start: true, issue: 27}
     - {job: Draw formulas on a web page, check: "Known formulas look right, and how long they take", tools: [KaTeX/KaTeX, mathjax/MathJax, ronkok/Temml, typst/typst]}
     - {job: Cut a font down to the letters you use, check: "File size, with the text looking the same", tools: [fonttools/fonttools, harfbuzz/harfbuzz, papandreou/subset-font, zachleat/glyphhanger]}
     - {job: Repair a 3D model for printing, check: "Closed and solid, with its shape kept", tools: [mikedh/trimesh, cnr-isti-vclab/PyMeshLab, MeshInspector/MeshLib, elalish/manifold, pyvista/pymeshfix]}
 - id: servers
   title: Testing and servers
   wanted:
-    - {job: Compare two screenshots, check: "Real changes found, font smoothing ignored", tools: [mapbox/pixelmatch, dmtrKovalenko/odiff, rsmbl/Resemble.js, n7olkachev/imgdiff], start: true, issue: 28}
     - {job: Find mistakes in shell scripts, check: "Planted mistakes found, good scripts passed", tools: [koalaman/shellcheck, mvdan/sh, openstack/bashate, anordal/shellharden], start: true, issue: 29}
     - {job: Load-test a web server, check: "Hits the rate asked for, and reports a delay we planted", tools: [grafana/k6, locustio/locust, tsenart/vegeta, hatoo/oha, wg/wrk, rakyll/hey]}
     - {job: Find mistakes in Kubernetes files, check: "Planted mistakes found, good files passed", tools: [yannh/kubeconform, stackrox/kube-linter, zegl/kube-score, FairwindsOps/polaris]}

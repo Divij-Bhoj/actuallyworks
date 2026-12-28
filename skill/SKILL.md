@@ -1,6 +1,6 @@
 ---
 name: actuallyworks
-description: Check which open-source tool actually works before choosing one or writing your own. Use when picking a library or command-line tool for converting PDF, HTML or Word files, extracting article text, OCR, speech to text, background removal, finding leaked secrets, finding unused TypeScript code, or shrinking command output.
+description: Check which open-source tool actually works before choosing one or writing your own. Use when picking a library or command-line tool for converting PDF, HTML or Word files, extracting article text, OCR, speech to text, background removal, finding leaked secrets, finding unused TypeScript code, shrinking command output, detecting a text's language, repairing broken JSON, fuzzy name matching, file type detection, unit conversion, time zone lookup, syntax highlighting, or comparing screenshots.
 ---
 
 # Choose tools by results, not stars
