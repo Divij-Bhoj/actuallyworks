@@ -2,10 +2,10 @@
 
 Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.
 
-- **For keeping the whole structure: [pandoc](https://github.com/jgm/pandoc).** Full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters.
-- **For tables: [pandoc](https://github.com/jgm/pandoc).** 100% table rows. Others matched it, and it was the quickest at 0.02 s per file.
+- **For keeping the whole structure: [pandoc](https://github.com/jgm/pandoc).** Full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters, against 100%.
+- **For tables: [pandoc](https://github.com/jgm/pandoc).** 100% table rows. 2 others did as well but took longer than its 0.02 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/html-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277209727).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/html-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
 
 ## Scores
 

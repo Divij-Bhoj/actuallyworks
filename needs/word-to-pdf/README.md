@@ -2,9 +2,9 @@
 
 Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.
 
-- **For the closest match to an office suite: [docxide-pdf](https://github.com/sverrejb/docxide-pdf).** Nothing below 96.9% (its weakest: likeness to the reference). Others matched it, and it was the quickest at 0.02 s per file.
+- **For the closest match to an office suite: [docxide-pdf](https://github.com/sverrejb/docxide-pdf).** Nothing below 96.9% (its weakest: likeness to the reference). docx4j did as well but took longer than its 0.02 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/word-to-pdf/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277209727).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/word-to-pdf/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
 
 ## Scores
 
@@ -39,6 +39,7 @@ Six Word files - a letter, an invoice with merged cells, a report with lists and
 
 ## Limits
 
+- The likeness score is strict about position. A page that looks right but sits a few millimetres higher, as dxpdf's do, loses a lot of it.
 - LibreOffice's rendering is the reference. It is not the truth, and Word may lay the same file out differently. A tool that copies Word more closely than LibreOffice does can lose points here.
 - The files were written by a program (python-docx), so they are tidier than files people have edited for years.
 - Every tool had the same fonts installed as the reference (Liberation and DejaVu).

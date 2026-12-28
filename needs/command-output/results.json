@@ -5,7 +5,7 @@
  "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
  "order": 2,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277636872",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
  "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
  "limits": [
   "Eight outputs of a few hundred lines. Longer logs save more.",
@@ -58,7 +58,7 @@
   "won": false,
   "tied": false,
   "slower": false,
-  "how": "87.5% on planted facts kept"
+  "how": "87.5% on planted facts kept, under the 95% this job asks for"
  },
  "tools": [
   {
@@ -705,7 +705,7 @@
    "install": "npm install logstrip",
    "command": "($CMD 2>&1 || true) | logstrip > \"$OUT\"",
    "tuned": false,
-   "note": "",
+   "note": "Made for logs only, as its README says. The git diff in this test isn't its job, and it returned nothing for it.",
    "caveats": [],
    "status": "ok",
    "scores": {

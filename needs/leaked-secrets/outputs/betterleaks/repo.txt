@@ -33,37 +33,6 @@
   }
  },
  {
-  "rule_id": "slack-webhook-url",
-  "rule_hash": "2d8cf267e59ba928975980d35f316e5bded92f297ef957db502c794ab0dbbab1",
-  "description": "Discovered a Slack Webhook, which could lead to unauthorized message posting and data leakage in Slack channels.",
-  "confidence": "high",
-  "match": {
-   "full": "https://hooks.slack.com/[masked]",
-   "value": "https://hooks.slack.com/[masked]",
-   "entropy": 5.20,
-   "fingerprint": "9db1f6e072c1010adeadd315406014fb5c89183591baab5d6907d89aae3383b0"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "d0eeaac2d833bc69f7204bdb3bd0eeb92cecada6",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/alerts.env",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 15,
-   "end_column": 93
-  }
- },
- {
   "rule_id": "private-key",
   "rule_hash": "1a92b315ff59bef73668eb614b6d590d79a0589ff42b8bc7a256352faa33e720",
   "description": "Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
@@ -126,20 +95,20 @@
   }
  },
  {
-  "rule_id": "anthropic-api-key",
-  "rule_hash": "a90611809d3199a14e3214bd99c850c86d86b7ce2ce80d537138c3980311bf8f",
-  "description": "Identified an Anthropic API Key, which may compromise AI assistant integrations and expose sensitive data to unauthorized access.",
+  "rule_id": "slack-webhook-url",
+  "rule_hash": "2d8cf267e59ba928975980d35f316e5bded92f297ef957db502c794ab0dbbab1",
+  "description": "Discovered a Slack Webhook, which could lead to unauthorized message posting and data leakage in Slack channels.",
   "confidence": "high",
   "match": {
-   "full": "sk-a[masked]\"",
-   "value": "sk-a[masked]",
-   "entropy": 5.52,
-   "fingerprint": "8d14475f67cff6606098264b1c74a3ea77d3bfd30b76c01af3ab187772c9d910"
+   "full": "https://hooks.slack.com/[masked]",
+   "value": "https://hooks.slack.com/[masked]",
+   "entropy": 5.20,
+   "fingerprint": "9db1f6e072c1010adeadd315406014fb5c89183591baab5d6907d89aae3383b0"
   },
   "attributes": {
    "git.author_email": "dev@example.com",
    "git.author_name": "Dev",
-   "git.blob_sha": "477fc171ba4e78f142fb9fbf176e2ed7f519f882",
+   "git.blob_sha": "d0eeaac2d833bc69f7204bdb3bd0eeb92cecada6",
    "git.committer_date": "2026-12-01T10:00:00Z",
    "git.committer_email": "dev@example.com",
    "git.committer_name": "Dev",
@@ -149,197 +118,11 @@
    "resource": "git.patch_content"
   },
   "location": {
-   "path": "app/claude.py",
+   "path": "app/alerts.env",
    "start_line": 1,
    "end_line": 1,
-   "start_column": 39,
-   "end_column": 147
-  }
- },
- {
-  "rule_id": "huggingface-access-token",
-  "rule_hash": "20eb60809250bc8626b269e04051c848a80575ce74d6dfff1b2d068c838b63cc",
-  "description": "Discovered a Hugging Face Access token, which could lead to unauthorized access to AI models and sensitive data.",
-  "confidence": "high",
-  "match": {
-   "full": "hf_G[masked]\"",
-   "value": "hf_G[masked]",
-   "entropy": 4.51,
-   "fingerprint": "c85769d947e51321bff6885a3cce5246fc72184afde3f16880567041b9ff6346"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "90f68bece4b943636ad81b59a3d1e3543af9c25b",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/hf.py",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 14,
-   "end_column": 51
-  }
- },
- {
-  "rule_id": "openai-api-key",
-  "rule_hash": "081f281398bc7b18d8c5971c6b9ffa5a17f26a43e9a60dd947669f536fbf29e6",
-  "description": "Found an OpenAI API Key, posing a risk of unauthorized access to AI services and data manipulation.",
-  "confidence": "high",
-  "match": {
-   "full": "sk-p[masked]\"",
-   "value": "sk-p[masked]",
-   "entropy": 5.75,
-   "fingerprint": "bed0e036d5e7d777bd9545e9b8c85f663824dc6f0415680f0a73cf00094f4047"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "66e92fa0ab22fc1352a1c19fc881ea789b58db51",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/llm.ts",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 38,
-   "end_column": 202
-  }
- },
- {
-  "rule_id": "gcp-api-key",
-  "rule_hash": "2b89c35c9e18e49b18f180bc522903a17cb1e1366c30480a95321d31cfe8b838",
-  "description": "Uncovered a GCP API key, which could lead to unauthorized access to Google Cloud services and data breaches.",
-  "confidence": "high",
-  "match": {
-   "full": "AIza[masked]\"",
-   "value": "AIza[masked]",
-   "entropy": 4.66,
-   "fingerprint": "5c0921974c083128959b88fcbfc44f5b04030a351fcf2c39ee18fad205812b5c"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "a54cff85d699827dc1ff51ff903e2aae702e34fa",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/maps.html",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 58,
-   "end_column": 97
-  }
- },
- {
-  "rule_id": "npm-access-token",
-  "rule_hash": "b597e424e936cd41c5b366412ec11e95fce363d548041e862d6503dcfedc008a",
-  "description": "Uncovered an npm access token, potentially compromising package management and code repository access.",
-  "confidence": "high",
-  "match": {
-   "full": "npm_[masked]",
-   "value": "npm_[masked]",
-   "entropy": 4.90,
-   "fingerprint": "853c336a4225e9063ef24e17bde2488b62e1d0c51e2137a34a75ac9c033428a3"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "60182b9cc606de3faddf86b358b001f189b696b8",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "first version",
-   "git.sha": "2548694d1ef65feb5a613bf3202ff1c34fea294d",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "old/npm.txt",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 12,
-   "end_column": 51
-  }
- },
- {
-  "rule_id": "sendgrid-api-token",
-  "rule_hash": "7f6c9c264cf1080d51170907b097117131cbc21d84bd31c6d9d6df3e88c82024",
-  "description": "Detected a SendGrid API token, posing a risk of unauthorized email service operations and data exposure.",
-  "confidence": "high",
-  "match": {
-   "full": "SG.F[masked]\"",
-   "value": "SG.F[masked]",
-   "entropy": 5.14,
-   "fingerprint": "571bdc0c5ba069bfb69aac26676915e0fbb158463b069c1d89543679ba41bf3e"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "039b5b214baf8d5efb21d338deb9e61f4954e043",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/mail.rb",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 29,
-   "end_column": 98
-  }
- },
- {
-  "rule_id": "slack-bot-token",
-  "rule_hash": "98f9947b549ec0cd0d1320ed058979bdb8a49e598faf0511c5c805c88fe0e1c0",
-  "description": "Identified a Slack Bot token, which may compromise bot integrations and communication channel security.",
-  "confidence": "high",
-  "match": {
-   "full": "xoxb[masked]",
-   "value": "xoxb[masked]",
-   "entropy": 4.78,
-   "fingerprint": "f39e86e938402524954212a841aed22ea7b1307c5b011d32e12aa2497ce51644"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "4214c2b9b053598c97357188122d9a6d703fd06c",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/notify.js",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 30,
-   "end_column": 85
+   "start_column": 15,
+   "end_column": 93
   }
  },
  {
@@ -374,199 +157,20 @@
   }
  },
  {
-  "rule_id": "stripe-access-token",
-  "rule_hash": "1fcd9a8624c86e432b49f8ad45507cde819e4c048b86fbf42811afba0842de4d",
-  "description": "Found a Stripe Access Token, posing a risk to payment processing services and sensitive financial data.",
+  "rule_id": "npm-access-token",
+  "rule_hash": "b597e424e936cd41c5b366412ec11e95fce363d548041e862d6503dcfedc008a",
+  "description": "Uncovered an npm access token, potentially compromising package management and code repository access.",
   "confidence": "high",
   "match": {
-   "full": "sk_l[masked]\"",
-   "value": "sk_l[masked]",
-   "entropy": 5.41,
-   "fingerprint": "0a6d631a3c4ce78e11ca667270b2e8e5128d895a2de0367a5ab3ac645fe503ba"
+   "full": "npm_[masked]",
+   "value": "npm_[masked]",
+   "entropy": 4.90,
+   "fingerprint": "853c336a4225e9063ef24e17bde2488b62e1d0c51e2137a34a75ac9c033428a3"
   },
   "attributes": {
    "git.author_email": "dev@example.com",
    "git.author_name": "Dev",
-   "git.blob_sha": "2ecffdb9941fa4926d4ea4ea842081ac14312ae5",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/payments.py",
-   "start_line": 3,
-   "end_line": 3,
-   "start_column": 19,
-   "end_column": 126
-  }
- },
- {
-  "rule_id": "github-fine-grained-pat",
-  "rule_hash": "8c3731f0cfdab092a6ecac24d243760c35c88dcde111cffc7014d9efd8b2a102",
-  "description": "Found a GitHub Fine-Grained Personal Access Token, risking unauthorized repository access and code manipulation.",
-  "confidence": "high",
-  "match": {
-   "full": "gith[masked]",
-   "value": "gith[masked]",
-   "entropy": 5.40,
-   "fingerprint": "a7a95bd114f441e4d41831305210296632083feb07f72b833d6ff45b32a88a77"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "4d38e74b1e913bc230d0296d45d95916b5750ace",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "ci/bot.yml",
-   "start_line": 2,
-   "end_line": 2,
-   "start_column": 11,
-   "end_column": 103
-  }
- },
- {
-  "rule_id": "jwt",
-  "rule_hash": "8fb53be3b54f9f95d174d723cc771a7509aa1584402ad2285e61a086e280947e",
-  "description": "Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
-  "confidence": "high",
-  "match": {
-   "full": "eyJh[masked]\"",
-   "value": "eyJh[masked]",
-   "entropy": 5.40,
-   "fingerprint": "6dbedf85b4c39c4f0dde19adb32c151888c9ba905037d3999f887bb4351d1991"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "b3e656366abd4f409435d1cc696b01196f16fe1d",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "app/session.go",
-   "start_line": 3,
-   "end_line": 3,
-   "start_column": 21,
-   "end_column": 178
-  }
- },
- {
-  "rule_id": "gitlab-pat",
-  "rule_hash": "4a0d35196a23761a78b17820db08a6c19be9a36591c4a1ec7c5c450aee93c46f",
-  "description": "Identified a GitLab Personal Access Token, risking unauthorized access to GitLab repositories and codebase exposure.",
-  "confidence": "high",
-  "match": {
-   "full": "glpa[masked]",
-   "value": "glpa[masked]",
-   "entropy": 4.29,
-   "fingerprint": "fee68c88f5a3322ef12e1b995b7b75470cad21e4943500733b5d5f48a4c7b56b"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "f32431deae6d756829f73758207d955ef2595a72",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "config/gitlab.toml",
-   "start_line": 1,
-   "end_line": 1,
-   "start_column": 10,
-   "end_column": 35
-  }
- },
- {
-  "rule_id": "aws-access-token",
-  "rule_hash": "4f4c3eb08d87411a022f3d856faf2df62583f3a6ce9be803e592fa5e62a9c250",
-  "description": "Identified an AWS access key ID paired with a secret access key, which together can provide full access to AWS services.",
-  "confidence": "high",
-  "match": {
-   "full": "AKIA[masked]",
-   "value": "AKIA[masked]",
-   "entropy": 3.78,
-   "fingerprint": "39f323ed778cc1b015d20e7450de9a5bcdf22b4e08097bc2f9ad29dab3879b53"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "5e836a3df97ef33f0de7d6d071baf82a1a990b0d",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "deploy/credentials.ini",
-   "start_line": 2,
-   "end_line": 2,
-   "start_column": 21,
-   "end_column": 40
-  },
-  "component_sets": [
-   {
-    "components": [
-     {
-      "rule_hash": "bfbfecbea97397b27b803bdf056423f6a03ffeaa72fb4c2b917b0508c8886ba8",
-      "rule_id": "aws-secret-access-key",
-      "optional": true,
-      "match": {
-       "full": "secret_access_key = 9wu9[masked]",
-       "value": "9wu9[masked]",
-       "entropy": 4.75,
-       "fingerprint": "d754b76479e934b9cd907ad1e3770e712f481f5fe9150aee50666f0dbe7e9f68"
-      },
-      "location": {
-       "path": "deploy/credentials.ini",
-       "start_line": 3,
-       "end_line": 3,
-       "start_column": 5,
-       "end_column": 64
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "rule_id": "slack-bot-token",
-  "rule_hash": "98f9947b549ec0cd0d1320ed058979bdb8a49e598faf0511c5c805c88fe0e1c0",
-  "description": "Identified a Slack Bot token, which may compromise bot integrations and communication channel security.",
-  "confidence": "high",
-  "match": {
-   "full": "xoxb[masked]",
-   "value": "xoxb[masked]",
-   "entropy": 4.67,
-   "fingerprint": "985dce612de8c8372f9cf916245325600cee35bb8a8cd38f0911c77ba7ad39ea"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "195153e7c0f03391c5f145e93f52c1da4d1a06a6",
+   "git.blob_sha": "60182b9cc606de3faddf86b358b001f189b696b8",
    "git.committer_date": "2026-12-01T10:00:00Z",
    "git.committer_email": "dev@example.com",
    "git.committer_name": "Dev",
@@ -576,28 +180,28 @@
    "resource": "git.patch_content"
   },
   "location": {
-   "path": "old/slack.py",
+   "path": "old/npm.txt",
    "start_line": 1,
    "end_line": 1,
-   "start_column": 10,
-   "end_column": 65
+   "start_column": 12,
+   "end_column": 51
   }
  },
  {
-  "rule_id": "generic-api-key",
-  "rule_hash": "fa4aef7e304109ea1b15c87945aa8314731ab2a3f63ff2ec966bc66ad7b153ea",
-  "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
-  "confidence": "low",
+  "rule_id": "openai-api-key",
+  "rule_hash": "081f281398bc7b18d8c5971c6b9ffa5a17f26a43e9a60dd947669f536fbf29e6",
+  "description": "Found an OpenAI API Key, posing a risk of unauthorized access to AI services and data manipulation.",
+  "confidence": "high",
   "match": {
-   "full": "API_SECRET = \"3b9b[masked]\"",
-   "value": "3b9b[masked]",
-   "entropy": 3.66,
-   "fingerprint": "fb49c14e0fb03337b6ebc323f75673e57258428232137c62b36e83f35fe9b762"
+   "full": "sk-p[masked]\"",
+   "value": "sk-p[masked]",
+   "entropy": 5.75,
+   "fingerprint": "bed0e036d5e7d777bd9545e9b8c85f663824dc6f0415680f0a73cf00094f4047"
   },
   "attributes": {
    "git.author_email": "dev@example.com",
    "git.author_name": "Dev",
-   "git.blob_sha": "bb74a933a914a5747f99ec04873a2c64d798469b",
+   "git.blob_sha": "66e92fa0ab22fc1352a1c19fc881ea789b58db51",
    "git.committer_date": "2026-12-01T10:00:00Z",
    "git.committer_email": "dev@example.com",
    "git.committer_name": "Dev",
@@ -607,11 +211,11 @@
    "resource": "git.patch_content"
   },
   "location": {
-   "path": "app/generic.py",
+   "path": "app/llm.ts",
    "start_line": 1,
    "end_line": 1,
-   "start_column": 1,
-   "end_column": 55
+   "start_column": 38,
+   "end_column": 202
   }
  },
  {
@@ -669,20 +273,20 @@
   ]
  },
  {
-  "rule_id": "generic-api-key",
-  "rule_hash": "fa4aef7e304109ea1b15c87945aa8314731ab2a3f63ff2ec966bc66ad7b153ea",
-  "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
-  "confidence": "low",
+  "rule_id": "slack-bot-token",
+  "rule_hash": "98f9947b549ec0cd0d1320ed058979bdb8a49e598faf0511c5c805c88fe0e1c0",
+  "description": "Identified a Slack Bot token, which may compromise bot integrations and communication channel security.",
+  "confidence": "high",
   "match": {
-   "full": "token = \"29fe[masked]\"",
-   "value": "29fe[masked]",
-   "entropy": 3.55,
-   "fingerprint": "1c1614da858b904dd736d0ca5a96a04ac72502e0d5ee97f1f60504b6a99d389d"
+   "full": "xoxb[masked]",
+   "value": "xoxb[masked]",
+   "entropy": 4.78,
+   "fingerprint": "f39e86e938402524954212a841aed22ea7b1307c5b011d32e12aa2497ce51644"
   },
   "attributes": {
    "git.author_email": "dev@example.com",
    "git.author_name": "Dev",
-   "git.blob_sha": "84e230ad38a73b8ff7e55357898b61fc7c61d42b",
+   "git.blob_sha": "4214c2b9b053598c97357188122d9a6d703fd06c",
    "git.committer_date": "2026-12-01T10:00:00Z",
    "git.committer_email": "dev@example.com",
    "git.committer_name": "Dev",
@@ -692,11 +296,328 @@
    "resource": "git.patch_content"
   },
   "location": {
-   "path": "app/twilio.php",
+   "path": "app/notify.js",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 30,
+   "end_column": 85
+  }
+ },
+ {
+  "rule_id": "slack-bot-token",
+  "rule_hash": "98f9947b549ec0cd0d1320ed058979bdb8a49e598faf0511c5c805c88fe0e1c0",
+  "description": "Identified a Slack Bot token, which may compromise bot integrations and communication channel security.",
+  "confidence": "high",
+  "match": {
+   "full": "xoxb[masked]",
+   "value": "xoxb[masked]",
+   "entropy": 4.67,
+   "fingerprint": "985dce612de8c8372f9cf916245325600cee35bb8a8cd38f0911c77ba7ad39ea"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "195153e7c0f03391c5f145e93f52c1da4d1a06a6",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "first version",
+   "git.sha": "2548694d1ef65feb5a613bf3202ff1c34fea294d",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "old/slack.py",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 10,
+   "end_column": 65
+  }
+ },
+ {
+  "rule_id": "jwt",
+  "rule_hash": "8fb53be3b54f9f95d174d723cc771a7509aa1584402ad2285e61a086e280947e",
+  "description": "Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+  "confidence": "high",
+  "match": {
+   "full": "eyJh[masked]\"",
+   "value": "eyJh[masked]",
+   "entropy": 5.40,
+   "fingerprint": "6dbedf85b4c39c4f0dde19adb32c151888c9ba905037d3999f887bb4351d1991"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "b3e656366abd4f409435d1cc696b01196f16fe1d",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/session.go",
    "start_line": 3,
    "end_line": 3,
-   "start_column": 2,
-   "end_column": 43
+   "start_column": 21,
+   "end_column": 178
+  }
+ },
+ {
+  "rule_id": "anthropic-api-key",
+  "rule_hash": "a90611809d3199a14e3214bd99c850c86d86b7ce2ce80d537138c3980311bf8f",
+  "description": "Identified an Anthropic API Key, which may compromise AI assistant integrations and expose sensitive data to unauthorized access.",
+  "confidence": "high",
+  "match": {
+   "full": "sk-a[masked]\"",
+   "value": "sk-a[masked]",
+   "entropy": 5.52,
+   "fingerprint": "8d14475f67cff6606098264b1c74a3ea77d3bfd30b76c01af3ab187772c9d910"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "477fc171ba4e78f142fb9fbf176e2ed7f519f882",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/claude.py",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 39,
+   "end_column": 147
+  }
+ },
+ {
+  "rule_id": "github-fine-grained-pat",
+  "rule_hash": "8c3731f0cfdab092a6ecac24d243760c35c88dcde111cffc7014d9efd8b2a102",
+  "description": "Found a GitHub Fine-Grained Personal Access Token, risking unauthorized repository access and code manipulation.",
+  "confidence": "high",
+  "match": {
+   "full": "gith[masked]",
+   "value": "gith[masked]",
+   "entropy": 5.40,
+   "fingerprint": "a7a95bd114f441e4d41831305210296632083feb07f72b833d6ff45b32a88a77"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "4d38e74b1e913bc230d0296d45d95916b5750ace",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "ci/bot.yml",
+   "start_line": 2,
+   "end_line": 2,
+   "start_column": 11,
+   "end_column": 103
+  }
+ },
+ {
+  "rule_id": "huggingface-access-token",
+  "rule_hash": "20eb60809250bc8626b269e04051c848a80575ce74d6dfff1b2d068c838b63cc",
+  "description": "Discovered a Hugging Face Access token, which could lead to unauthorized access to AI models and sensitive data.",
+  "confidence": "high",
+  "match": {
+   "full": "hf_G[masked]\"",
+   "value": "hf_G[masked]",
+   "entropy": 4.51,
+   "fingerprint": "c85769d947e51321bff6885a3cce5246fc72184afde3f16880567041b9ff6346"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "90f68bece4b943636ad81b59a3d1e3543af9c25b",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/hf.py",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 14,
+   "end_column": 51
+  }
+ },
+ {
+  "rule_id": "gitlab-pat",
+  "rule_hash": "4a0d35196a23761a78b17820db08a6c19be9a36591c4a1ec7c5c450aee93c46f",
+  "description": "Identified a GitLab Personal Access Token, risking unauthorized access to GitLab repositories and codebase exposure.",
+  "confidence": "high",
+  "match": {
+   "full": "glpa[masked]",
+   "value": "glpa[masked]",
+   "entropy": 4.29,
+   "fingerprint": "fee68c88f5a3322ef12e1b995b7b75470cad21e4943500733b5d5f48a4c7b56b"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "f32431deae6d756829f73758207d955ef2595a72",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "config/gitlab.toml",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 10,
+   "end_column": 35
+  }
+ },
+ {
+  "rule_id": "generic-credential-uri",
+  "rule_hash": "1874614ad078d64dd654598c337a52a0bc101aea2ed8ba1a169ff2fa528f9259",
+  "description": "Detected a password embedded in a service connection URI, which may expose direct access to the referenced service.",
+  "confidence": "medium",
+  "match": {
+   "full": "post[masked]@db.i[masked]",
+   "value": "CzDl[masked]",
+   "entropy": 3.92,
+   "fingerprint": "f0ebdc691d232cd58b36f03cc329d58a5a3985649d8bad52af4c43179339cd0b",
+   "captures": {
+    "host": "db.internal.example-corp.net",
+    "password": "CzDl[masked]",
+    "scheme": "postgres",
+    "uri": "post[masked]@db.i[masked]",
+    "username": "app"
+   }
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "e0764f2d881996f1a0f799b24845620804e22094",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "config/database.yml",
+   "start_line": 2,
+   "end_line": 2,
+   "start_column": 8,
+   "end_column": 83
+  }
+ },
+ {
+  "rule_id": "sendgrid-api-token",
+  "rule_hash": "7f6c9c264cf1080d51170907b097117131cbc21d84bd31c6d9d6df3e88c82024",
+  "description": "Detected a SendGrid API token, posing a risk of unauthorized email service operations and data exposure.",
+  "confidence": "high",
+  "match": {
+   "full": "SG.F[masked]\"",
+   "value": "SG.F[masked]",
+   "entropy": 5.14,
+   "fingerprint": "571bdc0c5ba069bfb69aac26676915e0fbb158463b069c1d89543679ba41bf3e"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "039b5b214baf8d5efb21d338deb9e61f4954e043",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/mail.rb",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 29,
+   "end_column": 98
+  }
+ },
+ {
+  "rule_id": "gcp-api-key",
+  "rule_hash": "2b89c35c9e18e49b18f180bc522903a17cb1e1366c30480a95321d31cfe8b838",
+  "description": "Uncovered a GCP API key, which could lead to unauthorized access to Google Cloud services and data breaches.",
+  "confidence": "high",
+  "match": {
+   "full": "AIza[masked]\"",
+   "value": "AIza[masked]",
+   "entropy": 4.66,
+   "fingerprint": "5c0921974c083128959b88fcbfc44f5b04030a351fcf2c39ee18fad205812b5c"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "a54cff85d699827dc1ff51ff903e2aae702e34fa",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/maps.html",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 58,
+   "end_column": 97
+  }
+ },
+ {
+  "rule_id": "stripe-access-token",
+  "rule_hash": "1fcd9a8624c86e432b49f8ad45507cde819e4c048b86fbf42811afba0842de4d",
+  "description": "Found a Stripe Access Token, posing a risk to payment processing services and sensitive financial data.",
+  "confidence": "high",
+  "match": {
+   "full": "sk_l[masked]\"",
+   "value": "sk_l[masked]",
+   "entropy": 5.41,
+   "fingerprint": "0a6d631a3c4ce78e11ca667270b2e8e5128d895a2de0367a5ab3ac645fe503ba"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "2ecffdb9941fa4926d4ea4ea842081ac14312ae5",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/payments.py",
+   "start_line": 3,
+   "end_line": 3,
+   "start_column": 19,
+   "end_column": 126
   }
  },
  {
@@ -848,106 +769,6 @@
   }
  },
  {
-  "rule_id": "github-pat",
-  "rule_hash": "f7391ef451e3d3fc18843cdc3b2d12c1a87e70fd3c49caa5f8e9c26fd9c54652",
-  "description": "Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.",
-  "confidence": "high",
-  "match": {
-   "full": "ghp_[masked]",
-   "value": "ghp_[masked]",
-   "entropy": 4.88,
-   "fingerprint": "cb1561295986c6fabdb2500ffc62338a3267950cd45dc5c848e84d071f7424ce"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "d6cd476c91fa642b8aca43d53cc0b3785e27fb5a",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "scripts/release.sh",
-   "start_line": 2,
-   "end_line": 2,
-   "start_column": 21,
-   "end_column": 60
-  }
- },
- {
-  "rule_id": "generic-api-key",
-  "rule_hash": "fa4aef7e304109ea1b15c87945aa8314731ab2a3f63ff2ec966bc66ad7b153ea",
-  "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
-  "confidence": "low",
-  "match": {
-   "full": "secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY`",
-   "value": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
-   "entropy": 4.66,
-   "fingerprint": "78314b11be2e581549ac1c4f616563fad3fdf0c3b71678f6e2299182080e0598"
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "6b9d2bc1269af08bd75a0910f8825a87551973a8",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "docs/aws-example.md",
-   "start_line": 2,
-   "end_line": 2,
-   "start_column": 6,
-   "end_column": 66
-  }
- },
- {
-  "rule_id": "generic-credential-uri",
-  "rule_hash": "1874614ad078d64dd654598c337a52a0bc101aea2ed8ba1a169ff2fa528f9259",
-  "description": "Detected a password embedded in a service connection URI, which may expose direct access to the referenced service.",
-  "confidence": "medium",
-  "match": {
-   "full": "post[masked]@db.i[masked]",
-   "value": "CzDl[masked]",
-   "entropy": 3.92,
-   "fingerprint": "f0ebdc691d232cd58b36f03cc329d58a5a3985649d8bad52af4c43179339cd0b",
-   "captures": {
-    "host": "db.internal.example-corp.net",
-    "password": "CzDl[masked]",
-    "scheme": "postgres",
-    "uri": "post[masked]@db.i[masked]",
-    "username": "app"
-   }
-  },
-  "attributes": {
-   "git.author_email": "dev@example.com",
-   "git.author_name": "Dev",
-   "git.blob_sha": "e0764f2d881996f1a0f799b24845620804e22094",
-   "git.committer_date": "2026-12-01T10:00:00Z",
-   "git.committer_email": "dev@example.com",
-   "git.committer_name": "Dev",
-   "git.date": "2026-12-01T10:00:00Z",
-   "git.message": "tidy up",
-   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
-   "resource": "git.patch_content"
-  },
-  "location": {
-   "path": "config/database.yml",
-   "start_line": 2,
-   "end_line": 2,
-   "start_column": 8,
-   "end_column": 83
-  }
- },
- {
   "rule_id": "aws-access-token",
   "rule_hash": "4f4c3eb08d87411a022f3d856faf2df62583f3a6ce9be803e592fa5e62a9c250",
   "description": "Identified an AWS access key ID paired with a secret access key, which together can provide full access to AWS services.",
@@ -1039,6 +860,185 @@
    "start_column": 14,
    "end_column": 56
   }
+ },
+ {
+  "rule_id": "github-pat",
+  "rule_hash": "f7391ef451e3d3fc18843cdc3b2d12c1a87e70fd3c49caa5f8e9c26fd9c54652",
+  "description": "Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.",
+  "confidence": "high",
+  "match": {
+   "full": "ghp_[masked]",
+   "value": "ghp_[masked]",
+   "entropy": 4.88,
+   "fingerprint": "cb1561295986c6fabdb2500ffc62338a3267950cd45dc5c848e84d071f7424ce"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "d6cd476c91fa642b8aca43d53cc0b3785e27fb5a",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "scripts/release.sh",
+   "start_line": 2,
+   "end_line": 2,
+   "start_column": 21,
+   "end_column": 60
+  }
+ },
+ {
+  "rule_id": "generic-api-key",
+  "rule_hash": "fa4aef7e304109ea1b15c87945aa8314731ab2a3f63ff2ec966bc66ad7b153ea",
+  "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "confidence": "low",
+  "match": {
+   "full": "API_SECRET = \"3b9b[masked]\"",
+   "value": "3b9b[masked]",
+   "entropy": 3.66,
+   "fingerprint": "fb49c14e0fb03337b6ebc323f75673e57258428232137c62b36e83f35fe9b762"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "bb74a933a914a5747f99ec04873a2c64d798469b",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/generic.py",
+   "start_line": 1,
+   "end_line": 1,
+   "start_column": 1,
+   "end_column": 55
+  }
+ },
+ {
+  "rule_id": "generic-api-key",
+  "rule_hash": "fa4aef7e304109ea1b15c87945aa8314731ab2a3f63ff2ec966bc66ad7b153ea",
+  "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "confidence": "low",
+  "match": {
+   "full": "secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY`",
+   "value": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+   "entropy": 4.66,
+   "fingerprint": "78314b11be2e581549ac1c4f616563fad3fdf0c3b71678f6e2299182080e0598"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "6b9d2bc1269af08bd75a0910f8825a87551973a8",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "docs/aws-example.md",
+   "start_line": 2,
+   "end_line": 2,
+   "start_column": 6,
+   "end_column": 66
+  }
+ },
+ {
+  "rule_id": "generic-api-key",
+  "rule_hash": "fa4aef7e304109ea1b15c87945aa8314731ab2a3f63ff2ec966bc66ad7b153ea",
+  "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "confidence": "low",
+  "match": {
+   "full": "token = \"29fe[masked]\"",
+   "value": "29fe[masked]",
+   "entropy": 3.55,
+   "fingerprint": "1c1614da858b904dd736d0ca5a96a04ac72502e0d5ee97f1f60504b6a99d389d"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "84e230ad38a73b8ff7e55357898b61fc7c61d42b",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "app/twilio.php",
+   "start_line": 3,
+   "end_line": 3,
+   "start_column": 2,
+   "end_column": 43
+  }
+ },
+ {
+  "rule_id": "aws-access-token",
+  "rule_hash": "4f4c3eb08d87411a022f3d856faf2df62583f3a6ce9be803e592fa5e62a9c250",
+  "description": "Identified an AWS access key ID paired with a secret access key, which together can provide full access to AWS services.",
+  "confidence": "high",
+  "match": {
+   "full": "AKIA[masked]",
+   "value": "AKIA[masked]",
+   "entropy": 3.78,
+   "fingerprint": "39f323ed778cc1b015d20e7450de9a5bcdf22b4e08097bc2f9ad29dab3879b53"
+  },
+  "attributes": {
+   "git.author_email": "dev@example.com",
+   "git.author_name": "Dev",
+   "git.blob_sha": "5e836a3df97ef33f0de7d6d071baf82a1a990b0d",
+   "git.committer_date": "2026-12-01T10:00:00Z",
+   "git.committer_email": "dev@example.com",
+   "git.committer_name": "Dev",
+   "git.date": "2026-12-01T10:00:00Z",
+   "git.message": "tidy up",
+   "git.sha": "450c31121150f2306ab43b7c53f8c80e68e55d20",
+   "resource": "git.patch_content"
+  },
+  "location": {
+   "path": "deploy/credentials.ini",
+   "start_line": 2,
+   "end_line": 2,
+   "start_column": 21,
+   "end_column": 40
+  },
+  "component_sets": [
+   {
+    "components": [
+     {
+      "rule_hash": "bfbfecbea97397b27b803bdf056423f6a03ffeaa72fb4c2b917b0508c8886ba8",
+      "rule_id": "aws-secret-access-key",
+      "optional": true,
+      "match": {
+       "full": "secret_access_key = 9wu9[masked]",
+       "value": "9wu9[masked]",
+       "entropy": 4.75,
+       "fingerprint": "d754b76479e934b9cd907ad1e3770e712f481f5fe9150aee50666f0dbe7e9f68"
+      },
+      "location": {
+       "path": "deploy/credentials.ini",
+       "start_line": 3,
+       "end_line": 3,
+       "start_column": 5,
+       "end_column": 64
+      }
+     }
+    ]
+   }
+  ]
  },
  {
   "rule_id": "pypi-[masked]",
@@ -1136,8 +1136,8 @@
     "/scratch/repo"
    ]
   },
-  "started": "2026-12-28T10:43:36.764434243Z",
-  "finished": "2026-12-28T10:43:37.303184355Z",
+  "started": "2026-12-28T10:51:43.810654579Z",
+  "finished": "2026-12-28T10:51:44.234912714Z",
   "betterleaks_version": "2.0.3",
   "config_hash": "ffcfc54b042bbad8dd2e9022697c6432825590d72229a76c4c337235cd3c7b9e",
   "bytes_scanned": 10791,

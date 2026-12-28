@@ -5,7 +5,7 @@
  "sentence": "Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.",
  "order": 10,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
  "inputs": "One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.",
  "limits": [
   "One small project with no framework. Tools that know many frameworks can't show that here.",
@@ -49,7 +49,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. Others matched it, and it was the quickest at 0.21 s per file"
+   "because": "full marks on every check. Knip did as well but took longer than its 0.21 s per file"
   },
   {
    "id": "exports",
@@ -60,7 +60,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. Others matched it, and it was the quickest at 0.21 s per file"
+   "because": "full marks on every check. Knip did as well but took longer than its 0.21 s per file"
   },
   {
    "id": "packages",
@@ -71,7 +71,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. Others matched it, and it was the quickest at 0.21 s per file"
+   "because": "full marks on every check. Knip did as well but took longer than its 0.21 s per file"
   }
  ],
  "most_starred": {

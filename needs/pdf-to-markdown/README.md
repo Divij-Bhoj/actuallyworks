@@ -2,11 +2,11 @@
 
 Turn a PDF into Markdown that keeps the text in order, the tables as tables and the headings as headings.
 
-- **For Markdown with tables and headings: [docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, LiteParse, got 75% on footnotes and page breaks.
-- **For plain text in the right order: [docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, markitdown, got 75% on footnotes and page breaks.
-- **For scanned pages: [marker](https://github.com/datalab-to/marker).** 100% scanned sentences. Others matched it, and it was the quickest at 6.15 s per file.
+- **For Markdown with tables and headings: [docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, LiteParse, got 75% on footnotes and page breaks, against 87.5%.
+- **For plain text in the right order: [docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, markitdown, got 75% on footnotes and page breaks, against 87.5%.
+- **For scanned pages: [marker](https://github.com/datalab-to/marker).** 100% scanned sentences. 2 others did as well but took longer than its 6.15 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
 
 ## Scores
 

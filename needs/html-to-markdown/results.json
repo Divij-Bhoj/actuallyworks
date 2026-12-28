@@ -5,7 +5,7 @@
  "sentence": "Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.",
  "order": 4,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277209727",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
  "inputs": "Five small HTML pages - a how-to guide, release notes, a table with no header row, text full of characters Markdown treats as formatting, and untidy HTML exported from an editor.",
  "limits": [
   "Five hand-written pages, not a sample of the live web.",
@@ -62,7 +62,7 @@
    ],
    "winner": "pandoc",
    "tied": [],
-   "because": "full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters"
+   "because": "full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters, against 100%"
   },
   {
    "id": "tables",
@@ -70,12 +70,12 @@
    "most": "tables",
    "winner": "pandoc",
    "tied": [],
-   "because": "100% table rows. Others matched it, and it was the quickest at 0.02 s per file"
+   "because": "100% table rows. 2 others did as well but took longer than its 0.02 s per file"
   }
  ],
  "most_starred": {
   "tool": "markitdown",
-  "stars": 204968,
+  "stars": 204972,
   "won": false,
   "tied": false,
   "slower": false,
@@ -87,7 +87,7 @@
    "name": "markitdown",
    "repo": "microsoft/markitdown",
    "version": "0.1.10",
-   "stars": 204968,
+   "stars": 204972,
    "about": "",
    "install": "pip install markitdown",
    "command": "markitdown \"$IN\" -o \"$OUT\"",

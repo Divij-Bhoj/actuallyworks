@@ -2,12 +2,12 @@
  "need": "leaked-secrets",
  "tool": "trufflehog",
  "version": "3.101.0",
- "inputs_hash": "7e173b1f65933715",
+ "inputs_hash": "1131acac4e099314",
  "tool_hash": "65f93694beeadf3d",
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 8.44,
+   "seconds": 9.261,
    "exit": 0
   }
  },

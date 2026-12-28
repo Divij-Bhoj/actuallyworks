@@ -5,7 +5,7 @@
  "sentence": "Find the keys, tokens and passwords committed to a git repo, including deleted ones, without crying wolf.",
  "order": 9,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
  "inputs": "One small git repo with 24 fake keys in its files, 6 more that were deleted but are still in the history, and 24 harmless files that look a little like secrets (checksums, public keys, documentation examples).",
  "limits": [
   "The keys are fake and random. Several tools can check with the service whether a key works; with the network off, that is not tested.",
@@ -92,10 +92,10 @@
      "of": 24
     }
    },
-   "seconds": 0.42,
+   "seconds": 0.34,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
-   "inputs_hash": "7e173b1f65933715",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+   "inputs_hash": "1131acac4e099314",
    "tool_hash": "0266a485b84366a0",
    "check_hash": "c87c99368ec5db7c",
    "too_big": [],
@@ -137,10 +137,10 @@
      "of": 24
     }
    },
-   "seconds": 8.44,
+   "seconds": 9.26,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
-   "inputs_hash": "7e173b1f65933715",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+   "inputs_hash": "1131acac4e099314",
    "tool_hash": "65f93694beeadf3d",
    "check_hash": "c87c99368ec5db7c",
    "too_big": [],
@@ -188,10 +188,10 @@
      "of": 24
     }
    },
-   "seconds": 0.55,
+   "seconds": 0.43,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
-   "inputs_hash": "7e173b1f65933715",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+   "inputs_hash": "1131acac4e099314",
    "tool_hash": "3457daa931fc7d6f",
    "check_hash": "c87c99368ec5db7c",
    "too_big": [],
@@ -232,10 +232,10 @@
      "of": 24
     }
    },
-   "seconds": 0.22,
+   "seconds": 0.38,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
-   "inputs_hash": "7e173b1f65933715",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+   "inputs_hash": "1131acac4e099314",
    "tool_hash": "adf13baacea88e5d",
    "check_hash": "c87c99368ec5db7c",
    "too_big": [],
@@ -289,10 +289,10 @@
      "of": 24
     }
    },
-   "seconds": 5.67,
+   "seconds": 5.79,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
-   "inputs_hash": "7e173b1f65933715",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+   "inputs_hash": "1131acac4e099314",
    "tool_hash": "6397fb7f9c112f5c",
    "check_hash": "c87c99368ec5db7c",
    "too_big": [],
@@ -333,10 +333,10 @@
      "of": 24
     }
    },
-   "seconds": 0.15,
+   "seconds": 0.17,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
-   "inputs_hash": "7e173b1f65933715",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+   "inputs_hash": "1131acac4e099314",
    "tool_hash": "305c380e0b738270",
    "check_hash": "c87c99368ec5db7c",
    "too_big": [],
@@ -385,10 +385,10 @@
      "of": 24
     }
    },
-   "seconds": 0.08,
+   "seconds": 0.07,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439",
-   "inputs_hash": "7e173b1f65933715",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960",
+   "inputs_hash": "1131acac4e099314",
    "tool_hash": "5dafa6196738fec2",
    "check_hash": "c87c99368ec5db7c",
    "too_big": [],

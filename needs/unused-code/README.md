@@ -2,11 +2,11 @@
 
 Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.
 
-- **For files, exports and packages together: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Others matched it, and it was the quickest at 0.21 s per file.
-- **For unused exports: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Others matched it, and it was the quickest at 0.21 s per file.
-- **For unused packages: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Others matched it, and it was the quickest at 0.21 s per file.
+- **For files, exports and packages together: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Knip did as well but took longer than its 0.21 s per file.
+- **For unused exports: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Knip did as well but took longer than its 0.21 s per file.
+- **For unused packages: [Fallow](https://github.com/fallow-rs/fallow).** Full marks on every check. Knip did as well but took longer than its 0.21 s per file.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/unused-code/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/unused-code/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
 
 ## Scores
 

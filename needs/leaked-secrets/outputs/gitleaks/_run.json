@@ -2,12 +2,12 @@
  "need": "leaked-secrets",
  "tool": "gitleaks",
  "version": "8.30.1",
- "inputs_hash": "7e173b1f65933715",
+ "inputs_hash": "1131acac4e099314",
  "tool_hash": "0266a485b84366a0",
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 0.424,
+   "seconds": 0.342,
    "exit": 0
   }
  },

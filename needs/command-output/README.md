@@ -5,7 +5,7 @@ Cut the tokens in test, build and log output before a coding agent reads it, wit
 - **For saving tokens while keeping at least 38 of 40 facts: [headroom](https://github.com/headroomlabs-ai/headroom).** 31.9% tokens saved. The next best, tokenfold, got 9.8%.
 - **For keeping the most facts: [LeanCTX](https://github.com/yvgude/lean-ctx).** 100% planted facts kept. The next best, headroom, got 95%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/command-output/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277636872).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/command-output/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279450960).
 
 ## Scores
 
@@ -54,6 +54,7 @@ gcc -o player main.o mod_audio.o mod_video.o mod_input.o mod_net.o mod_store.o m
 
 - **headroom:** Used as a library, with the output passed in as a tool message, as its quick start shows.
 - **LeanCTX:** It refuses commands that aren't on its list. docker had to be allowed first, with the command its own message gives.
+- **logstrip:** Made for logs only, as its README says. The git diff in this test isn't its job, and it returned nothing for it.
 
 ## What went in
 
