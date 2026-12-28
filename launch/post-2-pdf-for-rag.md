@@ -25,7 +25,7 @@ I made seven short PDFs with known text: a two-column article, a ruled invoice, 
 
 - docling lost the least overall, but takes 12.9 seconds a file, model loading included.
 - LiteParse comes close in 0.14 seconds. Its weak spot is scans (3 of 8 sentences).
-- markitdown, the most-starred at 205k, keeps the words in order but got 0 of 13 table rows fully right. It put quantity and price in one cell.
+- MarkItDown, the most-starred at 205k, keeps the words in order but got 0 of 13 table rows fully right. It put quantity and price in one cell.
 - For plain text, pypdfium2 takes 0.05 seconds and had the order and the Hindi right.
 
 Seven short files is a small sample, so try the top two on your own documents. Outputs side by side: https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/

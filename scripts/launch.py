@@ -56,9 +56,9 @@ How it works:
 
 {fair}
 
-What it can't tell you: the samples are small (five to twenty files per test), mostly English, and on two processor cores with no graphics card. A win means "did best on these files".
+What it can't tell you: the samples are small (five to twenty files in most tests, one small project in the two about code), mostly English, and on two processor cores with no graphics card. A win means "did best on these files".
 
-Several first results were wrong, and it was my fault each time: a reused temp folder, a checker that disliked curly quotes, a stand-in package that made Knip look bad when Knip was right. Reading the raw outputs is how I found them. Each one is written up on its test's page, and everything was run again.
+Several first results were wrong, and it was my fault each time: a reused temp folder, a checker that disliked curly quotes, another that counted "cesium" as misheard because the reference said "caesium", a stand-in package that made Knip look bad when Knip was right. Reading the raw outputs is how I found them. Each one is written up on its test's page, and everything was run again.
 
 Every raw output and log is linked, and one command repeats a test: `python3 run.py pdf-to-markdown`. If your tool was run the wrong way, tell me and I'll fix it.
 
@@ -122,7 +122,7 @@ Seven short files is a small sample, so try the top two on your own documents. O
 
 **Where it fits:** r/rust. Tell the author of {w['name']} first, and check the rules.
 
-**Title:** A Rust crate with {star(n, w['id'])} stars matched the best Word-to-PDF converter I tested
+**Title:** A Rust crate with {star(n, w['id'])} stars did Word to PDF as well as docx4j, and much faster
 
 I tested eight ways to turn a .docx into a PDF without Word or LibreOffice on the machine. The six files have merged cells, two columns, a page that turns landscape, headers and Arabic text. The reference is LibreOffice's own output.
 
@@ -132,7 +132,7 @@ I tested eight ways to turn a .docx into a PDF without Word or LibreOffice on th
 
 {w['name']} ({star(n, w['id'])} stars) and {m['name']} ({star(n, m['id'])} stars) are level on quality. {w['name']} takes {w['seconds']:g} seconds a file and {m['name']} {m['seconds']:g}, though part of that is Java starting up, so a long-running server would narrow the gap.
 
-Two cautions. LibreOffice's rendering is the reference, not Word's. And the likeness score is strict: dxpdf's pages look right to me but sit a few millimetres higher, and that costs it a lot.
+Two cautions. LibreOffice's rendering is the reference, not Word's. And the likeness score is strict: dxpdf's pages look right to me, but several sit a few millimetres higher, and that costs it a lot.
 
 Pages side by side: {SITE}/{n}/
 """)
@@ -178,7 +178,7 @@ def answers():
 # Straight answers to likely criticism
 
 **"The samples are tiny."**
-Yes: five to twenty files per test. That is enough to show that a tool drops a price column. It isn't enough to rank two tools a few points apart, so scores within two points count as level. Every page says how many files there were. More files are welcome, as long as the right answers are known.
+Yes: five to twenty files in most tests, and one small project in the two about code. That is enough to show that a tool drops a price column. It isn't enough to rank two tools a few points apart, so scores within two points count as level. Every page says how many files there were. More files are welcome, as long as the right answers are known.
 
 **"You only used the defaults."**
 On purpose. Defaults are what most people get. If a tool does better with other settings, its maintainers can send them and both results are shown. Tuned runs can't win, because then the test would be about who tunes hardest.

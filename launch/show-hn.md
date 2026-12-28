@@ -1,12 +1,12 @@
 # Show HN
 
-**Title:** Show HN: The most-starred tool won 1 of 8 tests I ran
+**Title:** Show HN: The most-starred tool won 2 of 9 tests I ran
 
 **Link:** https://divij-bhoj.github.io/actuallyworks/
 
 **First comment:**
 
-I kept choosing libraries by star count and then finding out what they got wrong. So I took 8 everyday jobs, such as PDF to Markdown, reading a receipt and finding leaked keys, and ran at least five open-source tools on the same files for each.
+I kept choosing libraries by star count and then finding out what they got wrong. So I took 9 everyday jobs, such as PDF to Markdown, reading a receipt and finding leaked keys, and ran at least five open-source tools on the same files for each.
 
 How it works:
 
@@ -17,9 +17,9 @@ How it works:
 
 In 3 of the others the most-starred tool (docx4j, PaddleOCR, Knip) scored as well as the winner and lost only on speed. So stars aren't useless. They just don't tell you which tool to install.
 
-What it can't tell you: the samples are small (five to twenty files per test), mostly English, and on two processor cores with no graphics card. A win means "did best on these files".
+What it can't tell you: the samples are small (five to twenty files in most tests, one small project in the two about code), mostly English, and on two processor cores with no graphics card. A win means "did best on these files".
 
-Several first results were wrong, and it was my fault each time: a reused temp folder, a checker that disliked curly quotes, a stand-in package that made Knip look bad when Knip was right. Reading the raw outputs is how I found them. Each one is written up on its test's page, and everything was run again.
+Several first results were wrong, and it was my fault each time: a reused temp folder, a checker that disliked curly quotes, another that counted "cesium" as misheard because the reference said "caesium", a stand-in package that made Knip look bad when Knip was right. Reading the raw outputs is how I found them. Each one is written up on its test's page, and everything was run again.
 
 Every raw output and log is linked, and one command repeats a test: `python3 run.py pdf-to-markdown`. If your tool was run the wrong way, tell me and I'll fix it.
 

@@ -2,7 +2,7 @@
 
 **Where it fits:** r/rust. Tell the author of docxide-pdf first, and check the rules.
 
-**Title:** A Rust crate with 36 stars matched the best Word-to-PDF converter I tested
+**Title:** A Rust crate with 36 stars did Word to PDF as well as docx4j, and much faster
 
 I tested eight ways to turn a .docx into a PDF without Word or LibreOffice on the machine. The six files have merged cells, two columns, a page that turns landscape, headers and Arabic text. The reference is LibreOffice's own output.
 
@@ -17,8 +17,8 @@ I tested eight ways to turn a .docx into a PDF without Word or LibreOffice on th
 | Ream | 46/46 | 49/49 | 5/6 | 39.9% | 0.07 |
 | XDocReport | 46/46 | 49/49 | 5/6 | 38.7% | 1.1 |
 
-docxide-pdf (36 stars) and docx4j (2,389 stars) are level on quality. docxide-pdf takes 0.02 seconds a file and docx4j 4.02, though most of that is Java starting up, so a long-running server would narrow the gap.
+docxide-pdf (36 stars) and docx4j (2,389 stars) are level on quality. docxide-pdf takes 0.02 seconds a file and docx4j 4.02, though part of that is Java starting up, so a long-running server would narrow the gap.
 
-Two cautions. LibreOffice's rendering is the reference, not Word's. And the likeness score is strict: dxpdf's pages look right to me but sit a few millimetres higher, and that costs it a lot.
+Two cautions. LibreOffice's rendering is the reference, not Word's. And the likeness score is strict: dxpdf's pages look right to me, but several sit a few millimetres higher, and that costs it a lot.
 
 Pages side by side: https://divij-bhoj.github.io/actuallyworks/word-to-pdf/

@@ -10,6 +10,8 @@ actuallyworks runs open-source tools on the same files and publishes the results
 
 How we ran it: `($CMD 2>&1 || true) | logstrip > "$OUT"`
 
+Note: Made for logs only, as its README says. The git diff in this test isn't its job, and it returned nothing for it.
+
 To repeat it: `python3 run.py command-output logstrip`
 
 Outputs: https://divij-bhoj.github.io/actuallyworks/command-output/

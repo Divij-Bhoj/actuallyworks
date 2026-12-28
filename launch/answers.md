@@ -1,7 +1,7 @@
 # Straight answers to likely criticism
 
 **"The samples are tiny."**
-Yes: five to twenty files per test. That is enough to show that a tool drops a price column. It isn't enough to rank two tools a few points apart, so scores within two points count as level. Every page says how many files there were. More files are welcome, as long as the right answers are known.
+Yes: five to twenty files in most tests, and one small project in the two about code. That is enough to show that a tool drops a price column. It isn't enough to rank two tools a few points apart, so scores within two points count as level. Every page says how many files there were. More files are welcome, as long as the right answers are known.
 
 **"You only used the defaults."**
 On purpose. Defaults are what most people get. If a tool does better with other settings, its maintainers can send them and both results are shown. Tuned runs can't win, because then the test would be about who tunes hardest.
@@ -10,7 +10,7 @@ On purpose. Defaults are what most people get. If a tool does better with other 
 Each page shows the exact version and date. A weekly job looks for new releases and runs them once they are three days old. If a result is out of date, open an issue.
 
 **"Speed includes start-up. That's unfair to Java and Python."**
-It is what one conversion costs from a cold start, and it is measured the same way for everyone. A long-running server would look different, and the method page says so. Speed only decides between tools whose scores are level, and it did decide 3 of the 8 main picks.
+It is what one conversion costs from a cold start, and it is measured the same way for everyone. A long-running server would look different, and the method page says so. Speed only decides between tools whose scores are level, and it did decide 3 of the 9 main picks.
 
 **"The headline is misleading. Some most-starred tools were just as good."**
 In 3 more it matched the winner's scores but took longer. That sentence stands right beside the headline everywhere it appears.
@@ -25,7 +25,7 @@ The files, the checks and the ranking rule were committed before the tools ran. 
 Then it hasn't been tested, which isn't the same as failing. Adding it takes five lines, and the score is posted on your pull request.
 
 **"Who pays for this?"**
-Nobody. No sponsors, affiliate links or paid places. The 64 runs behind it used free GitHub Actions minutes.
+Nobody. No sponsors, affiliate links or paid places. The 70 runs behind it used free GitHub Actions minutes.
 
 **"Was this made with AI?"**
 Yes, much of the code was written with an AI coding agent. No AI scores anything, though. The scoring is ordinary scripts you can read, and one command repeats any test.
