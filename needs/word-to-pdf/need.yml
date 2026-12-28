@@ -1,0 +1,86 @@
+title: Word to PDF without Word or LibreOffice
+short: convert Word files to PDF without an office suite
+sentence: Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.
+order: 3
+search: [word, docx, pdf, convert, office, document, libreoffice]
+make_apt: [libreoffice-writer, fonts-dejavu, fonts-liberation]
+inputs_about: Six Word files - a letter, an invoice with merged cells, a report with lists and page numbers, a two-column brochure with a picture, a timetable that turns landscape and runs over a page, and a page in four alphabets.
+limits:
+  - LibreOffice's rendering is the reference. It is not the truth, and Word may lay the same file out differently. A tool that copies Word more closely than LibreOffice does can lose points here.
+  - The files were written by a program (python-docx), so they are tidier than files people have edited for years.
+  - Every tool had the same fonts installed as the reference (Liberation and DejaVu).
+cases: ["*.docx"]
+output: pdf
+apt: [fonts-liberation, fonts-dejavu, fontconfig]
+measures:
+  - {id: text, label: Text present, about: "Headings, sentences and words in other alphabets that made it into the PDF"}
+  - {id: rows, label: Table rows intact, about: "All cells of a row on one line, in order"}
+  - {id: pages, label: Files with the right page count, about: "Same number of pages as the reference"}
+  - {id: look, label: Looks like the reference, about: "Picture similarity to LibreOffice's pages, ignoring blank areas", unit: "%"}
+jobs:
+  - {id: faithful, label: the closest match to an office suite, weakest: [text, rows, pages, look]}
+tools:
+  - id: docx4j
+    repo: plutext/docx4j
+    from: maven:org.docx4j:docx4j-export-fo
+    version: 17.3.9
+    install_hint: "Maven: org.docx4j:docx4j-export-fo and docx4j-JAXB-ReferenceImpl"
+    note: Uses its free built-in route (XSL-FO), not the paid or cloud converters its site also describes.
+    setup: cd /adapter && mvn -q -B package dependency:copy-dependencies -DoutputDirectory=target/lib && ls target/lib > /installed.txt
+    run: java -cp "/adapter/target/classes:/adapter/target/lib/*" Convert "$IN" "$OUT"
+  - id: xdocreport
+    name: XDocReport
+    repo: opensagres/xdocreport
+    from: maven:fr.opensagres.xdocreport:fr.opensagres.poi.xwpf.converter.pdf
+    version: 2.2.0
+    install_hint: "Maven: fr.opensagres.xdocreport:fr.opensagres.poi.xwpf.converter.pdf"
+    setup: cd /adapter && mvn -q -B package dependency:copy-dependencies -DoutputDirectory=target/lib && ls target/lib > /installed.txt
+    run: java -cp "/adapter/target/classes:/adapter/target/lib/*" Convert "$IN" "$OUT"
+  - id: office2pdf
+    repo: developer0hye/office2pdf
+    from: github:office2pdf-v{version}-x86_64-unknown-linux-musl.tar.gz
+    version: 0.12.1
+    install_hint: cargo install office2pdf-cli
+    run: office2pdf "$IN" -o "$OUT"
+  - id: dxpdf
+    repo: nerdy-pro/dxpdf
+    from: pypi:dxpdf
+    version: 0.8.1
+    apt: [libfontconfig1, libfreetype6]
+    py: |
+      import dxpdf; dxpdf.convert_file(IN, OUT)
+  - id: docxide-pdf
+    repo: sverrejb/docxide-pdf
+    from: crates:docxide-pdf
+    version: 0.23.4
+    run: docxide-pdf "$IN" "$OUT"
+  - id: topdf
+    repo: itsgiahung/topdf
+    from: github:topdf-linux-amd64
+    version: 0.2.2
+    install_hint: go install github.com/itsgiahung/topdf/cmd/topdf@latest
+    note: Its Word engine is docxide-pdf, packaged inside a Go program.
+    run: topdf "$IN" "$OUT"
+  - id: ream
+    name: Ream
+    repo: tanlei888/ream
+    from: github:ream-linux-x86_64.tar.gz
+    version: 0.2.0
+    install_hint: cargo install ream-cli
+    run: ream "$IN" "$OUT"
+  - id: reamkit
+    name: ReamKit
+    repo: alex-krassavin/reamkit
+    from: npm:reamkit
+    version: 1.40.1
+    note: By default it downloads fonts while converting. The network is off here, so it was given the installed Liberation Sans, as its docs describe.
+    js: |
+      import fs from "node:fs"; import { Ream } from "reamkit";
+      const f = (n) => new Uint8Array(fs.readFileSync(`/usr/share/fonts/truetype/liberation/LiberationSans-${n}.ttf`));
+      const fonts = {regular: f("Regular"), bold: f("Bold"), italic: f("Italic"), boldItalic: f("BoldItalic")};
+      fs.writeFileSync(OUT, await Ream.parse(new Uint8Array(fs.readFileSync(IN))).convert("pdf", {fonts}));
+not_tested:
+  - {name: Pandoc, repo: jgm/pandoc, why: "Needs a second program (LaTeX, Typst or a browser) to make the PDF, and keeps the content rather than the layout."}
+  - {name: Gotenberg, repo: gotenberg/gotenberg, why: "Runs LibreOffice inside, which this need rules out."}
+  - {name: docx2pdf, repo: AlJohri/docx2pdf, why: "Drives Microsoft Word, which this need rules out."}
+  - {name: DocxToPdfConverter, repo: shiro-null/DocxToPdfConverter, why: "Only offers a rolling beta download, so the version can't be pinned."}
