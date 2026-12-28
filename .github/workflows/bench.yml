@@ -67,7 +67,9 @@ jobs:
       - name: Score every output
         env: {GITHUB_TOKEN: "${{ github.token }}", NEEDS: "${{ needs.inputs.outputs.needs }}", AW_FLAGS: "--partial${{ inputs.hold && ' --hold' || '' }}"}
         shell: bash   # so that a crash isn't hidden by the pipe
-        run: python runner/score.py $NEEDS | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          python runner/score.py $NEEDS | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "$NEEDS" > needs/scored.txt
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: results
@@ -76,4 +78,5 @@ jobs:
             needs/*/outputs/
             needs/*/inputs/
             needs/held.json
+            needs/scored.txt
           retention-days: 90

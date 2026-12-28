@@ -23,8 +23,11 @@ def table(r):
 
 def main(folder, run):
     run = run if re.fullmatch(r"https://github\.com/[\w./-]+", run) else ""
-    parts = []
-    for p in sorted(pathlib.Path(folder).glob("*/results.json")) if pathlib.Path(folder).is_dir() else []:
+    parts, scored = [], pathlib.Path(folder) / "scored.txt"
+    ran = scored.read_text(encoding="utf-8").split() if scored.is_file() else []
+    for p in sorted(pathlib.Path(folder).glob("*/results.json")):
+        if p.parent.name not in ran:
+            continue
         try:
             parts.append(table(json.loads(p.read_text(encoding="utf-8"))))
         except (KeyError, TypeError, ValueError):
