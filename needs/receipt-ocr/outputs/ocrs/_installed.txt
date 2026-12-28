@@ -1,0 +1,3 @@
+    Finished `release` profile [optimized] target(s) in 2m 28s
+  Installing /usr/local/bin/ocrs
+   Installed package `ocrs-cli v0.14.0` (executable `ocrs`)

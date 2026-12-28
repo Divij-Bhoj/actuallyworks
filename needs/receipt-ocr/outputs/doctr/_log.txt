@@ -1,0 +1,133 @@
+$ docker build  (87s, exit 0)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 860B done
+#1 DONE 0.0s
+
+#2 [auth] library/python:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#3 DONE 0.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 44.91kB done
+#5 DONE 0.0s
+
+#6 [ 1/10] FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done
+#6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 10.49MB / 29.93MB 0.1s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
+#6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
+#6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.0s done
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.6s done
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
+#6 DONE 2.3s
+
+#7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl libgl1 libglib2.0-0 libpango-1.0-0 libpangoft2-1.0-0 >/dev/null
+#7 3.161 debconf: unable to initialize frontend: Dialog
+#7 3.161 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 3.161 debconf: falling back to frontend: Readline
+#7 3.161 debconf: unable to initialize frontend: Readline
+#7 3.162 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 77.)
+#7 3.162 debconf: falling back to frontend: Teletype
+#7 3.167 debconf: unable to initialize frontend: Teletype
+#7 3.167 debconf: (This frontend requires a controlling tty.)
+#7 3.167 debconf: falling back to frontend: Noninteractive
+#7 DONE 11.9s
+
+#8 [ 3/10] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [ 4/10] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [ 5/10] RUN pip install -q --extra-index-url https://download.pytorch.org/whl/cpu 'python-doctr==1.2.0'
+#10 DONE 45.9s
+
+#11 [ 6/10] RUN pip freeze > /installed.txt
+#11 DONE 0.5s
+
+#12 [ 7/10] COPY setup.sh /setup.sh
+#12 DONE 0.0s
+
+#13 [ 8/10] COPY harness/ /harness/
+#13 DONE 0.0s
+
+#14 [ 9/10] COPY warm/ /warm/
+#14 DONE 0.0s
+
+#15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/receipt1-print.jpg OUT=/tmp/w/out.txt CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
+#15 13.49 Downloading https://doctr-static.mindee.com/models?id=v0.8.1/fast_base-688a8b34.pt&src=0 to /root/.cache/doctr/models/fast_base-688a8b34.pt
+#15 13.49 
+  0%|          | 0/65814772 [00:00<?, ?it/s]
+ 30%|██▉       | 19523584/65814772 [00:00<00:00, 195226717.05it/s]
+ 61%|██████    | 40172544/65814772 [00:00<00:00, 201824755.62it/s]
+ 93%|█████████▎| 61302784/65814772 [00:00<00:00, 206147239.41it/s]
+65815552it [00:00, 206038076.51it/s]                              
+#15 13.49 Downloading https://doctr-static.mindee.com/models?id=v0.12.0/crnn_vgg16_bn-0417f351.pt&src=0 to /root/.cache/doctr/models/crnn_vgg16_bn-0417f351.pt
+#15 13.49 
+  0%|          | 0/63303144 [00:00<?, ?it/s]
+ 30%|██▉       | 18859008/63303144 [00:00<00:00, 188588461.33it/s]
+ 61%|██████    | 38499328/63303144 [00:00<00:00, 193183291.11it/s]
+ 94%|█████████▍| 59636736/63303144 [00:00<00:00, 201488294.97it/s]
+63303680it [00:00, 200560539.63it/s]                              
+#15 DONE 13.5s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 12.1s done
+#16 writing image sha256:75dc6e6398805c0ab3b4aee499806228bb2f1c970edf077990b3fc91fbdfd11b done
+#16 naming to docker.io/library/aw-receipt-ocr-doctr done
+#16 DONE 12.1s
+
+$ docker run --network none  (exit 0)
+
+--- receipt1-photo
+
+--- receipt1-print
+
+--- receipt2-photo
+
+--- receipt2-print
+
+--- receipt3-photo
+
+--- receipt3-print
+
+--- receipt4-photo
+
+--- receipt4-print
+
+--- receipt5-photo
+
+--- receipt5-print
+
+--- receipt6-photo
+
+--- receipt6-print
+
+--- receipt7-photo
+
+--- receipt7-print
+
+--- receipt8-photo
+
+--- receipt8-print

@@ -1,0 +1,290 @@
+{
+ "receipt1": {
+  "items": [
+   [
+    "Paper Towels",
+    "46.44"
+   ],
+   [
+    "Paint Brush",
+    "35.30"
+   ],
+   [
+    "Plasters",
+    "47.75"
+   ],
+   [
+    "Almond Croissant",
+    "45.72"
+   ],
+   [
+    "Olive Oil 500ml",
+    "41.06"
+   ],
+   [
+    "AA Batteries",
+    "48.89"
+   ]
+  ],
+  "total": "265.16"
+ },
+ "receipt2": {
+  "items": [
+   [
+    "Dark Chocolate",
+    "42.92"
+   ],
+   [
+    "Oat Biscuits",
+    "7.10"
+   ],
+   [
+    "Orange Juice",
+    "28.73"
+   ],
+   [
+    "Vitamin C",
+    "8.19"
+   ],
+   [
+    "Travel Guide",
+    "46.51"
+   ],
+   [
+    "Diesel 31.4L",
+    "44.92"
+   ],
+   [
+    "Spring Rolls",
+    "24.78"
+   ]
+  ],
+  "total": "203.15"
+ },
+ "receipt3": {
+  "items": [
+   [
+    "Plasters",
+    "33.46"
+   ],
+   [
+    "Light Bulb E27",
+    "43.82"
+   ],
+   [
+    "Masking Tape",
+    "22.03"
+   ],
+   [
+    "Wood Screws 40mm",
+    "35.25"
+   ],
+   [
+    "Olive Oil 500ml",
+    "47.05"
+   ],
+   [
+    "Cheddar 400g",
+    "40.10"
+   ],
+   [
+    "Paint Brush",
+    "42.87"
+   ],
+   [
+    "Flat White",
+    "43.28"
+   ],
+   [
+    "Hand Cream",
+    "2.92"
+   ]
+  ],
+  "total": "310.78"
+ },
+ "receipt4": {
+  "items": [
+   [
+    "Plasters",
+    "45.54"
+   ],
+   [
+    "AA Batteries",
+    "21.41"
+   ],
+   [
+    "Vitamin C",
+    "46.70"
+   ],
+   [
+    "Olive Oil 500ml",
+    "33.78"
+   ],
+   [
+    "Almond Croissant",
+    "26.05"
+   ],
+   [
+    "Miso Ramen",
+    "45.75"
+   ],
+   [
+    "Ground Coffee",
+    "41.96"
+   ],
+   [
+    "Lentil Curry",
+    "40.08"
+   ],
+   [
+    "Wood Screws 40mm",
+    "33.77"
+   ]
+  ],
+  "total": "335.04"
+ },
+ "receipt5": {
+  "items": [
+   [
+    "Diesel 31.4L",
+    "36.42"
+   ],
+   [
+    "Dish Soap",
+    "46.54"
+   ],
+   [
+    "Oat Biscuits",
+    "3.60"
+   ],
+   [
+    "Miso Ramen",
+    "24.61"
+   ],
+   [
+    "Wood Screws 40mm",
+    "26.79"
+   ],
+   [
+    "Ground Coffee",
+    "38.34"
+   ],
+   [
+    "Paint Brush",
+    "8.90"
+   ],
+   [
+    "Travel Guide",
+    "36.76"
+   ]
+  ],
+  "total": "221.96"
+ },
+ "receipt6": {
+  "items": [
+   [
+    "Plasters",
+    "37.66"
+   ],
+   [
+    "Wood Screws 40mm",
+    "1.99"
+   ],
+   [
+    "Orange Juice",
+    "8.40"
+   ],
+   [
+    "Olive Oil 500ml",
+    "0.86"
+   ],
+   [
+    "Dish Soap",
+    "37.81"
+   ],
+   [
+    "Spring Rolls",
+    "48.41"
+   ],
+   [
+    "Cheddar 400g",
+    "45.62"
+   ],
+   [
+    "Green Tea",
+    "7.65"
+   ]
+  ],
+  "total": "188.40"
+ },
+ "receipt7": {
+  "items": [
+   [
+    "Lentil Curry",
+    "45.56"
+   ],
+   [
+    "Light Bulb E27",
+    "19.11"
+   ],
+   [
+    "Plasters",
+    "39.59"
+   ],
+   [
+    "Notebook A5",
+    "49.01"
+   ],
+   [
+    "Wood Screws 40mm",
+    "11.59"
+   ],
+   [
+    "Miso Ramen",
+    "49.84"
+   ],
+   [
+    "Spring Rolls",
+    "42.19"
+   ],
+   [
+    "Green Tea",
+    "24.66"
+   ]
+  ],
+  "total": "281.55"
+ },
+ "receipt8": {
+  "items": [
+   [
+    "Dark Chocolate",
+    "29.80"
+   ],
+   [
+    "Whole Milk 1L",
+    "2.96"
+   ],
+   [
+    "Olive Oil 500ml",
+    "2.94"
+   ],
+   [
+    "Diesel 31.4L",
+    "42.66"
+   ],
+   [
+    "Eggs x12",
+    "39.84"
+   ],
+   [
+    "Brown Bread",
+    "27.70"
+   ],
+   [
+    "Orange Juice",
+    "25.72"
+   ]
+  ],
+  "total": "171.62"
+ }
+}

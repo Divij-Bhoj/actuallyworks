@@ -1,0 +1,17 @@
+CITY FUEL 24
+
+17 Station Road
+
+2026-11-15 15:45
+Plasters 37.66
+Wood Screws 46mm 1.99
+Orange Juice 8.40
+Olive 0il 560ml 0.86
+Dish Soap 37.81
+Spring Rolls 48.41
+Cheddar 406g 45.62
+Green Tea 7.65
+TOTAL GBP 188.40
+Card 188.40
+
+Thank you

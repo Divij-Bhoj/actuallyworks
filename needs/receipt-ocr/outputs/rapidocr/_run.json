@@ -1,0 +1,75 @@
+{
+ "need": "receipt-ocr",
+ "tool": "rapidocr",
+ "version": "3.10.1",
+ "inputs_hash": "d308394a32b20fd5",
+ "tool_hash": "3144cdce9d59fc5b",
+ "status": "ok",
+ "cases": {
+  "receipt1-photo": {
+   "seconds": 2.181,
+   "exit": 0
+  },
+  "receipt1-print": {
+   "seconds": 2.167,
+   "exit": 0
+  },
+  "receipt2-photo": {
+   "seconds": 2.273,
+   "exit": 0
+  },
+  "receipt2-print": {
+   "seconds": 2.188,
+   "exit": 0
+  },
+  "receipt3-photo": {
+   "seconds": 2.351,
+   "exit": 0
+  },
+  "receipt3-print": {
+   "seconds": 2.377,
+   "exit": 0
+  },
+  "receipt4-photo": {
+   "seconds": 2.332,
+   "exit": 0
+  },
+  "receipt4-print": {
+   "seconds": 2.296,
+   "exit": 0
+  },
+  "receipt5-photo": {
+   "seconds": 2.193,
+   "exit": 0
+  },
+  "receipt5-print": {
+   "seconds": 2.249,
+   "exit": 0
+  },
+  "receipt6-photo": {
+   "seconds": 2.226,
+   "exit": 0
+  },
+  "receipt6-print": {
+   "seconds": 2.237,
+   "exit": 0
+  },
+  "receipt7-photo": {
+   "seconds": 2.227,
+   "exit": 0
+  },
+  "receipt7-print": {
+   "seconds": 2.274,
+   "exit": 0
+  },
+  "receipt8-photo": {
+   "seconds": 2.196,
+   "exit": 0
+  },
+  "receipt8-print": {
+   "seconds": 2.207,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

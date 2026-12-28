@@ -1,0 +1,75 @@
+{
+ "need": "receipt-ocr",
+ "tool": "ocrs",
+ "version": "0.14.0",
+ "inputs_hash": "d308394a32b20fd5",
+ "tool_hash": "4fa65d2bfc56963a",
+ "status": "ok",
+ "cases": {
+  "receipt1-photo": {
+   "seconds": 1.097,
+   "exit": 0
+  },
+  "receipt1-print": {
+   "seconds": 1.125,
+   "exit": 0
+  },
+  "receipt2-photo": {
+   "seconds": 1.097,
+   "exit": 0
+  },
+  "receipt2-print": {
+   "seconds": 1.106,
+   "exit": 0
+  },
+  "receipt3-photo": {
+   "seconds": 1.216,
+   "exit": 0
+  },
+  "receipt3-print": {
+   "seconds": 1.315,
+   "exit": 0
+  },
+  "receipt4-photo": {
+   "seconds": 1.213,
+   "exit": 0
+  },
+  "receipt4-print": {
+   "seconds": 1.212,
+   "exit": 0
+  },
+  "receipt5-photo": {
+   "seconds": 1.101,
+   "exit": 0
+  },
+  "receipt5-print": {
+   "seconds": 1.094,
+   "exit": 0
+  },
+  "receipt6-photo": {
+   "seconds": 1.188,
+   "exit": 0
+  },
+  "receipt6-print": {
+   "seconds": 1.191,
+   "exit": 0
+  },
+  "receipt7-photo": {
+   "seconds": 1.216,
+   "exit": 0
+  },
+  "receipt7-print": {
+   "seconds": 1.061,
+   "exit": 0
+  },
+  "receipt8-photo": {
+   "seconds": 1.12,
+   "exit": 0
+  },
+  "receipt8-print": {
+   "seconds": 1.173,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

@@ -1,0 +1,289 @@
+$ docker build  (34s, exit 0)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 783B 0.0s done
+#1 DONE 0.0s
+
+#2 [auth] library/python:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#3 DONE 0.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 44.84kB done
+#5 DONE 0.0s
+
+#6 [ 1/10] FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done
+#6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
+#6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 23.07MB / 29.93MB 0.1s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
+#6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.1s done
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.1s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.0s done
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.6s done
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
+#6 DONE 2.6s
+
+#7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl libgl1 libglib2.0-0 >/dev/null
+#7 2.817 debconf: unable to initialize frontend: Dialog
+#7 2.817 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.817 debconf: falling back to frontend: Readline
+#7 2.817 debconf: unable to initialize frontend: Readline
+#7 2.817 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 62.)
+#7 2.817 debconf: falling back to frontend: Teletype
+#7 2.823 debconf: unable to initialize frontend: Teletype
+#7 2.823 debconf: (This frontend requires a controlling tty.)
+#7 2.823 debconf: falling back to frontend: Noninteractive
+#7 DONE 8.7s
+
+#8 [ 3/10] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [ 4/10] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [ 5/10] RUN pip install -q 'rapidocr==3.10.1' 'onnxruntime'
+#10 DONE 10.3s
+
+#11 [ 6/10] RUN pip freeze > /installed.txt
+#11 DONE 0.5s
+
+#12 [ 7/10] COPY setup.sh /setup.sh
+#12 DONE 0.0s
+
+#13 [ 8/10] COPY harness/ /harness/
+#13 DONE 0.0s
+
+#14 [ 9/10] COPY warm/ /warm/
+#14 DONE 0.0s
+
+#15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/receipt1-print.jpg OUT=/tmp/w/out.txt CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
+#15 2.363 [32m[INFO] 2026-12-28 10:25:39,843 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+#15 2.363 [0;93m2026-12-28 10:25:39.866877354 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:39,882 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:39,882 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:40,215 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:40,216 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:40,216 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:40,282 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:40,299 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+#15 2.363 [32m[INFO] 2026-12-28 10:25:40,299 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+#15 DONE 2.4s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 3.8s done
+#16 writing image sha256:8dc47e52b01be0dd57c00ff375de884de6994eff129800d79115974e9c0695cf done
+#16 naming to docker.io/library/aw-receipt-ocr-rapidocr done
+#16 DONE 3.8s
+
+$ docker run --network none  (exit 0)
+
+--- receipt1-photo
+[32m[INFO] 2026-12-28 10:25:46,023 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:25:46.044044223 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:25:46,059 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:46,059 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:46,387 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:46,389 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:46,389 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:46,469 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:46,486 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:46,487 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt1-print
+[32m[INFO] 2026-12-28 10:25:48,182 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:25:48.201543434 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:25:48,216 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:48,217 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:48,551 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:48,553 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:48,553 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:48,626 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:48,643 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:48,643 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt2-photo
+[32m[INFO] 2026-12-28 10:25:50,381 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:25:50.402339125 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:25:50,417 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:50,418 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:50,753 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:50,754 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:50,755 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:50,838 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:50,855 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:50,856 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt2-print
+[32m[INFO] 2026-12-28 10:25:52,640 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:25:52.660937442 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:25:52,676 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:52,677 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:53,001 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:53,003 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:53,003 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:53,079 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:53,096 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:53,096 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt3-photo
+[32m[INFO] 2026-12-28 10:25:54,853 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:25:54.873036119 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:25:54,888 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:54,889 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:55,243 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:55,244 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:55,245 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:55,327 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:55,344 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:55,344 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt3-print
+[32m[INFO] 2026-12-28 10:25:57,191 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:25:57.211838653 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:25:57,227 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:57,227 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:57,567 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:57,568 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:57,569 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:25:57,657 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:25:57,674 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:57,675 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt4-photo
+[32m[INFO] 2026-12-28 10:25:59,595 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:25:59.615776316 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:25:59,633 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:25:59,633 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:00,002 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:00,004 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:00,004 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:00,086 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:00,103 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:00,104 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt4-print
+[32m[INFO] 2026-12-28 10:26:01,920 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:01.940488339 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:01,955 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:01,955 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:02,288 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:02,290 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:02,290 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:02,374 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:02,391 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:02,391 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt5-photo
+[32m[INFO] 2026-12-28 10:26:04,214 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:04.233858857 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:04,249 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:04,249 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:04,587 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:04,588 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:04,588 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:04,654 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:04,671 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:04,671 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt5-print
+[32m[INFO] 2026-12-28 10:26:06,430 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:06.449740372 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:06,465 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:06,465 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:06,791 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:06,792 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:06,792 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:06,883 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:06,900 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:06,900 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt6-photo
+[32m[INFO] 2026-12-28 10:26:08,671 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:08.691644768 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:08,707 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:08,707 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:09,045 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:09,047 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:09,047 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:09,128 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:09,145 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:09,145 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt6-print
+[32m[INFO] 2026-12-28 10:26:10,893 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:10.920800919 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:10,936 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:10,936 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:11,260 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:11,262 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:11,262 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:11,335 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:11,352 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:11,352 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt7-photo
+[32m[INFO] 2026-12-28 10:26:13,157 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:13.177918404 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:13,193 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:13,194 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:13,531 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:13,532 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:13,533 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:13,614 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:13,631 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:13,631 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt7-print
+[32m[INFO] 2026-12-28 10:26:15,411 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:15.431908172 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:15,447 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:15,447 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:15,777 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:15,778 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:15,779 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:15,852 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:15,870 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:15,870 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt8-photo
+[32m[INFO] 2026-12-28 10:26:17,684 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:17.704849904 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:17,720 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:17,720 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:18,044 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:18,046 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:18,046 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:18,122 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:18,139 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:18,139 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+
+--- receipt8-print
+[32m[INFO] 2026-12-28 10:26:19,859 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[0;93m2026-12-28 10:26:19.879728787 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[32m[INFO] 2026-12-28 10:26:19,895 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:19,896 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:20,226 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:20,228 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:20,228 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-12-28 10:26:20,310 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-12-28 10:26:20,327 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-12-28 10:26:20,328 [RapidOCR] main.py:63: Using /usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m

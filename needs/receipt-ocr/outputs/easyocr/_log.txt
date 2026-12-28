@@ -1,0 +1,229 @@
+$ docker build  (56s, exit 0)
+████████████████████████████---| 94.1% Complete
+Progress: |███████████████████████████████████████████████---| 94.2% Complete
+Progress: |███████████████████████████████████████████████---| 94.2% Complete
+Progress: |███████████████████████████████████████████████---| 94.3% Complete
+Progress: |███████████████████████████████████████████████---| 94.3% Complete
+Progress: |███████████████████████████████████████████████---| 94.4% Complete
+Progress: |███████████████████████████████████████████████---| 94.5% Complete
+Progress: |███████████████████████████████████████████████---| 94.5% Complete
+Progress: |███████████████████████████████████████████████---| 94.6% Complete
+Progress: |███████████████████████████████████████████████---| 94.6% Complete
+Progress: |███████████████████████████████████████████████---| 94.7% Complete
+Progress: |███████████████████████████████████████████████---| 94.8% Complete
+Progress: |███████████████████████████████████████████████---| 94.8% Complete
+Progress: |███████████████████████████████████████████████---| 94.9% Complete
+Progress: |███████████████████████████████████████████████---| 94.9% Complete
+Progress: |███████████████████████████████████████████████---| 95.0% Complete
+Progress: |███████████████████████████████████████████████---| 95.0% Complete
+Progress: |███████████████████████████████████████████████---| 95.1% Complete
+Progress: |███████████████████████████████████████████████---| 95.2% Complete
+Progress: |███████████████████████████████████████████████---| 95.2% Complete
+Progress: |███████████████████████████████████████████████---| 95.3% Complete
+Progress: |███████████████████████████████████████████████---| 95.3% Complete
+Progress: |███████████████████████████████████████████████---| 95.4% Complete
+Progress: |███████████████████████████████████████████████---| 95.5% Complete
+Progress: |███████████████████████████████████████████████---| 95.5% Complete
+Progress: |███████████████████████████████████████████████---| 95.6% Complete
+Progress: |███████████████████████████████████████████████---| 95.6% Complete
+Progress: |███████████████████████████████████████████████---| 95.7% Complete
+Progress: |███████████████████████████████████████████████---| 95.7% Complete
+Progress: |███████████████████████████████████████████████---| 95.8% Complete
+Progress: |███████████████████████████████████████████████---| 95.9% Complete
+Progress: |███████████████████████████████████████████████---| 95.9% Complete
+Progress: |███████████████████████████████████████████████---| 96.0% Complete
+Progress: |████████████████████████████████████████████████--| 96.0% Complete
+Progress: |████████████████████████████████████████████████--| 96.1% Complete
+Progress: |████████████████████████████████████████████████--| 96.2% Complete
+Progress: |████████████████████████████████████████████████--| 96.2% Complete
+Progress: |████████████████████████████████████████████████--| 96.3% Complete
+Progress: |████████████████████████████████████████████████--| 96.3% Complete
+Progress: |████████████████████████████████████████████████--| 96.4% Complete
+Progress: |████████████████████████████████████████████████--| 96.4% Complete
+Progress: |████████████████████████████████████████████████--| 96.5% Complete
+Progress: |████████████████████████████████████████████████--| 96.6% Complete
+Progress: |████████████████████████████████████████████████--| 96.6% Complete
+Progress: |████████████████████████████████████████████████--| 96.7% Complete
+Progress: |████████████████████████████████████████████████--| 96.7% Complete
+Progress: |████████████████████████████████████████████████--| 96.8% Complete
+Progress: |████████████████████████████████████████████████--| 96.9% Complete
+Progress: |████████████████████████████████████████████████--| 96.9% Complete
+Progress: |████████████████████████████████████████████████--| 97.0% Complete
+Progress: |████████████████████████████████████████████████--| 97.0% Complete
+Progress: |████████████████████████████████████████████████--| 97.1% Complete
+Progress: |████████████████████████████████████████████████--| 97.1% Complete
+Progress: |████████████████████████████████████████████████--| 97.2% Complete
+Progress: |████████████████████████████████████████████████--| 97.3% Complete
+Progress: |████████████████████████████████████████████████--| 97.3% Complete
+Progress: |████████████████████████████████████████████████--| 97.4% Complete
+Progress: |████████████████████████████████████████████████--| 97.4% Complete
+Progress: |████████████████████████████████████████████████--| 97.5% Complete
+Progress: |████████████████████████████████████████████████--| 97.6% Complete
+Progress: |████████████████████████████████████████████████--| 97.6% Complete
+Progress: |████████████████████████████████████████████████--| 97.7% Complete
+Progress: |████████████████████████████████████████████████--| 97.7% Complete
+Progress: |████████████████████████████████████████████████--| 97.8% Complete
+Progress: |████████████████████████████████████████████████--| 97.8% Complete
+Progress: |████████████████████████████████████████████████--| 97.9% Complete
+Progress: |████████████████████████████████████████████████--| 98.0% Complete
+Progress: |█████████████████████████████████████████████████-| 98.0% Complete
+Progress: |█████████████████████████████████████████████████-| 98.1% Complete
+Progress: |█████████████████████████████████████████████████-| 98.1% Complete
+Progress: |█████████████████████████████████████████████████-| 98.2% Complete
+Progress: |█████████████████████████████████████████████████-| 98.3% Complete
+Progress: |█████████████████████████████████████████████████-| 98.3% Complete
+Progress: |█████████████████████████████████████████████████-| 98.4% Complete
+Progress: |█████████████████████████████████████████████████-| 98.4% Complete
+Progress: |█████████████████████████████████████████████████-| 98.5% Complete
+Progress: |█████████████████████████████████████████████████-| 98.5% Complete
+Progress: |█████████████████████████████████████████████████-| 98.6% Complete
+Progress: |█████████████████████████████████████████████████-| 98.7% Complete
+Progress: |█████████████████████████████████████████████████-| 98.7% Complete
+Progress: |█████████████████████████████████████████████████-| 98.8% Complete
+Progress: |█████████████████████████████████████████████████-| 98.8% Complete
+Progress: |█████████████████████████████████████████████████-| 98.9% Complete
+Progress: |█████████████████████████████████████████████████-| 99.0% Complete
+Progress: |█████████████████████████████████████████████████-| 99.0% Complete
+Progress: |█████████████████████████████████████████████████-| 99.1% Complete
+Progress: |█████████████████████████████████████████████████-| 99.1% Complete
+Progress: |█████████████████████████████████████████████████-| 99.2% Complete
+Progress: |█████████████████████████████████████████████████-| 99.2% Complete
+Progress: |█████████████████████████████████████████████████-| 99.3% Complete/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+#15 7.300   w_ih = torch.quantize_per_tensor(
+#15 7.300 /usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+#15 7.300   super().__init__(loader)
+#15 7.300 
+Progress: |█████████████████████████████████████████████████-| 99.4% Complete
+Progress: |█████████████████████████████████████████████████-| 99.4% Complete
+Progress: |█████████████████████████████████████████████████-| 99.5% Complete
+Progress: |█████████████████████████████████████████████████-| 99.5% Complete
+Progress: |█████████████████████████████████████████████████-| 99.6% Complete
+Progress: |█████████████████████████████████████████████████-| 99.7% Complete
+Progress: |█████████████████████████████████████████████████-| 99.7% Complete
+Progress: |█████████████████████████████████████████████████-| 99.8% Complete
+Progress: |█████████████████████████████████████████████████-| 99.8% Complete
+Progress: |█████████████████████████████████████████████████-| 99.9% Complete
+Progress: |█████████████████████████████████████████████████-| 99.9% Complete
+Progress: |██████████████████████████████████████████████████| 100.0% Complete
+#15 DONE 7.3s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 3.2s done
+#16 writing image sha256:78113d333f35db007f16757ad442221da1188aa50a9b851f592f060a221627cb done
+#16 naming to docker.io/library/aw-receipt-ocr-easyocr done
+#16 DONE 3.2s
+
+$ docker run --network none  (exit 0)
+
+--- receipt1-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt1-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt2-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt2-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt3-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt3-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt4-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt4-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt5-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt5-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt6-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt6-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt7-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt7-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt8-photo
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+--- receipt8-print
+Using CPU. Note: This module is much faster with a GPU.
+/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
