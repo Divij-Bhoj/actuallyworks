@@ -1,0 +1,5 @@
+<html><body><div><body id="readabilityBody"><nav></nav><div class="wprm"><h1>Leek and potato soup</h1><section><p>This soup began as a way to use up a glut of leeks from the garden.</p></section><section class="method"><h2>Method</h2><ol><li>Slice the leeks thinly and wash them twice, because grit hides between the layers.</li><li>Cook them slowly in butter until they collapse but have not browned.</li><li>Add the potatoes, cover with stock, and simmer for twenty minutes.</li><li>Blend only half of the soup if you like some texture.</li><li>A spoonful of mustard at the end sharpens the whole pot.</li></ol></section><div class="newsletter"><p>Get our best stories in your inbox every morning.</p>
+<p>Enter your email address to join ninety thousand readers.</p></div><section class="storage"><h2>Storage</h2><p>It keeps for three days in the fridge and freezes well.</p>
+<p>Reheat it gently, since boiling makes the potato gluey.</p></section></div><footer><p>All rights reserved by the Example Media Group.</p>
+<p>Contact our advertising department for current rates.</p>
+<p>Terms of use and accessibility statement</p></footer></body></div></body></html>

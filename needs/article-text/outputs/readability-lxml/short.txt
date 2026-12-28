@@ -1,0 +1,7 @@
+<html><body><div><body id="readabilityBody"><main><h1>Pool closed on Friday</h1><p>The swimming pool will close at noon on Friday for maintenance.</p>
+<p>It reopens on Saturday at the usual time.</p>
+<p>Season tickets will be extended by one day.</p></main><aside><p>Get our best stories in your inbox every morning.</p>
+<p>Enter your email address to join ninety thousand readers.</p></aside><footer><p>We use cookies to improve your experience on this site.</p>
+<p>You can change your choices at any time in the privacy centre.</p><p>All rights reserved by the Example Media Group.</p>
+<p>Contact our advertising department for current rates.</p>
+<p>Terms of use and accessibility statement</p></footer></body></div></body></html>

@@ -1,0 +1,13 @@
+Scheduler
+
+The scheduler starts one worker for each queue listed in the settings file. A worker that stops responding is restarted after thirty seconds.
+
+You can change that delay with the restart_after option.
+
+Setting it to zero turns automatic restarts off.
+
+Restarts
+
+Jobs that were running when a worker stopped are placed back at the front of the queue.
+
+They keep their original identifier, so logs from both attempts can be matched.
