@@ -151,7 +151,7 @@ def test_page(r):
     o.append(f"</tbody></table></div><p class=small>– means the tool doesn't offer this. It is not a failure. Tested {day(r['date'])}. <a href=\"{r['run_url']}\">Full log</a>.</p><ul class=small>" + "".join(f"<li><b>{e(m['label'])}:</b> {e(m['about'])}.</li>" for m in ms) + "</ul>")
     bs = broke(r)
     if bs:
-        o.append("<h2>What broke</h2>" + "".join(f"<h3>{e(b['tool'])}</h3><p>{e(b['say'])}</p><pre tabindex=0>{e(b['text'])}</pre>" for b in bs))
+        o.append("<h2>What broke</h2>" + "".join(f"<h3>{e(b['tool'])}</h3><p>{e(b['say'])}" + (f"</p><pre tabindex=0>{e(b['text'])}</pre>" if b['text'] else f" <a href='#file={b['file'].rsplit('.', 1)[0]}&amp;a={b['id']}'>See it above</a></p>") for b in bs))
     notes = [t for t in in_order(r) if t["note"]]
     if notes:
         o.append("<h2>How some tools were run</h2><ul>" + "".join(f"<li><b>{e(t['name'])}:</b> {e(t['note'])}</li>" for t in notes) + "</ul>")

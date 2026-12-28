@@ -24,6 +24,7 @@ tools:
     repo: danielgatis/rembg
     from: pypi:rembg[cpu,cli]
     version: 2.0.98
+    caveats: ["Its default model (BRIA RMBG 2.0) needs a paid agreement for commercial use, its README says. Other models can be chosen with -m."]
     warm: mug.jpg
     run: rembg i "$IN" "$OUT"
   - id: backgroundremover
@@ -70,8 +71,12 @@ tools:
     repo: withoutbg/withoutbg-python
     from: pypi:withoutbg
     version: 1.6.0
+    caveats: ["Its model has a licence of its own (withoutBG Open Model License, plus Meta's DINOv3 licence). Read both before commercial use."]
     apt: [libgl1, libglib2.0-0]
     warm: mug.jpg
     run: withoutbg "$IN" --output "$OUT"
+show: scissors
+broke:
+  - {tool: carvekit, file: scissors.png, below: {worst: 60}, say: "Keeps the armchair behind the scissors along with the scissors. Its other nine pictures are clean."}
 not_tested:
   - {name: BiRefNet, repo: ZhengPeng7/BiRefNet, why: "No package of its own. Its documented use needs trust_remote_code, which lets a download run any code. rembg offers the same model as an option."}

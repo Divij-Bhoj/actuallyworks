@@ -26,6 +26,15 @@ Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.g
 - **Files with the right page count:** Same number of pages as the reference.
 - **Likeness to the reference:** Picture similarity to LibreOffice's pages, ignoring blank areas.
 
+## What broke
+
+**XDocReport**: Puts a two-column page in one column, and lets lines of text overlap in tables. ([the file](outputs/xdocreport/brochure.pdf))
+
+**Ream**: Sets everything in another font with taller lines, so a three-page report runs to four. ([the file](outputs/ream/report.pdf))
+
+**dxpdf**: Looks right, but several pages start a few millimetres higher than the reference. The likeness score is hard on that. ([the file](outputs/dxpdf/invoice.pdf))
+
+
 ## How some tools were run
 
 - **docx4j:** Uses its free built-in route (XSL-FO), not the paid or cloud converters its site also describes.

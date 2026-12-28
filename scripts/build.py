@@ -78,7 +78,7 @@ def need_page(r):
         o += ["", "## What broke", ""]
         for b in bs:
             fence = "~~~~" if "```" in b["text"] else "```"
-            o += [f"**{b['tool']}**: {b['say']} ([whole file](outputs/{b['id']}/{b['file']}))", "", fence + "text", b["text"], fence, ""]
+            o += [f"**{b['tool']}**: {b['say']} ([{'whole file' if b['text'] else 'the file'}](outputs/{b['id']}/{b['file']}))", ""] + ([fence + "text", b["text"], fence, ""] if b["text"] else [])
     notes = [t for t in in_order(r) if t["note"]]
     if notes:
         o += ["", "## How some tools were run", ""] + [f"- **{t['name']}:** {t['note']}" for t in notes]

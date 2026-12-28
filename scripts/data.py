@@ -98,6 +98,10 @@ def broke(r):
         t = tool(r, b["tool"])
         if not (ran(t) and p.exists()):
             continue
+        if "below" in b:   # pictures can't be quoted, so these show only while a score stays under a mark
+            if all((s := t["scores"].get(m)) and s["value"] / s["of"] * 100 < x for m, x in b["below"].items()):
+                out.append({"tool": t["name"], "id": t["id"], "file": b["file"], "say": b["say"], "text": ""})
+            continue
         lines = p.read_text(encoding="utf-8", errors="replace").splitlines()
         at = next((i for i, l in enumerate(lines) if re.search(b["find"], l)), None)
         if at is not None:
