@@ -1,0 +1,171 @@
+$ docker build  (80s, exit 0)
+f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.6s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.6s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.7s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.4s done
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
+#6 DONE 4.8s
+
+#7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl libgl1 libglib2.0-0 >/dev/null
+#7 2.439 debconf: unable to initialize frontend: Dialog
+#7 2.439 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.439 debconf: falling back to frontend: Readline
+#7 2.439 debconf: unable to initialize frontend: Readline
+#7 2.439 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 62.)
+#7 2.439 debconf: falling back to frontend: Teletype
+#7 2.443 debconf: unable to initialize frontend: Teletype
+#7 2.443 debconf: (This frontend requires a controlling tty.)
+#7 2.443 debconf: falling back to frontend: Noninteractive
+#7 DONE 8.4s
+
+#8 [ 3/10] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [ 4/10] COPY adapter/ /adapter/
+#9 DONE 0.0s
+
+#10 [ 5/10] RUN pip install -q --extra-index-url https://download.pytorch.org/whl/cpu 'carvekit==4.1.2'
+#10 DONE 33.1s
+
+#11 [ 6/10] RUN pip freeze > /installed.txt
+#11 DONE 0.3s
+
+#12 [ 7/10] COPY setup.sh /setup.sh
+#12 DONE 0.0s
+
+#13 [ 8/10] COPY harness/ /harness/
+#13 DONE 0.0s
+
+#14 [ 9/10] COPY warm/ /warm/
+#14 DONE 0.0s
+
+#15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/mug.jpg OUT=/tmp/w/out.png CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
+#15 22.29 
+Downloading tracer_b7.pth model: 0it [00:00, ?it/s]
+Downloading tracer_b7.pth model: 14148it [00:00, 141473.39it/s]
+Downloading tracer_b7.pth model: 49188it [00:00, 264363.99it/s]
+Downloading tracer_b7.pth model: 84687it [00:00, 305740.34it/s]
+Downloading tracer_b7.pth model: 120340it [00:00, 325789.07it/s]
+Downloading tracer_b7.pth model: 155439it [00:00, 334857.95it/s]
+Downloading tracer_b7.pth model: 191187it [00:00, 342540.87it/s]
+Downloading tracer_b7.pth model: 226752it [00:00, 346824.56it/s]
+Downloading tracer_b7.pth model: 262082it [00:00, 348883.95it/s]
+Downloading tracer_b7.pth model: 297632it [00:00, 350948.87it/s]
+Downloading tracer_b7.pth model: 332727it [00:01, 350848.61it/s]
+Downloading tracer_b7.pth model: 368115it [00:01, 351774.48it/s]
+Downloading tracer_b7.pth model: 403570it [00:01, 352615.98it/s]
+Downloading tracer_b7.pth model: 439160it [00:01, 353608.00it/s]
+Downloading tracer_b7.pth model: 474521it [00:01, 353128.63it/s]
+Downloading tracer_b7.pth model: 509835it [00:01, 349048.42it/s]
+Downloading tracer_b7.pth model: 545488it [00:01, 351279.13it/s]
+Downloading tracer_b7.pth model: 580741it [00:01, 351649.29it/s]
+Downloading tracer_b7.pth model: 615913it [00:01, 348626.45it/s]
+Downloading tracer_b7.pth model: 651701it [00:01, 351378.00it/s]
+Downloading tracer_b7.pth model: 687495it [00:02, 353332.16it/s]
+Downloading tracer_b7.pth model: 723176it [00:02, 354366.71it/s]
+Downloading tracer_b7.pth model: 759105it [00:02, 355837.18it/s]
+Downloading tracer_b7.pth model: 794924it [00:02, 356536.16it/s]
+Downloading tracer_b7.pth model: 830786it [00:02, 357157.75it/s]
+Downloading tracer_b7.pth model: 866505it [00:02, 352863.92it/s]
+Downloading tracer_b7.pth model: 902241it [00:02, 354198.26it/s]
+Downloading tracer_b7.pth model: 937672it [00:02, 353614.47it/s]
+Downloading tracer_b7.pth model: 973041it [00:02, 351011.02it/s]
+Downloading tracer_b7.pth model: 1008151it [00:02, 350252.97it/s]
+Downloading tracer_b7.pth model: 1043182it [00:03, 346514.55it/s]
+Downloading tracer_b7.pth model: 1078792it [00:03, 349347.59it/s]
+Downloading tracer_b7.pth model: 1114543it [00:03, 351771.79it/s]
+Downloading tracer_b7.pth model: 1150363it [00:03, 353686.33it/s]
+Downloading tracer_b7.pth model: 1186311it [00:03, 355413.58it/s]
+Downloading tracer_b7.pth model: 1221859it [00:03, 351034.68it/s]
+Downloading tracer_b7.pth model: 1256978it [00:03, 350424.91it/s]
+Downloading tracer_b7.pth model: 1292694it [00:03, 352424.65it/s]
+Downloading tracer_b7.pth model: 1327946it [00:03, 347507.21it/s]
+Downloading tracer_b7.pth model: 1362957it [00:03, 348272.59it/s]
+Downloading tracer_b7.pth model: 1398451it [00:04, 350249.12it/s]
+Downloading tracer_b7.pth model: 1433967it [00:04, 351708.60it/s]
+Downloading tracer_b7.pth model: 1469366it [00:04, 352385.47it/s]
+Downloading tracer_b7.pth model: 1505185it [00:04, 354116.57it/s]
+Downloading tracer_b7.pth model: 1541040it [00:04, 355441.67it/s]
+Downloading tracer_b7.pth model: 1576589it [00:04, 345522.37it/s]
+Downloading tracer_b7.pth model: 1612065it [00:04, 348231.16it/s]
+Downloading tracer_b7.pth model: 1646938it [00:04, 347516.17it/s]
+Downloading tracer_b7.pth model: 1681724it [00:04, 343588.47it/s]
+Downloading tracer_b7.pth model: 1716119it [00:04, 343693.05it/s]
+Downloading tracer_b7.pth model: 1750510it [00:05, 336301.71it/s]
+Downloading tracer_b7.pth model: 1785083it [00:05, 339060.99it/s]
+Downloading tracer_b7.pth model: 1819608it [00:05, 340885.45it/s]
+Downloading tracer_b7.pth model: 1854152it [00:05, 342233.62it/s]
+Downloading tracer_b7.pth model: 1888566it [00:05, 342798.04it/s]
+Downloading tracer_b7.pth model: 1922862it [00:05, 338254.34it/s]
+Downloading tracer_b7.pth model: 1957662it [00:05, 341137.47it/s]
+Downloading tracer_b7.pth model: 1992239it [00:05, 342510.82it/s]
+Downloading tracer_b7.pth model: 2027014it [00:05, 344067.37it/s]
+Downloading tracer_b7.pth model: 2062219it [00:05, 346448.64it/s]
+Downloading tracer_b7.pth model: 2084885it [00:06, 346401.06it/s]
+#15 22.29 
+Downloading fba_matting.pth model: 0it [00:00, ?it/s]
+Downloading fba_matting.pth model: 33813it [00:00, 338120.65it/s]
+Downloading fba_matting.pth model: 68929it [00:00, 345775.44it/s]
+Downloading fba_matting.pth model: 104511it [00:00, 350355.91it/s]
+Downloading fba_matting.pth model: 140143it [00:00, 352706.55it/s]
+Downloading fba_matting.pth model: 176540it [00:00, 356764.26it/s]
+Downloading fba_matting.pth model: 212900it [00:00, 359086.15it/s]
+Downloading fba_matting.pth model: 249044it [00:00, 359853.81it/s]
+Downloading fba_matting.pth model: 285030it [00:00, 353161.90it/s]
+Downloading fba_matting.pth model: 321345it [00:00, 356240.31it/s]
+Downloading fba_matting.pth model: 357461it [00:01, 357741.99it/s]
+Downloading fba_matting.pth model: 393599it [00:01, 358845.71it/s]
+Downloading fba_matting.pth model: 429630it [00:01, 359285.44it/s]
+Downloading fba_matting.pth model: 465833it [00:01, 360110.03it/s]
+Downloading fba_matting.pth model: 501946it [00:01, 360414.45it/s]
+Downloading fba_matting.pth model: 538388it [00:01, 361617.81it/s]
+Downloading fba_matting.pth model: 574554it [00:01, 359498.23it/s]
+Downloading fba_matting.pth model: 610509it [00:01, 359297.47it/s]
+Downloading fba_matting.pth model: 646443it [00:01, 350475.31it/s]
+Downloading fba_matting.pth model: 682363it [00:01, 353041.45it/s]
+Downloading fba_matting.pth model: 718292it [00:02, 354887.70it/s]
+Downloading fba_matting.pth model: 753811it [00:02, 353901.61it/s]
+Downloading fba_matting.pth model: 789222it [00:02, 353805.89it/s]
+Downloading fba_matting.pth model: 825395it [00:02, 356164.22it/s]
+Downloading fba_matting.pth model: 861023it [00:02, 319762.42it/s]
+Downloading fba_matting.pth model: 897366it [00:02, 331852.98it/s]
+Downloading fba_matting.pth model: 933825it [00:02, 341128.72it/s]
+Downloading fba_matting.pth model: 969672it [00:02, 346125.49it/s]
+Downloading fba_matting.pth model: 1004633it [00:02, 344167.53it/s]
+Downloading fba_matting.pth model: 1039708it [00:02, 346081.52it/s]
+Downloading fba_matting.pth model: 1074657it [00:03, 347079.86it/s]
+Downloading fba_matting.pth model: 1084688it [00:03, 351570.95it/s]
+#15 DONE 25.2s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 6.9s done
+#16 writing image sha256:289541c800f7a7668d917955ad5c51693228f0c63270c426d2946bcbbf71c7c6 done
+#16 naming to docker.io/library/aw-background-removal-carvekit done
+#16 DONE 6.9s
+
+$ docker run --network none  (exit 0)
+
+--- backpack
+
+--- basket
+
+--- boot
+
+--- headset
+
+--- horse
+
+--- lamp
+
+--- lion
+
+--- mug
+
+--- scissors
+
+--- teapot

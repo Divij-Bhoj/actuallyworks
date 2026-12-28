@@ -1,0 +1,51 @@
+{
+ "need": "background-removal",
+ "tool": "background-removal-js",
+ "version": "1.4.5",
+ "inputs_hash": "39eb72efe7a51dc3",
+ "tool_hash": "2e746c27010425b7",
+ "status": "failed on every input",
+ "cases": {
+  "backpack": {
+   "seconds": 0.08,
+   "exit": 1
+  },
+  "basket": {
+   "seconds": 0.08,
+   "exit": 1
+  },
+  "boot": {
+   "seconds": 0.079,
+   "exit": 1
+  },
+  "headset": {
+   "seconds": 0.081,
+   "exit": 1
+  },
+  "horse": {
+   "seconds": 0.078,
+   "exit": 1
+  },
+  "lamp": {
+   "seconds": 0.08,
+   "exit": 1
+  },
+  "lion": {
+   "seconds": 0.075,
+   "exit": 1
+  },
+  "mug": {
+   "seconds": 0.076,
+   "exit": 1
+  },
+  "scissors": {
+   "seconds": 0.078,
+   "exit": 1
+  },
+  "teapot": {
+   "seconds": 0.076,
+   "exit": 1
+  }
+ },
+ "network": "none"
+}

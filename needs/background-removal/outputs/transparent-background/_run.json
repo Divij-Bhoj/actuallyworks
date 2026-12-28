@@ -1,0 +1,51 @@
+{
+ "need": "background-removal",
+ "tool": "transparent-background",
+ "version": "1.3.4",
+ "inputs_hash": "39eb72efe7a51dc3",
+ "tool_hash": "53da2674fa923ddf",
+ "status": "ok",
+ "cases": {
+  "backpack": {
+   "seconds": 38.185,
+   "exit": 0
+  },
+  "basket": {
+   "seconds": 38.844,
+   "exit": 0
+  },
+  "boot": {
+   "seconds": 39.131,
+   "exit": 0
+  },
+  "headset": {
+   "seconds": 39.048,
+   "exit": 0
+  },
+  "horse": {
+   "seconds": 38.173,
+   "exit": 0
+  },
+  "lamp": {
+   "seconds": 38.071,
+   "exit": 0
+  },
+  "lion": {
+   "seconds": 39.496,
+   "exit": 0
+  },
+  "mug": {
+   "seconds": 38.019,
+   "exit": 0
+  },
+  "scissors": {
+   "seconds": 39.251,
+   "exit": 0
+  },
+  "teapot": {
+   "seconds": 37.727,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

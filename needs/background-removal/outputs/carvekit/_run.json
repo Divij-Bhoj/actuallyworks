@@ -1,0 +1,51 @@
+{
+ "need": "background-removal",
+ "tool": "carvekit",
+ "version": "4.1.2",
+ "inputs_hash": "39eb72efe7a51dc3",
+ "tool_hash": "6fe846bbed5b1939",
+ "status": "ok",
+ "cases": {
+  "backpack": {
+   "seconds": 12.226,
+   "exit": 0
+  },
+  "basket": {
+   "seconds": 11.807,
+   "exit": 0
+  },
+  "boot": {
+   "seconds": 12.297,
+   "exit": 0
+  },
+  "headset": {
+   "seconds": 12.233,
+   "exit": 0
+  },
+  "horse": {
+   "seconds": 11.921,
+   "exit": 0
+  },
+  "lamp": {
+   "seconds": 12.078,
+   "exit": 0
+  },
+  "lion": {
+   "seconds": 12.163,
+   "exit": 0
+  },
+  "mug": {
+   "seconds": 12.204,
+   "exit": 0
+  },
+  "scissors": {
+   "seconds": 12.338,
+   "exit": 0
+  },
+  "teapot": {
+   "seconds": 12.144,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

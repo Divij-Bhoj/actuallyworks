@@ -1,0 +1,62 @@
+# Remove an image background
+
+Cut the main object out of a photo and leave the background transparent, offline.
+
+- **For clean cut-outs: [withoutbg](https://github.com/withoutbg/withoutbg-python).** Nothing below 97.3% (its weakest: overlap on its worst picture). 2 others did as well but took longer than its 23.93 s per file.
+
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/background-removal/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279445477).
+
+## Scores
+
+| Tool | Version (log) | Stars | Overlap with the true outline | Overlap on its worst picture | Pictures at least 95% right | Seconds |
+|---|---|--:|--:|--:|--:|--:|
+| [withoutbg](https://github.com/withoutbg/withoutbg-python) | [1.6.0](outputs/withoutbg/_log.txt) | 1.3k | 99.2% | 97.3% | 10/10 | 23.9 |
+| [transparent-background](https://github.com/plemeri/transparent-background) | [1.3.4](outputs/transparent-background/_log.txt) | 1.3k | 98.8% | 96.5% | 10/10 | 38.6 |
+| [rembg](https://github.com/danielgatis/rembg) | [2.0.98](outputs/rembg/_log.txt) | 26k | 98.6% | 96% | 10/10 | 70.5 |
+| [CarveKit](https://github.com/OPHoperHPO/image-background-remove-tool) | [4.1.2](outputs/carvekit/_log.txt) | 1.5k | 92% | 28.6% | 9/10 | 12.1 |
+| [backgroundremover](https://github.com/nadermx/backgroundremover) | [0.4.5](outputs/backgroundremover/_log.txt) | 8.2k | 88.5% | 6.3% | 9/10 | 6.7 |
+| [IMG.LY background-removal](https://github.com/imgly/background-removal-js) | [1.4.5](outputs/background-removal-js/_log.txt) | 7.4k |  |  |  | failed on every input |
+
+– means the tool doesn't offer this. It is not a failure.
+
+- **Overlap with the true outline:** Shared area divided by combined area, averaged over ten pictures.
+- **Overlap on its worst picture:** The picture it did least well on.
+- **Pictures at least 95% right:** Good enough to use without touching up.
+
+## What broke
+
+**backgroundremover**: Fades the scissors out and keeps the armchairs. Its other nine pictures are at least 95% right. ([the file](outputs/backgroundremover/scissors.png))
+
+**CarveKit**: Keeps the armchair behind the scissors along with the scissors. Its other nine pictures are clean. ([the file](outputs/carvekit/scissors.png))
+
+
+## How some tools were run
+
+- **backgroundremover:** Run with PyTorch 2.15. Version 2.16, released this month, no longer opens its default model file (backgroundremover pull request 192).
+- **IMG.LY background-removal:** The Node version. The browser version is newer.
+
+## What went in
+
+Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot and so on) placed in photos of real places, so the exact outline is known.
+
+## Limits
+
+- The pictures are composed, not taken. There are no people, animals with fur or hair, which are the hardest cases.
+- Each tool ran the model it picks by default. Most of them offer others.
+- Seconds include loading the model for every picture.
+
+## Not tested
+
+- **[BiRefNet](https://github.com/ZhengPeng7/BiRefNet):** No package of its own. Its documented use needs trust_remote_code, which lets a download run any code. rembg offers the same model as an option.
+
+## Repeat it
+
+With Docker and Python 3 installed:
+
+```bash
+python3 run.py background-removal
+```
+
+Add a tool's name to run only that one, such as `python3 run.py background-removal withoutbg`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+
+<sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>
