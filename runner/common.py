@@ -13,12 +13,17 @@ def need_ids():
 
 def load_need(need):
     spec = yaml.safe_load((NEEDS / need / "need.yml").read_text(encoding="utf-8"))
-    spec["id"] = need
+    spec["id"] = need; spec.setdefault("order", 999)   # without a number, a test goes to the end of its area
     ids = [t["id"] for t in spec["tools"]]
     assert len(ids) == len(set(ids)), f"{need}: duplicate tool id"
     for i in [need, *ids]:
         assert re.fullmatch(r"[a-z0-9][a-z0-9.-]*", i), f"{need}: bad id {i!r}"
     return spec
+
+
+def areas():
+    """The areas and their wanted tests, from wanted.yml."""
+    return yaml.safe_load((ROOT / "wanted.yml").read_text(encoding="utf-8"))
 
 
 def load_tool(spec, tool):

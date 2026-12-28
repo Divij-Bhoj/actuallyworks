@@ -1,17 +1,20 @@
 name: test
-run-name: test ${{ inputs.needs }} (${{ inputs.tools }})
+run-name: test ${{ inputs.needs || 'all' }} (${{ inputs.tools || 'changed' }})
 on:
+  push:   # a merged tool or test is run straight away, and the pages are rebuilt
+    branches: [main]
+    paths: ["needs/*/need.yml", "needs/*/check.py", "needs/*/make_inputs.py", "needs/*/adapters/**", "runner/**", "wanted.yml"]
   workflow_dispatch:
     inputs:
       needs: {description: "tests to run, separated by spaces, or: all", default: all}
       tools: {description: "tools to run, or: all / changed", default: changed}
       rebuild_inputs: {description: "make the input files again", type: boolean, default: false}
 permissions: {contents: read}
-concurrency: {group: "test-${{ inputs.needs }}", cancel-in-progress: false}
+concurrency: {group: "test-${{ inputs.needs || 'push' }}", cancel-in-progress: false}
 jobs:
   bench:
     uses: ./.github/workflows/bench.yml
-    with: {needs: "${{ inputs.needs }}", tools: "${{ inputs.tools }}", rebuild_inputs: "${{ inputs.rebuild_inputs }}"}
+    with: {needs: "${{ inputs.needs || 'all' }}", tools: "${{ inputs.tools || 'changed' }}", rebuild_inputs: "${{ inputs.rebuild_inputs || false }}"}
   commit:
     # The only job here that can write to the repo. It never runs a tested tool.
     needs: bench

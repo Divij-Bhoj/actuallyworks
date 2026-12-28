@@ -1,6 +1,7 @@
 title: HTML to Markdown
 short: turn HTML into Markdown
 sentence: Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.
+area: web
 order: 4
 search: [html, markdown, md, convert, web, page, scrape]
 inputs_about: Five small HTML pages - a how-to guide, release notes, a table with no header row, text full of characters Markdown treats as formatting, and untidy HTML exported from an editor.

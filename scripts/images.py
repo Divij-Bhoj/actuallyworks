@@ -72,7 +72,7 @@ footer{position:absolute;left:60px;right:60px;bottom:32px;display:flex;justify-c
 
 def front(rs):
     h = headline(rs)
-    rows = "".join(f"<div><span class=s>{e(r['title'])}</span><b class={'g' if r['jobs'][0]['winner'] else ''}>{e(use(r))}</b></div>" for r in rs)
+    rows = "".join(f"<div><span class=s>{e(r['title'])}</span><b class={'g' if r['jobs'][0]['winner'] else ''}>{e(use(r))}</b></div>" for r in rs[:12])
     body = f"<main><h1>{e(h['text'])}</h1><div class=l>{rows}</div><footer><b>actuallyworks</b><span>Awesome lists tell you what exists. This tells you what works.</span></footer></main>"
     css = """main{padding:48px 60px;height:630px;position:relative}h1{font-size:54px;line-height:1.12;letter-spacing:-1.5px;max-width:900px;margin-bottom:30px}.l{display:grid;grid-template-columns:1fr 1fr;gap:0 50px}.l div{display:flex;justify-content:space-between;gap:14px;font-size:20px;padding:12px 0;border-bottom:1px solid #dfe3e8;white-space:nowrap}
 footer{position:absolute;left:60px;right:60px;bottom:32px;display:flex;justify-content:space-between;font-size:20px;color:#59616b}footer b{color:#16191d}"""

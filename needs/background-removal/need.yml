@@ -1,6 +1,7 @@
 title: Remove an image background
 short: remove the background from a photo
 sentence: Cut the main object out of a photo and leave the background transparent, offline.
+area: images
 order: 8
 search: [image, photo, background, remove, cutout, transparent, png, mask, segmentation]
 inputs_about: Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot and so on) placed in photos of real places, so the exact outline is known.

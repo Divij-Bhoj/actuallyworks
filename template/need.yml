@@ -1,0 +1,57 @@
+# A complete, working test. Copy the folder, then change every value to fit yours.
+title: YAML to JSON                       # a short name
+short: turn YAML into JSON                # reads on from "If you need to…"
+sentence: Turn a YAML settings file into JSON with every value and type intact.
+area: data                                # an id from wanted.yml
+by: []                                    # your GitHub name, to be credited on the page
+search: [yaml, json, convert, config]     # words people would type
+inputs_about: Two small YAML files - an ordinary settings file, and one full of values that are easy to misread.
+limits:
+  - Two short files we wrote ourselves, not a sample of real settings.
+cases: ["*.yml"]                          # which files in inputs/ each tool gets, one at a time
+output: json                              # the ending of the answer files
+show: tricky                              # the file whose answers are linked on the page
+
+measures:                                 # what is scored, one key in check.py's answer for each
+  - {id: plain, label: Ordinary values, about: "Text, numbers, lists and nested settings come out the same"}
+  - {id: tricky, label: Tricky values, about: "Values such as NO, 1.10 and 0o14 keep the meaning the current YAML standard gives them"}
+jobs:                                     # what a pick is made for. The first is the main one
+  - {id: all, label: getting every value right, weakest: [plain, tricky]}
+
+tools:                                    # at least five projects, each run the way its own documentation says
+  - id: pyyaml
+    name: PyYAML
+    repo: yaml/pyyaml
+    from: pypi:PyYAML                     # pypi, npm, crates, apt, github or maven
+    version: 6.0.5
+    py: |
+      import json, yaml
+      json.dump(yaml.safe_load(open(IN, encoding="utf-8")), open(OUT, "w"), default=str)
+  - id: ruamel.yaml
+    from: pypi:ruamel.yaml
+    version: 0.19.1
+    py: |
+      import json; from ruamel.yaml import YAML
+      json.dump(YAML(typ="safe", pure=True).load(open(IN, encoding="utf-8")), open(OUT, "w"), default=str)
+  - id: js-yaml
+    repo: nodeca/js-yaml
+    from: npm:js-yaml
+    version: 5.6.1
+    js: |
+      import fs from "node:fs"; import * as yaml from "js-yaml";
+      fs.writeFileSync(OUT, JSON.stringify(yaml.load(fs.readFileSync(IN, "utf8"))));
+  - id: yaml
+    name: yaml (npm)
+    repo: eemeli/yaml
+    from: npm:yaml
+    version: 2.9.1
+    js: |
+      import fs from "node:fs"; import { parse } from "yaml";
+      fs.writeFileSync(OUT, JSON.stringify(parse(fs.readFileSync(IN, "utf8"))));
+  - id: yq
+    repo: mikefarah/yq
+    from: github:yq_linux_amd64           # the release file's name
+    version: 4.55.1
+    install_hint: go install github.com/mikefarah/yq/v4@latest
+    run: yq -o=json "$IN" > "$OUT"        # $IN is the file, $OUT is where the answer goes
+not_tested: []                            # tools you left out, each with a name and a why

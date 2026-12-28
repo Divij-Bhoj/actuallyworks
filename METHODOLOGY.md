@@ -33,7 +33,7 @@ The rule is code: [runner/rank.py](runner/rank.py).
 
 ## The headline
 
-"The most-starred tool won X of 10 tests" looks at each test's first job only. The most-starred tool is the one with the most GitHub stars among those we ran. A tie doesn't count as a win, and neither does matching the winner's scores more slowly. Both are reported next to the number.
+"The most-starred tool won X of Y tests" looks at each test's first job only. The most-starred tool is the one with the most GitHub stars among those we ran. A tie doesn't count as a win, and neither does matching the winner's scores more slowly. Both are reported next to the number.
 
 ## Keeping it current
 
@@ -44,5 +44,9 @@ Every week a job looks for new versions, runs the tools that changed, and commit
 - How a tool does on your files. The samples are small, clean and mostly English.
 - How it does once tuned, on a graphics card, or on thousands of files.
 - Whether a project is well run, secure or likely to last.
+
+## Who decides
+
+Anyone can add a tool or a test. The measures and jobs are chosen before any scores are seen, later changes are listed on the test's page, and nobody approves results for a tool they work on. The rule above is the same for every test, whoever wrote it.
 
 If a test is unfair to your project, [say so](CONTRIBUTING.md). Showing that a check is wrong is the most useful thing you can send.

@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Audio and video](../../README.md#audio-and-video)
+
 # Speech to text on a laptop
 
 Turn a recording into text on an ordinary computer with no graphics card and no internet.

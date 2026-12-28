@@ -1,6 +1,7 @@
 title: Word to PDF without Word or LibreOffice
 short: convert Word files to PDF without an office suite
 sentence: Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.
+area: documents
 order: 3
 search: [word, docx, pdf, convert, office, document, libreoffice]
 check_apt: [poppler-utils]

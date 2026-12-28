@@ -1,5 +1,14 @@
 # Contributing
 
+The goal is a test for every everyday job that open-source tools do. Nobody can build that alone, so pick whatever fits the time you have.
+
+| Time | What helps |
+|---|---|
+| 1 minute | Vote 👍 on [the tests you want](https://github.com/Divij-Bhoj/actuallyworks/issues?q=is%3Aopen+label%3A%22test+request%22) |
+| 5 minutes | [Suggest a test](https://github.com/Divij-Bhoj/actuallyworks/issues/new?template=request-a-test.yml), or [report a result that looks wrong](https://github.com/Divij-Bhoj/actuallyworks/issues/new?template=something-is-wrong.yml) |
+| 15 minutes | [Add a tool](#add-a-tool) to a test |
+| An afternoon | [Build a new test](template/README.md) from [the wanted list](WANTED.md) |
+
 ## Add a tool
 
 Add five lines to `needs/<test>/need.yml`:
@@ -20,19 +29,26 @@ Open a pull request. The tool runs in a container and its score is posted on the
 
 We can't take tools that need an account, a paid service, a script piped into a shell, or a security setting turned off.
 
-## Show a better setup
+## Build a new test
 
-If your tool does better with other settings, add a second entry with `tuned: true` and a `note:` that says what's different. It is shown beside the default. It can't win, because the test is about what people get when they follow the documentation.
+Follow [the guide](template/README.md). It comes with a small working test to copy.
 
-If the default command we use isn't the one your documentation recommends, that's our mistake. Change `run` and say where it's documented.
+## If you work on one of the tools
+
+You're welcome here, and you know your tool best. Say so in the pull request, and someone else decides whether it's merged.
+
+- If the default command we use isn't the one your documentation recommends, that's our mistake. Change `run` and say where it's documented.
+- If your tool does better with other settings, add a second entry with `tuned: true` and a `note:` that says what's different. It is shown beside the default. It can't win, because the test is about what people get when they follow the documentation.
 
 ## Tell us a check is wrong
 
 Open an issue with the tool, the file and the line. If the check is at fault, we fix it, score everyone again, and note the change on the test's page.
 
-## Ask for a new test
+## What gets merged
 
-[Open a request](https://github.com/Divij-Bhoj/actuallyworks/issues/new?template=request-a-test.yml). A good test has a right answer a script can check, runs on an ordinary computer, and has at least five open-source tools to compare.
+- The files, the check and the jobs are decided before the scores are seen. Later changes are listed on the test's page.
+- Nobody approves results for a tool they work on.
+- No sponsors, affiliate links or paid places, ever.
 
 ## Run it yourself
 
@@ -40,4 +56,4 @@ Open an issue with the tool, the file and the line. If the check is at fault, we
 python3 run.py <test> <tool>
 ```
 
-You need Docker and Python 3. Pages marked as generated are written by `scripts/build.py`, so change the source instead.
+You need Docker and Python 3. Pages marked as generated are written by `scripts/build.py`. You don't need to run it: they're rebuilt after a merge.

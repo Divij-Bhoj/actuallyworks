@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Code](../../README.md#code)
+
 # Unused code and packages in TypeScript
 
 Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.

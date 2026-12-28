@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Images](../../README.md#images)
+
 # Remove an image background
 
 Cut the main object out of a photo and leave the background transparent, offline.

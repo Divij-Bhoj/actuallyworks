@@ -4,7 +4,7 @@ import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "runner"))
 import rank                                             # noqa: E402
-from common import NEEDS, all_results, load_need        # noqa: E402
+from common import NEEDS, all_results, areas, load_need        # noqa: E402
 
 REPO = "Divij-Bhoj/actuallyworks"
 HOME = f"https://github.com/{REPO}"
@@ -155,10 +155,10 @@ def index(rs):
     needs = []
     for r in rs:
         j = r["jobs"][0]; w = tool(r, j["winner"]) if j["winner"] else None
-        needs.append({"need": r["need"], "title": r["title"], "short": r["short"], "search": load_need(r["need"])["search"], "tested": r["date"], "tools_run": sum(ran(t) and not t["tuned"] for t in r["tools"]),
+        needs.append({"need": r["need"], "title": r["title"], "short": r["short"], "search": load_need(r["need"])["search"], "area": load_need(r["need"])["area"], "tested": r["date"], "tools_run": sum(ran(t) and not t["tuned"] for t in r["tools"]),
                       "use": {"id": w["id"], "name": w["name"], "install": w["install"], "repo": w["repo"], "stars": w["stars"]} if w else None, "tied": j["tied"], "because": j["because"],
                       "most_starred": r["most_starred"], "page": page(r["need"])})
-    return {"version": 1, "updated": max(r["date"] for r in rs), "headline": headline(rs), "needs": needs}
+    return {"version": 1, "updated": max(r["date"] for r in rs), "headline": headline(rs), "areas": [{"id": a["id"], "title": a["title"], "wanted": len(a["wanted"])} for a in areas()], "needs": needs}
 
 
 def dump(x):

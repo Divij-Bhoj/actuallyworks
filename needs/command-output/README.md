@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [AI and coding agents](../../README.md#ai-and-coding-agents)
+
 # Shorter command output for coding agents
 
 Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.

@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Security](../../README.md#security)
+
 # Find leaked secrets in a repo
 
 Find the keys, tokens and passwords committed to a git repo, including deleted ones, without crying wolf.

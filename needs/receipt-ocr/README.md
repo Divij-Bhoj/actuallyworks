@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Documents](../../README.md#documents)
+
 # Read a photographed receipt
 
 Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.

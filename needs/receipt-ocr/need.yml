@@ -1,6 +1,7 @@
 title: Read a photographed receipt
 short: read the text on a receipt
 sentence: Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.
+area: documents
 order: 6
 search: [ocr, receipt, photo, image, scan, text, invoice, picture]
 make_apt: [fonts-dejavu, fonts-liberation]

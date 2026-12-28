@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Documents](../../README.md#documents)
+
 # PDF to Markdown
 
 Turn a PDF into Markdown that keeps the text in order, the tables as tables and the headings as headings.

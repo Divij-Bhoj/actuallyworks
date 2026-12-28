@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Web pages](../../README.md#web-pages)
+
 # HTML to Markdown
 
 Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.

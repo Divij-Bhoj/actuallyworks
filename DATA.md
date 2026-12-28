@@ -13,7 +13,8 @@ The badge that names a job's current pick is `images/badges/<need>--<job>.svg`.
 - `version`: 1. It only goes up if a field below is removed or changes meaning. New fields can appear at any time.
 - `updated`: the date of the newest test.
 - `headline`: `won`, `tied` and `slower` out of `of` tests, for the most-starred tool, and the same in words as `text`.
-- `needs`: a list with `need` (the id), `title`, `short`, `search` words, `tested` date, `tools_run` and `page`.
+- `areas`: each area's `id`, `title` and how many tests are still `wanted`.
+- `needs`: a list with `need` (the id), `title`, `short`, `search` words, `area`, `tested` date, `tools_run` and `page`.
   - `use`: the pick's `id`, `name`, `install`, `repo` and `stars`, or `null` when there is no clear winner. Then `tied` lists the ids that were too close to separate.
   - `because`: the reason, in words.
   - `most_starred`: `tool`, `stars`, `won`, `tied`, `slower` (matched the best scores but took longer) and `how` it did.

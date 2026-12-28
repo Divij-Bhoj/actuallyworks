@@ -1,6 +1,7 @@
 title: Speech to text on a laptop
 short: turn speech into text on a laptop, offline
 sentence: Turn a recording into text on an ordinary computer with no graphics card and no internet.
+area: audio-video
 order: 7
 search: [speech, voice, audio, transcribe, transcription, text, stt, asr, whisper, offline]
 inputs: generated

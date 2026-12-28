@@ -37,6 +37,11 @@ async function load() {
   return bundled;
 }
 
+function listAll(index) {
+  if (!index.areas) return list(index.needs);
+  return index.areas.map((a) => [a, index.needs.filter((n) => n.area === a.id)]).filter(([, ns]) => ns.length).map(([a, ns]) => `  ${bold(a.title)}\n${list(ns)}`).join("\n\n");
+}
+
 // Exact words count most, then words that start the same way. "ocr receipts" finds "read the text on a receipt".
 function find(index, asked) {
   const score = (n) => {
@@ -79,7 +84,7 @@ if (has("--help") || has("-h")) console.log(HELP);
 else {
   const data = await load(), index = data.index, typed = args.filter((a) => !a.startsWith("-")).join(" ");
   const all = typed.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean), asked = all.filter((w) => !STOP.has(w));
-  if (!all.length) console.log(has("--json") ? JSON.stringify(index, null, 1) : `\n${bold(index.headline.text)}\n\n${list(index.needs)}\n\n${dim("  node cli/index.js <what you need to do>")}\n`);
+  if (!all.length) console.log(has("--json") ? JSON.stringify(index, null, 1) : `\n${bold(index.headline.text)}\n\n${listAll(index)}\n\n${dim("  node cli/index.js <what you need to do>")}\n`);
   else {
     const exact = index.needs.find((n) => n.need === typed), hits = exact ? [exact] : find(index, asked.length ? asked : all);
     if (hits.length === 1) {

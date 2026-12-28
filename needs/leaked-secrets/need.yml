@@ -1,6 +1,7 @@
 title: Find leaked secrets in a repo
 short: find leaked keys and passwords in a git repo
 sentence: Find the keys, tokens and passwords committed to a git repo, including deleted ones, without crying wolf.
+area: security
 order: 9
 search: [secret, secrets, leak, leaked, keys, api, token, password, git, scan, credentials, security]
 inputs: generated

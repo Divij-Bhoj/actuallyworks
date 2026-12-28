@@ -1,0 +1,19 @@
+name: Build a test
+description: You want to build a test yourself, from the wanted list or your own idea.
+title: "Test: "
+labels: [test request]
+body:
+  - type: markdown
+    attributes: {value: "Search the open issues first. If this test already has one, comment there. [The guide](https://github.com/Divij-Bhoj/actuallyworks/blob/main/template/README.md) has everything else."}
+  - type: input
+    id: job
+    attributes: {label: "What do people need to do?", placeholder: Find the dead links on a site}
+    validations: {required: true}
+  - type: textarea
+    id: right
+    attributes: {label: "How will a script know the answer is right?", description: "A sentence is enough."}
+    validations: {required: true}
+  - type: textarea
+    id: tools
+    attributes: {label: "Which open-source tools will it compare?", description: "At least five."}
+    validations: {required: true}

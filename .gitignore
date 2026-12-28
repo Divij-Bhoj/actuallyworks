@@ -7,3 +7,4 @@ node_modules/
 needs/*/inputs-generated/
 .claude/
 needs/held.json
+template/inputs/

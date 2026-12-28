@@ -1,6 +1,7 @@
 title: Unused code and packages in TypeScript
 short: find unused code and packages in a TypeScript project
 sentence: Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.
+area: code
 order: 10
 search: [unused, dead, code, typescript, javascript, exports, dependencies, packages, npm, lint, cleanup]
 inputs: generated

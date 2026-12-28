@@ -17,17 +17,22 @@ jobs:
         with: {python-version: "3.12", cache: pip, cache-dependency-path: runner/requirements.txt}
       - run: pip install -q -r runner/requirements.txt
       - run: python runner/rank.py
+      - run: python runner/validate.py
+      - name: The template must work as it stands
+        run: cp -r template needs/template-copy && python needs/template-copy/make_inputs.py && python needs/template-copy/check.py && python runner/validate.py template-copy && rm -r needs/template-copy
       - run: python runner/make_inputs.py
         env: {NEEDS: all, QUICK: "1"}
   pages:
     # Everything generated must match the results, and no link inside the repo may be dead.
+    # A change to a test is allowed to arrive with old pages: test.yml rebuilds them after the merge.
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: {persist-credentials: false}
       - run: pip install -q --break-system-packages pyyaml==6.0.5 pillow==13.0.0
-      - run: python3 scripts/build.py --check
+      - run: python3 scripts/build.py --check || echo "::notice::These pages are out of date. They are rebuilt after the merge."
+      - run: python3 scripts/build.py
       - run: python3 scripts/links.py
   cli:
     runs-on: ubuntu-24.04

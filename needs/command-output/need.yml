@@ -1,6 +1,7 @@
 title: Shorter command output for coding agents
 short: shrink command output for coding agents
 sentence: Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.
+area: ai
 order: 2
 search: [tokens, llm, agent, agents, claude, output, compress, logs, context, shrink, command, cli, coding]
 make_apt: [gcc, make]

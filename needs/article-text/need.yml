@@ -1,6 +1,7 @@
 title: Article text from a web page
 short: pull the article out of a cluttered web page
 sentence: Get the article from a web page, all of it, without the menus, ads, comments and cookie notices.
+area: web
 order: 5
 search: [article, text, web, page, extract, scrape, readability, content, news, boilerplate]
 inputs_about: Eight hand-written pages built in eight different ways, from tidy HTML5 to nested unnamed boxes, line breaks instead of paragraphs, and tables for layout. One is in Spanish.

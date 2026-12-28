@@ -43,6 +43,8 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: The speed gap that settles a draw went from 2 to 10. A full run on new machines gave every tool the same scores but very different times: marker took 6 seconds in one run and 16 in another. Under the old rule transparent-background would have won the background test, on a lucky machine. RapidOCR, Fallow and marker lose picks that rested on speed.
 - 28 Dec: The command line runs from a clone, not `npx actuallyworks`. The package isn't on npm, so anyone could take the name and our instructions would run their code.
 - 28 Dec: The invoice in the PDF test is in dollars with everyday prices, not rupees, because the readers are everywhere. The outputs come from a new run, not from editing the old ones.
+- 28 Dec: Tests are grouped by area, and the wanted ones are listed in `wanted.yml`. The folders stay flat under `needs/`, so moving a test to another area never breaks a link.
+- 28 Dec: A merged pull request starts its own run, and the pages are rebuilt after it. Contributors never have to build pages, so a pull request with old ones isn't an error.
 
 ## Raw outputs we read
 

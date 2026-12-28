@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Documents](../../README.md#documents)
+
 # Word to PDF without Word or LibreOffice
 
 Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.

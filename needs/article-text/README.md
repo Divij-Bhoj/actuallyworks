@@ -1,3 +1,5 @@
+[All tests](../../README.md) / [Web pages](../../README.md#web-pages)
+
 # Article text from a web page
 
 Get the article from a web page, all of it, without the menus, ads, comments and cookie notices.
