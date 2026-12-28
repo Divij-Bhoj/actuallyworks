@@ -126,7 +126,7 @@ def main():
         need_page(r)
         for j in r["jobs"]:
             what = load_need(r["need"]).get("badges", {}).get(j["id"], j["label"])
-            write(ROOT / "images" / "badges" / f"{r['need']}--{j['id']}.svg", badge(f"{what}: {tool(r, j['winner'])['name'] if j['winner'] else 'no clear winner'}"))
+            write(ROOT / "images" / "badges" / f"{r['need']}--{j['id']}.svg", badge(f"{tool(r, j['winner'])['name'] if j['winner'] else 'no clear winner'} for {what}"))
     write(ROOT / "cli" / "data.json", json.dumps({"index": index(rs), "needs": {r["need"]: public(r) for r in rs}}, ensure_ascii=False, separators=(",", ":")) + "\n")
     print(("out of date: " if CHECK else "wrote: ") + (", ".join(stale) or "nothing"))
     sys.exit(1 if CHECK and stale else 0)
