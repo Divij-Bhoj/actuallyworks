@@ -1,15 +1,18 @@
-$ docker build  (25s, exit 0)
+$ docker build  (17s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
 #1 transferring dockerfile: 753B done
 #1 DONE 0.0s
 
-#2 [auth] library/python:pull token for registry-1.docker.io
-#2 DONE 0.0s
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#2 ...
 
-#3 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#3 DONE 0.7s
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#2 DONE 0.8s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -21,40 +24,36 @@ $ docker build  (25s, exit 0)
 
 #6 [ 1/10] FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 #6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done
-#6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
-#6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
 #6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
 #6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
 #6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
+#6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
+#6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 26.21MB / 29.93MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
 #6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.2s done
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0B / 248B 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.4s
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.4s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.6s done
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.6s done
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.6s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.3s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.7s done
-#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
-#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
-#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.4s done
-#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.5s done
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.0s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.1s
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.3s done
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
-#6 DONE 4.4s
+#6 DONE 1.3s
 
 #7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.395 debconf: unable to initialize frontend: Dialog
-#7 2.395 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.395 debconf: falling back to frontend: Readline
-#7 2.395 debconf: unable to initialize frontend: Readline
-#7 2.395 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
-#7 2.395 debconf: falling back to frontend: Teletype
-#7 2.399 debconf: unable to initialize frontend: Teletype
-#7 2.399 debconf: (This frontend requires a controlling tty.)
-#7 2.399 debconf: falling back to frontend: Noninteractive
+#7 2.356 debconf: unable to initialize frontend: Dialog
+#7 2.356 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.356 debconf: falling back to frontend: Readline
+#7 2.356 debconf: unable to initialize frontend: Readline
+#7 2.356 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
+#7 2.356 debconf: falling back to frontend: Teletype
+#7 2.359 debconf: unable to initialize frontend: Teletype
+#7 2.359 debconf: (This frontend requires a controlling tty.)
+#7 2.359 debconf: falling back to frontend: Noninteractive
 #7 DONE 3.8s
 
 #8 [ 3/10] WORKDIR /app
@@ -64,7 +63,7 @@ $ docker build  (25s, exit 0)
 #9 DONE 0.0s
 
 #10 [ 5/10] RUN pip install -q 'moonshine-voice==0.1.6'
-#10 DONE 6.0s
+#10 DONE 4.1s
 
 #11 [ 6/10] RUN pip freeze > /installed.txt
 #11 DONE 0.3s
@@ -79,92 +78,109 @@ $ docker build  (25s, exit 0)
 #14 DONE 0.0s
 
 #15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/clip01-quiet.wav OUT=/tmp/w/out.txt CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#15 4.577 
+#15 3.511 
 adapter.ort:   0%|          | 0.00/3.48M [00:00<?, ?B/s]
-adapter.ort: 100%|██████████| 3.48M/3.48M [00:00<00:00, 46.4MB/s]
-#15 4.577 
+adapter.ort: 100%|██████████| 3.48M/3.48M [00:00<00:00, 85.6MB/s]
+#15 3.511 
 cross_kv.ort:   0%|          | 0.00/11.1M [00:00<?, ?B/s]
-cross_kv.ort: 100%|██████████| 11.1M/11.1M [00:00<00:00, 122MB/s]
-#15 4.577 
+cross_kv.ort: 100%|██████████| 11.1M/11.1M [00:00<00:00, 221MB/s]
+#15 3.511 
 decoder_kv.ort:   0%|          | 0.00/140M [00:00<?, ?B/s]
-decoder_kv.ort:  10%|▉         | 13.6M/140M [00:00<00:00, 142MB/s]
-decoder_kv.ort:  29%|██▉       | 40.5M/140M [00:00<00:00, 225MB/s]
-decoder_kv.ort:  47%|████▋     | 65.5M/140M [00:00<00:00, 242MB/s]
-decoder_kv.ort:  65%|██████▍   | 90.9M/140M [00:00<00:00, 252MB/s]
-decoder_kv.ort:  85%|████████▌ | 120M/140M [00:00<00:00, 270MB/s] 
-decoder_kv.ort: 100%|██████████| 140M/140M [00:00<00:00, 263MB/s]
-#15 4.577 
+decoder_kv.ort:  19%|█▉        | 26.8M/140M [00:00<00:00, 281MB/s]
+decoder_kv.ort:  50%|█████     | 70.2M/140M [00:00<00:00, 384MB/s]
+decoder_kv.ort:  86%|████████▌ | 121M/140M [00:00<00:00, 450MB/s] 
+decoder_kv.ort: 100%|██████████| 140M/140M [00:00<00:00, 430MB/s]
+#15 3.511 
 encoder.ort:   0%|          | 0.00/90.3M [00:00<?, ?B/s]
-encoder.ort:   6%|▌         | 5.34M/90.3M [00:00<00:01, 55.7MB/s]
-encoder.ort:  34%|███▎      | 30.3M/90.3M [00:00<00:00, 177MB/s] 
-encoder.ort:  66%|██████▌   | 59.6M/90.3M [00:00<00:00, 236MB/s]
-encoder.ort: 100%|██████████| 90.3M/90.3M [00:00<00:00, 245MB/s]
-#15 4.577 
+encoder.ort:  34%|███▍      | 31.1M/90.3M [00:00<00:00, 326MB/s]
+encoder.ort:  80%|████████  | 72.3M/90.3M [00:00<00:00, 388MB/s]
+encoder.ort: 100%|██████████| 90.3M/90.3M [00:00<00:00, 384MB/s]
+#15 3.511 
 frontend.model.ort:   0%|          | 0.00/28.1k [00:00<?, ?B/s]
-frontend.model.ort: 100%|██████████| 28.1k/28.1k [00:00<00:00, 56.2MB/s]
-#15 4.577 
+frontend.model.ort: 100%|██████████| 28.1k/28.1k [00:00<00:00, 75.4MB/s]
+#15 3.511 
 frontend.weights.ort:   0%|          | 0.00/11.3M [00:00<?, ?B/s]
-frontend.weights.ort:  63%|██████▎   | 7.09M/11.3M [00:00<00:00, 74.4MB/s]
-frontend.weights.ort: 100%|██████████| 11.3M/11.3M [00:00<00:00, 106MB/s] 
-#15 4.577 
+frontend.weights.ort: 100%|██████████| 11.3M/11.3M [00:00<00:00, 207MB/s]
+#15 3.511 
 streaming_config.json: 0.00B [00:00, ?B/s]
 streaming_config.json: 0.00B [00:00, ?B/s]
-#15 4.577 
+#15 3.511 
 tokenizer.bin:   0%|          | 0.00/244k [00:00<?, ?B/s]
-tokenizer.bin: 100%|██████████| 244k/244k [00:00<00:00, 10.0MB/s]
-#15 4.577 
+tokenizer.bin: 100%|██████████| 244k/244k [00:00<00:00, 18.9MB/s]
+#15 3.511 
 spelling_cnn.ort:   0%|          | 0.00/1.59M [00:00<?, ?B/s]
-spelling_cnn.ort: 100%|██████████| 1.59M/1.59M [00:00<00:00, 36.1MB/s]
-#15 4.577 
+spelling_cnn.ort: 100%|██████████| 1.59M/1.59M [00:00<00:00, 48.6MB/s]
+#15 3.511 
 spelling_cnn_meta.json: 0.00B [00:00, ?B/s]
 spelling_cnn_meta.json: 0.00B [00:00, ?B/s]
-#15 DONE 7.4s
+#15 3.511 [0;93m2026-12-28 10:58:53.280270263 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+#15 DONE 4.5s
 
 #16 exporting to image
 #16 exporting layers
-#16 exporting layers 1.5s done
-#16 writing image sha256:5c2b1386bc5dfafb63cb555534d41f98447cf756ee719201a247e771e0c9c120 done
+#16 exporting layers 0.4s done
+#16 writing image sha256:a9d1c2ace7fc5e71e40784c34a7cc83afc09985f5658f73a95e5ca8bda45b379 done
 #16 naming to docker.io/library/aw-speech-to-text-moonshine done
-#16 DONE 1.5s
+#16 DONE 0.4s
 
 $ docker run --network none  (exit 0)
 
 --- clip01-noisy
+[0;93m2026-12-28 10:58:57.021804988 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip01-quiet
+[0;93m2026-12-28 10:58:59.185415024 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip02-noisy
+[0;93m2026-12-28 10:59:01.255157500 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip02-quiet
+[0;93m2026-12-28 10:59:02.864771289 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip03-noisy
+[0;93m2026-12-28 10:59:04.444619249 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip03-quiet
+[0;93m2026-12-28 10:59:06.279275560 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip04-noisy
+[0;93m2026-12-28 10:59:08.168196001 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip04-quiet
+[0;93m2026-12-28 10:59:10.231483992 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip05-noisy
+[0;93m2026-12-28 10:59:12.469163403 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip05-quiet
+[0;93m2026-12-28 10:59:13.914892813 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip06-noisy
+[0;93m2026-12-28 10:59:15.315092746 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip06-quiet
+[0;93m2026-12-28 10:59:16.917742331 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip07-noisy
+[0;93m2026-12-28 10:59:18.531483663 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip07-quiet
+[0;93m2026-12-28 10:59:22.067096809 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip08-noisy
+[0;93m2026-12-28 10:59:25.429694563 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip08-quiet
+[0;93m2026-12-28 10:59:28.420982759 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip09-noisy
+[0;93m2026-12-28 10:59:31.404140644 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip09-quiet
+[0;93m2026-12-28 10:59:33.352712489 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip10-noisy
+[0;93m2026-12-28 10:59:35.126297577 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
 
 --- clip10-quiet
+[0;93m2026-12-28 10:59:36.987005842 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m

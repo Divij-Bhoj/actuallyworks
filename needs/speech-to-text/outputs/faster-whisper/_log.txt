@@ -1,4 +1,4 @@
-$ docker build  (49s, exit 0)
+$ docker build  (43s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
@@ -12,7 +12,7 @@ $ docker build  (49s, exit 0)
 #3 DONE 0.0s
 
 #2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#2 DONE 0.9s
+#2 DONE 0.8s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -28,34 +28,38 @@ $ docker build  (49s, exit 0)
 #6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
 #6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
 #6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 6.29MB / 29.93MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
 #6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 27.26MB / 29.93MB 0.2s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.2s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.3s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
 #6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.2s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.7s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.7s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.7s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
 #6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
-#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.5s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.4s done
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
-#6 DONE 2.3s
+#6 DONE 4.3s
 
 #7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.567 debconf: unable to initialize frontend: Dialog
-#7 2.567 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.567 debconf: falling back to frontend: Readline
-#7 2.567 debconf: unable to initialize frontend: Readline
-#7 2.567 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
-#7 2.567 debconf: falling back to frontend: Teletype
-#7 2.571 debconf: unable to initialize frontend: Teletype
-#7 2.571 debconf: (This frontend requires a controlling tty.)
-#7 2.571 debconf: falling back to frontend: Noninteractive
-#7 DONE 3.7s
+#7 2.788 debconf: unable to initialize frontend: Dialog
+#7 2.788 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.788 debconf: falling back to frontend: Readline
+#7 2.788 debconf: unable to initialize frontend: Readline
+#7 2.788 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
+#7 2.788 debconf: falling back to frontend: Teletype
+#7 2.791 debconf: unable to initialize frontend: Teletype
+#7 2.791 debconf: (This frontend requires a controlling tty.)
+#7 2.791 debconf: falling back to frontend: Noninteractive
+#7 DONE 4.4s
 
 #8 [ 3/10] WORKDIR /app
 #8 DONE 0.0s
@@ -64,8 +68,7 @@ $ docker build  (49s, exit 0)
 #9 DONE 0.0s
 
 #10 [ 5/10] RUN pip install -q 'faster-whisper==1.2.1' 'av<19'
-#10 16.43   WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl.metadata
-#10 DONE 26.3s
+#10 DONE 14.5s
 
 #11 [ 6/10] RUN pip freeze > /installed.txt
 #11 DONE 0.4s
@@ -80,15 +83,15 @@ $ docker build  (49s, exit 0)
 #14 DONE 0.0s
 
 #15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/clip01-quiet.wav OUT=/tmp/w/out.txt CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#15 12.02 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-#15 DONE 12.0s
+#15 15.09 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+#15 DONE 15.2s
 
 #16 exporting to image
 #16 exporting layers
-#16 exporting layers 2.7s done
-#16 writing image sha256:841f62c172aef71291a67043fb60b30e6e22971f6d8424511131d0efd0533192 done
+#16 exporting layers 2.5s done
+#16 writing image sha256:22dbcc44ebe38054050bd23ccfd31cd92a81792b90620863815240737a20098e done
 #16 naming to docker.io/library/aw-speech-to-text-faster-whisper done
-#16 DONE 2.7s
+#16 DONE 2.5s
 
 $ docker run --network none  (exit 0)
 

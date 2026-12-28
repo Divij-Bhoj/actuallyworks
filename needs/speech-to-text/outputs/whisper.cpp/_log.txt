@@ -1,4 +1,4 @@
-$ docker build  (109s, exit 0)
+$ docker build  (88s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
@@ -9,7 +9,7 @@ $ docker build  (109s, exit 0)
 #2 DONE 0.0s
 
 #3 [internal] load metadata for docker.io/library/debian:trixie-slim
-#3 DONE 0.4s
+#3 DONE 0.5s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -20,28 +20,28 @@ $ docker build  (109s, exit 0)
 #5 DONE 0.0s
 
 #6 [1/7] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
-#6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 0.0s done
+#6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 16.78MB / 29.93MB 0.1s
 #6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
 #6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.05MB / 29.93MB 0.1s
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
-#6 DONE 1.3s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.7s done
+#6 DONE 1.2s
 
 #7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl cmake g++ make >/dev/null
-#7 3.571 debconf: unable to initialize frontend: Dialog
-#7 3.571 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 3.571 debconf: falling back to frontend: Readline
-#7 3.572 debconf: unable to initialize frontend: Readline
-#7 3.572 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 78.)
-#7 3.572 debconf: falling back to frontend: Teletype
-#7 3.575 debconf: unable to initialize frontend: Teletype
-#7 3.575 debconf: (This frontend requires a controlling tty.)
-#7 3.575 debconf: falling back to frontend: Noninteractive
-#7 DONE 16.7s
+#7 2.879 debconf: unable to initialize frontend: Dialog
+#7 2.879 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.879 debconf: falling back to frontend: Readline
+#7 2.880 debconf: unable to initialize frontend: Readline
+#7 2.880 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 78.)
+#7 2.880 debconf: falling back to frontend: Teletype
+#7 2.885 debconf: unable to initialize frontend: Teletype
+#7 2.885 debconf: (This frontend requires a controlling tty.)
+#7 2.885 debconf: falling back to frontend: Noninteractive
+#7 DONE 15.2s
 
 #8 [3/7] WORKDIR /app
 #8 DONE 0.0s
@@ -53,48 +53,47 @@ $ docker build  (109s, exit 0)
 #10 DONE 0.0s
 
 #11 [6/7] RUN bash -euo pipefail /setup.sh
-#11 0.641 Downloading ggml model base.en from 'https://huggingface.co/ggerganov/whisper.cpp' ...
-#11 0.647   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-#11 0.648                                  Dload  Upload   Total   Spent    Left  Speed
-#11 0.648 
+#11 0.864 Downloading ggml model base.en from 'https://huggingface.co/ggerganov/whisper.cpp' ...
+#11 0.871   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+#11 0.871                                  Dload  Upload   Total   Spent    Left  Speed
+#11 0.871 
   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-100  1155  100  1155    0     0  10913      0 --:--:-- --:--:-- --:--:-- 11000
-#11 0.885 
- 17  141M   17 25.0M    0     0   105M      0  0:00:01 --:--:--  0:00:01  105M
-100  141M  100  141M    0     0   291M      0 --:--:-- --:--:-- --:--:--  468M
-#11 1.136 Done! Model 'base.en' saved in '/opt/w/models/ggml-base.en.bin'
-#11 1.136 You can now use it like this:
-#11 1.136 
-#11 1.136   $ ./build/bin/whisper-cli -m /opt/w/models/ggml-base.en.bin -f samples/jfk.wav
-#11 1.136 
-#11 1.146 CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-#11 1.146   Compatibility with CMake < 3.10 will be removed from a future version of
-#11 1.146   CMake.
-#11 1.146 
-#11 1.146   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-#11 1.146   to tell CMake that the project requires at least <min> but has been updated
-#11 1.146   to work with policies introduced by <max> or earlier.
-#11 1.146 
-#11 1.147 
-#11 1.454 CMake Warning at cmake/build-info.cmake:14 (message):
-#11 1.454   Git not found.  Build info will not be accurate.
-#11 1.454 Call Stack (most recent call first):
-#11 1.454   CMakeLists.txt:121 (include)
-#11 1.454 
-#11 1.454 
-#11 87.21 [100%] Linking CXX executable ../../bin/whisper-server
-#11 87.21 [100%] Built target whisper-server
-#11 DONE 87.5s
+100  1153  100  1153    0     0  12112      0 --:--:-- --:--:-- --:--:-- 12136
+#11 1.579 
+100  141M  100  141M    0     0   199M      0 --:--:-- --:--:-- --:--:--  199M
+#11 1.583 Done! Model 'base.en' saved in '/opt/w/models/ggml-base.en.bin'
+#11 1.583 You can now use it like this:
+#11 1.583 
+#11 1.583   $ ./build/bin/whisper-cli -m /opt/w/models/ggml-base.en.bin -f samples/jfk.wav
+#11 1.583 
+#11 1.592 CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+#11 1.592   Compatibility with CMake < 3.10 will be removed from a future version of
+#11 1.592   CMake.
+#11 1.592 
+#11 1.592   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+#11 1.592   to tell CMake that the project requires at least <min> but has been updated
+#11 1.592   to work with policies introduced by <max> or earlier.
+#11 1.592 
+#11 1.592 
+#11 1.860 CMake Warning at cmake/build-info.cmake:14 (message):
+#11 1.860   Git not found.  Build info will not be accurate.
+#11 1.860 Call Stack (most recent call first):
+#11 1.860   CMakeLists.txt:121 (include)
+#11 1.860 
+#11 1.860 
+#11 68.06 [100%] Linking CXX executable ../../bin/whisper-server
+#11 68.06 [100%] Built target whisper-server
+#11 DONE 68.3s
 
 #12 [7/7] COPY harness/ /harness/
 #12 DONE 0.0s
 
 #13 exporting to image
 #13 exporting layers
-#13 exporting layers 2.6s done
-#13 writing image sha256:b35f439821ce45da9c41e10ba2cc7553ebbd054eeb6e1d79d3be7c47fb93b64b done
+#13 exporting layers 2.2s done
+#13 writing image sha256:2d5d8d3c1302be8c870025e353f524b99f4f76d905bde9e6b8af422bdf7416c2 done
 #13 naming to docker.io/library/aw-speech-to-text-whisper.cpp done
-#13 DONE 2.6s
+#13 DONE 2.2s
 
 $ docker run --network none  (exit 0)
 

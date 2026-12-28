@@ -7,83 +7,83 @@
  "status": "ok",
  "cases": {
   "clip01-noisy": {
-   "seconds": 1.768,
+   "seconds": 2.161,
    "exit": 0
   },
   "clip01-quiet": {
-   "seconds": 1.71,
+   "seconds": 2.076,
    "exit": 0
   },
   "clip02-noisy": {
-   "seconds": 1.359,
+   "seconds": 1.606,
    "exit": 0
   },
   "clip02-quiet": {
-   "seconds": 1.359,
+   "seconds": 1.571,
    "exit": 0
   },
   "clip03-noisy": {
-   "seconds": 1.544,
+   "seconds": 1.83,
    "exit": 0
   },
   "clip03-quiet": {
-   "seconds": 1.535,
+   "seconds": 1.877,
    "exit": 0
   },
   "clip04-noisy": {
-   "seconds": 1.725,
+   "seconds": 2.062,
    "exit": 0
   },
   "clip04-quiet": {
-   "seconds": 1.92,
+   "seconds": 2.241,
    "exit": 0
   },
   "clip05-noisy": {
-   "seconds": 1.211,
+   "seconds": 1.443,
    "exit": 0
   },
   "clip05-quiet": {
-   "seconds": 1.22,
+   "seconds": 1.397,
    "exit": 0
   },
   "clip06-noisy": {
-   "seconds": 1.328,
+   "seconds": 1.598,
    "exit": 0
   },
   "clip06-quiet": {
-   "seconds": 1.338,
+   "seconds": 1.593,
    "exit": 0
   },
   "clip07-noisy": {
-   "seconds": 3.071,
+   "seconds": 3.532,
    "exit": 0
   },
   "clip07-quiet": {
-   "seconds": 2.937,
+   "seconds": 3.359,
    "exit": 0
   },
   "clip08-noisy": {
-   "seconds": 2.618,
+   "seconds": 2.987,
    "exit": 0
   },
   "clip08-quiet": {
-   "seconds": 2.553,
+   "seconds": 2.986,
    "exit": 0
   },
   "clip09-noisy": {
-   "seconds": 1.578,
+   "seconds": 1.944,
    "exit": 0
   },
   "clip09-quiet": {
-   "seconds": 1.59,
+   "seconds": 1.774,
    "exit": 0
   },
   "clip10-noisy": {
-   "seconds": 1.534,
+   "seconds": 1.856,
    "exit": 0
   },
   "clip10-quiet": {
-   "seconds": 1.472,
+   "seconds": 1.772,
    "exit": 0
   }
  },

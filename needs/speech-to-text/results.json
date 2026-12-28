@@ -5,7 +5,7 @@
  "sentence": "Turn a recording into text on an ordinary computer with no graphics card and no internet.",
  "order": 7,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279531344",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
  "inputs": "Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.",
  "limits": [
   "Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.",
@@ -13,7 +13,9 @@
   "Models may have been trained on public speech like this. Nobody outside can check.",
   "Seconds are per clip and include loading the model each time. A long recording would only pay that once."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: The first scores counted \"dragonflies\", \"can not\" and \"cesium\" as mistakes, because the reference text has \"dragon flies\", \"cannot\" and \"caesium\". Those are spelling, not hearing, so they are free now. Everyone was run again."
+ ],
  "measures": [
   {
    "id": "quiet",
@@ -39,7 +41,7 @@
    "margin": 0.01,
    "winner": "whisper",
    "tied": [],
-   "because": "nothing below 96% (its weakest: words right with background noise). The next best, sherpa-onnx, got 93.4% on words right with background noise, against 96%"
+   "because": "nothing below 97% (its weakest: words right with background noise). The next best, sherpa-onnx, got 95.5% on words right with background noise, against 97%"
   },
   {
    "id": "fast",
@@ -48,14 +50,20 @@
     "quiet": 0.9
    },
    "fastest": true,
-   "winner": "moonshine",
-   "tied": [],
-   "because": "1.77 s per file, the fastest that met the bar"
+   "winner": null,
+   "tied": [
+    "whisper",
+    "whisper.cpp",
+    "faster-whisper",
+    "sherpa-onnx",
+    "moonshine"
+   ],
+   "because": "5 tools were too close to separate"
   }
  ],
  "most_starred": {
   "tool": "whisper",
-  "stars": 116597,
+  "stars": 116599,
   "won": true,
   "tied": false,
   "slower": false,
@@ -67,7 +75,7 @@
    "name": "Whisper",
    "repo": "openai/whisper",
    "version": "20250625",
-   "stars": 116597,
+   "stars": 116599,
    "about": "",
    "install": "pip install openai-whisper",
    "command": "whisper \"$IN\" --output_format txt --output_dir \"$FRESH\" && cp \"$FRESH/$CASE.txt\" \"$OUT\" || cp \"$FRESH\"/*.txt \"$OUT\"",
@@ -77,20 +85,20 @@
    "status": "ok",
    "scores": {
     "quiet": {
-     "value": 97.0,
+     "value": 98.0,
      "of": 100
     },
     "noisy": {
-     "value": 96.0,
+     "value": 97.0,
      "of": 100
     }
    },
-   "seconds": 44.48,
+   "seconds": 44.71,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
    "inputs_hash": "9a3aa14c8ab2657f",
    "tool_hash": "d978a337b354ff25",
-   "check_hash": "92fc1f198ed3fdf3",
+   "check_hash": "41df7bb21a228c7d",
    "too_big": [],
    "details": {
     "word_errors": {
@@ -99,7 +107,7 @@
      "clip03-quiet": 0,
      "clip04-quiet": 0,
      "clip05-quiet": 2,
-     "clip06-quiet": 2,
+     "clip06-quiet": 0,
      "clip07-quiet": 0,
      "clip08-quiet": 1,
      "clip09-quiet": 0,
@@ -109,7 +117,7 @@
      "clip03-noisy": 0,
      "clip04-noisy": 1,
      "clip05-noisy": 1,
-     "clip06-noisy": 2,
+     "clip06-noisy": 0,
      "clip07-noisy": 0,
      "clip08-noisy": 2,
      "clip09-noisy": 1,
@@ -123,7 +131,7 @@
    "name": "whisper.cpp",
    "repo": "ggml-org/whisper.cpp",
    "version": "1.9.6",
-   "stars": 56532,
+   "stars": 56533,
    "about": "",
    "install": "build from source: https://github.com/ggml-org/whisper.cpp",
    "command": "/opt/w/build/bin/whisper-cli -m /opt/w/models/ggml-base.en.bin -f \"$IN\" -nt -np > \"$OUT\"",
@@ -133,20 +141,20 @@
    "status": "ok",
    "scores": {
     "quiet": {
-     "value": 93.9,
+     "value": 94.9,
      "of": 100
     },
     "noisy": {
-     "value": 87.9,
+     "value": 88.9,
      "of": 100
     }
    },
-   "seconds": 2.81,
+   "seconds": 2.14,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
    "inputs_hash": "9a3aa14c8ab2657f",
    "tool_hash": "59bcc0c776d5ffe0",
-   "check_hash": "92fc1f198ed3fdf3",
+   "check_hash": "41df7bb21a228c7d",
    "too_big": [],
    "details": {
     "word_errors": {
@@ -155,7 +163,7 @@
      "clip03-quiet": 0,
      "clip04-quiet": 0,
      "clip05-quiet": 2,
-     "clip06-quiet": 2,
+     "clip06-quiet": 0,
      "clip07-quiet": 1,
      "clip08-quiet": 3,
      "clip09-quiet": 0,
@@ -165,7 +173,7 @@
      "clip03-noisy": 0,
      "clip04-noisy": 3,
      "clip05-noisy": 2,
-     "clip06-noisy": 4,
+     "clip06-noisy": 2,
      "clip07-noisy": 1,
      "clip08-noisy": 2,
      "clip09-noisy": 5,
@@ -191,20 +199,20 @@
    "status": "ok",
    "scores": {
     "quiet": {
-     "value": 94.4,
+     "value": 95.5,
      "of": 100
     },
     "noisy": {
-     "value": 89.4,
+     "value": 90.4,
      "of": 100
     }
    },
-   "seconds": 8.54,
+   "seconds": 7.73,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279531344",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
    "inputs_hash": "9a3aa14c8ab2657f",
    "tool_hash": "84fbd4757c8a09ab",
-   "check_hash": "92fc1f198ed3fdf3",
+   "check_hash": "41df7bb21a228c7d",
    "too_big": [],
    "details": {
     "word_errors": {
@@ -213,7 +221,7 @@
      "clip03-quiet": 0,
      "clip04-quiet": 0,
      "clip05-quiet": 2,
-     "clip06-quiet": 2,
+     "clip06-quiet": 0,
      "clip07-quiet": 0,
      "clip08-quiet": 3,
      "clip09-quiet": 0,
@@ -223,7 +231,7 @@
      "clip03-noisy": 0,
      "clip04-noisy": 2,
      "clip05-noisy": 2,
-     "clip06-noisy": 3,
+     "clip06-noisy": 1,
      "clip07-noisy": 2,
      "clip08-noisy": 3,
      "clip09-noisy": 5,
@@ -237,30 +245,30 @@
    "name": "sherpa-onnx",
    "repo": "k2-fsa/sherpa-onnx",
    "version": "2.0.4",
-   "stars": 16948,
+   "stars": 16949,
    "about": "",
    "install": "pip install sherpa-onnx",
    "command": "import sherpa_onnx, wave, numpy as np\nm = \"/opt/m/\"; r = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=m + \"encoder.int8.onnx\", decoder=m + \"decoder.int8.onnx\", joiner=m + \"joiner.int8.onnx\", tokens=m + \"tokens.txt\", num_threads=2, model_type=\"nemo_transducer\")\nw = wave.open(IN); s = r.create_stream(); s.accept_waveform(w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), \"<i2\").astype(\"float32\") / 32768)\nr.decode_stream(s); open(OUT, \"w\").write(s.result.text)\n",
    "tuned": false,
-   "note": "It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), from the project's own model page.",
+   "note": "It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), the first English-only model for whole recordings in its README. That choice was made before any tool ran.",
    "caveats": [],
    "status": "ok",
    "scores": {
     "quiet": {
-     "value": 97.0,
+     "value": 99.0,
      "of": 100
     },
     "noisy": {
-     "value": 93.4,
+     "value": 95.5,
      "of": 100
     }
    },
-   "seconds": 3.61,
+   "seconds": 3.52,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279531344",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
    "inputs_hash": "9a3aa14c8ab2657f",
    "tool_hash": "5f9208eceeaefc69",
-   "check_hash": "92fc1f198ed3fdf3",
+   "check_hash": "41df7bb21a228c7d",
    "too_big": [],
    "details": {
     "word_errors": {
@@ -269,7 +277,7 @@
      "clip03-quiet": 0,
      "clip04-quiet": 0,
      "clip05-quiet": 0,
-     "clip06-quiet": 4,
+     "clip06-quiet": 0,
      "clip07-quiet": 0,
      "clip08-quiet": 1,
      "clip09-quiet": 0,
@@ -279,7 +287,7 @@
      "clip03-noisy": 0,
      "clip04-noisy": 1,
      "clip05-noisy": 0,
-     "clip06-noisy": 4,
+     "clip06-noisy": 0,
      "clip07-noisy": 0,
      "clip08-noisy": 2,
      "clip09-noisy": 3,
@@ -303,20 +311,20 @@
    "status": "ok",
    "scores": {
     "quiet": {
-     "value": 84.3,
+     "value": 85.4,
      "of": 100
     },
     "noisy": {
-     "value": 70.7,
+     "value": 71.2,
      "of": 100
     }
    },
-   "seconds": 1.98,
+   "seconds": 2.1,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
    "inputs_hash": "9a3aa14c8ab2657f",
    "tool_hash": "aa2852e7180b1f02",
-   "check_hash": "92fc1f198ed3fdf3",
+   "check_hash": "41df7bb21a228c7d",
    "too_big": [],
    "details": {
     "word_errors": {
@@ -325,7 +333,7 @@
      "clip03-quiet": 0,
      "clip04-quiet": 1,
      "clip05-quiet": 2,
-     "clip06-quiet": 5,
+     "clip06-quiet": 3,
      "clip07-quiet": 2,
      "clip08-quiet": 10,
      "clip09-quiet": 2,
@@ -339,7 +347,7 @@
      "clip07-noisy": 2,
      "clip08-noisy": 11,
      "clip09-noisy": 14,
-     "clip10-noisy": 4
+     "clip10-noisy": 3
     },
     "words": 198
    }
@@ -359,20 +367,20 @@
    "status": "ok",
    "scores": {
     "quiet": {
-     "value": 93.4,
+     "value": 94.4,
      "of": 100
     },
     "noisy": {
-     "value": 91.9,
+     "value": 92.9,
      "of": 100
     }
    },
-   "seconds": 1.77,
+   "seconds": 2.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376972",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
    "inputs_hash": "9a3aa14c8ab2657f",
    "tool_hash": "6429ff7cebc1766c",
-   "check_hash": "92fc1f198ed3fdf3",
+   "check_hash": "41df7bb21a228c7d",
    "too_big": [],
    "details": {
     "word_errors": {
@@ -381,7 +389,7 @@
      "clip03-quiet": 0,
      "clip04-quiet": 2,
      "clip05-quiet": 2,
-     "clip06-quiet": 2,
+     "clip06-quiet": 0,
      "clip07-quiet": 1,
      "clip08-quiet": 1,
      "clip09-quiet": 2,
@@ -391,7 +399,7 @@
      "clip03-noisy": 0,
      "clip04-noisy": 2,
      "clip05-noisy": 2,
-     "clip06-noisy": 2,
+     "clip06-noisy": 0,
      "clip07-noisy": 1,
      "clip08-noisy": 1,
      "clip09-noisy": 1,
@@ -408,20 +416,53 @@
    "stars": 4357,
    "about": "",
    "install": "pip install pocketsphinx",
-   "command": "pocketsphinx single \"$IN\" > /tmp/j && python -c \"import json; print(json.load(open('/tmp/j'))['t'])\" > \"$OUT\"",
+   "command": "import wave; from pocketsphinx import Decoder\na = wave.open(IN, \"rb\"); d = Decoder(samprate=a.getframerate()); d.start_utt(); d.process_raw(a.readframes(a.getnframes()), full_utt=True); d.end_utt()\nopen(OUT, \"w\").write(d.hyp().hypstr if d.hyp() else \"\")\n",
    "tuned": false,
-   "note": "Model: the one it ships with.",
+   "note": "Model: the one it ships with. Run as in its own example, examples/simple.py.",
    "caveats": [],
-   "status": "failed on every input",
-   "scores": null,
-   "seconds": null,
+   "status": "ok",
+   "scores": {
+    "quiet": {
+     "value": 62.1,
+     "of": 100
+    },
+    "noisy": {
+     "value": 18.2,
+     "of": 100
+    }
+   },
+   "seconds": 3.98,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279531344",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52280564130",
    "inputs_hash": "9a3aa14c8ab2657f",
-   "tool_hash": "c111ac26e5dfb9e2",
-   "check_hash": "92fc1f198ed3fdf3",
+   "tool_hash": "25420457b9b34ad4",
+   "check_hash": "41df7bb21a228c7d",
    "too_big": [],
-   "details": {}
+   "details": {
+    "word_errors": {
+     "clip01-quiet": 9,
+     "clip02-quiet": 7,
+     "clip03-quiet": 3,
+     "clip04-quiet": 11,
+     "clip05-quiet": 5,
+     "clip06-quiet": 7,
+     "clip07-quiet": 4,
+     "clip08-quiet": 10,
+     "clip09-quiet": 11,
+     "clip10-quiet": 8,
+     "clip01-noisy": 17,
+     "clip02-noisy": 18,
+     "clip03-noisy": 20,
+     "clip04-noisy": 15,
+     "clip05-noisy": 14,
+     "clip06-noisy": 10,
+     "clip07-noisy": 11,
+     "clip08-noisy": 23,
+     "clip09-noisy": 20,
+     "clip10-noisy": 14
+    },
+    "words": 198
+   }
   }
  ],
  "not_tested": [

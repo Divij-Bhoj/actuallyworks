@@ -1,30 +1,30 @@
-$ docker build  (51s, exit 0)
-4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.7s done
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.7s done
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.7s done
+$ docker build  (116s, exit 0)
+b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 23.07MB / 29.93MB 0.3s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.2s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0B / 248B 0.8s
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.8s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.1s done
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
 #6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
-#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.5s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.7s done
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
-#6 DONE 4.6s
+#6 DONE 2.5s
 
 #7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl ffmpeg >/dev/null
-#7 4.273 debconf: unable to initialize frontend: Dialog
-#7 4.273 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 4.273 debconf: falling back to frontend: Readline
-#7 4.273 debconf: unable to initialize frontend: Readline
-#7 4.273 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 215.)
-#7 4.273 debconf: falling back to frontend: Teletype
-#7 4.278 debconf: unable to initialize frontend: Teletype
-#7 4.278 debconf: (This frontend requires a controlling tty.)
-#7 4.278 debconf: falling back to frontend: Noninteractive
-#7 DONE 29.3s
+#7 5.204 debconf: unable to initialize frontend: Dialog
+#7 5.205 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 5.205 debconf: falling back to frontend: Readline
+#7 5.205 debconf: unable to initialize frontend: Readline
+#7 5.205 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 215.)
+#7 5.205 debconf: falling back to frontend: Teletype
+#7 5.211 debconf: unable to initialize frontend: Teletype
+#7 5.211 debconf: (This frontend requires a controlling tty.)
+#7 5.211 debconf: falling back to frontend: Noninteractive
+#7 DONE 25.3s
 
 #8 [ 3/10] WORKDIR /app
 #8 DONE 0.0s
@@ -33,7 +33,7 @@ $ docker build  (51s, exit 0)
 #9 DONE 0.0s
 
 #10 [ 5/10] RUN pip install -q 'vosk==0.3.45'
-#10 DONE 4.3s
+#10 DONE 4.7s
 
 #11 [ 6/10] RUN pip freeze > /installed.txt
 #11 DONE 0.4s
@@ -48,54 +48,54 @@ $ docker build  (51s, exit 0)
 #14 DONE 0.0s
 
 #15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/clip01-quiet.wav OUT=/tmp/w/out.txt CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such a'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such a'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes fishing'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes fishing'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:{'result': [{'conf': 1.0, 'end': 2.07, 'start': 1.11, 'word': 'romanticism'}, {'conf': 1.0, 'end': 2.28, 'start': 2.1, 'word': 'had'}, {'conf': 1.0, 'end': 2.34, 'start': 2.28, 'word': 'a'}, {'conf': 1.0, 'end': 2.79, 'start': 2.34, 'word': 'large'}, {'conf': 1.0, 'end': 3.18, 'start': 2.79, 'word': 'element'}, {'conf': 1.0, 'end': 3.33, 'start': 3.21, 'word': 'of'}, {'conf': 1.0, 'end': 3.81, 'start': 3.33, 'word': 'cultural'}, {'conf': 1.0, 'end': 4.68, 'start': 3.81, 'word': 'determinism'}, {'conf': 1.0, 'end': 5.34, 'start': 4.98, 'word': 'drawn'}, {'conf': 1.0, 'end': 5.55, 'start': 5.34, 'word': 'from'}, {'conf': 1.0, 'end': 5.94, 'start': 5.55, 'word': 'writers'}, {'conf': 1.0, 'end': 6.18, 'start': 5.94, 'word': 'such'}, {'conf': 1.0, 'end': 6.33, 'start': 6.18, 'word': 'as'}, {'conf': 0.714844, 'end': 6.87, 'start': 6.33, 'word': 'ghosts'}, {'conf': 1.0, 'end': 7.77, 'start': 7.14, 'word': 'fished'}, {'conf': 0.81692, 'end': 8.1, 'start': 7.95, 'word': 'and'}, {'conf': 1.0, 'end': 8.67, 'start': 8.1, 'word': 'schlegel'}], 'text': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
-#15 6.908 INFO:root:File /tmp/w/out.txt processing complete
-#15 6.908 INFO:root:Execution time: 1.243 sec; xRT 0.116
-#15 DONE 7.7s
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such a'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such a'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes fishing'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as goes fishing'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:{'result': [{'conf': 1.0, 'end': 2.07, 'start': 1.11, 'word': 'romanticism'}, {'conf': 1.0, 'end': 2.28, 'start': 2.1, 'word': 'had'}, {'conf': 1.0, 'end': 2.34, 'start': 2.28, 'word': 'a'}, {'conf': 1.0, 'end': 2.79, 'start': 2.34, 'word': 'large'}, {'conf': 1.0, 'end': 3.18, 'start': 2.79, 'word': 'element'}, {'conf': 1.0, 'end': 3.33, 'start': 3.21, 'word': 'of'}, {'conf': 1.0, 'end': 3.81, 'start': 3.33, 'word': 'cultural'}, {'conf': 1.0, 'end': 4.68, 'start': 3.81, 'word': 'determinism'}, {'conf': 1.0, 'end': 5.34, 'start': 4.98, 'word': 'drawn'}, {'conf': 1.0, 'end': 5.55, 'start': 5.34, 'word': 'from'}, {'conf': 1.0, 'end': 5.94, 'start': 5.55, 'word': 'writers'}, {'conf': 1.0, 'end': 6.18, 'start': 5.94, 'word': 'such'}, {'conf': 1.0, 'end': 6.33, 'start': 6.18, 'word': 'as'}, {'conf': 0.714844, 'end': 6.87, 'start': 6.33, 'word': 'ghosts'}, {'conf': 1.0, 'end': 7.77, 'start': 7.14, 'word': 'fished'}, {'conf': 0.81692, 'end': 8.1, 'start': 7.95, 'word': 'and'}, {'conf': 1.0, 'end': 8.67, 'start': 8.1, 'word': 'schlegel'}], 'text': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
+#15 77.36 INFO:root:File /tmp/w/out.txt processing complete
+#15 77.36 INFO:root:Execution time: 1.396 sec; xRT 0.131
+#15 DONE 77.4s
 
 #16 exporting to image
 #16 exporting layers
-#16 exporting layers 2.9s done
-#16 writing image sha256:694e54db4765c1a0d4c02fe3a985d6a5fe64684c95ed7c7ec2c17fc5953ae06d done
+#16 exporting layers 3.5s done
+#16 writing image sha256:c3603977b3bde1c5338a84d580210027d7c56b59ff51c948213748c5eb96eb6f done
 #16 naming to docker.io/library/aw-speech-to-text-vosk done
-#16 DONE 2.9s
+#16 DONE 3.5s
 
 $ docker run --network none  (exit 0)
 
@@ -112,7 +112,7 @@ INFO:root:{'partial': 'romanticism had a large element of cultural determinism d
 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as those fist and sligo'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 2.07, 'start': 1.14, 'word': 'romanticism'}, {'conf': 1.0, 'end': 2.28, 'start': 2.1, 'word': 'had'}, {'conf': 1.0, 'end': 2.31, 'start': 2.28, 'word': 'a'}, {'conf': 1.0, 'end': 2.76, 'start': 2.31, 'word': 'large'}, {'conf': 1.0, 'end': 3.18, 'start': 2.79, 'word': 'element'}, {'conf': 1.0, 'end': 3.33, 'start': 3.21, 'word': 'of'}, {'conf': 1.0, 'end': 3.81, 'start': 3.33, 'word': 'cultural'}, {'conf': 1.0, 'end': 4.62, 'start': 3.81, 'word': 'determinism'}, {'conf': 1.0, 'end': 5.34, 'start': 5.01, 'word': 'drawn'}, {'conf': 0.739402, 'end': 5.52, 'start': 5.34, 'word': 'from'}, {'conf': 1.0, 'end': 5.94, 'start': 5.52, 'word': 'writers'}, {'conf': 0.748287, 'end': 6.18, 'start': 5.94, 'word': 'such'}, {'conf': 0.748287, 'end': 6.33, 'start': 6.18, 'word': 'as'}, {'conf': 0.493464, 'end': 6.84, 'start': 6.39, 'word': 'those'}, {'conf': 0.807157, 'end': 7.71, 'start': 7.23, 'word': 'fist'}, {'conf': 0.955532, 'end': 8.13, 'start': 7.98, 'word': 'and'}, {'conf': 0.489583, 'end': 8.529151, 'start': 8.13, 'word': 'slave'}], 'text': 'romanticism had a large element of cultural determinism drawn from writers such as those fist and slave'}
 INFO:root:File /out/clip01-noisy.txt processing complete
-INFO:root:Execution time: 1.481 sec; xRT 0.139
+INFO:root:Execution time: 1.502 sec; xRT 0.141
 
 --- clip01-quiet
 ished and'}
@@ -127,7 +127,7 @@ INFO:root:{'partial': 'romanticism had a large element of cultural determinism d
 INFO:root:{'partial': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 2.07, 'start': 1.11, 'word': 'romanticism'}, {'conf': 1.0, 'end': 2.28, 'start': 2.1, 'word': 'had'}, {'conf': 1.0, 'end': 2.34, 'start': 2.28, 'word': 'a'}, {'conf': 1.0, 'end': 2.79, 'start': 2.34, 'word': 'large'}, {'conf': 1.0, 'end': 3.18, 'start': 2.79, 'word': 'element'}, {'conf': 1.0, 'end': 3.33, 'start': 3.21, 'word': 'of'}, {'conf': 1.0, 'end': 3.81, 'start': 3.33, 'word': 'cultural'}, {'conf': 1.0, 'end': 4.68, 'start': 3.81, 'word': 'determinism'}, {'conf': 1.0, 'end': 5.34, 'start': 4.98, 'word': 'drawn'}, {'conf': 1.0, 'end': 5.55, 'start': 5.34, 'word': 'from'}, {'conf': 1.0, 'end': 5.94, 'start': 5.55, 'word': 'writers'}, {'conf': 1.0, 'end': 6.18, 'start': 5.94, 'word': 'such'}, {'conf': 1.0, 'end': 6.33, 'start': 6.18, 'word': 'as'}, {'conf': 0.714844, 'end': 6.87, 'start': 6.33, 'word': 'ghosts'}, {'conf': 1.0, 'end': 7.77, 'start': 7.14, 'word': 'fished'}, {'conf': 0.81692, 'end': 8.1, 'start': 7.95, 'word': 'and'}, {'conf': 1.0, 'end': 8.67, 'start': 8.1, 'word': 'schlegel'}], 'text': 'romanticism had a large element of cultural determinism drawn from writers such as ghosts fished and schlegel'}
 INFO:root:File /out/clip01-quiet.txt processing complete
-INFO:root:Execution time: 1.379 sec; xRT 0.129
+INFO:root:Execution time: 1.464 sec; xRT 0.137
 
 --- clip02-noisy
 d on china's economic"}
@@ -142,7 +142,7 @@ INFO:root:{'partial': "he did not set of figure for the club saying they will be
 INFO:root:{'partial': "he did not set of figure for the club saying they will be made based on china's economic output"}
 INFO:root:{'result': [{'conf': 1.0, 'end': 0.93, 'start': 0.81, 'word': 'he'}, {'conf': 0.807382, 'end': 1.103004, 'start': 0.93, 'word': "didn't"}, {'conf': 0.369323, 'end': 1.23, 'start': 1.11, 'word': 'i'}, {'conf': 0.44328, 'end': 1.44, 'start': 1.265825, 'word': 'set'}, {'conf': 0.731755, 'end': 1.528102, 'start': 1.44, 'word': 'of'}, {'conf': 0.958003, 'end': 1.83, 'start': 1.528102, 'word': 'figure'}, {'conf': 1.0, 'end': 1.98, 'start': 1.83252, 'word': 'for'}, {'conf': 1.0, 'end': 2.07, 'start': 1.98, 'word': 'the'}, {'conf': 0.697501, 'end': 2.34, 'start': 2.07, 'word': 'club'}, {'conf': 1.0, 'end': 2.67, 'start': 2.349075, 'word': 'saying'}, {'conf': 1.0, 'end': 2.79, 'start': 2.67, 'word': 'they'}, {'conf': 1.0, 'end': 2.91, 'start': 2.79, 'word': 'will'}, {'conf': 1.0, 'end': 3.06, 'start': 2.91, 'word': 'be'}, {'conf': 1.0, 'end': 3.33, 'start': 3.06, 'word': 'made'}, {'conf': 1.0, 'end': 3.6, 'start': 3.33, 'word': 'based'}, {'conf': 1.0, 'end': 3.72, 'start': 3.6, 'word': 'on'}, {'conf': 1.0, 'end': 4.14, 'start': 3.72, 'word': "china's"}, {'conf': 1.0, 'end': 4.83, 'start': 4.29, 'word': 'economic'}, {'conf': 1.0, 'end': 5.31, 'start': 4.86, 'word': 'output'}], 'text': "he didn't i set of figure for the club saying they will be made based on china's economic output"}
 INFO:root:File /out/clip02-noisy.txt processing complete
-INFO:root:Execution time: 1.237 sec; xRT 0.194
+INFO:root:Execution time: 1.361 sec; xRT 0.214
 
 --- clip02-quiet
 e for the cut saying they will be made based on china's economic"}
@@ -157,7 +157,7 @@ INFO:root:{'partial': "he did not set of figure for the cut saying they will be 
 INFO:root:{'partial': "he did not set of figure for the cut saying they will be made based on china's economic output"}
 INFO:root:{'result': [{'conf': 1.0, 'end': 0.93, 'start': 0.78, 'word': 'he'}, {'conf': 1.0, 'end': 1.05, 'start': 0.93, 'word': 'did'}, {'conf': 1.0, 'end': 1.26, 'start': 1.05, 'word': 'not'}, {'conf': 1.0, 'end': 1.44, 'start': 1.26, 'word': 'set'}, {'conf': 0.859462, 'end': 1.529037, 'start': 1.44, 'word': 'of'}, {'conf': 1.0, 'end': 1.83, 'start': 1.529037, 'word': 'figure'}, {'conf': 1.0, 'end': 1.98, 'start': 1.83, 'word': 'for'}, {'conf': 1.0, 'end': 2.07, 'start': 1.98, 'word': 'the'}, {'conf': 0.628092, 'end': 2.34, 'start': 2.07, 'word': 'cut'}, {'conf': 1.0, 'end': 2.67, 'start': 2.351157, 'word': 'saying'}, {'conf': 1.0, 'end': 2.79, 'start': 2.67, 'word': 'they'}, {'conf': 1.0, 'end': 2.91, 'start': 2.79, 'word': 'will'}, {'conf': 1.0, 'end': 3.03, 'start': 2.91, 'word': 'be'}, {'conf': 1.0, 'end': 3.33, 'start': 3.03, 'word': 'made'}, {'conf': 1.0, 'end': 3.6, 'start': 3.33, 'word': 'based'}, {'conf': 1.0, 'end': 3.72, 'start': 3.6, 'word': 'on'}, {'conf': 1.0, 'end': 4.17, 'start': 3.72, 'word': "china's"}, {'conf': 1.0, 'end': 4.83, 'start': 4.29, 'word': 'economic'}, {'conf': 1.0, 'end': 5.34, 'start': 4.83, 'word': 'output'}], 'text': "he did not set of figure for the cut saying they will be made based on china's economic output"}
 INFO:root:File /out/clip02-quiet.txt processing complete
-INFO:root:Execution time: 1.012 sec; xRT 0.159
+INFO:root:Execution time: 1.138 sec; xRT 0.179
 
 --- clip03-noisy
 '}
@@ -169,7 +169,7 @@ INFO:root:{'partial': 'you may also wish to consult the advice of governments ot
 INFO:root:{'partial': 'you may also wish to consult the advice of governments other than your own but their advice is designed for their citizens'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 0.93, 'start': 0.84, 'word': 'you'}, {'conf': 1.0, 'end': 1.08, 'start': 0.93, 'word': 'may'}, {'conf': 1.0, 'end': 1.44, 'start': 1.08, 'word': 'also'}, {'conf': 1.0, 'end': 1.71, 'start': 1.44, 'word': 'wish'}, {'conf': 1.0, 'end': 1.83, 'start': 1.71, 'word': 'to'}, {'conf': 1.0, 'end': 2.22175, 'start': 1.83, 'word': 'consult'}, {'conf': 0.748452, 'end': 2.334173, 'start': 2.22175, 'word': 'the'}, {'conf': 1.0, 'end': 2.658521, 'start': 2.334173, 'word': 'advice'}, {'conf': 0.617362, 'end': 2.76, 'start': 2.67, 'word': 'of'}, {'conf': 0.607514, 'end': 3.18, 'start': 2.76, 'word': 'governments'}, {'conf': 1.0, 'end': 3.39, 'start': 3.21, 'word': 'other'}, {'conf': 1.0, 'end': 3.54, 'start': 3.39, 'word': 'than'}, {'conf': 1.0, 'end': 3.69, 'start': 3.54, 'word': 'your'}, {'conf': 1.0, 'end': 4.02, 'start': 3.69, 'word': 'own'}, {'conf': 1.0, 'end': 4.26, 'start': 4.14, 'word': 'but'}, {'conf': 0.821466, 'end': 4.41, 'start': 4.26, 'word': 'their'}, {'conf': 1.0, 'end': 4.83, 'start': 4.41, 'word': 'advice'}, {'conf': 1.0, 'end': 4.92, 'start': 4.83, 'word': 'is'}, {'conf': 1.0, 'end': 5.4, 'start': 4.92, 'word': 'designed'}, {'conf': 1.0, 'end': 5.58, 'start': 5.43, 'word': 'for'}, {'conf': 1.0, 'end': 5.73, 'start': 5.58, 'word': 'their'}, {'conf': 1.0, 'end': 6.51, 'start': 5.73, 'word': 'citizens'}], 'text': 'you may also wish to consult the advice of governments other than your own but their advice is designed for their citizens'}
 INFO:root:File /out/clip03-noisy.txt processing complete
-INFO:root:Execution time: 1.312 sec; xRT 0.157
+INFO:root:Execution time: 1.396 sec; xRT 0.167
 
 --- clip03-quiet
 s designed for their'}
@@ -181,7 +181,7 @@ INFO:root:{'partial': 'you may also wish to consult the advice of governments ot
 INFO:root:{'partial': 'you may also wish to consult the advice of governments other than your own but their advice is designed for their citizens'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 0.93, 'start': 0.81, 'word': 'you'}, {'conf': 1.0, 'end': 1.08, 'start': 0.93, 'word': 'may'}, {'conf': 1.0, 'end': 1.44, 'start': 1.08, 'word': 'also'}, {'conf': 0.64107, 'end': 1.71, 'start': 1.44, 'word': 'wish'}, {'conf': 1.0, 'end': 1.83, 'start': 1.720768, 'word': 'to'}, {'conf': 1.0, 'end': 2.22, 'start': 1.83, 'word': 'consult'}, {'conf': 1.0, 'end': 2.31, 'start': 2.22, 'word': 'the'}, {'conf': 1.0, 'end': 2.67, 'start': 2.31, 'word': 'advice'}, {'conf': 1.0, 'end': 2.76, 'start': 2.67, 'word': 'of'}, {'conf': 0.511619, 'end': 3.18, 'start': 2.76, 'word': 'governments'}, {'conf': 1.0, 'end': 3.42, 'start': 3.21, 'word': 'other'}, {'conf': 1.0, 'end': 3.54, 'start': 3.42, 'word': 'than'}, {'conf': 1.0, 'end': 3.69, 'start': 3.54, 'word': 'your'}, {'conf': 1.0, 'end': 4.05, 'start': 3.69, 'word': 'own'}, {'conf': 1.0, 'end': 4.26, 'start': 4.11, 'word': 'but'}, {'conf': 0.82152, 'end': 4.41, 'start': 4.26, 'word': 'their'}, {'conf': 1.0, 'end': 4.83, 'start': 4.41, 'word': 'advice'}, {'conf': 1.0, 'end': 4.92, 'start': 4.83, 'word': 'is'}, {'conf': 1.0, 'end': 5.43, 'start': 4.92, 'word': 'designed'}, {'conf': 1.0, 'end': 5.58, 'start': 5.43, 'word': 'for'}, {'conf': 1.0, 'end': 5.73, 'start': 5.58, 'word': 'their'}, {'conf': 1.0, 'end': 6.54, 'start': 5.73, 'word': 'citizens'}], 'text': 'you may also wish to consult the advice of governments other than your own but their advice is designed for their citizens'}
 INFO:root:File /out/clip03-quiet.txt processing complete
-INFO:root:Execution time: 1.085 sec; xRT 0.130
+INFO:root:Execution time: 1.199 sec; xRT 0.144
 
 --- clip04-noisy
 reful not to allow fabric to become too high he was'}
@@ -214,7 +214,7 @@ INFO:root:{'partial': 'extreme cases school'}
 INFO:root:{'partial': 'extreme cases school'}
 INFO:root:{'partial': 'extreme cases school'}
 INFO:root:File /out/clip04-noisy.txt processing complete
-INFO:root:Execution time: 1.652 sec; xRT 0.163
+INFO:root:Execution time: 1.691 sec; xRT 0.166
 
 --- clip04-quiet
 o high which can cause shrinkage or in extreme cases'}
@@ -238,7 +238,7 @@ INFO:root:{'partial': 'be careful not to allow fabric to become too high which c
 INFO:root:{'partial': 'be careful not to allow fabric to become too high which can cause shrinkage or in extreme cases scorch'}
 INFO:root:{'partial': 'be careful not to allow fabric to become too high which can cause shrinkage or in extreme cases scorch'}
 INFO:root:File /out/clip04-quiet.txt processing complete
-INFO:root:Execution time: 1.291 sec; xRT 0.127
+INFO:root:Execution time: 1.374 sec; xRT 0.135
 
 --- clip05-noisy
 FO:root:{'partial': 'in some areas boiling water for a minute is enough and'}
@@ -256,7 +256,7 @@ INFO:root:{'partial': 'in some areas boiling water for a minute is enough and ot
 INFO:root:{'partial': 'in some areas boiling water for a minute is enough and other several minutes or anything'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 0.93, 'start': 0.78, 'word': 'in'}, {'conf': 1.0, 'end': 1.2, 'start': 0.93, 'word': 'some'}, {'conf': 1.0, 'end': 1.59, 'start': 1.2, 'word': 'areas'}, {'conf': 1.0, 'end': 2.1, 'start': 1.62, 'word': 'boiling'}, {'conf': 1.0, 'end': 2.46, 'start': 2.1, 'word': 'water'}, {'conf': 1.0, 'end': 2.64, 'start': 2.46, 'word': 'for'}, {'conf': 1.0, 'end': 2.7, 'start': 2.64, 'word': 'a'}, {'conf': 1.0, 'end': 2.97, 'start': 2.7, 'word': 'minute'}, {'conf': 1.0, 'end': 3.15, 'start': 3.0, 'word': 'is'}, {'conf': 1.0, 'end': 3.51, 'start': 3.15, 'word': 'enough'}, {'conf': 1.0, 'end': 3.75, 'start': 3.57, 'word': 'and'}, {'conf': 0.610911, 'end': 4.02, 'start': 3.75, 'word': 'other'}, {'conf': 1.0, 'end': 4.38, 'start': 4.043345, 'word': 'several'}, {'conf': 1.0, 'end': 4.71, 'start': 4.38, 'word': 'minutes'}, {'conf': 0.752372, 'end': 4.83, 'start': 4.74, 'word': 'or'}, {'conf': 0.752372, 'end': 5.22, 'start': 4.83, 'word': 'anything'}], 'text': 'in some areas boiling water for a minute is enough and other several minutes or anything'}
 INFO:root:File /out/clip05-noisy.txt processing complete
-INFO:root:Execution time: 1.221 sec; xRT 0.185
+INFO:root:Execution time: 1.287 sec; xRT 0.195
 
 --- clip05-quiet
 O:root:{'partial': 'in some areas boiling water for a minute is enough and other several minutes'}
@@ -273,7 +273,7 @@ INFO:root:{'partial': 'in some areas boiling water for a minute is enough and ot
 INFO:root:{'partial': 'in some areas boiling water for a minute is enough and other several minutes are needed'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 0.93, 'start': 0.78, 'word': 'in'}, {'conf': 1.0, 'end': 1.2, 'start': 0.93, 'word': 'some'}, {'conf': 1.0, 'end': 1.59, 'start': 1.2, 'word': 'areas'}, {'conf': 1.0, 'end': 2.1, 'start': 1.59, 'word': 'boiling'}, {'conf': 1.0, 'end': 2.46, 'start': 2.1, 'word': 'water'}, {'conf': 1.0, 'end': 2.67, 'start': 2.46, 'word': 'for'}, {'conf': 1.0, 'end': 2.7, 'start': 2.67, 'word': 'a'}, {'conf': 1.0, 'end': 2.97, 'start': 2.7, 'word': 'minute'}, {'conf': 1.0, 'end': 3.15, 'start': 3.0, 'word': 'is'}, {'conf': 1.0, 'end': 3.57, 'start': 3.15, 'word': 'enough'}, {'conf': 1.0, 'end': 3.75, 'start': 3.57, 'word': 'and'}, {'conf': 0.838869, 'end': 4.02, 'start': 3.75, 'word': 'other'}, {'conf': 1.0, 'end': 4.38, 'start': 4.029668, 'word': 'several'}, {'conf': 1.0, 'end': 4.71, 'start': 4.38, 'word': 'minutes'}, {'conf': 0.734834, 'end': 4.86, 'start': 4.74, 'word': 'are'}, {'conf': 1.0, 'end': 5.28, 'start': 4.86, 'word': 'needed'}], 'text': 'in some areas boiling water for a minute is enough and other several minutes are needed'}
 INFO:root:File /out/clip05-quiet.txt processing complete
-INFO:root:Execution time: 1.017 sec; xRT 0.154
+INFO:root:Execution time: 1.110 sec; xRT 0.168
 
 --- clip06-noisy
 wing or dragonfly'}
@@ -291,7 +291,7 @@ INFO:root:{'partial': 'today the only insects i cannot fall back their wing or d
 INFO:root:{'partial': 'today the only insects i cannot fall back their wing or dragon five and make lives'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.17, 'start': 0.69, 'word': 'today'}, {'conf': 0.669694, 'end': 1.35, 'start': 1.26, 'word': 'the'}, {'conf': 1.0, 'end': 1.56, 'start': 1.35, 'word': 'only'}, {'conf': 1.0, 'end': 1.929698, 'start': 1.56, 'word': 'insects'}, {'conf': 0.323278, 'end': 2.01, 'start': 1.95, 'word': 'i'}, {'conf': 0.619815, 'end': 2.341324, 'start': 2.019867, 'word': 'cannot'}, {'conf': 0.32991, 'end': 2.55, 'start': 2.341324, 'word': 'fall'}, {'conf': 0.774075, 'end': 2.82, 'start': 2.55, 'word': 'back'}, {'conf': 0.598566, 'end': 2.94, 'start': 2.82, 'word': 'their'}, {'conf': 0.826621, 'end': 3.27, 'start': 2.94, 'word': 'wing'}, {'conf': 0.895744, 'end': 3.42, 'start': 3.3, 'word': 'or'}, {'conf': 0.735244, 'end': 3.78, 'start': 3.42, 'word': 'dragon'}, {'conf': 0.378904, 'end': 4.14, 'start': 3.78, 'word': 'five'}, {'conf': 1.0, 'end': 4.26, 'start': 4.14, 'word': 'and'}, {'conf': 1.0, 'end': 4.5, 'start': 4.26, 'word': 'make'}, {'conf': 1.0, 'end': 4.92, 'start': 4.5, 'word': 'lives'}], 'text': 'today the only insects i cannot fall back their wing or dragon five and make lives'}
 INFO:root:File /out/clip06-noisy.txt processing complete
-INFO:root:Execution time: 1.172 sec; xRT 0.190
+INFO:root:Execution time: 1.240 sec; xRT 0.201
 
 --- clip06-quiet
 ects i cannot fall back their wings are dragon'}
@@ -309,7 +309,7 @@ INFO:root:{'partial': 'today the only insects i cannot fall back their wings are
 INFO:root:{'partial': 'today the only insects i cannot fall back their wings are dragon five and may flies'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.17, 'start': 0.69, 'word': 'today'}, {'conf': 1.0, 'end': 1.35, 'start': 1.23, 'word': 'the'}, {'conf': 1.0, 'end': 1.56, 'start': 1.35, 'word': 'only'}, {'conf': 1.0, 'end': 1.95, 'start': 1.56, 'word': 'insects'}, {'conf': 1.0, 'end': 2.01, 'start': 1.95, 'word': 'i'}, {'conf': 1.0, 'end': 2.37, 'start': 2.01, 'word': 'cannot'}, {'conf': 0.545125, 'end': 2.55, 'start': 2.37, 'word': 'fall'}, {'conf': 0.79585, 'end': 2.82, 'start': 2.55, 'word': 'back'}, {'conf': 1.0, 'end': 2.94, 'start': 2.82, 'word': 'their'}, {'conf': 1.0, 'end': 3.3, 'start': 2.94, 'word': 'wings'}, {'conf': 1.0, 'end': 3.42, 'start': 3.3, 'word': 'are'}, {'conf': 0.920824, 'end': 3.78, 'start': 3.42, 'word': 'dragon'}, {'conf': 0.515012, 'end': 4.14, 'start': 3.78, 'word': 'five'}, {'conf': 1.0, 'end': 4.29, 'start': 4.14, 'word': 'and'}, {'conf': 1.0, 'end': 4.44, 'start': 4.29, 'word': 'may'}, {'conf': 1.0, 'end': 4.98, 'start': 4.44, 'word': 'flies'}], 'text': 'today the only insects i cannot fall back their wings are dragon five and may flies'}
 INFO:root:File /out/clip06-quiet.txt processing complete
-INFO:root:Execution time: 1.084 sec; xRT 0.175
+INFO:root:Execution time: 1.104 sec; xRT 0.179
 
 --- clip07-noisy
 r nevertheless able to assess sincerity accurately"}
@@ -317,7 +317,7 @@ INFO:root:{'partial': "oliver sacks and his paper the president's speech indicat
 INFO:root:{'partial': "oliver sacks and his paper the president's speech indicated how people who are unable to understand speech because of brain damage or nevertheless able to assess sincerity accurately"}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.47, 'start': 1.08, 'word': 'oliver'}, {'conf': 1.0, 'end': 1.92, 'start': 1.47, 'word': 'sacks'}, {'conf': 0.861586, 'end': 2.07, 'start': 1.92, 'word': 'and'}, {'conf': 1.0, 'end': 2.25, 'start': 2.07, 'word': 'his'}, {'conf': 1.0, 'end': 2.61, 'start': 2.25, 'word': 'paper'}, {'conf': 0.729692, 'end': 2.79, 'start': 2.61, 'word': 'the'}, {'conf': 1.0, 'end': 3.36, 'start': 2.82, 'word': "president's"}, {'conf': 1.0, 'end': 3.72, 'start': 3.36, 'word': 'speech'}, {'conf': 1.0, 'end': 4.23, 'start': 3.72, 'word': 'indicated'}, {'conf': 1.0, 'end': 4.35, 'start': 4.23, 'word': 'how'}, {'conf': 1.0, 'end': 4.68, 'start': 4.35, 'word': 'people'}, {'conf': 1.0, 'end': 4.83, 'start': 4.68, 'word': 'who'}, {'conf': 1.0, 'end': 4.98, 'start': 4.83, 'word': 'are'}, {'conf': 1.0, 'end': 5.37, 'start': 4.98, 'word': 'unable'}, {'conf': 1.0, 'end': 5.52, 'start': 5.37, 'word': 'to'}, {'conf': 1.0, 'end': 6.0, 'start': 5.52, 'word': 'understand'}, {'conf': 1.0, 'end': 6.36, 'start': 6.0, 'word': 'speech'}, {'conf': 1.0, 'end': 6.69, 'start': 6.36, 'word': 'because'}, {'conf': 1.0, 'end': 6.78, 'start': 6.69, 'word': 'of'}, {'conf': 1.0, 'end': 7.08, 'start': 6.78, 'word': 'brain'}, {'conf': 1.0, 'end': 7.5, 'start': 7.08, 'word': 'damage'}, {'conf': 0.753364, 'end': 7.65, 'start': 7.53, 'word': 'or'}, {'conf': 1.0, 'end': 8.31, 'start': 7.65, 'word': 'nevertheless'}, {'conf': 1.0, 'end': 8.64, 'start': 8.34, 'word': 'able'}, {'conf': 1.0, 'end': 8.85, 'start': 8.64, 'word': 'to'}, {'conf': 1.0, 'end': 9.36, 'start': 8.85, 'word': 'assess'}, {'conf': 1.0, 'end': 10.35, 'start': 9.57, 'word': 'sincerity'}, {'conf': 1.0, 'end': 11.19, 'start': 10.38, 'word': 'accurately'}], 'text': "oliver sacks and his paper the president's speech indicated how people who are unable to understand speech because of brain damage or nevertheless able to assess sincerity accurately"}
 INFO:root:File /out/clip07-noisy.txt processing complete
-INFO:root:Execution time: 1.695 sec; xRT 0.133
+INFO:root:Execution time: 1.709 sec; xRT 0.134
 
 --- clip07-quiet
 r nevertheless able to assess sincerity accurately"}
@@ -325,7 +325,7 @@ INFO:root:{'partial': "oliver sacks and his paper the president's speech indicat
 INFO:root:{'partial': "oliver sacks and his paper the president's speech indicated how people who are unable to understand speech because of brain damage or nevertheless able to assess sincerity accurately"}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.47, 'start': 1.08, 'word': 'oliver'}, {'conf': 1.0, 'end': 1.92, 'start': 1.47, 'word': 'sacks'}, {'conf': 0.838101, 'end': 2.07, 'start': 1.92, 'word': 'and'}, {'conf': 1.0, 'end': 2.25, 'start': 2.07, 'word': 'his'}, {'conf': 1.0, 'end': 2.61, 'start': 2.25, 'word': 'paper'}, {'conf': 0.514243, 'end': 2.76, 'start': 2.61, 'word': 'the'}, {'conf': 1.0, 'end': 3.36, 'start': 2.82, 'word': "president's"}, {'conf': 1.0, 'end': 3.72, 'start': 3.36, 'word': 'speech'}, {'conf': 1.0, 'end': 4.23, 'start': 3.72, 'word': 'indicated'}, {'conf': 1.0, 'end': 4.35, 'start': 4.23, 'word': 'how'}, {'conf': 1.0, 'end': 4.68, 'start': 4.35, 'word': 'people'}, {'conf': 1.0, 'end': 4.83, 'start': 4.68, 'word': 'who'}, {'conf': 1.0, 'end': 5.01, 'start': 4.83, 'word': 'are'}, {'conf': 1.0, 'end': 5.37, 'start': 5.01, 'word': 'unable'}, {'conf': 1.0, 'end': 5.52, 'start': 5.37, 'word': 'to'}, {'conf': 1.0, 'end': 6.0, 'start': 5.52, 'word': 'understand'}, {'conf': 1.0, 'end': 6.36, 'start': 6.0, 'word': 'speech'}, {'conf': 1.0, 'end': 6.69, 'start': 6.36, 'word': 'because'}, {'conf': 1.0, 'end': 6.78, 'start': 6.69, 'word': 'of'}, {'conf': 1.0, 'end': 7.08, 'start': 6.78, 'word': 'brain'}, {'conf': 1.0, 'end': 7.5, 'start': 7.08, 'word': 'damage'}, {'conf': 0.753363, 'end': 7.65, 'start': 7.53, 'word': 'or'}, {'conf': 1.0, 'end': 8.34, 'start': 7.65, 'word': 'nevertheless'}, {'conf': 1.0, 'end': 8.64, 'start': 8.34, 'word': 'able'}, {'conf': 1.0, 'end': 8.85, 'start': 8.64, 'word': 'to'}, {'conf': 1.0, 'end': 9.36, 'start': 8.85, 'word': 'assess'}, {'conf': 1.0, 'end': 10.35, 'start': 9.57, 'word': 'sincerity'}, {'conf': 1.0, 'end': 11.22, 'start': 10.41, 'word': 'accurately'}], 'text': "oliver sacks and his paper the president's speech indicated how people who are unable to understand speech because of brain damage or nevertheless able to assess sincerity accurately"}
 INFO:root:File /out/clip07-quiet.txt processing complete
-INFO:root:Execution time: 1.595 sec; xRT 0.125
+INFO:root:Execution time: 1.610 sec; xRT 0.126
 
 --- clip08-noisy
 costa rica to do'}
@@ -335,14 +335,14 @@ INFO:root:{'partial': 'as a result of the coffee with an organization working to
 INFO:root:{'partial': 'as a result of the coffee with an organization working together to overcome that obstacle can lead to a new innovative costa rica to do'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.29, 'start': 1.11, 'word': 'as'}, {'conf': 1.0, 'end': 1.35, 'start': 1.29, 'word': 'a'}, {'conf': 1.0, 'end': 1.74, 'start': 1.35, 'word': 'result'}, {'conf': 0.739218, 'end': 1.8, 'start': 1.74, 'word': 'of'}, {'conf': 0.429614, 'end': 2.382857, 'start': 2.04, 'word': 'mccarthy'}, {'conf': 0.56618, 'end': 2.64, 'start': 2.382857, 'word': 'coffee'}, {'conf': 0.870053, 'end': 2.85, 'start': 2.64, 'word': 'with'}, {'conf': 0.870053, 'end': 2.94, 'start': 2.85, 'word': 'an'}, {'conf': 1.0, 'end': 3.952279, 'start': 2.943898, 'word': 'organization'}, {'conf': 1.0, 'end': 4.29, 'start': 3.967721, 'word': 'working'}, {'conf': 1.0, 'end': 4.74, 'start': 4.29, 'word': 'together'}, {'conf': 1.0, 'end': 4.98, 'start': 4.74, 'word': 'to'}, {'conf': 1.0, 'end': 5.37, 'start': 4.98, 'word': 'overcome'}, {'conf': 1.0, 'end': 5.52, 'start': 5.37, 'word': 'that'}, {'conf': 1.0, 'end': 6.09, 'start': 5.52, 'word': 'obstacle'}, {'conf': 1.0, 'end': 6.3, 'start': 6.09, 'word': 'can'}, {'conf': 1.0, 'end': 6.57, 'start': 6.3, 'word': 'lead'}, {'conf': 1.0, 'end': 6.84, 'start': 6.57, 'word': 'to'}, {'conf': 0.86066, 'end': 6.96, 'start': 6.84, 'word': 'a'}, {'conf': 0.86066, 'end': 7.38, 'start': 6.96, 'word': 'new'}, {'conf': 1.0, 'end': 8.1, 'start': 7.53, 'word': 'innovative'}, {'conf': 0.625481, 'end': 8.67, 'start': 8.16, 'word': 'costa'}, {'conf': 0.625481, 'end': 9.6, 'start': 9.33, 'word': 'rica'}, {'conf': 0.833555, 'end': 9.81, 'start': 9.69, 'word': 'to'}, {'conf': 0.712196, 'end': 9.99, 'start': 9.81, 'word': 'do'}], 'text': 'as a result of mccarthy coffee with an organization working together to overcome that obstacle can lead to a new innovative costa rica to do'}
 INFO:root:File /out/clip08-noisy.txt processing complete
-INFO:root:Execution time: 2.630 sec; xRT 0.217
+INFO:root:Execution time: 2.776 sec; xRT 0.229
 
 --- clip08-quiet
 uys asian working together to overcome that obstacle can lead to a new innovative process to serve the customer needs'}
 INFO:root:{'partial': 'as a result of the process of in our guys asian working together to overcome that obstacle can lead to a new innovative process to serve the customer needs'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.29, 'start': 1.08, 'word': 'as'}, {'conf': 1.0, 'end': 1.35, 'start': 1.29, 'word': 'a'}, {'conf': 1.0, 'end': 1.714389, 'start': 1.35, 'word': 'result'}, {'conf': 0.737861, 'end': 1.83, 'start': 1.714389, 'word': 'of'}, {'conf': 1.0, 'end': 2.19, 'start': 2.04, 'word': 'the'}, {'conf': 0.847006, 'end': 2.7, 'start': 2.19, 'word': 'process'}, {'conf': 1.0, 'end': 2.82, 'start': 2.7, 'word': 'of'}, {'conf': 0.80541, 'end': 2.91, 'start': 2.82, 'word': 'in'}, {'conf': 1.0, 'end': 3.09, 'start': 2.915838, 'word': 'our'}, {'conf': 1.0, 'end': 3.45, 'start': 3.09, 'word': 'guys'}, {'conf': 0.799489, 'end': 3.93, 'start': 3.45, 'word': 'asian'}, {'conf': 1.0, 'end': 4.29, 'start': 3.971209, 'word': 'working'}, {'conf': 1.0, 'end': 4.74, 'start': 4.29, 'word': 'together'}, {'conf': 1.0, 'end': 4.98, 'start': 4.74, 'word': 'to'}, {'conf': 1.0, 'end': 5.37, 'start': 4.98, 'word': 'overcome'}, {'conf': 1.0, 'end': 5.49, 'start': 5.37, 'word': 'that'}, {'conf': 1.0, 'end': 6.09, 'start': 5.52, 'word': 'obstacle'}, {'conf': 1.0, 'end': 6.3, 'start': 6.09, 'word': 'can'}, {'conf': 1.0, 'end': 6.57, 'start': 6.3, 'word': 'lead'}, {'conf': 1.0, 'end': 6.84, 'start': 6.57, 'word': 'to'}, {'conf': 1.0, 'end': 6.93, 'start': 6.84, 'word': 'a'}, {'conf': 1.0, 'end': 7.38, 'start': 6.93, 'word': 'new'}, {'conf': 1.0, 'end': 8.13, 'start': 7.5, 'word': 'innovative'}, {'conf': 1.0, 'end': 8.76, 'start': 8.16, 'word': 'process'}, {'conf': 1.0, 'end': 8.97, 'start': 8.79, 'word': 'to'}, {'conf': 0.940701, 'end': 9.36, 'start': 8.97, 'word': 'serve'}, {'conf': 1.0, 'end': 9.45, 'start': 9.36, 'word': 'the'}, {'conf': 0.405499, 'end': 9.69, 'start': 9.45, 'word': 'cars'}, {'conf': 0.923101, 'end': 9.81, 'start': 9.69, 'word': 'to'}, {'conf': 0.737384, 'end': 10.104914, 'start': 9.81, 'word': 'britain'}, {'conf': 1.0, 'end': 10.59, 'start': 10.104914, 'word': 'needs'}], 'text': 'as a result of the process of in our guys asian working together to overcome that obstacle can lead to a new innovative process to serve the cars to britain needs'}
 INFO:root:File /out/clip08-quiet.txt processing complete
-INFO:root:Execution time: 1.804 sec; xRT 0.149
+INFO:root:Execution time: 1.879 sec; xRT 0.155
 
 --- clip09-noisy
 m from route the local companies have their own playing around and smaller find"}
@@ -358,7 +358,7 @@ INFO:root:{'partial': "i'm from route the local companies have their own playing
 INFO:root:{'partial': "i'm from route the local companies have their own playing around and smaller find demographic"}
 INFO:root:{'result': [{'conf': 0.712714, 'end': 1.98, 'start': 1.8, 'word': "i'm"}, {'conf': 0.712714, 'end': 2.22, 'start': 1.98, 'word': 'from'}, {'conf': 1.0, 'end': 2.55, 'start': 2.22, 'word': 'route'}, {'conf': 0.765784, 'end': 2.85, 'start': 2.76, 'word': 'the'}, {'conf': 0.425475, 'end': 3.06, 'start': 2.852887, 'word': 'work'}, {'conf': 0.541597, 'end': 3.495789, 'start': 3.12, 'word': 'companies'}, {'conf': 0.458403, 'end': 3.63, 'start': 3.495789, 'word': 'for'}, {'conf': 1.0, 'end': 3.81, 'start': 3.656778, 'word': 'their'}, {'conf': 1.0, 'end': 4.08, 'start': 3.81, 'word': 'own'}, {'conf': 0.578495, 'end': 4.41, 'start': 4.08, 'word': 'point'}, {'conf': 0.630034, 'end': 4.89, 'start': 4.71, 'word': 'but'}, {'conf': 0.646236, 'end': 5.5732, 'start': 4.95, 'word': 'around'}, {'conf': 0.563292, 'end': 5.7, 'start': 5.61, 'word': 'and'}, {'conf': 1.0, 'end': 6.06, 'start': 5.732124, 'word': 'smaller'}, {'conf': 0.444927, 'end': 6.45, 'start': 6.06, 'word': 'fine'}, {'conf': 0.772679, 'end': 7.32, 'start': 6.57, 'word': 'demographic'}], 'text': "i'm from route the work companies for their own point but around and smaller fine demographic"}
 INFO:root:File /out/clip09-noisy.txt processing complete
-INFO:root:Execution time: 2.269 sec; xRT 0.242
+INFO:root:Execution time: 2.149 sec; xRT 0.230
 
 --- clip09-quiet
 and smaller firms that was'}
@@ -371,7 +371,7 @@ INFO:root:{'partial': 'on some routes the larger companies have their own plans 
 INFO:root:{'partial': 'on some routes the larger companies have their own plans but for other routes and smaller firms that was a problem'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.98, 'start': 1.77, 'word': 'on'}, {'conf': 1.0, 'end': 2.22, 'start': 1.98, 'word': 'some'}, {'conf': 0.831869, 'end': 2.64, 'start': 2.22, 'word': 'routes'}, {'conf': 1.0, 'end': 2.85, 'start': 2.73, 'word': 'the'}, {'conf': 1.0, 'end': 3.12, 'start': 2.85, 'word': 'larger'}, {'conf': 1.0, 'end': 3.54, 'start': 3.12, 'word': 'companies'}, {'conf': 1.0, 'end': 3.69, 'start': 3.54, 'word': 'have'}, {'conf': 1.0, 'end': 3.81, 'start': 3.69, 'word': 'their'}, {'conf': 1.0, 'end': 4.08, 'start': 3.81, 'word': 'own'}, {'conf': 1.0, 'end': 4.65, 'start': 4.08, 'word': 'plans'}, {'conf': 1.0, 'end': 4.86, 'start': 4.65, 'word': 'but'}, {'conf': 1.0, 'end': 5.07, 'start': 4.86, 'word': 'for'}, {'conf': 1.0, 'end': 5.28, 'start': 5.07, 'word': 'other'}, {'conf': 1.0, 'end': 5.635264, 'start': 5.28, 'word': 'routes'}, {'conf': 1.0, 'end': 5.750527, 'start': 5.635264, 'word': 'and'}, {'conf': 1.0, 'end': 6.06, 'start': 5.76, 'word': 'smaller'}, {'conf': 1.0, 'end': 6.51, 'start': 6.06, 'word': 'firms'}, {'conf': 1.0, 'end': 6.72, 'start': 6.57, 'word': 'that'}, {'conf': 1.0, 'end': 6.87, 'start': 6.72, 'word': 'was'}, {'conf': 1.0, 'end': 6.9, 'start': 6.87, 'word': 'a'}, {'conf': 1.0, 'end': 7.38, 'start': 6.9, 'word': 'problem'}], 'text': 'on some routes the larger companies have their own plans but for other routes and smaller firms that was a problem'}
 INFO:root:File /out/clip09-quiet.txt processing complete
-INFO:root:Execution time: 1.226 sec; xRT 0.131
+INFO:root:Execution time: 1.253 sec; xRT 0.134
 
 --- clip10-noisy
 ding to the advancement fewer agency radioactive cesium and iodine has been identified as'}
@@ -386,7 +386,7 @@ INFO:root:{'partial': 'according to the advancement fewer agency radioactive ces
 INFO:root:{'partial': 'according to the advancement fewer agency radioactive cesium and iodine has been identified at the plant'}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.2, 'start': 0.72, 'word': 'according'}, {'conf': 1.0, 'end': 1.292441, 'start': 1.2, 'word': 'to'}, {'conf': 0.793719, 'end': 1.410193, 'start': 1.292441, 'word': 'the'}, {'conf': 0.601486, 'end': 1.945359, 'start': 1.410193, 'word': 'advancement'}, {'conf': 0.293419, 'end': 2.22, 'start': 1.945359, 'word': 'humor'}, {'conf': 1.0, 'end': 2.73, 'start': 2.22, 'word': 'agency'}, {'conf': 1.0, 'end': 3.51, 'start': 2.73, 'word': 'radioactive'}, {'conf': 0.538808, 'end': 4.05, 'start': 3.51, 'word': 'cesium'}, {'conf': 1.0, 'end': 4.14, 'start': 4.05, 'word': 'and'}, {'conf': 1.0, 'end': 4.65, 'start': 4.17, 'word': 'iodine'}, {'conf': 1.0, 'end': 4.8, 'start': 4.65, 'word': 'has'}, {'conf': 1.0, 'end': 4.92, 'start': 4.8, 'word': 'been'}, {'conf': 1.0, 'end': 5.49, 'start': 4.92, 'word': 'identified'}, {'conf': 0.884742, 'end': 5.67, 'start': 5.49, 'word': 'at'}, {'conf': 1.0, 'end': 5.76, 'start': 5.67, 'word': 'the'}, {'conf': 0.605624, 'end': 6.09, 'start': 5.76, 'word': 'plant'}], 'text': 'according to the advancement humor agency radioactive cesium and iodine has been identified at the plant'}
 INFO:root:File /out/clip10-noisy.txt processing complete
-INFO:root:Execution time: 1.748 sec; xRT 0.237
+INFO:root:Execution time: 1.777 sec; xRT 0.241
 
 --- clip10-quiet
 's new killer agency radioactive case the home and iodine has been identified at the"}
@@ -400,4 +400,4 @@ INFO:root:{'partial': "according to japan's new killer agency radioactive case t
 INFO:root:{'partial': "according to japan's new killer agency radioactive case the home and iodine has been identified at the plant"}
 INFO:root:{'result': [{'conf': 1.0, 'end': 1.2, 'start': 0.72, 'word': 'according'}, {'conf': 1.0, 'end': 1.32, 'start': 1.2, 'word': 'to'}, {'conf': 1.0, 'end': 1.77, 'start': 1.32, 'word': "japan's"}, {'conf': 1.0, 'end': 1.95, 'start': 1.77, 'word': 'new'}, {'conf': 0.788567, 'end': 2.22, 'start': 1.95, 'word': 'killer'}, {'conf': 1.0, 'end': 2.73, 'start': 2.22, 'word': 'agency'}, {'conf': 1.0, 'end': 3.51, 'start': 2.73, 'word': 'radioactive'}, {'conf': 0.911705, 'end': 3.81, 'start': 3.51, 'word': 'case'}, {'conf': 0.519758, 'end': 3.907205, 'start': 3.81, 'word': 'the'}, {'conf': 0.398247, 'end': 4.05, 'start': 3.907205, 'word': 'home'}, {'conf': 0.70834, 'end': 4.14, 'start': 4.05, 'word': 'and'}, {'conf': 1.0, 'end': 4.65, 'start': 4.16125, 'word': 'iodine'}, {'conf': 1.0, 'end': 4.8, 'start': 4.65, 'word': 'has'}, {'conf': 1.0, 'end': 4.92, 'start': 4.8, 'word': 'been'}, {'conf': 1.0, 'end': 5.49, 'start': 4.92, 'word': 'identified'}, {'conf': 1.0, 'end': 5.67, 'start': 5.49, 'word': 'at'}, {'conf': 1.0, 'end': 5.73, 'start': 5.67, 'word': 'the'}, {'conf': 1.0, 'end': 6.15, 'start': 5.73, 'word': 'plant'}], 'text': "according to japan's new killer agency radioactive case the home and iodine has been identified at the plant"}
 INFO:root:File /out/clip10-quiet.txt processing complete
-INFO:root:Execution time: 1.184 sec; xRT 0.160
+INFO:root:Execution time: 1.291 sec; xRT 0.175

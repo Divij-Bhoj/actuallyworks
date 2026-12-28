@@ -3,88 +3,88 @@
  "tool": "pocketsphinx",
  "version": "5.1.1",
  "inputs_hash": "9a3aa14c8ab2657f",
- "tool_hash": "c111ac26e5dfb9e2",
- "status": "failed on every input",
+ "tool_hash": "25420457b9b34ad4",
+ "status": "ok",
  "cases": {
   "clip01-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 5.601,
+   "exit": 0
   },
   "clip01-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 2.566,
+   "exit": 0
   },
   "clip02-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 3.709,
+   "exit": 0
   },
   "clip02-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 1.58,
+   "exit": 0
   },
   "clip03-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 4.56,
+   "exit": 0
   },
   "clip03-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 2.532,
+   "exit": 0
   },
   "clip04-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 5.324,
+   "exit": 0
   },
   "clip04-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 3.286,
+   "exit": 0
   },
   "clip05-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 4.896,
+   "exit": 0
   },
   "clip05-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 2.101,
+   "exit": 0
   },
   "clip06-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 3.146,
+   "exit": 0
   },
   "clip06-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 1.507,
+   "exit": 0
   },
   "clip07-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 5.761,
+   "exit": 0
   },
   "clip07-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 2.903,
+   "exit": 0
   },
   "clip08-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 8.682,
+   "exit": 0
   },
   "clip08-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 6.34,
+   "exit": 0
   },
   "clip09-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 4.956,
+   "exit": 0
   },
   "clip09-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 3.624,
+   "exit": 0
   },
   "clip10-noisy": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 4.338,
+   "exit": 0
   },
   "clip10-quiet": {
-   "seconds": 0.003,
-   "exit": 127
+   "seconds": 2.156,
+   "exit": 0
   }
  },
  "network": "none"
