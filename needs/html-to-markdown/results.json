@@ -5,7 +5,7 @@
  "sentence": "Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.",
  "order": 4,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52286265531",
  "inputs": "Five small HTML pages - a how-to guide, release notes, a table with no header row, text full of characters Markdown treats as formatting, and untidy HTML exported from an editor.",
  "limits": [
   "Five hand-written pages, not a sample of the live web.",
@@ -75,7 +75,7 @@
  ],
  "most_starred": {
   "tool": "markitdown",
-  "stars": 204975,
+  "stars": 204977,
   "won": false,
   "tied": false,
   "slower": false,
@@ -87,7 +87,7 @@
    "name": "MarkItDown",
    "repo": "microsoft/markitdown",
    "version": "0.1.10",
-   "stars": 204975,
+   "stars": 204977,
    "about": "",
    "install": "pip install markitdown",
    "command": "markitdown \"$IN\" -o \"$OUT\"",
