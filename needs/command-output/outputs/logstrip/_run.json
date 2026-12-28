@@ -3,39 +3,39 @@
  "tool": "logstrip",
  "version": "2.0.0",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "b920b5018a18bf05",
- "status": "failed on git-diff",
+ "tool_hash": "58545137a9ba9c79",
+ "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.133,
-   "exit": 0
-  },
-  "cargo-test": {
-   "seconds": 0.127,
-   "exit": 0
-  },
-  "docker-logs": {
    "seconds": 0.121,
    "exit": 0
   },
-  "git-diff": {
-   "seconds": 0.145,
-   "exit": 1
-  },
-  "make": {
-   "seconds": 0.158,
+  "cargo-test": {
+   "seconds": 0.116,
    "exit": 0
   },
-  "npm-test": {
+  "docker-logs": {
+   "seconds": 0.112,
+   "exit": 0
+  },
+  "git-diff": {
    "seconds": 0.141,
    "exit": 0
   },
+  "make": {
+   "seconds": 0.147,
+   "exit": 0
+  },
+  "npm-test": {
+   "seconds": 0.119,
+   "exit": 0
+  },
   "pytest": {
-   "seconds": 0.13,
+   "seconds": 0.12,
    "exit": 0
   },
   "tsc": {
-   "seconds": 0.119,
+   "seconds": 0.108,
    "exit": 0
   }
  },

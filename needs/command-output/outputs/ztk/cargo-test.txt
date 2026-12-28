@@ -3,4 +3,21 @@ failures:
 ---- ledger::tests::balances_after_transfer stdout ----
 
 thread 'ledger::tests::balances_after_transfer' (2576) panicked at src/ledger.rs:74:9:
-assertion `left == right` failed: ledger drif (unchanged)
+assertion `left == right` failed: ledger drifted after transfer
+  left: 7714
+ right: 7741
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- ledger::tests::finds_archived_account stdout ----
+
+thread 'ledger::tests::finds_archived_account' (2577) panicked at src/ledger.rs:78:29:
+account 5150 missing from archive
+
+
+failures:
+    ledger::tests::balances_after_transfer
+    ledger::tests::finds_archived_account
+
+test result: FAILED. 42 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+

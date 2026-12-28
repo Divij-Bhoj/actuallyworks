@@ -3,39 +3,39 @@
  "tool": "tokenfold",
  "version": "0.7.0",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "4f738cf706586f56",
- "status": "failed on git-diff",
+ "tool_hash": "9fe7f0075b0fea8d",
+ "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.189,
+   "seconds": 0.208,
    "exit": 0
   },
   "cargo-test": {
-   "seconds": 0.189,
+   "seconds": 0.208,
    "exit": 0
   },
   "docker-logs": {
-   "seconds": 0.212,
+   "seconds": 0.247,
    "exit": 0
   },
   "git-diff": {
-   "seconds": 0.217,
-   "exit": 1
+   "seconds": 0.222,
+   "exit": 0
   },
   "make": {
-   "seconds": 0.195,
+   "seconds": 0.219,
    "exit": 0
   },
   "npm-test": {
-   "seconds": 0.191,
+   "seconds": 0.207,
    "exit": 0
   },
   "pytest": {
-   "seconds": 0.189,
+   "seconds": 0.212,
    "exit": 0
   },
   "tsc": {
-   "seconds": 0.184,
+   "seconds": 0.211,
    "exit": 0
   }
  },

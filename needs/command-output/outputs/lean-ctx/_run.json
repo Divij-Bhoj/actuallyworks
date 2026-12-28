@@ -3,31 +3,31 @@
  "tool": "lean-ctx",
  "version": "3.12.30",
  "inputs_hash": "cc98822b21cd57dc",
- "tool_hash": "14f20181a516225d",
- "status": "failed on docker-logs, git-diff",
+ "tool_hash": "c60dfe1219ee1dbb",
+ "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.059,
+   "seconds": 0.051,
    "exit": 0
   },
   "cargo-test": {
-   "seconds": 0.058,
+   "seconds": 0.052,
    "exit": 0
   },
   "docker-logs": {
-   "seconds": 0.047,
-   "exit": 1
+   "seconds": 0.058,
+   "exit": 0
   },
   "git-diff": {
-   "seconds": 0.076,
-   "exit": 1
-  },
-  "make": {
    "seconds": 0.059,
    "exit": 0
   },
+  "make": {
+   "seconds": 0.054,
+   "exit": 0
+  },
   "npm-test": {
-   "seconds": 0.059,
+   "seconds": 0.054,
    "exit": 0
   },
   "pytest": {
@@ -35,7 +35,7 @@
    "exit": 0
   },
   "tsc": {
-   "seconds": 0.057,
+   "seconds": 0.054,
    "exit": 0
   }
  },

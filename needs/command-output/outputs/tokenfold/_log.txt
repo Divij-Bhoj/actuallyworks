@@ -1,64 +1,60 @@
-$ docker build  (26s, exit 0)
+$ docker build  (23s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
-#1 transferring dockerfile: 30B
-#1 transferring dockerfile: 610B 0.2s done
-#1 DONE 0.2s
+#1 transferring dockerfile: 610B done
+#1 DONE 0.0s
 
 #2 [auth] library/node:pull token for registry-1.docker.io
 #2 DONE 0.0s
 
 #3 [internal] load metadata for docker.io/library/node:24-trixie-slim
-#3 DONE 0.6s
+#3 DONE 0.4s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
 #4 DONE 0.0s
 
 #5 [internal] load build context
-#5 transferring context: 2.33kB done
+#5 transferring context: 2.49kB done
 #5 DONE 0.0s
 
 #6 [1/8] FROM docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6
 #6 resolve docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 done
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0B / 1.72MB 0.1s
+#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 3.31kB / 3.31kB 0.0s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 5.24MB / 51.36MB 0.1s
+#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.1s done
 #6 sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 5.18kB / 5.18kB done
 #6 sha256:b44e0a7ec392495ac86efbc9de372f1924e45c4921257ff8692af039930cd2bb 1.92kB / 1.92kB done
 #6 sha256:a0a58b57ed8a3d1ed139532c1c499ad5aae46d22d6fbc7a6ce37574b7e428054 6.77kB / 6.77kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.05MB / 29.93MB 0.1s
-#6 sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 3.31kB / 3.31kB 0.0s done
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 15.73MB / 51.36MB 0.1s
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.2s
-#6 sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 1.72MB / 1.72MB 0.7s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 1.0s done
-#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 1.0s done
-#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 450B / 450B 1.0s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
-#6 extracting sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 10.49MB / 29.93MB 0.1s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 23.07MB / 51.36MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 27.26MB / 29.93MB 0.2s
+#6 sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 450B / 450B 0.1s done
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.3s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 51.36MB / 51.36MB 0.3s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.2s done
 #6 extracting sha256:57285db09ced00af1d5227ab2413a71c43460449cf56980249b139a859f9da09 done
 #6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5
-#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 1.2s done
+#6 extracting sha256:d47df2216df75ae9d8cab0c9ec75dd175a01e3dc14c990e0678fd995abc8dcc5 1.6s done
 #6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b
 #6 extracting sha256:c177956a941355011b0db7fe63ccd0013205bc9955a5b926b9d3c6526cd9467b 0.0s done
-#6 extracting sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284
 #6 extracting sha256:a691a096d263de8d7b219ab99dde4cf1eebf15120e649bb0bb5aa7a74e1ac284 done
-#6 DONE 6.3s
+#6 DONE 3.9s
 
 #7 [2/8] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git >/dev/null
-#7 2.678 debconf: unable to initialize frontend: Dialog
-#7 2.678 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.678 debconf: falling back to frontend: Readline
-#7 2.678 debconf: unable to initialize frontend: Readline
-#7 2.678 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
-#7 2.678 debconf: falling back to frontend: Teletype
-#7 2.682 debconf: unable to initialize frontend: Teletype
-#7 2.682 debconf: (This frontend requires a controlling tty.)
-#7 2.682 debconf: falling back to frontend: Noninteractive
-#7 DONE 9.0s
+#7 3.102 debconf: unable to initialize frontend: Dialog
+#7 3.102 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 3.102 debconf: falling back to frontend: Readline
+#7 3.102 debconf: unable to initialize frontend: Readline
+#7 3.102 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
+#7 3.102 debconf: falling back to frontend: Teletype
+#7 3.108 debconf: unable to initialize frontend: Teletype
+#7 3.108 debconf: (This frontend requires a controlling tty.)
+#7 3.108 debconf: falling back to frontend: Noninteractive
+#7 DONE 8.3s
 
 #8 [3/8] WORKDIR /app
 #8 DONE 0.0s
@@ -67,12 +63,12 @@ $ docker build  (26s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/8] RUN npm init -y >/dev/null && npm install --no-fund --no-audit --loglevel=error 'tokenfold@0.7.0'
-#10 5.993 
-#10 5.993 added 3 packages in 5s
-#10 DONE 7.0s
+#10 6.673 
+#10 6.673 added 3 packages in 6s
+#10 DONE 6.9s
 
 #11 [6/8] RUN npm ls --depth=0 > /installed.txt || true
-#11 DONE 0.4s
+#11 DONE 0.5s
 
 #12 [7/8] COPY setup.sh /setup.sh
 #12 DONE 0.0s
@@ -82,16 +78,38 @@ $ docker build  (26s, exit 0)
 
 #14 exporting to image
 #14 exporting layers
-#14 exporting layers 1.9s done
-#14 writing image sha256:62737cb363b963cd5da1f62485987bf6e35fdf5e22f2ba5e9161091dc064cf26 done
+#14 exporting layers 2.3s done
+#14 writing image sha256:ac1697099810eb90924ff2d997caf12537259318c8801dba128c28be72f5c723 done
 #14 naming to docker.io/library/aw-command-output-tokenfold done
-#14 DONE 1.9s
+#14 DONE 2.3s
 
-$ docker run --network none  (exit 1)
-chmod: changing permissions of '/out': Operation not permitted
+$ docker run --network none  (exit 0)
 
 --- cargo-build
-cted_floor": 0,
+{
+  "schema_version": "2.2",
+  "original_tokens": 1044,
+  "compressed_tokens": 769,
+  "saved_tokens": 275,
+  "savings_ratio": 0.26340996168582376,
+  "savings_pct": 26.340996168582375,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "compressed",
+  "preset": "balanced",
+  "format": "plain_text",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
+    "protected_floor": 0,
     "achieved_tokens": 769
   },
   "encoding": null,
@@ -142,7 +160,38 @@ cted_floor": 0,
 stand-in called as: cargo build
 
 --- cargo-test
-bypass": null,
+{
+  "schema_version": "2.2",
+  "original_tokens": 658,
+  "compressed_tokens": 658,
+  "saved_tokens": 0,
+  "savings_ratio": 0.0,
+  "savings_pct": 0.0,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "passthrough",
+  "preset": "balanced",
+  "format": "plain_text",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
+    "protected_floor": 0,
+    "achieved_tokens": 658
+  },
+  "encoding": null,
+  "pruning": null,
+  "cache": null,
+  "retrieval": null,
+  "output_savings": null,
+  "bypass": null,
   "command": null,
   "ledger": null,
   "fidelity": "lossless",
@@ -191,7 +240,38 @@ bypass": null,
 stand-in called as: cargo test
 
 --- docker-logs
-,
+{
+  "schema_version": "2.2",
+  "original_tokens": 18778,
+  "compressed_tokens": 18778,
+  "saved_tokens": 0,
+  "savings_ratio": 0.0,
+  "savings_pct": 0.0,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "passthrough",
+  "preset": "balanced",
+  "format": "plain_text",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
+    "protected_floor": 0,
+    "achieved_tokens": 18778
+  },
+  "encoding": null,
+  "pruning": null,
+  "cache": null,
+  "retrieval": null,
+  "output_savings": null,
+  "bypass": null,
   "command": null,
   "ledger": null,
   "fidelity": "lossless",
@@ -240,9 +320,31 @@ stand-in called as: cargo test
 stand-in called as: docker logs api
 
 --- git-diff
-rget_tokens": null,
-    "protected_floor": 0,
-    "achieved_tokens": 1603
+{
+  "schema_version": "2.2",
+  "original_tokens": 2135,
+  "compressed_tokens": 2135,
+  "saved_tokens": 0,
+  "savings_ratio": 0.0,
+  "savings_pct": 0.0,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "passthrough",
+  "preset": "balanced",
+  "format": "git_diff",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
+    "protected_floor": 204,
+    "achieved_tokens": 2135
   },
   "encoding": null,
   "pruning": null,
@@ -266,18 +368,6 @@ rget_tokens": null,
       "status": "no_op",
       "skipped_reason": null,
       "warnings": []
-    },
-    {
-      "id": "log_field_fold",
-      "version": "1.3.0",
-      "tokens_before": 2135,
-      "tokens_after": 1603,
-      "saved_tokens": 532,
-      "savings_ratio": 0.24918032786885247,
-      "elapsed_micros": null,
-      "status": "applied",
-      "skipped_reason": null,
-      "warnings": []
     }
   ],
   "warnings": [
@@ -291,7 +381,30 @@ rget_tokens": null,
 }
 
 --- make
-rotected_floor": 0,
+{
+  "schema_version": "2.2",
+  "original_tokens": 4506,
+  "compressed_tokens": 2174,
+  "saved_tokens": 2332,
+  "savings_ratio": 0.5175321793164669,
+  "savings_pct": 51.75321793164669,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "compressed",
+  "preset": "balanced",
+  "format": "plain_text",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
+    "protected_floor": 0,
     "achieved_tokens": 2174
   },
   "encoding": null,
@@ -342,7 +455,38 @@ rotected_floor": 0,
 stand-in called as: make 
 
 --- npm-test
- "bypass": null,
+{
+  "schema_version": "2.2",
+  "original_tokens": 979,
+  "compressed_tokens": 979,
+  "saved_tokens": 0,
+  "savings_ratio": 0.0,
+  "savings_pct": 0.0,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "passthrough",
+  "preset": "balanced",
+  "format": "plain_text",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
+    "protected_floor": 0,
+    "achieved_tokens": 979
+  },
+  "encoding": null,
+  "pruning": null,
+  "cache": null,
+  "retrieval": null,
+  "output_savings": null,
+  "bypass": null,
   "command": null,
   "ledger": null,
   "fidelity": "lossless",
@@ -391,6 +535,37 @@ stand-in called as: make
 stand-in called as: npm test
 
 --- pytest
+{
+  "schema_version": "2.2",
+  "original_tokens": 624,
+  "compressed_tokens": 624,
+  "saved_tokens": 0,
+  "savings_ratio": 0.0,
+  "savings_pct": 0.0,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "passthrough",
+  "preset": "balanced",
+  "format": "plain_text",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
+    "protected_floor": 0,
+    "achieved_tokens": 624
+  },
+  "encoding": null,
+  "pruning": null,
+  "cache": null,
+  "retrieval": null,
+  "output_savings": null,
   "bypass": null,
   "command": null,
   "ledger": null,
@@ -440,7 +615,29 @@ stand-in called as: npm test
 stand-in called as: pytest 
 
 --- tsc
-ens": null,
+{
+  "schema_version": "2.2",
+  "original_tokens": 394,
+  "compressed_tokens": 394,
+  "saved_tokens": 0,
+  "savings_ratio": 0.0,
+  "savings_pct": 0.0,
+  "estimator": {
+    "backend": "tiktoken",
+    "model": "o200k_base",
+    "is_exact": true
+  },
+  "status": "passthrough",
+  "preset": "balanced",
+  "format": "plain_text",
+  "output_encoding": "native",
+  "task_scope": "all",
+  "request_id": null,
+  "pipeline": null,
+  "quality": null,
+  "budget": {
+    "status": "not_requested",
+    "target_tokens": null,
     "protected_floor": 0,
     "achieved_tokens": 394
   },

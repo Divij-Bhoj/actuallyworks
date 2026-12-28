@@ -5,7 +5,7 @@
  "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
  "order": 2,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
  "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
  "limits": [
   "Eight outputs of a few hundred lines. Longer logs save more.",
@@ -13,7 +13,9 @@
   "Several tools keep the full output on disk and tell the agent how to fetch it. A fact that needs a second command counts as not kept here.",
   "Tokens are counted with OpenAI's public o200k_base tokenizer. Other models count a little differently."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: the first run repeated every command three times. ztk answers a repeat with '(unchanged)', so it was scored on the wrong text, and LeanCTX refused docker until it was allowed. Both were faults in how the test ran them. They were fixed after those outputs were read, and everyone was run again. The scoring didn't change."
+ ],
  "measures": [
   {
    "id": "facts",
@@ -37,18 +39,15 @@
    "most": "saved",
    "winner": "headroom",
    "tied": [],
-   "because": "31.9% tokens saved; next was tokenfold at 12.9%"
+   "because": "31.9% tokens saved; next was tokenfold at 9.8%"
   },
   {
    "id": "facts",
    "label": "keeping every fact",
    "most": "facts",
-   "winner": null,
-   "tied": [
-    "headroom",
-    "tokenfold"
-   ],
-   "because": "2 tools were too close to separate"
+   "winner": "lean-ctx",
+   "tied": [],
+   "because": "100% planted facts kept; next was headroom at 95%"
   }
  ],
  "most_starred": {
@@ -71,7 +70,7 @@
    "tuned": false,
    "note": "",
    "caveats": [],
-   "status": "failed on git-diff",
+   "status": "ok",
    "scores": {
     "facts": {
      "value": 35,
@@ -84,9 +83,9 @@
    },
    "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "8e0319d7694a2353",
+   "tool_hash": "972ccd5eb563a4d7",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -160,7 +159,7 @@
    "tuned": false,
    "note": "Used as a library, with the output passed in as a tool message, as its quick start shows.",
    "caveats": [],
-   "status": "failed on git-diff",
+   "status": "ok",
    "scores": {
     "facts": {
      "value": 38,
@@ -171,11 +170,11 @@
      "of": 100
     }
    },
-   "seconds": 0.2,
+   "seconds": 0.51,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "b44cb706dfcfd0db",
+   "tool_hash": "45296a3688002490",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -245,24 +244,24 @@
    "install": "npm install lean-ctx-bin",
    "command": "lean-ctx -c \"$CMD\" > \"$OUT\" 2>&1 || true",
    "tuned": false,
-   "note": "",
+   "note": "It refuses commands that aren't on its list. docker had to be allowed first, with the command its own message gives.",
    "caveats": [],
-   "status": "failed on docker-logs, git-diff",
+   "status": "ok",
    "scores": {
     "facts": {
-     "value": 35,
+     "value": 40,
      "of": 40
     },
     "saved": {
-     "value": 12.4,
+     "value": 0,
      "of": 100
     }
    },
    "seconds": 0.06,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "14f20181a516225d",
+   "tool_hash": "c60dfe1219ee1dbb",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -299,15 +298,9 @@
      },
      "docker-logs": {
       "before": 18778,
-      "after": 178,
-      "kept": "0/5",
-      "lost": [
-       "91 + /var/lib/data",
-       "5032 + c0ffee51ab7e",
-       "payments.py + 317",
-       "declined_by_issuer_51",
-       "0047_add_region"
-      ]
+      "after": 18778,
+      "kept": "5/5",
+      "lost": []
      },
      "git-diff": {
       "before": 2135,
@@ -332,26 +325,26 @@
    "stars": 925,
    "about": "",
    "install": "npm install tokenfold",
-   "command": "($CMD > /tmp/raw.txt 2>&1 || true); tokenfold compress /tmp/raw.txt --format text > \"$OUT\"",
+   "command": "($CMD > /tmp/raw.log 2>&1 || true); tokenfold compress /tmp/raw.log > \"$OUT\"",
    "tuned": false,
    "note": "",
    "caveats": [],
-   "status": "failed on git-diff",
+   "status": "ok",
    "scores": {
     "facts": {
      "value": 38,
      "of": 40
     },
     "saved": {
-     "value": 12.9,
+     "value": 9.8,
      "of": 100
     }
    },
-   "seconds": 0.19,
+   "seconds": 0.22,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "4f738cf706586f56",
+   "tool_hash": "9fe7f0075b0fea8d",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -396,7 +389,7 @@
      },
      "git-diff": {
       "before": 2135,
-      "after": 1603,
+      "after": 2135,
       "kept": "5/5",
       "lost": []
      },
@@ -423,46 +416,37 @@
    "tuned": false,
    "note": "",
    "caveats": [],
-   "status": "failed on git-diff",
+   "status": "ok",
    "scores": {
     "facts": {
-     "value": 13,
+     "value": 24,
      "of": 40
     },
     "saved": {
-     "value": 63.3,
+     "value": 39.2,
      "of": 100
     }
    },
    "seconds": 0.02,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "0719cb9645880860",
+   "tool_hash": "7009c2dbbe53b9a7",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
     "cases": {
      "pytest": {
       "before": 624,
-      "after": 20,
-      "kept": "1/5",
-      "lost": [
-       "1049 + 1050",
-       "KeyError + sku-7731",
-       "test_billing.py + 38",
-       "test_refund_negative + -10"
-      ]
+      "after": 501,
+      "kept": "5/5",
+      "lost": []
      },
      "cargo-test": {
       "before": 658,
-      "after": 56,
-      "kept": "2/5",
-      "lost": [
-       "7714 + 7741",
-       "finds_archived_account",
-       "account 5150 missing from archive"
-      ]
+      "after": 194,
+      "kept": "5/5",
+      "lost": []
      },
      "cargo-build": {
       "before": 1044,
@@ -478,14 +462,10 @@
      },
      "tsc": {
       "before": 394,
-      "after": 70,
-      "kept": "0/5",
+      "after": 441,
+      "kept": "4/5",
       "lost": [
-       "session.ts + 215",
-       "TS2345",
-       "TS2307 + ./nowhere",
-       "quantity + TS2339",
-       "router.ts + TS18048"
+       "quantity + TS2339"
       ]
      },
      "npm-test": {
@@ -543,9 +523,9 @@
    "scores": null,
    "seconds": null,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "0e342bda0831cbf1",
+   "tool_hash": "8128704ca20af177",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {}
@@ -562,7 +542,7 @@
    "tuned": false,
    "note": "",
    "caveats": [],
-   "status": "failed on git-diff",
+   "status": "ok",
    "scores": {
     "facts": {
      "value": 37,
@@ -573,11 +553,11 @@
      "of": 100
     }
    },
-   "seconds": 0.02,
+   "seconds": 0.05,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "23c03783d38f7856",
+   "tool_hash": "f8610fbde080948a",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
@@ -649,7 +629,7 @@
    "tuned": false,
    "note": "",
    "caveats": [],
-   "status": "failed on git-diff",
+   "status": "ok",
    "scores": {
     "facts": {
      "value": 28,
@@ -660,11 +640,11 @@
      "of": 100
     }
    },
-   "seconds": 0.13,
+   "seconds": 0.12,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167346",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
    "inputs_hash": "cc98822b21cd57dc",
-   "tool_hash": "b920b5018a18bf05",
+   "tool_hash": "58545137a9ba9c79",
    "check_hash": "b9ed1e9b29681620",
    "too_big": [],
    "details": {
