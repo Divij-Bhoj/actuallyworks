@@ -8,6 +8,7 @@ Cut the tokens in test, build and log output before a coding agent reads it, wit
 - **For keeping the most facts: [LeanCTX](https://github.com/yvgude/lean-ctx).** 100% planted facts kept. The next best, Headroom, got 95%.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/command-output/) on the website.
 
 ## Scores
 

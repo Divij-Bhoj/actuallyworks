@@ -8,6 +8,7 @@ Turn a recording into text on an ordinary computer with no graphics card and no 
 - **For speed with at least 90% of words right: no clear winner** between whisper.cpp, faster-whisper, sherpa-onnx, Moonshine Voice. 4 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/speech-to-text/) on the website.
 
 ## Scores
 

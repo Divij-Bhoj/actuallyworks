@@ -8,3 +8,4 @@ needs/*/inputs-generated/
 .claude/
 needs/held.json
 template/inputs/
+site/public/

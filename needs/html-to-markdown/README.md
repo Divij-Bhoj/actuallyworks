@@ -8,6 +8,7 @@ Turn a web page's HTML into Markdown without losing headings, nested lists, tabl
 - **For tables: no clear winner** between Pandoc, html-to-markdown (Xberg), node-html-markdown. 3 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/html-to-markdown/) on the website.
 
 ## Scores
 

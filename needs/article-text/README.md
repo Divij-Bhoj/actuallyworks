@@ -7,6 +7,7 @@ Get the article from a web page, all of it, without the menus, ads, comments and
 - **For the whole article and nothing else: [Defuddle](https://github.com/kepano/defuddle).** Nothing below 85.7% (its weakest: clutter left out). The next best, goose3, got 90.8% on article sentences kept, against 100%.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/article-text/) on the website.
 
 ## Scores
 

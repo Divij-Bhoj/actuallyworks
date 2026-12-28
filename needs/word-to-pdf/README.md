@@ -7,6 +7,7 @@ Turn a .docx into a PDF that looks the way an office suite would print it, witho
 - **For the closest match to an office suite: [docxide-pdf](https://github.com/sverrejb/docxide-pdf).** Nothing below 96.9% (its weakest: likeness to the reference). docx4j did as well but took longer than its 0.02 s per file.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/word-to-pdf/) on the website.
 
 ## Scores
 

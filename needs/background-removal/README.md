@@ -7,6 +7,7 @@ Cut the main object out of a photo and leave the background transparent, offline
 - **For clean cut-outs: no clear winner** between rembg, withoutbg, transparent-background. 3 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/background-removal/) on the website.
 
 ## Scores
 

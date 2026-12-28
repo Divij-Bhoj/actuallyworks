@@ -9,6 +9,7 @@ Find the files, exports and packages a TypeScript project no longer uses, withou
 - **For unused packages: no clear winner** between Knip, Fallow. 2 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/unused-code/) on the website.
 
 ## Scores
 

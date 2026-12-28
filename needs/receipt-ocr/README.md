@@ -8,6 +8,7 @@ Read every item, price and total from a picture of a receipt, on an ordinary com
 - **For clean prints: no clear winner** between PaddleOCR, RapidOCR, docTR. 3 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/receipt-ocr/) on the website.
 
 ## Scores
 

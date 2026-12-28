@@ -8,6 +8,7 @@ from common import NEEDS, all_results, areas, load_need        # noqa: E402
 
 REPO = "Divij-Bhoj/actuallyworks"
 HOME = f"https://github.com/{REPO}"
+SITE = "https://divij-bhoj.github.io/actuallyworks"
 RAW = f"https://raw.githubusercontent.com/{REPO}/main"
 
 

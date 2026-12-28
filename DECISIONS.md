@@ -13,6 +13,7 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: Models that a tool downloads on first use are fetched during install by one throwaway run. The network is cut after that.
 - 28 Dec: Python tools run on 3.12, because some candidates don't install on newer versions yet.
 - 28 Dec: There is no website. The repo shows everything itself: each test page compares the outputs, and one JSON file holds the data. That leaves less to maintain and nothing to host.
+- 28 Dec: The website is back, on GitHub Pages, which costs nothing. It is built from the same results as the README, so there is still only one place where numbers live. Test inputs are shown with scripts off, because contributors can add them.
 - 28 Dec: Commits made by the scheduled jobs carry the owner's name. Each one that adds results links to the run that produced them.
 - 28 Dec: The repo was moved to a fresh copy just before launch, to keep a private email address out of it. Files, dates and messages are the same, but links to test runs in commits from before the move no longer open. Every test was run again after it.
 

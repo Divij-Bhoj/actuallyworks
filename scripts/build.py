@@ -3,7 +3,7 @@
     python scripts/build.py           write the files
     python scripts/build.py --check   fail if any of them is out of date"""
 import datetime, html, json, re, sys, urllib.parse
-from data import HOME, NEEDS, ROOT, all_results, areas, brief, broke, drew, dump, headline, in_order, index, load_need, public, ran, score, seconds, stars, tool, use
+from data import HOME, NEEDS, ROOT, SITE, all_results, areas, brief, broke, drew, dump, headline, in_order, index, load_need, public, ran, score, seconds, stars, tool, use
 from common import need_ids
 
 CHECK = "--check" in sys.argv
@@ -124,7 +124,7 @@ def need_page(r):
             t = tool(r, j["winner"]); o.append(f"- **For {j['label']}: {link(t)}.** {j['because'][0].upper() + j['because'][1:]}.")
         else:
             o.append(f"- **For {j['label']}: no clear winner** between {', '.join(tool(r, i)['name'] for i in j['tied'])}. {j['because'][0].upper() + j['because'][1:]}." if j["tied"] else f"- **For {j['label']}: no pick.** {j['because'][0].upper() + j['because'][1:]}.")
-    o += ["", f"Tested {day(r['date'])}. Every tool's [raw output](outputs) is here, with its log." + (f" Built by {', '.join(f'[{x}](https://github.com/{x})' for x in spec['by'])}." if spec.get("by") else ""), "", "## Scores", ""]
+    o += ["", f"Tested {day(r['date'])}. Every tool's [raw output](outputs) is here, with its log." + (f" Built by {', '.join(f'[{x}](https://github.com/{x})' for x in spec['by'])}." if spec.get("by") else ""), f"[Compare any two tools side by side]({SITE}/{r['need']}/) on the website.", "", "## Scores", ""]
     o += ["| Tool | Version (log) | Stars | " + " | ".join(m["label"] for m in ms) + " | Seconds |", "|---|---|--:|" + "--:|" * (len(ms) + 1)]
     for t in in_order(r):
         name = f"[{t['name']}](https://github.com/{t['repo']})" if t["repo"] else t["name"]

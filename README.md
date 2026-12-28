@@ -6,6 +6,8 @@ Awesome lists tell you what exists. This tells you what works.
 **The most-starred tool won 2 of 10 tests.** In 3 more it tied for first. In 1 it matched the best scores but took at least ten times as long.
 <!-- headline:end -->
 
+**[Search the picks and compare the raw answers on the website](https://divij-bhoj.github.io/actuallyworks/)**
+
 ![A PDF invoice, and what two tools made of it](images/picture.png)
 
 ## The picks

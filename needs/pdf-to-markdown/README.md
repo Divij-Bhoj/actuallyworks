@@ -9,6 +9,7 @@ Turn a PDF into Markdown that keeps the text in order, the tables as tables and 
 - **For scanned pages: no clear winner** between MinerU, Docling, Marker. 3 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
+[Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/pdf-to-markdown/) on the website.
 
 ## Scores
 
