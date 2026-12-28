@@ -55,6 +55,7 @@ for n, v in {**DEPS, **DEV}.items():   # stand-ins for the installed packages, s
     F[f"node_modules/{n}/package.json"] = json.dumps({"name": n, "version": v, "main": "./index.js", "types": "./index.d.ts", **({"bin": BIN[n]} if n in BIN else {}), **({"exports": {".": "./index.js", "./config": "./index.js", "./package.json": "./package.json"}} if n in ("vitest", "dotenv") else {})})
     F[f"node_modules/{n}/index.js"] = "module.exports = {};\n"; F[f"node_modules/{n}/index.d.ts"] = "declare const x: any;\nexport = x;\n"
     if n in BIN: F[f"node_modules/{n}/bin.js"] = "#!/usr/bin/env node\n"
+F["node_modules/vitest/index.js"] = "exports.defineConfig = (c) => c;\nexports.test = exports.expect = () => {};\n"   # tools may load vitest.config.ts for real
 for n, t in F.items():
     p = app / n; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(t)
 TRUTH = {

@@ -42,6 +42,9 @@ tools:
     from: pypi:docling
     version: 2.159.2
     torch: true
+    with: ["torch<2.16"]
+    note: "Run with PyTorch 2.15. With 2.16, released this month, a plain install can't load its default OCR model (docling issue 6013)."
+    caveats: ["With PyTorch 2.16 a plain install fails on scans (docling issue 6013). PyTorch 2.15 works."]
     apt: [libgl1, libglib2.0-0]
     warm: scan.pdf
     repeats: 1

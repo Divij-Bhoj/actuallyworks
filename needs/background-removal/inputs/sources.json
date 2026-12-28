@@ -1,0 +1,52 @@
+[
+ {
+  "image": "horse",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Breyer_Horse_Of_The_Year_2015",
+  "place": "https://polyhaven.com/a/greenwich_park_02"
+ },
+ {
+  "image": "lamp",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/3D_Dollhouse_Lamp",
+  "place": "https://polyhaven.com/a/comfy_cafe"
+ },
+ {
+  "image": "headset",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/HyperX_Cloud_II_Headset_Red",
+  "place": "https://polyhaven.com/a/artist_workshop"
+ },
+ {
+  "image": "teapot",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Threshold_Porcelain_Teapot_White",
+  "place": "https://polyhaven.com/a/garden_nook"
+ },
+ {
+  "image": "boot",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Hikerfish_Boot_in_Black_Leopard_ridcCWsv8rW",
+  "place": "https://polyhaven.com/a/cobblestone_street_night"
+ },
+ {
+  "image": "lion",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Schleich_Lion_Action_Figure",
+  "place": "https://polyhaven.com/a/ivy_beach_overcast"
+ },
+ {
+  "image": "basket",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Spritz_Easter_Basket_Plastic_Teal",
+  "place": "https://polyhaven.com/a/lythwood_terrace"
+ },
+ {
+  "image": "scissors",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Diamond_Visions_Scissors_Red",
+  "place": "https://polyhaven.com/a/aft_lounge"
+ },
+ {
+  "image": "backpack",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Jansport_School_Backpack_Blue_Streak",
+  "place": "https://polyhaven.com/a/german_town_street"
+ },
+ {
+  "image": "mug",
+  "object": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Room_Essentials_Mug_White_Yellow",
+  "place": "https://polyhaven.com/a/birbeck_street_underpass"
+ }
+]

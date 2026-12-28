@@ -68,6 +68,8 @@ tools:
     from: github:ream-linux-x86_64.tar.gz
     version: 0.2.0
     install_hint: cargo install ream-cli
+    apt: [fonts-noto-cjk]
+    note: On Linux it needs a Chinese font installed before it will start, as its README says. It got one.
     run: ream convert "$IN" "$OUT"
   - id: reamkit
     name: ReamKit

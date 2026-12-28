@@ -30,7 +30,7 @@ def dockerfile(spec, tool):
         L.append("ENV PATH=/app/node_modules/.bin:$PATH")
         L.append("RUN npm ls --depth=0 > /installed.txt || true")
     elif kind == "crates":
-        L.append(f"RUN cargo install '{pkg}' --version '{v}' --locked --root /usr/local 2>&1 | tail -3 | tee /installed.txt")
+        L.append(f"RUN cargo install '{pkg}' --version '{v}' --locked --root /usr/local 2>&1 | tail -40 | tee /installed.txt")
     elif kind == "github":
         tag = tool.get("tag", "v{version}").replace("{version}", v)
         url = f"https://github.com/{tool['repo']}/releases/download/{tag}/{pkg}"

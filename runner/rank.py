@@ -57,12 +57,19 @@ def because(win, rest, job, labels, speed):
     else:
         text = f"nothing below {pct(low)} (its weakest: {labels[m].lower()})"
     if speed:
-        return text + f", and the quickest of those that tied, at {win['seconds']:g} s per file"
+        return text + f". Others matched it, and it was the quickest at {win['seconds']:g} s per file"
     if rest:
-        nxt = max(rest, key=lambda t: [x for x, _ in vector(t, job)])
-        x, nm = vector(nxt, job)[0]
-        text += f"; next was {nxt['name']} at {pct(x)}" + ("" if job.get("most") else f" on {labels[nm].lower()}")
+        nxt = max(rest, key=lambda t: order_key(t, job))
+        for (a, _), (b, nm) in zip(v, vector(nxt, job)):   # the first place where the two part ways
+            if a - b > job.get("margin", MARGIN) + 1e-9:
+                return text + f". The next best, {nxt['name']}, got {pct(b)}" + ("" if job.get("most") else f" on {labels[nm].lower()}")
     return text
+
+
+def order_key(t, job):
+    """Rounded to the margin, so a hair's difference on the worst measure doesn't outrank a clear one further on."""
+    m = job.get("margin", MARGIN)
+    return [round(x / m) for x, _ in vector(t, job)] + [x for x, _ in vector(t, job)]
 
 
 def judge(job, tools, labels):
@@ -89,11 +96,16 @@ def most_starred(tools, jobs, verdicts, labels):
     if not pool:
         return None
     t = max(pool, key=lambda t: t["stars"]); job, v = jobs[0], verdicts[0]
-    out = {"tool": t["id"], "stars": t["stars"], "won": v["winner"] == t["id"], "tied": t["id"] in v["tied"]}
+    out = {"tool": t["id"], "stars": t["stars"], "won": v["winner"] == t["id"], "tied": t["id"] in v["tied"], "slower": False}
+    ok = [o for o in tools if eligible(o, job)]
+    out["slower"] = not out["won"] and not out["tied"] and not job.get("fastest") and t in ok and t in narrow(ok, job)
     if out["won"]:
         out["how"] = "Won"
     elif out["tied"]:
         out["how"] = "Tied for first"
+    elif out["slower"]:
+        w = next(o for o in tools if o["id"] == v["winner"])
+        out["how"] = f"As good as the winner, but slower ({t['seconds']:g} s against {w['seconds']:g} s)"
     elif not t.get("scores"):
         out["how"] = f"Didn't run: {t['status']}"
     elif vector(t, job) is None:
@@ -102,8 +114,8 @@ def most_starred(tools, jobs, verdicts, labels):
     else:
         short = [(m, lo) for m, lo in job.get("require", {}).items() if (share(t["scores"].get(m)) or 0) < lo]
         x, m = (share(t["scores"][short[0][0]]), short[0][0]) if short else vector(t, job)[0]
-        better = [o for o in tools if eligible(o, job) and [y for y, _ in vector(o, job)] > [y for y, _ in vector(t, job)]]
-        place = "" if short else f"No. {len(better) + 1} of {sum(eligible(o, job) for o in tools)}. "
+        better = [o for o in ok if order_key(o, job) > order_key(t, job)]
+        place = "" if short else f"No. {max(len(better), 1) + 1} of {len(ok)}. "
         out["how"] = f"{place}{pct(x)} on {labels[m].lower()}"
     return out
 
@@ -122,6 +134,8 @@ def self_test():
     ts = [T("x", 10, 5, 1, 99), T("y", 7, 7, 1, 3)]
     m = most_starred(ts, [J], [judge(J, ts, L)], L)
     assert m["tool"] == "x" and not m["won"] and "50%" in m["how"], m
+    ts = [T("x", 9, 9, 5, 99), T("y", 9, 9, 1, 3)]; m = most_starred(ts, [J], [judge(J, ts, L)], L)
+    assert m["slower"] and not m["won"], "matching the winner but slower is not a win, and must be said"
 
 
 if __name__ == "__main__":

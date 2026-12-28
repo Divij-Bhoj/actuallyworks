@@ -41,7 +41,7 @@ tools:
     from: github:betterleaks_{version}_linux_x64.tar.gz
     version: 2.0.3
     install_hint: brew install betterleaks
-    run: betterleaks git "$IN" --report-format json --report-path "$OUT" --exit-code 0
+    run: betterleaks git "$IN" --silent --output /tmp/r.json --exit-code 0 && cp /tmp/r.json "$OUT"
   - id: detect-secrets
     repo: Yelp/detect-secrets
     from: pypi:detect-secrets
@@ -60,7 +60,7 @@ tools:
     repo: secretlint/secretlint
     from: npm:secretlint
     version: 15.4.0
-    with: ["@secretlint/secretlint-rule-preset-recommend@15.4.0"]
+    with: ["@secretlint/secretlint-rule-preset-recommend@13.1.0"]
     skips: [history]
     note: Scans the current files by design, not the history.
     run: |

@@ -1,0 +1,100 @@
+title: Speech to text on a laptop
+short: turn speech into text on a laptop, offline
+sentence: Turn a recording into text on an ordinary computer with no graphics card and no internet.
+order: 7
+search: [speech, voice, audio, transcribe, transcription, text, stt, asr, whisper, offline]
+inputs: generated
+inputs_about: Ten English clips of 6 to 14 seconds from FLEURS, a public set of read sentences by many speakers (Google, CC BY 4.0), each once as recorded and once with loud background noise added.
+limits:
+  - Read sentences in English. Conversation, accents outside the set, other languages and long recordings aren't covered.
+  - Each tool ran the model its own quick start uses, or the nearest one that suits a laptop. A bigger model is usually more accurate and slower, so this compares what you get by following the instructions, not the engines.
+  - Models may have been trained on public speech like this. Nobody outside can check.
+  - Seconds are per clip and include loading the model each time. A long recording would only pay that once.
+cases: ["*.wav"]
+output: txt
+timeout: 240
+repeats: 1
+total: 2300
+memory: 7g
+measures:
+  - {id: quiet, label: Words right in clear audio, about: "100% minus wrong, missing and extra words", unit: "%"}
+  - {id: noisy, label: Words right with background noise, about: "The same clips with a loud fan-like noise", unit: "%"}
+jobs:
+  - {id: accurate, label: accuracy, weakest: [quiet, noisy], margin: 0.01}
+  - {id: fast, label: speed with at least 90% of words right, require: {quiet: 0.9}, fastest: true}
+tools:
+  - id: whisper
+    name: Whisper
+    repo: openai/whisper
+    from: pypi:openai-whisper
+    version: "20250625"
+    torch: true
+    apt: [ffmpeg]
+    warm: clip01-quiet.wav
+    note: "Model: turbo, its command's default."
+    run: whisper "$IN" --output_format txt --output_dir "$FRESH" && cp "$FRESH/$CASE.txt" "$OUT" || cp "$FRESH"/*.txt "$OUT"
+  - id: whisper.cpp
+    repo: ggml-org/whisper.cpp
+    from: source
+    version: 1.9.6
+    apt: [cmake, g++, make]
+    install_hint: "build from source: https://github.com/ggml-org/whisper.cpp"
+    note: "Model: base.en, the one in its quick start."
+    setup: |
+      curl -fsSL "https://github.com/ggml-org/whisper.cpp/archive/refs/tags/v$VERSION.tar.gz" | tar xz -C /opt && mv /opt/whisper.cpp-$VERSION /opt/w && cd /opt/w
+      sh ./models/download-ggml-model.sh base.en
+      cmake -B build -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null && cmake --build build -j4 --config Release 2>&1 | tail -2; sha256sum models/ggml-base.en.bin > /installed.txt
+    run: /opt/w/build/bin/whisper-cli -m /opt/w/models/ggml-base.en.bin -f "$IN" -nt -np > "$OUT"
+  - id: faster-whisper
+    repo: SYSTRAN/faster-whisper
+    from: pypi:faster-whisper
+    version: 1.2.1
+    warm: clip01-quiet.wav
+    note: "Model: small with int8, the setting its own processor benchmark uses."
+    py: |
+      from faster_whisper import WhisperModel
+      s, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(IN, beam_size=5)
+      open(OUT, "w").write(" ".join(x.text for x in s))
+  - id: sherpa-onnx
+    repo: k2-fsa/sherpa-onnx
+    from: pypi:sherpa-onnx
+    version: 2.0.4
+    with: [numpy]
+    apt: [bzip2]
+    note: "It has many models and no default. Used here: NVIDIA's Parakeet TDT 0.6b v2 (int8), from the project's own model page."
+    setup: curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj -C /opt && mv /opt/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 /opt/m && ls /opt/m
+    py: |
+      import sherpa_onnx, wave, numpy as np
+      m = "/opt/m/"; r = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=m + "encoder.int8.onnx", decoder=m + "decoder.int8.onnx", joiner=m + "joiner.int8.onnx", tokens=m + "tokens.txt", num_threads=2, model_type="nemo_transducer")
+      w = wave.open(IN); s = r.create_stream(); s.accept_waveform(w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), "<i2").astype("float32") / 32768)
+      r.decode_stream(s); open(OUT, "w").write(s.result.text)
+  - id: vosk
+    name: Vosk
+    repo: alphacep/vosk-api
+    from: pypi:vosk
+    version: 0.3.45
+    apt: [ffmpeg]
+    warm: clip01-quiet.wav
+    note: "Model: small-en-us, its command's default."
+    run: vosk-transcriber -i "$IN" -o "$OUT"
+  - id: moonshine
+    name: Moonshine Voice
+    repo: moonshine-ai/moonshine
+    from: pypi:moonshine-voice
+    version: 0.1.6
+    warm: clip01-quiet.wav
+    note: "Model: its default for English."
+    py: |
+      from moonshine_voice import Transcriber, get_model_for_language, load_wav_file
+      path, arch = get_model_for_language("en"); audio, rate = load_wav_file(IN)
+      t = Transcriber(model_path=path, model_arch=arch).transcribe_without_streaming(audio, sample_rate=rate, flags=0)
+      open(OUT, "w").write(" ".join(l.text for l in t.lines))
+  - id: pocketsphinx
+    name: PocketSphinx
+    repo: cmusphinx/pocketsphinx
+    from: pypi:pocketsphinx
+    version: 5.1.1
+    note: "Model: the one it ships with."
+    run: pocketsphinx single "$IN" > /tmp/j && python -c "import json; print(json.load(open('/tmp/j'))['t'])" > "$OUT"
+not_tested:
+  - {name: Transformers.js, repo: huggingface/transformers.js, why: "A general library for running models in JavaScript, not a speech tool."}

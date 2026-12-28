@@ -12,6 +12,7 @@ limits:
   - Tokens are counted with OpenAI's public o200k_base tokenizer. Other models count a little differently.
 changes:
   - "28 December 2026: the first run repeated every command three times. ztk answers a repeat with '(unchanged)', so it was scored on the wrong text, and LeanCTX refused docker until it was allowed. Both were faults in how the test ran them. They were fixed after those outputs were read, and everyone was run again. The scoring didn't change."
+  - "28 December 2026: LeanCTX leaves output alone when it is written straight to a file, which is how it was first captured. Every wrapped command now goes through a pipe, as it would to an agent, and everyone was run again."
 cases: ["pytest", "cargo-test", "cargo-build", "tsc", "npm-test", "docker-logs", "git-diff", "make"]
 output: txt
 repeats: 1
@@ -46,7 +47,7 @@ tools:
     from: github:rtk_{version}-1_amd64.deb
     version: 1.4.0
     env: {RTK_TELEMETRY_DISABLED: "1"}
-    run: rtk $CMD > "$OUT" 2>&1 || true
+    run: (rtk $CMD 2>&1 || true) | cat > "$OUT"
   - id: headroom
     repo: headroomlabs-ai/headroom
     from: pypi:headroom-ai
@@ -69,7 +70,7 @@ tools:
     version: 3.12.30
     note: It refuses commands that aren't on its list. docker had to be allowed first, with the command its own message gives.
     setup: lean-ctx allow docker
-    run: lean-ctx -c "$CMD" > "$OUT" 2>&1 || true
+    run: (lean-ctx -c "$CMD" 2>&1 || true) | cat > "$OUT"
   - id: tokenfold
     repo: snchimata/tokenfold
     from: npm:tokenfold
@@ -79,18 +80,18 @@ tools:
     repo: codejunkie99/ztk
     from: github:ztk-x86_64-linux-musl.tar.gz
     version: 0.3.1
-    run: ztk run $CMD > "$OUT" 2>&1 || true
+    run: (ztk run $CMD 2>&1 || true) | cat > "$OUT"
   - id: tokf
     repo: mpecan/tokf
     from: crates:tokf
     version: 0.2.55
     apt: [pkg-config, libssl-dev]
-    run: tokf run $CMD > "$OUT" 2>&1 || true
+    run: (tokf run $CMD 2>&1 || true) | cat > "$OUT"
   - id: chop
     repo: AgusRdz/chop
     from: github:chop-linux-amd64
     version: 1.39.6
-    run: chop $CMD > "$OUT" 2>&1 || true
+    run: (chop $CMD 2>&1 || true) | cat > "$OUT"
   - id: logstrip
     repo: mrwogu/logstrip
     from: npm:logstrip
