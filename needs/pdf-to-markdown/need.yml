@@ -45,7 +45,7 @@ tools:
     apt: [libgl1, libglib2.0-0]
     warm: scan.pdf
     repeats: 1
-    run: docling "$IN" --to md --image-export-mode placeholder --output /tmp/d && cp "/tmp/d/$(basename "${IN%.pdf}").md" "$OUT"
+    run: docling "$IN" --to md --image-export-mode placeholder --output $FRESH && cp "$FRESH/$(basename "${IN%.pdf}").md" "$OUT"
   - id: mineru
     name: MinerU
     repo: opendatalab/MinerU
@@ -64,7 +64,7 @@ tools:
     warm: scan.pdf
     repeats: 1
     note: Runs in its documented default mode for a machine without a graphics card ("fast").
-    run: marker_single "$IN" --output_dir /tmp/m && cp /tmp/m/*/"$(basename "${IN%.pdf}").md" "$OUT"
+    run: marker_single "$IN" --output_dir "$FRESH" && cp "$FRESH"/*/"$(basename "${IN%.pdf}").md" "$OUT"
   - id: opendataloader-pdf
     name: OpenDataLoader PDF
     repo: opendataloader-project/opendataloader-pdf
@@ -74,8 +74,8 @@ tools:
     skips: [scan]
     py: |
       import glob, shutil, opendataloader_pdf
-      opendataloader_pdf.convert(input_path=[IN], output_dir="/tmp/o", format="markdown")
-      shutil.copy(glob.glob("/tmp/o/**/*.md", recursive=True)[0], OUT)
+      opendataloader_pdf.convert(input_path=[IN], output_dir=os.environ["FRESH"], format="markdown")
+      shutil.copy(glob.glob(os.environ["FRESH"] + "/**/*.md", recursive=True)[0], OUT)
   - id: liteparse
     name: LiteParse
     repo: run-llama/liteparse
@@ -88,6 +88,8 @@ tools:
     repo: pymupdf/pymupdf4llm
     from: pypi:pymupdf4llm
     version: "2.3"
+    skips: [scan]
+    note: Can read scans when Tesseract is installed as well. The plain install tested here can't.
     py: |
       import pathlib, pymupdf4llm
       pathlib.Path(OUT).write_text(pymupdf4llm.to_markdown(IN), encoding="utf-8")

@@ -62,6 +62,7 @@ def tool_hash(spec, tool):
     """Changes when the way a tool is installed or run changes, so stale results can't be mistaken for current ones."""
     keep = {k: v for k, v in tool.items() if k not in ("name", "repo", "about", "note", "skips", "install_hint", "caveats")}
     keep["_need"] = {k: spec.get(k) for k in ("apt", "prelude", "timeout", "memory", "repeats")}
+    keep["_harness"] = hashlib.sha256((ROOT / "runner" / "harness.sh").read_bytes()).hexdigest()[:16]
     d = NEEDS / spec["id"] / "adapters" / tool["id"]
     extra = sha_files([p for p in d.rglob("*") if p.is_file()], d) if d.is_dir() else ""
     return hashlib.sha256((json.dumps(keep, sort_keys=True) + extra).encode()).hexdigest()[:16]

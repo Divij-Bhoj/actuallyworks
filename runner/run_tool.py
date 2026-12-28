@@ -51,8 +51,8 @@ def dockerfile(spec, tool):
     L.append("COPY harness/ /harness/")
     if tool.get("warm"):
         # One throwaway run with the network on, so a tool that fetches its models on first use has them.
-        L += ["COPY warm/ /warm/", "RUN mkdir -p /tmp/w && cd /tmp/w && cp -r /warm/* . "
-              f"&& IN=/tmp/w/{tool['warm']} OUT=/tmp/w/out.{spec['output']} CASE=warm bash /harness/run.sh 2>&1 | tail -5; rm -rf /tmp/w"]
+        L += ["COPY warm/ /warm/", "RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh "
+              f"IN=/tmp/w/{tool['warm']} OUT=/tmp/w/out.{spec['output']} CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*"]
     return "\n".join(L) + "\n"
 
 
@@ -102,7 +102,7 @@ def main(need, tool_id):
         "inputs_hash": inputs_hash(spec), "tool_hash": tool_hash(spec, load_tool(spec, tool_id)), "status": "ok"}
     t = time.time()
     b = subprocess.run(["docker", "build", "--progress=plain", "-t", tag, str(ctx)], capture_output=True, text=True, timeout=2400)
-    log = f"$ docker build  ({time.time() - t:.0f}s, exit {b.returncode})\n" + (b.stdout + b.stderr)[-6000:]
+    log = f"$ docker build  ({time.time() - t:.0f}s, exit {b.returncode})\n" + (b.stdout + b.stderr)[-9000:]
     if b.returncode:
         meta["status"] = "install failed"
     else:
@@ -130,7 +130,7 @@ def main(need, tool_id):
         if failed and meta["status"] == "ok":
             meta["status"] = "failed on every input" if len(failed) == len(meta["cases"]) else "failed on " + ", ".join(failed)
     for f in sorted((out / "_log").glob("*.txt")) if (out / "_log").exists() else []:
-        log += f"\n--- {f.stem}\n" + f.read_text(errors="replace")[-1200:]
+        log += f"\n--- {f.stem}\n" + f.read_text(errors="replace")[-2500:]
     (out / "_log.txt").write_text(log); shutil.rmtree(out / "_log", ignore_errors=True)
     (out / "_run.json").write_text(json.dumps(meta, indent=1))
     print(log[-5000:]); print(json.dumps(meta, indent=1))
