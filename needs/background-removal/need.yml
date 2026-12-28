@@ -4,6 +4,8 @@ sentence: Cut the main object out of a photo and leave the background transparen
 order: 8
 search: [image, photo, background, remove, cutout, transparent, png, mask, segmentation]
 inputs_about: Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot and so on) placed in photos of real places, so the exact outline is known.
+changes:
+  - "28 December 2026: Speed settles a draw only when a tool is at least 1.5 times faster. The first rule said 1.25 times. It was raised for every test after we saw the same tool here differ by 1.3 times between two runs."
 limits:
   - The pictures are composed, not taken. There are no people, animals with fur or hair, which are the hardest cases.
   - Each tool ran the model it picks by default. Most of them offer others.
@@ -43,11 +45,11 @@ tools:
     repo: imgly/background-removal-js
     from: npm:@imgly/background-removal-node
     version: 1.4.5
-    note: The Node version. The browser version is newer.
+    note: "The Node version. The browser version is newer. It is told where its model files are with publicPath, as its README shows."
     js: |
-      process.chdir("/app");   // it looks for its model files in the folder it is started from
       import fs from "node:fs"; import { pathToFileURL } from "node:url"; import { removeBackground } from "@imgly/background-removal-node";
-      const b = await removeBackground(pathToFileURL(IN).href); fs.writeFileSync(OUT, Buffer.from(await b.arrayBuffer()));
+      const b = await removeBackground(pathToFileURL(IN).href, { publicPath: "file:///app/node_modules/@imgly/background-removal-node/dist/" });
+      fs.writeFileSync(OUT, Buffer.from(await b.arrayBuffer()));
   - id: transparent-background
     repo: plemeri/transparent-background
     from: pypi:transparent-background
@@ -77,6 +79,7 @@ tools:
     run: withoutbg "$IN" --output "$OUT"
 show: scissors
 broke:
+  - {tool: backgroundremover, file: scissors.png, below: {worst: 30}, say: "Fades the scissors out and keeps the armchairs. Its other nine pictures are at least 95% right."}
   - {tool: carvekit, file: scissors.png, below: {worst: 60}, say: "Keeps the armchair behind the scissors along with the scissors. Its other nine pictures are clean."}
 not_tested:
   - {name: BiRefNet, repo: ZhengPeng7/BiRefNet, why: "No package of its own. Its documented use needs trust_remote_code, which lets a download run any code. rembg offers the same model as an option."}

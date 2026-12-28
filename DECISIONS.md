@@ -6,7 +6,7 @@ One line each, newest at the bottom. All dates are 2026.
 
 - 28 Dec: The build brief stays out of this repo. It is planning notes, not part of the product.
 - 28 Dec: The pick for a need is the tool whose *weakest* measure is best ("weakest first"), not the best average. It avoids a made-up overall score, and it matches what people want: no nasty surprise. The rule is in `runner/rank.py`, committed before any tool ran.
-- 28 Dec: Scores within 2 points count as equal. If tools are still equal, one that is at least 1.25 times faster wins; otherwise the answer is "no clear winner".
+- 28 Dec: Scores within 2 points count as equal. If tools are still equal, one that is at least 1.5 times faster wins; otherwise the answer is "no clear winner". The first version said 1.25. It was raised the same day, after withoutbg took 19.8 seconds a picture in one run and 26.1 in the next: a gap of 1.25 could come from the machine alone. It changed no pick that had been published.
 - 28 Dec: The headline number counts a win only on each need's first job, and only an outright win. Ties are reported separately.
 - 28 Dec: Every timing includes starting the program and loading its models. It is the one definition that treats a Rust binary and a Python library the same way.
 - 28 Dec: Tools run as root inside the container, but with every Linux capability dropped, no network, no secrets, and limits on memory, processors and time.

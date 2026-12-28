@@ -5,9 +5,9 @@ Three kinds of job:
   most: a              the highest value of one measure
   fastest: true        the least time
 `require: {a: 0.9}` drops tools below 90% on a measure first. Values within MARGIN count as equal.
-Nobody wins with a zero. If tools are still equal, a tool at least 1.25 times faster than the rest wins. Otherwise: no clear winner."""
+Nobody wins with a zero. If tools are still equal, a tool at least 1.5 times faster than the rest wins. Otherwise: no clear winner."""
 MARGIN = 0.02
-FASTER = 1.25
+FASTER = 1.5   # the same tool has differed by 1.3 times between two of GitHub's machines
 
 
 def share(s):

@@ -25,7 +25,7 @@ There is no overall score. Each test has one or more jobs, and each job has a pi
 
 1. For most jobs, the pick is the tool whose **weakest** score is best. If those are level, the second weakest decides, and so on. A tool that is perfect at four things and hopeless at a fifth is a nasty surprise.
 2. Scores within 2 points of each other count as level (1 point for speech accuracy).
-3. If tools are still level, one that is at least 1.25 times faster than the next wins. Otherwise the answer is "no clear winner".
+3. If tools are still level, one that is at least 1.5 times faster than the next wins. (Machines differ: the same tool has taken 1.3 times longer from one run to the next.) Otherwise the answer is "no clear winner".
 4. Nobody wins with a zero.
 5. Runs with special settings are shown beside the default and marked "tuned". They can't win.
 
