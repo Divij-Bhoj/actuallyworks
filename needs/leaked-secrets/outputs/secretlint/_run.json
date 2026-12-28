@@ -1,0 +1,8 @@
+{
+ "need": "leaked-secrets",
+ "tool": "secretlint",
+ "version": "15.4.0",
+ "inputs_hash": "293e71d3a071e9f8",
+ "tool_hash": "58c38925e1203bbf",
+ "status": "install failed"
+}

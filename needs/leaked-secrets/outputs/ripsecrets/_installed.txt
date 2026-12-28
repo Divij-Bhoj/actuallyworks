@@ -1,0 +1,1 @@
+9daf017dfdea242a58f672450a2526f0406211afe9e872c740adc49b42feccf5  ripsecrets-0.1.11-x86_64-unknown-linux-gnu.tar.gz

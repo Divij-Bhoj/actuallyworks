@@ -1,0 +1,15 @@
+{
+ "need": "leaked-secrets",
+ "tool": "detect-secrets",
+ "version": "1.5.0",
+ "inputs_hash": "293e71d3a071e9f8",
+ "tool_hash": "adf13baacea88e5d",
+ "status": "ok",
+ "cases": {
+  "repo": {
+   "seconds": 0.304,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

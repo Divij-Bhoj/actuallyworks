@@ -1,0 +1,18 @@
+/scratch/repo/ci/bot.yml:2:  GH_PAT: gith[masked]
+/scratch/repo/scripts/release.sh:2:export GITH[masked]
+/scratch/repo/infra/main.tf:3:  access_key = "AKIA[masked]"
+/scratch/repo/docs/webhook.md:1:POST to `https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX`.
+/scratch/repo/docs/aws-example.md:2:`aws_[masked] = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY` to try it.
+/scratch/repo/deploy/credentials.ini:2:aws_access_key_id = AKIA[masked]
+/scratch/repo/deploy/credentials.ini:3:aws_[masked] = 9wu9[masked]
+/scratch/repo/config/database.yml:2:  url: post[masked]@db.i[masked]
+/scratch/repo/config/gitlab.toml:1:token = "glpa[masked]"
+/scratch/repo/keys/deploy_ed25519:1:-----BEGIN OPENSSH PRIVATE KEY-----[masked]"sk_l[masked]"
+/scratch/repo/app/maps.html:1:<script src="http[masked]?key=[masked]"></script>
+/scratch/repo/app/alerts.env:1:SLAC[masked]
+/scratch/repo/app/twilio.php:2:$sid = "AC3f[masked]";
+/scratch/repo/app/twilio.php:3:$token = "29fe[masked]";
+/scratch/repo/app/generic.py:1:API_SECRET = "3b9b[masked]"
+/scratch/repo/keys/server.key:1:-----BEGIN RSA PRIVATE KEY-----[masked]"eyJh[masked]"
+/scratch/repo/app/azure.cs:1:var c = "Defa[masked];Acco[masked];Acco[masked];Endp[masked]";
+/scratch/repo/app/mail.rb:1:SendGrid::API.new(api_key: "SG.F[masked]")

@@ -1,0 +1,460 @@
+{
+  "version": "1.5.0",
+  "plugins_used": [
+    {
+      "name": "ArtifactoryDetector"
+    },
+    {
+      "name": "AWSKeyDetector"
+    },
+    {
+      "name": "AzureStorageKeyDetector"
+    },
+    {
+      "name": "Base64HighEntropyString",
+      "limit": 4.5
+    },
+    {
+      "name": "BasicAuthDetector"
+    },
+    {
+      "name": "CloudantDetector"
+    },
+    {
+      "name": "DiscordBotTokenDetector"
+    },
+    {
+      "name": "GitHubTokenDetector"
+    },
+    {
+      "name": "GitLabTokenDetector"
+    },
+    {
+      "name": "HexHighEntropyString",
+      "limit": 3.0
+    },
+    {
+      "name": "IbmCloudIamDetector"
+    },
+    {
+      "name": "IbmCosHmacDetector"
+    },
+    {
+      "name": "IPPublicDetector"
+    },
+    {
+      "name": "JwtTokenDetector"
+    },
+    {
+      "name": "KeywordDetector",
+      "keyword_exclude": ""
+    },
+    {
+      "name": "MailchimpDetector"
+    },
+    {
+      "name": "NpmDetector"
+    },
+    {
+      "name": "OpenAIDetector"
+    },
+    {
+      "name": "PrivateKeyDetector"
+    },
+    {
+      "name": "PypiTokenDetector"
+    },
+    {
+      "name": "SendGridDetector"
+    },
+    {
+      "name": "SlackDetector"
+    },
+    {
+      "name": "SoftlayerDetector"
+    },
+    {
+      "name": "SquareOAuthDetector"
+    },
+    {
+      "name": "StripeDetector"
+    },
+    {
+      "name": "TelegramBotTokenDetector"
+    },
+    {
+      "name": "TwilioKeyDetector"
+    }
+  ],
+  "filters_used": [
+    {
+      "path": "detect_secrets.filters.allowlist.is_line_allowlisted"
+    },
+    {
+      "path": "detect_secrets.filters.common.is_ignored_due_to_verification_policies",
+      "min_level": 2
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_indirect_reference"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_likely_id_string"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_lock_file"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_not_alphanumeric_string"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_potential_uuid"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_prefixed_with_dollar_sign"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_sequential_string"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_swagger_file"
+    },
+    {
+      "path": "detect_secrets.filters.heuristic.is_templated_secret"
+    }
+  ],
+  "results": {
+    ".npmrc": [
+      {
+        "type": "NPM tokens",
+        "filename": ".npmrc",
+        "hashed_secret": "4fe6729b52a8cd52891ee4e02978ea39c4ffe8eb",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/alerts.env": [
+      {
+        "type": "Slack Token",
+        "filename": "app/alerts.env",
+        "hashed_secret": "89367bc6ad140a20b978e7ab12dd672b53cfe3c7",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/azure.cs": [
+      {
+        "type": "Azure Storage Account access key",
+        "filename": "app/azure.cs",
+        "hashed_secret": "ec6ccc49549b3dbf701767dae5c8ef1d38c4095d",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/generic.py": [
+      {
+        "type": "Hex High Entropy String",
+        "filename": "app/generic.py",
+        "hashed_secret": "a6b9bbb2f2c1a3a10463c4e0e0eac64d6946dafa",
+        "is_verified": false,
+        "line_number": 1
+      },
+      {
+        "type": "Secret Keyword",
+        "filename": "app/generic.py",
+        "hashed_secret": "a6b9bbb2f2c1a3a10463c4e0e0eac64d6946dafa",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/hf.py": [
+      {
+        "type": "Base64 High Entropy String",
+        "filename": "app/hf.py",
+        "hashed_secret": "a1111dcad0f29b96d0717e672c1926a72783cd4e",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/llm.ts": [
+      {
+        "type": "OpenAI Token",
+        "filename": "app/llm.ts",
+        "hashed_secret": "72434e2ac64743430c704cdc4a9a641b3df0a554",
+        "is_verified": false,
+        "line_number": 1
+      },
+      {
+        "type": "Base64 High Entropy String",
+        "filename": "app/llm.ts",
+        "hashed_secret": "7aabb69cfa53db7d8ff1154644206589246bed1e",
+        "is_verified": false,
+        "line_number": 1
+      },
+      {
+        "type": "Secret Keyword",
+        "filename": "app/llm.ts",
+        "hashed_secret": "7aabb69cfa53db7d8ff1154644206589246bed1e",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/notify.js": [
+      {
+        "type": "Base64 High Entropy String",
+        "filename": "app/notify.js",
+        "hashed_secret": "8a58e9640c2447e066180ecb5998b53a70b53f11",
+        "is_verified": false,
+        "line_number": 1
+      },
+      {
+        "type": "Slack Token",
+        "filename": "app/notify.js",
+        "hashed_secret": "8a58e9640c2447e066180ecb5998b53a70b53f11",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/payments.py": [
+      {
+        "type": "Base64 High Entropy String",
+        "filename": "app/payments.py",
+        "hashed_secret": "40555de11d76e3d7b2d443682169f64d59139ea8",
+        "is_verified": false,
+        "line_number": 3
+      },
+      {
+        "type": "Secret Keyword",
+        "filename": "app/payments.py",
+        "hashed_secret": "40555de11d76e3d7b2d443682169f64d59139ea8",
+        "is_verified": false,
+        "line_number": 3
+      },
+      {
+        "type": "Stripe Access Key",
+        "filename": "app/payments.py",
+        "hashed_secret": "a9de60cb75d75f695b728c9153df2ddc29e9ae92",
+        "is_verified": false,
+        "line_number": 3
+      }
+    ],
+    "app/session.go": [
+      {
+        "type": "JSON Web Token",
+        "filename": "app/session.go",
+        "hashed_secret": "15f7c0210fda3806295e4faa14eea3aabed5e4dd",
+        "is_verified": false,
+        "line_number": 3
+      }
+    ],
+    "app/telegram.py": [
+      {
+        "type": "Telegram Bot Token",
+        "filename": "app/telegram.py",
+        "hashed_secret": "82eafc381a618cd5cc7cecced2e5421708eba1c1",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "app/twilio.php": [
+      {
+        "type": "Hex High Entropy String",
+        "filename": "app/twilio.php",
+        "hashed_secret": "9002ea48cb614229431977748d52fdafa93f6651",
+        "is_verified": false,
+        "line_number": 2
+      },
+      {
+        "type": "Twilio API Key",
+        "filename": "app/twilio.php",
+        "hashed_secret": "9002ea48cb614229431977748d52fdafa93f6651",
+        "is_verified": false,
+        "line_number": 2
+      },
+      {
+        "type": "Hex High Entropy String",
+        "filename": "app/twilio.php",
+        "hashed_secret": "b7a1a235a157b64fbcc6a5949f5474b2b86cfb16",
+        "is_verified": false,
+        "line_number": 3
+      }
+    ],
+    "ci/bot.yml": [
+      {
+        "type": "Base64 High Entropy String",
+        "filename": "ci/bot.yml",
+        "hashed_secret": "8ff97a17c896c5da9c105f87753bd552dc5c3c77",
+        "is_verified": false,
+        "line_number": 2
+      }
+    ],
+    "config/database.yml": [
+      {
+        "type": "Basic Auth Credentials",
+        "filename": "config/database.yml",
+        "hashed_secret": "32a51eef993fb9abc2220a01a4ebb46c80721b50",
+        "is_verified": false,
+        "line_number": 2
+      }
+    ],
+    "config/gitlab.toml": [
+      {
+        "type": "GitLab Token",
+        "filename": "config/gitlab.toml",
+        "hashed_secret": "f68bd4ab942f012db29f09bbcc991e17768aaafa",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "deploy/credentials.ini": [
+      {
+        "type": "AWS Access Key",
+        "filename": "deploy/credentials.ini",
+        "hashed_secret": "67a87b835137764630378d3c3467530b4e50175f",
+        "is_verified": false,
+        "line_number": 2
+      },
+      {
+        "type": "AWS Access Key",
+        "filename": "deploy/credentials.ini",
+        "hashed_secret": "b3e58b2b752104eafbcefde60c03b56fad1cd551",
+        "is_verified": false,
+        "line_number": 3
+      },
+      {
+        "type": "Base64 High Entropy String",
+        "filename": "deploy/credentials.ini",
+        "hashed_secret": "b3e58b2b752104eafbcefde60c03b56fad1cd551",
+        "is_verified": false,
+        "line_number": 3
+      },
+      {
+        "type": "Secret Keyword",
+        "filename": "deploy/credentials.ini",
+        "hashed_secret": "b3e58b2b752104eafbcefde60c03b56fad1cd551",
+        "is_verified": false,
+        "line_number": 3
+      }
+    ],
+    "docs/aws-example.md": [
+      {
+        "type": "AWS Access Key",
+        "filename": "docs/aws-example.md",
+        "hashed_secret": "25910f981e85ca04baf359199dd0bd4a3ae738b6",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "docs/env.sample": [
+      {
+        "type": "Basic Auth Credentials",
+        "filename": "docs/env.sample",
+        "hashed_secret": "5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8",
+        "is_verified": false,
+        "line_number": 2
+      }
+    ],
+    "docs/webhook.md": [
+      {
+        "type": "Slack Token",
+        "filename": "docs/webhook.md",
+        "hashed_secret": "83ed050863fae46380e1664a3173dbdb0fb68d36",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "infra/main.tf": [
+      {
+        "type": "AWS Access Key",
+        "filename": "infra/main.tf",
+        "hashed_secret": "0d208d308f65914c67210861213c77512dbfd2df",
+        "is_verified": false,
+        "line_number": 3
+      },
+      {
+        "type": "Secret Keyword",
+        "filename": "infra/main.tf",
+        "hashed_secret": "dab2b52044c110dbd0506e684f3827c92495042b",
+        "is_verified": false,
+        "line_number": 4
+      }
+    ],
+    "keys/deploy_ed25519": [
+      {
+        "type": "Private Key",
+        "filename": "keys/deploy_ed25519",
+        "hashed_secret": "27c6929aef41ae2bcadac15ca6abcaff72cda9cd",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "keys/server.key": [
+      {
+        "type": "Private Key",
+        "filename": "keys/server.key",
+        "hashed_secret": "be4fc4886bd949b369d5e092eb87494f12e57e5b",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "publish/pypirc": [
+      {
+        "type": "Base64 High Entropy String",
+        "filename": "publish/pypirc",
+        "hashed_secret": "96cc35331438a2f071383507f9eb37f56c0f19f2",
+        "is_verified": false,
+        "line_number": 3
+      },
+      {
+        "type": "PyPI Token",
+        "filename": "publish/pypirc",
+        "hashed_secret": "96cc35331438a2f071383507f9eb37f56c0f19f2",
+        "is_verified": false,
+        "line_number": 3
+      },
+      {
+        "type": "Secret Keyword",
+        "filename": "publish/pypirc",
+        "hashed_secret": "96cc35331438a2f071383507f9eb37f56c0f19f2",
+        "is_verified": false,
+        "line_number": 3
+      }
+    ],
+    "scripts/release.sh": [
+      {
+        "type": "GitHub Token",
+        "filename": "scripts/release.sh",
+        "hashed_secret": "e175c6f5f2a92e8623bd9a4820edb4e8c1b0fd10",
+        "is_verified": false,
+        "line_number": 2
+      }
+    ],
+    "src/i18n/en.json": [
+      {
+        "type": "Secret Keyword",
+        "filename": "src/i18n/en.json",
+        "hashed_secret": "8be3c943b1609fffbfc51aad666d0a04adf83c9d",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "src/version.py": [
+      {
+        "type": "Hex High Entropy String",
+        "filename": "src/version.py",
+        "hashed_secret": "eed5175fdf149464e01e2675b5aa2d3e1787613a",
+        "is_verified": false,
+        "line_number": 1
+      }
+    ],
+    "tests/test_login.py": [
+      {
+        "type": "Secret Keyword",
+        "filename": "tests/test_login.py",
+        "hashed_secret": "6809ffccad03b80fa1fbc32c17e7e054805ec30b",
+        "is_verified": false,
+        "line_number": 2
+      }
+    ]
+  },
+  "generated_at": "2026-12-28T10:25:32Z"
+}

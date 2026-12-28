@@ -1,0 +1,378 @@
+{
+ "need": "leaked-secrets",
+ "title": "Find leaked secrets in a repo",
+ "short": "find leaked keys and passwords in a git repo",
+ "sentence": "Find the keys, tokens and passwords committed to a git repo, including deleted ones, without crying wolf.",
+ "order": 9,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+ "inputs": "One small git repo with 24 fake keys in its files, 6 more that were deleted but are still in the history, and 24 harmless files that look a little like secrets (checksums, public keys, documentation examples).",
+ "limits": [
+  "The keys are fake and random. Several tools can check with the service whether a key works; with the network off, that is not tested.",
+  "One small repo. Speed on a large history is not measured.",
+  "A documentation example such as AKIAIOSFODNN7EXAMPLE counts as harmless, although some teams would rather hear about it.",
+  "Key-shaped strings are masked in the published outputs."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "found",
+   "label": "Planted keys found",
+   "about": "Fake keys in current files"
+  },
+  {
+   "id": "history",
+   "label": "Deleted keys found",
+   "about": "Fake keys that were removed but remain in the git history"
+  },
+  {
+   "id": "quiet",
+   "label": "Look-alikes left alone",
+   "about": "Harmless files that were not flagged"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "repo",
+   "label": "scanning a repo and its history",
+   "weakest": [
+    "found",
+    "history",
+    "quiet"
+   ],
+   "winner": "gitleaks",
+   "tied": [],
+   "because": "nothing below 87.5% (its weakest: planted keys found); next was Kingfisher at 75% on planted keys found"
+  },
+  {
+   "id": "files",
+   "label": "scanning current files only",
+   "weakest": [
+    "found",
+    "quiet"
+   ],
+   "winner": "gitleaks",
+   "tied": [],
+   "because": "nothing below 87.5% (its weakest: planted keys found); next was Kingfisher at 75% on planted keys found"
+  }
+ ],
+ "most_starred": {
+  "tool": "gitleaks",
+  "stars": 32204,
+  "won": true,
+  "tied": false,
+  "how": "Won"
+ },
+ "tools": [
+  {
+   "id": "gitleaks",
+   "name": "gitleaks",
+   "repo": "gitleaks/gitleaks",
+   "version": "8.30.1",
+   "stars": 32204,
+   "about": "",
+   "install": "brew install gitleaks",
+   "command": "cd \"$IN\" && gitleaks git --no-banner --report-format json --report-path \"$OUT\" --exit-code 0 .",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 21,
+     "of": 24
+    },
+    "history": {
+     "value": 6,
+     "of": 6
+    },
+    "quiet": {
+     "value": 23,
+     "of": 24
+    }
+   },
+   "seconds": 0.34,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+   "inputs_hash": "293e71d3a071e9f8",
+   "tool_hash": "0266a485b84366a0",
+   "check_hash": "eafbe97d14617059",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "config/database.yml",
+     "app/telegram.py",
+     "config/basic.conf"
+    ],
+    "false_alarms": [
+     "docs/webhook.md"
+    ]
+   }
+  },
+  {
+   "id": "trufflehog",
+   "name": "TruffleHog",
+   "repo": "trufflesecurity/trufflehog",
+   "version": "3.101.0",
+   "stars": 30390,
+   "about": "",
+   "install": "brew install trufflehog",
+   "command": "trufflehog git \"file://$IN\" --json --no-update > \"$OUT\"",
+   "tuned": false,
+   "note": "Its strength is checking whether a key still works. That needs the network, so every finding here is \"unverified\".",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 16,
+     "of": 24
+    },
+    "history": {
+     "value": 5,
+     "of": 6
+    },
+    "quiet": {
+     "value": 23,
+     "of": 24
+    }
+   },
+   "seconds": 8.71,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+   "inputs_hash": "293e71d3a071e9f8",
+   "tool_hash": "65f93694beeadf3d",
+   "check_hash": "eafbe97d14617059",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "app/maps.html",
+     "keys/server.key",
+     "keys/deploy_ed25519",
+     "app/session.go",
+     "publish/pypirc",
+     "app/generic.py",
+     "app/telegram.py",
+     "config/basic.conf",
+     "old/id_rsa"
+    ],
+    "false_alarms": [
+     "docs/webhook.md"
+    ]
+   }
+  },
+  {
+   "id": "betterleaks",
+   "name": "Betterleaks",
+   "repo": "betterleaks/betterleaks",
+   "version": "2.0.3",
+   "stars": 3732,
+   "about": "",
+   "install": "brew install betterleaks",
+   "command": "betterleaks git \"$IN\" --report-format json --report-path \"$OUT\" --exit-code 0",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on every input",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+   "inputs_hash": "293e71d3a071e9f8",
+   "tool_hash": "1a8850c42bb27e51",
+   "check_hash": "eafbe97d14617059",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "detect-secrets",
+   "name": "detect-secrets",
+   "repo": "Yelp/detect-secrets",
+   "version": "1.5.0",
+   "stars": 4705,
+   "about": "",
+   "install": "pip install detect-secrets",
+   "command": "cd \"$IN\" && detect-secrets scan > \"$OUT\"",
+   "tuned": false,
+   "note": "Scans the current files by design, not the history.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 20,
+     "of": 24
+    },
+    "history": null,
+    "quiet": {
+     "value": 18,
+     "of": 24
+    }
+   },
+   "seconds": 0.3,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+   "inputs_hash": "293e71d3a071e9f8",
+   "tool_hash": "adf13baacea88e5d",
+   "check_hash": "eafbe97d14617059",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "app/mail.rb",
+     "app/maps.html",
+     "app/claude.py",
+     "config/basic.conf",
+     "old/aws.env",
+     "old/token.txt",
+     "old/id_rsa",
+     "old/stripe.js",
+     "old/slack.py",
+     "old/npm.txt"
+    ],
+    "false_alarms": [
+     "docs/aws-example.md",
+     "docs/env.sample",
+     "src/version.py",
+     "tests/test_login.py",
+     "src/i18n/en.json",
+     "docs/webhook.md"
+    ]
+   }
+  },
+  {
+   "id": "kingfisher",
+   "name": "Kingfisher",
+   "repo": "mongodb/kingfisher",
+   "version": "2.25.0",
+   "stars": 1383,
+   "about": "",
+   "install": "brew install kingfisher",
+   "command": "kingfisher scan \"$IN\" --format json --no-validate > \"$OUT\" || [ $? -ge 200 ]",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 18,
+     "of": 24
+    },
+    "history": {
+     "value": 5,
+     "of": 6
+    },
+    "quiet": {
+     "value": 24,
+     "of": 24
+    }
+   },
+   "seconds": 5.78,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+   "inputs_hash": "293e71d3a071e9f8",
+   "tool_hash": "6397fb7f9c112f5c",
+   "check_hash": "eafbe97d14617059",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "keys/server.key",
+     "keys/deploy_ed25519",
+     "app/twilio.php",
+     "app/generic.py",
+     "app/telegram.py",
+     "config/basic.conf",
+     "old/id_rsa"
+    ],
+    "false_alarms": []
+   }
+  },
+  {
+   "id": "secretlint",
+   "name": "secretlint",
+   "repo": "secretlint/secretlint",
+   "version": "15.4.0",
+   "stars": 1525,
+   "about": "",
+   "install": "npm install secretlint",
+   "command": "cd \"$IN\"; echo '{\"rules\":[{\"id\":\"@secretlint/secretlint-rule-preset-recommend\"}]}' > /app/.secretlintrc.json\nsecretlint --secretlintrc /app/.secretlintrc.json \"**/*\" > \"$OUT\" || [ $? -eq 1 ]\n",
+   "tuned": false,
+   "note": "Scans the current files by design, not the history.",
+   "caveats": [],
+   "status": "install failed",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+   "inputs_hash": "293e71d3a071e9f8",
+   "tool_hash": "58c38925e1203bbf",
+   "check_hash": "eafbe97d14617059",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "ripsecrets",
+   "name": "ripsecrets",
+   "repo": "sirwart/ripsecrets",
+   "version": "0.1.11",
+   "stars": 914,
+   "about": "",
+   "install": "brew install ripsecrets",
+   "command": "ripsecrets \"$IN\" > \"$OUT\" || [ $? -eq 1 ]",
+   "tuned": false,
+   "note": "Scans the current files by design, not the history.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "found": {
+     "value": 17,
+     "of": 24
+    },
+    "history": null,
+    "quiet": {
+     "value": 22,
+     "of": 24
+    }
+   },
+   "seconds": 0.08,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349174",
+   "inputs_hash": "293e71d3a071e9f8",
+   "tool_hash": "5dafa6196738fec2",
+   "check_hash": "eafbe97d14617059",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "app/llm.ts",
+     "app/claude.py",
+     ".npmrc",
+     "publish/pypirc",
+     "app/hf.py",
+     "app/telegram.py",
+     "config/basic.conf",
+     "old/aws.env",
+     "old/token.txt",
+     "old/id_rsa",
+     "old/stripe.js",
+     "old/slack.py",
+     "old/npm.txt"
+    ],
+    "false_alarms": [
+     "docs/aws-example.md",
+     "docs/webhook.md"
+    ]
+   }
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "git-secrets",
+   "repo": "awslabs/git-secrets",
+   "why": "Has no release to pin, and out of the box it knows no patterns until you add them.",
+   "stars": 13476
+  },
+  {
+   "name": "Nosey Parker",
+   "repo": "praetorian-inc/noseyparker",
+   "why": "The project is archived.",
+   "stars": 2347
+  }
+ ]
+}

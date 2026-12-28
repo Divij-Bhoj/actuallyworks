@@ -1,0 +1,15 @@
+{
+ "need": "leaked-secrets",
+ "tool": "trufflehog",
+ "version": "3.101.0",
+ "inputs_hash": "293e71d3a071e9f8",
+ "tool_hash": "65f93694beeadf3d",
+ "status": "ok",
+ "cases": {
+  "repo": {
+   "seconds": 8.707,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

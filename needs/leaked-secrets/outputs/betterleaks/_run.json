@@ -1,0 +1,15 @@
+{
+ "need": "leaked-secrets",
+ "tool": "betterleaks",
+ "version": "2.0.3",
+ "inputs_hash": "293e71d3a071e9f8",
+ "tool_hash": "1a8850c42bb27e51",
+ "status": "failed on every input",
+ "cases": {
+  "repo": {
+   "seconds": 0.026,
+   "exit": 126
+  }
+ },
+ "network": "none"
+}
