@@ -36,6 +36,16 @@ The same file, `exceptions`, from every tool. [What went in](inputs/exceptions.j
 - [Timeshape](outputs/timeshape/exceptions.json)
 - [tz-lookup](outputs/tz-lookup/exceptions.json)
 
+## What broke
+
+**tz-lookup**: The second line is Tornio, a town in Finland. It gets the time of Sweden, across the river, which is an hour off. ([whole file](outputs/tz-lookup/borders.json))
+
+```text
+ "Europe/Stockholm",
+ "Europe/Stockholm",
+```
+
+
 ## How some tools were run
 
 - **tzfpy:** The Python form of tzf, which also comes for Go and Rust.

@@ -80,3 +80,4 @@ Best, worst and most-starred for each test, opened by hand.
 - 28 Dec, units: Pint, GNU Units and Qalculate! got every answer. math.js (most-starred) doesn't know knots, nautical miles, light years or troy ounces.
 - 28 Dec, time zones: three tools got every place. tz-lookup trades borders for size, and puts Tornio in Sweden.
 - 28 Dec, code colouring: Shiki (best) got every mark. highlight.js (most-starred) misses LIMIT in SQL and takes a # inside a Bash string for a comment. The gaps are small.
+- 28 Dec, screenshots: Resemble.js (best balance) lets through a missing thin line, but raises the fewest false alarms. pixelmatch (most-starred) finds 19 of 20 changes and objects to text drawn a fraction of a pixel over. looks-same (worst on false alarms) misses nothing and objects to most redrawn pages.

@@ -1,12 +1,12 @@
 # Show HN
 
-**Title:** Show HN: The most-starred tool won 2 of 10 tests I ran
+**Title:** Show HN: The most-starred tool won 5 of 18 tests I ran
 
 **Link:** https://github.com/Divij-Bhoj/actuallyworks
 
 **First comment:**
 
-I kept choosing libraries by star count and then finding out what they got wrong. So I took 10 everyday jobs, such as PDF to Markdown, reading a receipt and finding leaked keys, and ran at least five open-source tools on the same files for each.
+I kept choosing libraries by star count and then finding out what they got wrong. So I took 18 everyday jobs, such as PDF to Markdown, reading a receipt and finding leaked keys, and ran at least five open-source tools on the same files for each.
 
 How it works:
 
@@ -15,7 +15,7 @@ How it works:
 - A script scores facts such as table cells, line numbers and pixels. There are no AI judges. Each checker has to pass a perfect answer and fail a broken one first.
 - The pick is the tool whose weakest score is best, not the best average. There is no overall score.
 
-In 4 of the others the most-starred tool (docx4j, PaddleOCR, rembg, Knip) scored as well as the best. So stars aren't useless. They just don't tell you which tool to install.
+In 5 of the others the most-starred tool (docx4j, PaddleOCR, rembg, Knip, timezonefinder) scored as well as the best. So stars aren't useless. They just don't tell you which tool to install.
 
 What it can't tell you: the samples are small (five to twenty files in most tests, one small project in the two about code), mostly English, and on two processor cores with no graphics card. A win means "did best on these files".
 

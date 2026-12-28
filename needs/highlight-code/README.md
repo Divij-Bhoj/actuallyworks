@@ -38,6 +38,15 @@ The same file, `javascript`, from every tool. [What went in](inputs/javascript.t
 - [Prism](outputs/prism/javascript.html)
 - [highlight.js](outputs/highlight.js/javascript.html)
 
+## What broke
+
+**Prism**: The quoted address inside a CSS selector isn't marked as text. ([whole file](outputs/prism/css.html))
+
+```text
+<span class="token selector">.important > a[href^="https://"]</span> <span class="token punctuation">{</span>
+```
+
+
 ## How some tools were run
 
 - **Shiki:** Shiki writes colours, not labels. Its own explanation of each piece is used, which is what its colours are chosen from.

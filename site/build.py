@@ -4,9 +4,10 @@
     python site/build.py --check    build, then fail on any dead link"""
 import datetime, html, html.parser, json, os, pathlib, re, shutil, subprocess, sys, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "scripts"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "runner")]
 from markdown_it import MarkdownIt                          # noqa: E402
 from PIL import Image                                       # noqa: E402
+from common import load_check                             # noqa: E402
 from data import HOME, NEEDS, SITE, all_results, areas, brief, broke, headline, in_order, load_need, ran, rank, score, seconds, stars, tool, use   # noqa: E402
 
 OUT = ROOT / "site" / "public"
@@ -120,6 +121,40 @@ def is_text(p):
         return False
 
 
+KINDS = {"xlsx": "Excel file", "docx": "Word file", "gif-words": "text that starts with GIF89a", "bm-words": "text that starts with BM", "late-pdf": "PDF with other text first", "old-tar": "old-style tar archive", "cut-png": "PNG cut short"}
+
+
+def asked(need, n):
+    """For tests that ask questions: each question, its right answer, and a way to read a tool's answer. The marks come from the test's own check.py.
+    Returns None for tests whose output is a document or a picture."""
+    src = NEEDS / need / "inputs"
+    if not (src / "truth.txt").exists() or not (src / f"{n}.json").exists() and not (src / n).is_dir():
+        return None
+    truth = json.loads((src / "truth.txt").read_text(encoding="utf-8")); right = load_check(need).right
+    say = lambda x: "no answer" if x is None else x if isinstance(x, str) else json.dumps(x, ensure_ascii=False)
+    if (src / n).is_dir():
+        pairs = "changed" in next(iter(truth.values())); want = truth if pairs else truth.get(n)
+        if not want:
+            return None
+        words = {True: "changed", False: "same page"}
+        rows = [[w["what"] if pairs else KINDS.get(w["what"], w["what"].replace("-", " ")), words[w["changed"]] if pairs else w["ok"][0]] + ([[f"in/{n}/{k}-{x}.png" for x in ("before", "after")]] if pairs else []) for k, w in want.items()]
+        good = (lambda k, g: any(v[0] for v in right({k: g}, {k: want[k]}).values())) if pairs else (lambda k, g: right({k: g}, {k: want[k]})[0] > 0)
+        return rows, lambda got: [[words.get(got.get(k), "no answer") if pairs else say(got.get(k)), good(k, got.get(k))] for k in want]
+    want = truth[n]; qs = json.loads((src / f"{n}.json").read_text(encoding="utf-8")); qs = qs["queries"] if isinstance(qs, dict) else qs
+    unit = lambda u: u.replace("_", " ")
+    if need == "convert-units":
+        ask, best = lambda i: " + ".join(f"{a:g} {unit(u)}" for a, u in qs[i]["from"]) + " in " + unit(qs[i]["to"]), lambda i: f"{want[i]:.8g}"
+        say = lambda x: "no answer" if x is None else f"{x:.8g}" if isinstance(x, (int, float)) else str(x)
+    elif need == "time-zone":
+        ask, best = lambda i: want[i][0], lambda i: want[i][1]
+    elif need == "repair-json":
+        ask, best = lambda i: qs[i], lambda i: say(want[i][0])
+    else:
+        ask, best = lambda i: qs[i], lambda i: say(want[i])
+    key = lambda i: want[i][1] if need == "time-zone" else want[i]
+    return [[ask(i), best(i)] for i in range(len(want))], lambda got: [[say(g), right([g], [key(i)])[0] > 0] for i, g in enumerate(got if len(got) == len(want) else [None] * len(want))]
+
+
 def viewer(r):
     """What the side-by-side viewer shows for each input and each tool's answer to it."""
     need = r["need"]; spec = load_need(need); src = NEEDS / need / "inputs"; made = OUT / need; ext = spec["output"]; cases = []
@@ -127,7 +162,7 @@ def viewer(r):
     raw = made / "raw"
     kept = [t for t in in_order(r) if ran(t)]
     names = sorted({p.stem for t in kept for p in (NEEDS / need / "outputs" / t["id"]).glob(f"*.{ext}") if p.name[0] != "_"})
-    said = {}
+    said, marks = {}, {}
     if (NEEDS / need / "transcripts.json").exists():
         said = json.loads((NEEDS / need / "transcripts.json").read_text())
     for n in names:
@@ -156,6 +191,8 @@ def viewer(r):
             else:
                 inp = {"note": "This file isn't text or a picture. It is in the repo, in this test's inputs folder."}
         cases.append({"id": n, "input": inp})
+        if q_and_a := asked(need, n):
+            cases[-1]["rows"], marks[n] = q_and_a
     tools = []
     for t in kept:
         files = {}
@@ -171,6 +208,8 @@ def viewer(r):
                 q = q.with_suffix(".webp"); pic.save(q, quality=80); files[n] = {"kind": "images", "cut": True, "src": [here(q)], "raw": here(q)}
             else:
                 shutil.copy(f, q); files[n] = {"kind": "text", "src": here(q), "raw": here(q)}
+                if n in marks:
+                    files[n]["answers"] = marks[n](json.loads(f.read_text(encoding="utf-8")))
         tools.append({"id": t["id"], "name": t["name"], "files": files})
     j = r["jobs"][0]; a = j["winner"] or (j["tied"] or [tools[0]["id"]])[0]; star = r["most_starred"]["tool"]; ids = [t["id"] for t in tools]
     plain = [t["id"] for t in kept if not t["tuned"] and t["id"] != a]
@@ -192,6 +231,7 @@ def test_page(r):
     o.append(f"""<h2>Compare the outputs</h2><div class="view"><div><label for="file">{label}</label><select id="file">{opts([c['id'] for c in v['cases']])}</select><div class="pane" id="in"></div><a class="small" id="raw-in" hidden>Raw file</a></div>
 <div><label for="a">One tool</label><select id="a">{opts([t['name'] for t in v['tools']])}</select><div class="pane" id="out-a"></div><a class="small" id="raw-a">Raw output</a></div>
 <div><label for="b">Another</label><select id="b">{opts([t['name'] for t in v['tools']])}</select><div class="pane" id="out-b"></div><a class="small" id="raw-b">Raw output</a></div></div>
+<div class="scroll" id="asked" tabindex="0" role="region" aria-label="Questions and answers" hidden></div>
 <noscript><p>Without JavaScript, <a href="{HOME}/tree/main/needs/{need}/outputs">read the raw outputs on GitHub</a>.</p></noscript>
 <script type="application/json" id="viewer">{json.dumps(v, ensure_ascii=False).replace('</', '<\\/')}</script>""")
     o.append("<h2>Scores</h2><div class=scroll tabindex=0 role=region aria-label=Scores><table class=scores><thead><tr><th>Tool</th><th>Version (log)</th><th class=n>Stars</th>" + "".join(f'<th class=n title="{e(m["about"])}">{e(m["label"])}</th>' for m in ms) + "<th class=n>Seconds</th></tr></thead><tbody>")

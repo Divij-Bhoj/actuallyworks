@@ -40,6 +40,21 @@ The same file, `strings`, from every tool. [What went in](inputs/strings.json).
 - [dirty-json](outputs/dirty-json/strings.json)
 - [half-json](outputs/half-json/strings.json)
 
+## What broke
+
+**jsonrepair**: The folder C:\Users\ana loses its backslashes. The JSON is valid, but the path is wrong. ([whole file](outputs/jsonrepair/strings.json))
+
+```text
+ "{\"path\": \"C:Usersana\", \"ok\": true}",
+```
+
+**dirty-json**: Words around the JSON become part of the data, and the object itself is lost. ([whole file](outputs/dirty-json/wrapped.json))
+
+```text
+ "{\"Sure!\":\"[object Object]\\\"Hope this helps\\\"NaN\"}",
+```
+
+
 ## How some tools were run
 
 - **fix-busted-json:** Uses repair_json, and for JSON inside other text first_json, as its README shows.

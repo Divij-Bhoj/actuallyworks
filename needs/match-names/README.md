@@ -38,6 +38,15 @@ The same file, `typos`, from every tool. [What went in](inputs/typos.json).
 - [uFuzzy](outputs/ufuzzy/typos.json)
 - [fuzzysort](outputs/fuzzysort/typos.json)
 
+## What broke
+
+**fuzzball.js**: Asked for "Thornbury Elizabeth", it returns a bakery instead of Elizabeth Thornbury. ([whole file](outputs/fuzzball/order.json))
+
+```text
+ "Harbour Lights Bakery Ltd",
+```
+
+
 ## How some tools were run
 
 - **RapidFuzz:** Run with its default_process helper, which its README gives for ignoring capitals and punctuation.

@@ -39,12 +39,22 @@ if (data) {
     }
     catch { pre.textContent = "Couldn't load this file. Try the raw link."; }
   }
+  // Tests that ask questions get one table: the question, the right answer, and what each of the two tools said.
+  function table(c) {
+    const two = [d.tools[sel.a.value], d.tools[sel.b.value]], names = ["Question", "Right answer", ...two.map((x) => x.name)], t = el("table", { className: "asked" }), row = (tag, cells) => { const tr = el("tr", {}); tr.append(...cells.map((x, i) => { const td = el(tag, {}), box = el("div", {}); td.dataset.name = names[i]; box.append(...[x].flat()); td.append(box); return td; })); return tr; };
+    const said = (tool, i) => { const [text, ok] = tool.files[c.id]?.answers?.[i] ?? ["no answer", false]; return [el("b", { className: ok ? "yes" : "no", textContent: ok ? "✓ " : "✗ ", ariaLabel: ok ? "Right: " : "Wrong: " }), text]; };
+    const head = el("thead", {}), body = el("tbody", {});
+    head.append(row("th", names));
+    body.append(...c.rows.map(([q, a, pics], i) => row("td", [pics ? [q, el("br", {}), ...pics.map((s, n) => { const link = el("a", { href: s }); link.append(el("img", { src: s, loading: "lazy", alt: n ? "after" : "before" })); return link; })] : q, a, said(two[0], i), said(two[1], i)])));
+    t.append(head, body); $("asked").replaceChildren(t);
+  }
   function draw(save) {
     const c = d.cases[sel.file.value];
-    show($("in"), c.input, "Input");
+    $("asked").hidden = !c.rows; $("asked").previousElementSibling.classList.toggle("short", !!c.rows); if (c.rows) table(c);
+    if (!c.rows) show($("in"), c.input, "Input");
     for (const s of ["a", "b"]) {
       const t = d.tools[sel[s].value], f = t.files[c.id];
-      show($("out-" + s), f, t.name); $("raw-" + s).href = f?.raw ?? "#"; $("raw-" + s).hidden = !f?.raw;
+      if (!c.rows) show($("out-" + s), f, t.name); $("raw-" + s).href = f?.raw ?? "#"; $("raw-" + s).hidden = !f?.raw;
     }
     $("raw-in").hidden = !c.input.raw; if (c.input.raw) $("raw-in").href = c.input.raw;
     if (save) history.replaceState(null, "", "#" + new URLSearchParams({ file: c.id, a: d.tools[sel.a.value].id, b: d.tools[sel.b.value].id }));
