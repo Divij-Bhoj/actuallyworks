@@ -1,0 +1,35 @@
+{
+ "need": "word-to-pdf",
+ "tool": "xdocreport",
+ "version": "2.2.0",
+ "inputs_hash": "288e095d416023f1",
+ "tool_hash": "8039b32a284987c2",
+ "status": "ok",
+ "cases": {
+  "brochure": {
+   "seconds": 1.048,
+   "exit": 0
+  },
+  "invoice": {
+   "seconds": 1.08,
+   "exit": 0
+  },
+  "letter": {
+   "seconds": 1.023,
+   "exit": 0
+  },
+  "report": {
+   "seconds": 1.103,
+   "exit": 0
+  },
+  "scripts": {
+   "seconds": 1.027,
+   "exit": 0
+  },
+  "timetable": {
+   "seconds": 1.307,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

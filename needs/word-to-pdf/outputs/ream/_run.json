@@ -1,0 +1,35 @@
+{
+ "need": "word-to-pdf",
+ "tool": "ream",
+ "version": "0.2.0",
+ "inputs_hash": "288e095d416023f1",
+ "tool_hash": "bb5825a6119e32fc",
+ "status": "failed on every input",
+ "cases": {
+  "brochure": {
+   "seconds": 0.004,
+   "exit": 1
+  },
+  "invoice": {
+   "seconds": 0.003,
+   "exit": 1
+  },
+  "letter": {
+   "seconds": 0.003,
+   "exit": 1
+  },
+  "report": {
+   "seconds": 0.004,
+   "exit": 1
+  },
+  "scripts": {
+   "seconds": 0.003,
+   "exit": 1
+  },
+  "timetable": {
+   "seconds": 0.003,
+   "exit": 1
+  }
+ },
+ "network": "none"
+}

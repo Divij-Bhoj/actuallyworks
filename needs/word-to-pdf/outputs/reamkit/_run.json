@@ -1,0 +1,35 @@
+{
+ "need": "word-to-pdf",
+ "tool": "reamkit",
+ "version": "1.40.1",
+ "inputs_hash": "288e095d416023f1",
+ "tool_hash": "68b44c4e798162d4",
+ "status": "ok",
+ "cases": {
+  "brochure": {
+   "seconds": 0.478,
+   "exit": 0
+  },
+  "invoice": {
+   "seconds": 0.444,
+   "exit": 0
+  },
+  "letter": {
+   "seconds": 0.415,
+   "exit": 0
+  },
+  "report": {
+   "seconds": 0.483,
+   "exit": 0
+  },
+  "scripts": {
+   "seconds": 0.415,
+   "exit": 0
+  },
+  "timetable": {
+   "seconds": 0.511,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

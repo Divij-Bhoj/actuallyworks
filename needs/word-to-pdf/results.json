@@ -1,0 +1,623 @@
+{
+ "need": "word-to-pdf",
+ "title": "Word to PDF without Word or LibreOffice",
+ "short": "convert Word files to PDF without an office suite",
+ "sentence": "Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.",
+ "order": 3,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+ "inputs": "Six Word files - a letter, an invoice with merged cells, a report with lists and page numbers, a two-column brochure with a picture, a timetable that turns landscape and runs over a page, and a page in four alphabets.",
+ "limits": [
+  "LibreOffice's rendering is the reference. It is not the truth, and Word may lay the same file out differently. A tool that copies Word more closely than LibreOffice does can lose points here.",
+  "The files were written by a program (python-docx), so they are tidier than files people have edited for years.",
+  "Every tool had the same fonts installed as the reference (Liberation and DejaVu)."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "text",
+   "label": "Text present",
+   "about": "Headings, sentences and words in other alphabets that made it into the PDF"
+  },
+  {
+   "id": "rows",
+   "label": "Table rows intact",
+   "about": "All cells of a row on one line, in order"
+  },
+  {
+   "id": "pages",
+   "label": "Files with the right page count",
+   "about": "Same number of pages as the reference"
+  },
+  {
+   "id": "look",
+   "label": "Looks like the reference",
+   "about": "Picture similarity to LibreOffice's pages, ignoring blank areas",
+   "unit": "%"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "faithful",
+   "label": "the closest match to an office suite",
+   "weakest": [
+    "text",
+    "rows",
+    "pages",
+    "look"
+   ],
+   "winner": "docxide-pdf",
+   "tied": [],
+   "because": "nothing below 96.9% (its weakest: looks like the reference), and the quickest of those that tied, at 0.02 s per file"
+  }
+ ],
+ "most_starred": {
+  "tool": "docx4j",
+  "stars": 2389,
+  "won": false,
+  "tied": false,
+  "how": "No. 2 of 7. 96.7% on looks like the reference"
+ },
+ "tools": [
+  {
+   "id": "docx4j",
+   "name": "docx4j",
+   "repo": "plutext/docx4j",
+   "version": "17.3.9",
+   "stars": 2389,
+   "about": "",
+   "install": "Maven: org.docx4j:docx4j-export-fo and docx4j-JAXB-ReferenceImpl",
+   "command": "java -cp \"/adapter/target/classes:/adapter/target/lib/*\" Convert \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "Uses its free built-in route (XSL-FO), not the paid or cloud converters its site also describes.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 6,
+     "of": 6
+    },
+    "look": {
+     "value": 96.7,
+     "of": 100
+    }
+   },
+   "seconds": 4.02,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "dc683f0530ddb102",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 97.1,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 99.9,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "3 (reference 3)",
+      "look": 94.5,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 89.8,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "3 (reference 3)",
+      "look": 99.3,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 99.9,
+      "text": "6/6"
+     }
+    }
+   }
+  },
+  {
+   "id": "xdocreport",
+   "name": "XDocReport",
+   "repo": "opensagres/xdocreport",
+   "version": "2.2.0",
+   "stars": 1306,
+   "about": "",
+   "install": "Maven: fr.opensagres.xdocreport:fr.opensagres.poi.xwpf.converter.pdf",
+   "command": "java -cp \"/adapter/target/classes:/adapter/target/lib/*\" Convert \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 5,
+     "of": 6
+    },
+    "look": {
+     "value": 38.7,
+     "of": 100
+    }
+   },
+   "seconds": 1.1,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "8039b32a284987c2",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 45.1,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 45.5,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "3 (reference 3)",
+      "look": 22.6,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 52.6,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "2 (reference 3)",
+      "look": 36.4,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 29.8,
+      "text": "6/6"
+     }
+    }
+   }
+  },
+  {
+   "id": "office2pdf",
+   "name": "office2pdf",
+   "repo": "developer0hye/office2pdf",
+   "version": "0.12.1",
+   "stars": 158,
+   "about": "",
+   "install": "cargo install office2pdf-cli",
+   "command": "office2pdf \"$IN\" -o \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 6,
+     "of": 6
+    },
+    "look": {
+     "value": 81.5,
+     "of": 100
+    }
+   },
+   "seconds": 0.08,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "8b7c6a7bb007ad1d",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 96.8,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 50.5,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "3 (reference 3)",
+      "look": 97.7,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 85.7,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "3 (reference 3)",
+      "look": 58.3,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 99.9,
+      "text": "6/6"
+     }
+    }
+   }
+  },
+  {
+   "id": "dxpdf",
+   "name": "dxpdf",
+   "repo": "nerdy-pro/dxpdf",
+   "version": "0.8.1",
+   "stars": 60,
+   "about": "",
+   "install": "pip install dxpdf",
+   "command": "import dxpdf; dxpdf.convert_file(IN, OUT)\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 6,
+     "of": 6
+    },
+    "look": {
+     "value": 51.9,
+     "of": 100
+    }
+   },
+   "seconds": 0.23,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "dc101aed53ffefe8",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 98.0,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 13.2,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "3 (reference 3)",
+      "look": 70.1,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 64.0,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "3 (reference 3)",
+      "look": 27.0,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 39.0,
+      "text": "6/6"
+     }
+    }
+   }
+  },
+  {
+   "id": "docxide-pdf",
+   "name": "docxide-pdf",
+   "repo": "sverrejb/docxide-pdf",
+   "version": "0.23.4",
+   "stars": 36,
+   "about": "",
+   "install": "cargo install docxide-pdf",
+   "command": "docxide-pdf \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 6,
+     "of": 6
+    },
+    "look": {
+     "value": 96.9,
+     "of": 100
+    }
+   },
+   "seconds": 0.02,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "27e128ebe53c49d9",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 99.4,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 99.2,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "3 (reference 3)",
+      "look": 96.4,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 89.6,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "3 (reference 3)",
+      "look": 98.4,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 98.4,
+      "text": "6/6"
+     }
+    }
+   }
+  },
+  {
+   "id": "topdf",
+   "name": "topdf",
+   "repo": "itsgiahung/topdf",
+   "version": "0.2.2",
+   "stars": 0,
+   "about": "",
+   "install": "go install github.com/itsgiahung/topdf/cmd/topdf@latest",
+   "command": "topdf \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "Its Word engine is docxide-pdf, packaged inside a Go program.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 6,
+     "of": 6
+    },
+    "look": {
+     "value": 92.4,
+     "of": 100
+    }
+   },
+   "seconds": 0.14,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "023f303fdf519c83",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 99.4,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 99.1,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "3 (reference 3)",
+      "look": 94.1,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 89.6,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "3 (reference 3)",
+      "look": 98.4,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 73.8,
+      "text": "6/6"
+     }
+    }
+   }
+  },
+  {
+   "id": "ream",
+   "name": "Ream",
+   "repo": "tanlei888/ream",
+   "version": "0.2.0",
+   "stars": 5,
+   "about": "",
+   "install": "cargo install ream-cli",
+   "command": "ream convert \"$IN\" \"$OUT\"",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on every input",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "bb5825a6119e32fc",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "reamkit",
+   "name": "ReamKit",
+   "repo": "alex-krassavin/reamkit",
+   "version": "1.40.1",
+   "stars": 22,
+   "about": "",
+   "install": "npm install reamkit",
+   "command": "import fs from \"node:fs\"; import { Ream } from \"reamkit\";\nconst f = (n) => new Uint8Array(fs.readFileSync(`/usr/share/fonts/truetype/liberation/LiberationSans-${n}.ttf`));\nconst fonts = {regular: f(\"Regular\"), bold: f(\"Bold\"), italic: f(\"Italic\"), boldItalic: f(\"BoldItalic\")};\nfs.writeFileSync(OUT, await Ream.parse(new Uint8Array(fs.readFileSync(IN))).convert(\"pdf\", {fonts}));\n",
+   "tuned": false,
+   "note": "By default it downloads fonts while converting. The network is off here, so it was given the installed Liberation Sans, as its docs describe.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "text": {
+     "value": 46,
+     "of": 46
+    },
+    "rows": {
+     "value": 49,
+     "of": 49
+    },
+    "pages": {
+     "value": 6,
+     "of": 6
+    },
+    "look": {
+     "value": 85.5,
+     "of": 100
+    }
+   },
+   "seconds": 0.46,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "inputs_hash": "288e095d416023f1",
+   "tool_hash": "68b44c4e798162d4",
+   "check_hash": "74f804d8a59a96a4",
+   "too_big": [],
+   "details": {
+    "files": {
+     "letter": {
+      "pages": "1 (reference 1)",
+      "look": 82.7,
+      "text": "9/9"
+     },
+     "invoice": {
+      "pages": "1 (reference 1)",
+      "look": 99.9,
+      "text": "3/3"
+     },
+     "report": {
+      "pages": "3 (reference 3)",
+      "look": 61.2,
+      "text": "17/17"
+     },
+     "brochure": {
+      "pages": "1 (reference 1)",
+      "look": 89.7,
+      "text": "9/9"
+     },
+     "timetable": {
+      "pages": "3 (reference 3)",
+      "look": 99.3,
+      "text": "2/2"
+     },
+     "scripts": {
+      "pages": "1 (reference 1)",
+      "look": 80.5,
+      "text": "6/6"
+     }
+    }
+   }
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "Pandoc",
+   "repo": "jgm/pandoc",
+   "why": "Needs a second program (LaTeX, Typst or a browser) to make the PDF, and keeps the content rather than the layout.",
+   "stars": 47423
+  },
+  {
+   "name": "Gotenberg",
+   "repo": "gotenberg/gotenberg",
+   "why": "Runs LibreOffice inside, which this need rules out.",
+   "stars": 13857
+  },
+  {
+   "name": "docx2pdf",
+   "repo": "AlJohri/docx2pdf",
+   "why": "Drives Microsoft Word, which this need rules out.",
+   "stars": 601
+  },
+  {
+   "name": "DocxToPdfConverter",
+   "repo": "shiro-null/DocxToPdfConverter",
+   "why": "Only offers a rolling beta download, so the version can't be pinned.",
+   "stars": 17
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "need": "word-to-pdf",
+ "tool": "docxide-pdf",
+ "version": "0.23.4",
+ "inputs_hash": "288e095d416023f1",
+ "tool_hash": "27e128ebe53c49d9",
+ "status": "ok",
+ "cases": {
+  "brochure": {
+   "seconds": 0.027,
+   "exit": 0
+  },
+  "invoice": {
+   "seconds": 0.015,
+   "exit": 0
+  },
+  "letter": {
+   "seconds": 0.015,
+   "exit": 0
+  },
+  "report": {
+   "seconds": 0.017,
+   "exit": 0
+  },
+  "scripts": {
+   "seconds": 0.015,
+   "exit": 0
+  },
+  "timetable": {
+   "seconds": 0.021,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

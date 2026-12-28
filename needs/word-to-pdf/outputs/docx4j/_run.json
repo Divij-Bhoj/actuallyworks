@@ -1,0 +1,35 @@
+{
+ "need": "word-to-pdf",
+ "tool": "docx4j",
+ "version": "17.3.9",
+ "inputs_hash": "288e095d416023f1",
+ "tool_hash": "dc683f0530ddb102",
+ "status": "ok",
+ "cases": {
+  "brochure": {
+   "seconds": 4.033,
+   "exit": 0
+  },
+  "invoice": {
+   "seconds": 3.89,
+   "exit": 0
+  },
+  "letter": {
+   "seconds": 3.688,
+   "exit": 0
+  },
+  "report": {
+   "seconds": 4.02,
+   "exit": 0
+  },
+  "scripts": {
+   "seconds": 3.732,
+   "exit": 0
+  },
+  "timetable": {
+   "seconds": 4.771,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

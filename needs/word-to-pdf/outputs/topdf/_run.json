@@ -1,0 +1,35 @@
+{
+ "need": "word-to-pdf",
+ "tool": "topdf",
+ "version": "0.2.2",
+ "inputs_hash": "288e095d416023f1",
+ "tool_hash": "023f303fdf519c83",
+ "status": "ok",
+ "cases": {
+  "brochure": {
+   "seconds": 0.141,
+   "exit": 0
+  },
+  "invoice": {
+   "seconds": 0.132,
+   "exit": 0
+  },
+  "letter": {
+   "seconds": 0.134,
+   "exit": 0
+  },
+  "report": {
+   "seconds": 0.136,
+   "exit": 0
+  },
+  "scripts": {
+   "seconds": 0.136,
+   "exit": 0
+  },
+  "timetable": {
+   "seconds": 0.14,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}
