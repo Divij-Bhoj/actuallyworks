@@ -5,7 +5,7 @@
  "sentence": "Cut the main object out of a photo and leave the background transparent, offline.",
  "order": 8,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52311081217",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52317684036",
  "inputs": "Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot and so on) placed in photos of real places, so the exact outline is known.",
  "limits": [
   "The pictures are composed, not taken. There are no people, animals with fur or hair, which are the hardest cases.",
@@ -53,7 +53,7 @@
  ],
  "most_starred": {
   "tool": "rembg",
-  "stars": 26446,
+  "stars": 26445,
   "won": false,
   "tied": true,
   "slower": false,
@@ -65,7 +65,7 @@
    "name": "rembg",
    "repo": "danielgatis/rembg",
    "version": "2.0.98",
-   "stars": 26446,
+   "stars": 26445,
    "about": "",
    "install": "pip install \"rembg[cpu,cli]\"",
    "command": "rembg i \"$IN\" \"$OUT\"",
