@@ -4,7 +4,7 @@
 
 Spot what changed between two screenshots of a page, without raising the alarm when only the font smoothing differs.
 
-- **For catching changes without false alarms: [Resemble.js](https://github.com/rsmbl/Resemble.js).** Nothing below 83.3% (its weakest: real changes found). The next best, pixelmatch, got 75% on same page passed, against 87.5%.
+- **For catching changes without false alarms: [Resemble.js](https://github.com/rsmbl/Resemble.js).** Nothing below 80% (its weakest: real changes found). The next best, pixelmatch, got 68.8% on same page passed, against 81.2%.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 [Compare any two tools side by side](https://divij-bhoj.github.io/actuallyworks/compare-screenshots/) on the website.
@@ -13,12 +13,12 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Real changes found | Same page passed | Seconds |
 |---|---|--:|--:|--:|--:|
-| [Resemble.js](https://github.com/rsmbl/Resemble.js) | [5.0.0](outputs/resemble.js/_log.txt) | 4.6k | 10/12 | 7/8 | 0.40 |
-| [odiff](https://github.com/dmtrKovalenko/odiff) | [4.5.1](outputs/odiff/_log.txt) | 3.3k | 11/12 | 6/8 | 0.17 |
-| [imgdiff](https://github.com/n7olkachev/imgdiff) | [1.0.2](outputs/imgdiff/_log.txt) | 1.7k | 11/12 | 6/8 | 0.26 |
-| [BlazeDiff](https://github.com/teimurjan/blazediff) | [2.0.3](outputs/blazediff/_log.txt) | 361 | 11/12 | 6/8 | 0.27 |
-| [pixelmatch](https://github.com/mapbox/pixelmatch) | [8.0.0](outputs/pixelmatch/_log.txt) | 7.1k | 11/12 | 6/8 | 0.30 |
-| [looks-same](https://github.com/gemini-testing/looks-same) | [10.0.1](outputs/looks-same/_log.txt) | 826 | 12/12 | 3/8 | 0.56 |
+| [Resemble.js](https://github.com/rsmbl/Resemble.js) | [5.0.0](outputs/resemble.js/_log.txt) | 4.6k | 16/20 | 13/16 | 0.64 |
+| [pixelmatch](https://github.com/mapbox/pixelmatch) | [8.0.0](outputs/pixelmatch/_log.txt) | 7.1k | 19/20 | 11/16 | 0.46 |
+| [odiff](https://github.com/dmtrKovalenko/odiff) | [4.5.1](outputs/odiff/_log.txt) | 3.3k | 18/20 | 11/16 | 0.29 |
+| [BlazeDiff](https://github.com/teimurjan/blazediff) | [2.0.3](outputs/blazediff/_log.txt) | 361 | 18/20 | 11/16 | 0.36 |
+| [imgdiff](https://github.com/n7olkachev/imgdiff) | [1.0.2](outputs/imgdiff/_log.txt) | 1.7k | 18/20 | 10/16 | 0.46 |
+| [looks-same](https://github.com/gemini-testing/looks-same) | [10.0.1](outputs/looks-same/_log.txt) | 826 | 20/20 | 5/16 | 0.58 |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -30,10 +30,10 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 The same file, `pairs`, from every tool. [What went in](inputs/pairs).
 
 - [Resemble.js](outputs/resemble.js/pairs.json)
-- [odiff](outputs/odiff/pairs.json)
-- [imgdiff](outputs/imgdiff/pairs.json)
-- [BlazeDiff](outputs/blazediff/pairs.json)
 - [pixelmatch](outputs/pixelmatch/pairs.json)
+- [odiff](outputs/odiff/pairs.json)
+- [BlazeDiff](outputs/blazediff/pairs.json)
+- [imgdiff](outputs/imgdiff/pairs.json)
 - [looks-same](outputs/looks-same/pairs.json)
 
 ## How some tools were run
@@ -44,14 +44,18 @@ The same file, `pairs`, from every tool. [What went in](inputs/pairs).
 
 ## What went in
 
-20 pairs of screenshots of a made-up shop. In 12 of them something changed, such as one digit of a price or a thin line. In 8 the page is the same and only the drawing differs, as it does between two computers.
+36 pairs of screenshots of a made-up shop. In 20 of them something changed, such as one digit of a price or a thin line. In 16 the page is the same and only the drawing differs, as it does between two computers.
 
 ## Limits
 
 - The pages are drawn by a script, not a browser, so the font smoothing is a stand-in for the real thing.
 - Every tool runs with its default settings, plus its own switch for ignoring smoothed edges when that is off. Real projects tune the limits to their pages.
 - A tool passes a pair when it reports no difference at all.
-- Seconds are for all 20 pairs and include starting the program. Command-line tools start once for every pair.
+- Seconds are for all 36 pairs and include starting the program. Command-line tools start once for every pair.
+
+## Changes made after seeing results
+
+- 28 December 2026: the first run had 20 pairs, and a single one of them decided the pick. We drew 16 more in the same ways and ran everyone again. The first run also couldn't start Resemble.js.
 
 ## Not tested
 

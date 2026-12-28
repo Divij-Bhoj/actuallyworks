@@ -2,12 +2,12 @@
  "need": "compare-screenshots",
  "tool": "blazediff",
  "version": "2.0.3",
- "inputs_hash": "2f237ae031cb5422",
+ "inputs_hash": "e00589e352617577",
  "tool_hash": "047f329e9f11e3ce",
  "status": "ok",
  "cases": {
   "pairs": {
-   "seconds": 0.273,
+   "seconds": 0.363,
    "exit": 0
   }
  },

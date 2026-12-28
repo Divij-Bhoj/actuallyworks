@@ -2,12 +2,12 @@
  "need": "compare-screenshots",
  "tool": "looks-same",
  "version": "10.0.1",
- "inputs_hash": "2f237ae031cb5422",
+ "inputs_hash": "e00589e352617577",
  "tool_hash": "32df845986789617",
  "status": "ok",
  "cases": {
   "pairs": {
-   "seconds": 0.555,
+   "seconds": 0.584,
    "exit": 0
   }
  },

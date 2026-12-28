@@ -5,15 +5,17 @@
  "sentence": "Spot what changed between two screenshots of a page, without raising the alarm when only the font smoothing differs.",
  "order": 18,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
- "inputs": "20 pairs of screenshots of a made-up shop. In 12 of them something changed, such as one digit of a price or a thin line. In 8 the page is the same and only the drawing differs, as it does between two computers.",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316915705",
+ "inputs": "36 pairs of screenshots of a made-up shop. In 20 of them something changed, such as one digit of a price or a thin line. In 16 the page is the same and only the drawing differs, as it does between two computers.",
  "limits": [
   "The pages are drawn by a script, not a browser, so the font smoothing is a stand-in for the real thing.",
   "Every tool runs with its default settings, plus its own switch for ignoring smoothed edges when that is off. Real projects tune the limits to their pages.",
   "A tool passes a pair when it reports no difference at all.",
-  "Seconds are for all 20 pairs and include starting the program. Command-line tools start once for every pair."
+  "Seconds are for all 36 pairs and include starting the program. Command-line tools start once for every pair."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: the first run had 20 pairs, and a single one of them decided the pick. We drew 16 more in the same ways and ran everyone again. The first run also couldn't start Resemble.js."
+ ],
  "measures": [
   {
    "id": "found",
@@ -36,7 +38,7 @@
    ],
    "winner": "resemble.js",
    "tied": [],
-   "because": "nothing below 83.3% (its weakest: real changes found). The next best, pixelmatch, got 75% on same page passed, against 87.5%"
+   "because": "nothing below 80% (its weakest: real changes found). The next best, pixelmatch, got 68.8% on same page passed, against 81.2%"
   }
  ],
  "most_starred": {
@@ -45,7 +47,7 @@
   "won": false,
   "tied": false,
   "slower": false,
-  "how": "No. 2 of the 6. 75% on same page passed"
+  "how": "No. 2 of the 6. 68.8% on same page passed"
  },
  "tools": [
   {
@@ -63,18 +65,18 @@
    "status": "ok",
    "scores": {
     "found": {
-     "value": 11,
-     "of": 12
+     "value": 19,
+     "of": 20
     },
     "passed": {
-     "value": 6,
-     "of": 8
+     "value": 11,
+     "of": 16
     }
    },
-   "seconds": 0.3,
+   "seconds": 0.46,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
-   "inputs_hash": "2f237ae031cb5422",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316915705",
+   "inputs_hash": "e00589e352617577",
    "tool_hash": "686f186fba76f2dc",
    "check_hash": "31c444bdcddf8af4",
    "too_big": [],
@@ -95,18 +97,18 @@
    "status": "ok",
    "scores": {
     "found": {
-     "value": 11,
-     "of": 12
+     "value": 18,
+     "of": 20
     },
     "passed": {
-     "value": 6,
-     "of": 8
+     "value": 11,
+     "of": 16
     }
    },
-   "seconds": 0.17,
+   "seconds": 0.29,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
-   "inputs_hash": "2f237ae031cb5422",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316915705",
+   "inputs_hash": "e00589e352617577",
    "tool_hash": "f21c349f0f02f13e",
    "check_hash": "31c444bdcddf8af4",
    "too_big": [],
@@ -127,18 +129,18 @@
    "status": "ok",
    "scores": {
     "found": {
-     "value": 10,
-     "of": 12
+     "value": 16,
+     "of": 20
     },
     "passed": {
-     "value": 7,
-     "of": 8
+     "value": 13,
+     "of": 16
     }
    },
-   "seconds": 0.4,
+   "seconds": 0.64,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
-   "inputs_hash": "2f237ae031cb5422",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316915705",
+   "inputs_hash": "e00589e352617577",
    "tool_hash": "ba363047aa1cf193",
    "check_hash": "31c444bdcddf8af4",
    "too_big": [],
@@ -159,18 +161,18 @@
    "status": "ok",
    "scores": {
     "found": {
-     "value": 11,
-     "of": 12
+     "value": 18,
+     "of": 20
     },
     "passed": {
-     "value": 6,
-     "of": 8
+     "value": 10,
+     "of": 16
     }
    },
-   "seconds": 0.26,
+   "seconds": 0.46,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
-   "inputs_hash": "2f237ae031cb5422",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316915705",
+   "inputs_hash": "e00589e352617577",
    "tool_hash": "b3883797aa4123a3",
    "check_hash": "31c444bdcddf8af4",
    "too_big": [],
@@ -191,18 +193,18 @@
    "status": "ok",
    "scores": {
     "found": {
-     "value": 12,
-     "of": 12
+     "value": 20,
+     "of": 20
     },
     "passed": {
-     "value": 3,
-     "of": 8
+     "value": 5,
+     "of": 16
     }
    },
-   "seconds": 0.56,
+   "seconds": 0.58,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
-   "inputs_hash": "2f237ae031cb5422",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316915705",
+   "inputs_hash": "e00589e352617577",
    "tool_hash": "32df845986789617",
    "check_hash": "31c444bdcddf8af4",
    "too_big": [],
@@ -223,18 +225,18 @@
    "status": "ok",
    "scores": {
     "found": {
-     "value": 11,
-     "of": 12
+     "value": 18,
+     "of": 20
     },
     "passed": {
-     "value": 6,
-     "of": 8
+     "value": 11,
+     "of": 16
     }
    },
-   "seconds": 0.27,
+   "seconds": 0.36,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316092152",
-   "inputs_hash": "2f237ae031cb5422",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52316915705",
+   "inputs_hash": "e00589e352617577",
    "tool_hash": "047f329e9f11e3ce",
    "check_hash": "31c444bdcddf8af4",
    "too_big": [],

@@ -56,7 +56,7 @@ Awesome lists tell you what exists. This tells you what works.
 |---|---|---|---|
 | [Tell which language a text is in](needs/detect-language/) | **[ELD](https://github.com/nitotm/efficient-language-detector-js)** (133) | Full marks. Next best: Lingua, 94.4% on short questions | franc (4.4k): No. 7 of the 8. 58.3% on short questions |
 
-[8 more tests wanted](WANTED.md#text-and-language)
+[7 more tests wanted](WANTED.md#text-and-language)
 
 ### Data
 
@@ -64,7 +64,7 @@ Awesome lists tell you what exists. This tells you what works.
 |---|---|---|---|
 | [Fix broken JSON](needs/repair-json/) | **[json_repair](https://github.com/mangiucugna/json_repair)** (5.2k) | At worst 90%, on cut short. Next best: jsonrepair, 57.1% on wrapped in text, against 100% | It is the pick |
 
-[9 more tests wanted](WANTED.md#data)
+[8 more tests wanted](WANTED.md#data)
 
 ### Code
 
@@ -96,7 +96,7 @@ Awesome lists tell you what exists. This tells you what works.
 |---|---|---|---|
 | [Match a misspelled name to the right one in a list](needs/match-names/) | **[Fuse.js](https://github.com/krisk/Fuse)** (21k) | Full marks. Next best: RapidFuzz, 94.4% on part of the name | It is the pick |
 
-[5 more tests wanted](WANTED.md#search-and-databases)
+[4 more tests wanted](WANTED.md#search-and-databases)
 
 ### Files and backup
 
@@ -104,7 +104,7 @@ Awesome lists tell you what exists. This tells you what works.
 |---|---|---|---|
 | [Tell what kind of file something is](needs/file-type/) | **[Magika](https://github.com/google/magika)** (19k) | At worst 88.2%, on pictures, sound, video. Next best: libmagic (python-magic), 78.6% on text and code, against 100% | It is the pick |
 
-[6 more tests wanted](WANTED.md#files-and-backup)
+[5 more tests wanted](WANTED.md#files-and-backup)
 
 ### Maths and science
 
@@ -112,7 +112,7 @@ Awesome lists tell you what exists. This tells you what works.
 |---|---|---|---|
 | [Convert units](needs/convert-units/) | No clear winner: [Pint](https://github.com/hgrecco/pint), [Qalculate! (qalc)](https://github.com/Qalculate/libqalculate) or GNU Units | 3 tools were too close to separate | math.js (15k): No. 6 of the 6 that do all of it. 50% on lookalike units |
 
-[6 more tests wanted](WANTED.md#maths-and-science)
+[5 more tests wanted](WANTED.md#maths-and-science)
 
 ### Maps and places
 
@@ -120,7 +120,7 @@ Awesome lists tell you what exists. This tells you what works.
 |---|---|---|---|
 | [Find the time zone of a place on the map](needs/time-zone/) | No clear winner: [timezonefinder](https://github.com/jannikmi/timezonefinder), [geo-tz](https://github.com/evansiroky/node-geo-tz) or [tzfpy](https://github.com/ringsaturn/tzfpy) | 3 tools were too close to separate. Timeshape did as well but took at least ten times as long | timezonefinder (541): tied for first |
 
-[5 more tests wanted](WANTED.md#maps-and-places)
+[4 more tests wanted](WANTED.md#maps-and-places)
 
 ### Diagrams and design
 
@@ -128,15 +128,15 @@ Awesome lists tell you what exists. This tells you what works.
 |---|---|---|---|
 | [Colour source code for a web page](needs/highlight-code/) | **[Shiki](https://github.com/shikijs/shiki)** (14k) | Full marks. Next best: Chroma, 97.9% on keywords and numbers | highlight.js (25k): No. 5 of the 6. 97% on text in quotes |
 
-[5 more tests wanted](WANTED.md#diagrams-and-design)
+[4 more tests wanted](WANTED.md#diagrams-and-design)
 
 ### Testing and servers
 
 | If you need to… | Use | Because | The most-starred tool |
 |---|---|---|---|
-| [Tell whether two screenshots really differ](needs/compare-screenshots/) | **[Resemble.js](https://github.com/rsmbl/Resemble.js)** (4.6k) | At worst 83.3%, on real changes found. Next best: pixelmatch, 75% on same page passed, against 87.5% | pixelmatch (7.1k): No. 2 of the 6. 75% on same page passed |
+| [Tell whether two screenshots really differ](needs/compare-screenshots/) | **[Resemble.js](https://github.com/rsmbl/Resemble.js)** (4.6k) | At worst 80%, on real changes found. Next best: pixelmatch, 68.8% on same page passed, against 81.2% | pixelmatch (7.1k): No. 2 of the 6. 68.8% on same page passed |
 
-[6 more tests wanted](WANTED.md#testing-and-servers)
+[5 more tests wanted](WANTED.md#testing-and-servers)
 
 Last run 28 December 2026.
 <!-- table:end -->
@@ -170,7 +170,7 @@ Star this so you can find it the next time you're choosing a library.
 ## Help it cover everything
 
 <!-- count:start -->
-18 jobs tested so far, and [112 more wanted](WANTED.md) in 15 areas. Most of them need someone who knows the subject. That could be you.
+18 jobs tested so far, and [104 more wanted](WANTED.md) in 15 areas. Most of them need someone who knows the subject. That could be you.
 <!-- count:end -->
 
 - **1 minute:** vote 👍 on [the tests you want](https://github.com/Divij-Bhoj/actuallyworks/issues?q=is%3Aopen+label%3A%22test+request%22).

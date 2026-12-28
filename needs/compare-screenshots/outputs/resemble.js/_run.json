@@ -2,12 +2,12 @@
  "need": "compare-screenshots",
  "tool": "resemble.js",
  "version": "5.0.0",
- "inputs_hash": "2f237ae031cb5422",
+ "inputs_hash": "e00589e352617577",
  "tool_hash": "ba363047aa1cf193",
  "status": "ok",
  "cases": {
   "pairs": {
-   "seconds": 0.398,
+   "seconds": 0.644,
    "exit": 0
   }
  },

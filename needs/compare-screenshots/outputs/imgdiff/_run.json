@@ -2,12 +2,12 @@
  "need": "compare-screenshots",
  "tool": "imgdiff",
  "version": "1.0.2",
- "inputs_hash": "2f237ae031cb5422",
+ "inputs_hash": "e00589e352617577",
  "tool_hash": "b3883797aa4123a3",
  "status": "ok",
  "cases": {
   "pairs": {
-   "seconds": 0.255,
+   "seconds": 0.46,
    "exit": 0
   }
  },
