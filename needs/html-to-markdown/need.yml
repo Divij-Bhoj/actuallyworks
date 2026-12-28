@@ -8,6 +8,9 @@ limits:
   - Five hand-written pages, not a sample of the live web.
   - The output is read back with a Markdown parser, so any valid style of Markdown counts. HTML tables left inside the Markdown don't count as converted.
   - Seconds include starting the program.
+changes:
+  - "28 December 2026: the first results marked links wrong when their text wrapped onto a new line, and headings wrong when a curly apostrophe became a straight one. Both were faults in the check, found by reading pandoc's and html2text's output. They were fixed and everyone was scored again."
+  - "28 December 2026: a second run of the Go html-to-markdown with its table option was added after seeing that the default leaves tables out. It is marked as tuned and can't win."
 cases: ["*.html"]
 output: md
 measures:
@@ -60,6 +63,15 @@ tools:
     version: 2.5.3
     install_hint: go install github.com/JohannesKaufmann/html-to-markdown/v2/cli/html2markdown@latest
     run: html2markdown --input "$IN" --output "$OUT"
+  - id: html-to-markdown-go-table
+    name: html-to-markdown (Go) + table option
+    repo: JohannesKaufmann/html-to-markdown
+    from: github:html2markdown_{version}_linux_amd64.deb
+    version: 2.5.3
+    tuned: true
+    install_hint: go install github.com/JohannesKaufmann/html-to-markdown/v2/cli/html2markdown@latest
+    note: The same tool with --plugin-table. Shown for comparison; tuned runs can't win.
+    run: html2markdown --plugin-table --input "$IN" --output "$OUT"
   - id: markdownify
     repo: matthewwithanm/python-markdownify
     from: pypi:markdownify

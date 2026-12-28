@@ -8,6 +8,8 @@ limits:
   - The pages are made up, so every sentence can be labelled. Real sites are bigger, stranger and often need JavaScript first.
   - A tool that is careful on short pages may return nothing for them. That counts here, and may be what you want elsewhere.
   - Seconds include starting the program.
+changes:
+  - "28 December 2026: in the first version of these pages every paragraph was one short sentence. Real articles aren't written like that, and tools that judge a paragraph by its length threw the articles away (jusText returned nothing at all). The pages were rewritten with longer articles and normal paragraphs after those results were seen, and everyone was run again. The scoring didn't change."
 cases: ["*.html"]
 output: txt
 measures:

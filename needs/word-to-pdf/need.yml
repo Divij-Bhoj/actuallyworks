@@ -67,7 +67,7 @@ tools:
     from: github:ream-linux-x86_64.tar.gz
     version: 0.2.0
     install_hint: cargo install ream-cli
-    run: ream "$IN" "$OUT"
+    run: ream convert "$IN" "$OUT"
   - id: reamkit
     name: ReamKit
     repo: alex-krassavin/reamkit

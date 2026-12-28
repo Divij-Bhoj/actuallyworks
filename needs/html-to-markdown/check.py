@@ -3,7 +3,8 @@
 import json, pathlib, re, unicodedata, urllib.parse
 from markdown_it import MarkdownIt
 
-norm = lambda s: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", s)).strip()
+QUOTES = str.maketrans("‘’“”", "''\"\"")
+norm = lambda s: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", s).translate(QUOTES)).strip()
 url = lambda u: urllib.parse.unquote(u)
 
 
@@ -47,7 +48,7 @@ def read(md):
                     P["inline_code"].append(norm(c.content))
                 if c.type == "link_open":
                     j = next(j for j in range(i, len(kids)) if kids[j].type == "link_close")
-                    P["links"].append([norm("".join(k.content for k in kids[i:j])), url(c.attrs["href"])])
+                    P["links"].append([norm("".join(" " if k.type in ("softbreak", "hardbreak") else k.content for k in kids[i:j])), url(c.attrs["href"])])
     return P
 
 
@@ -91,6 +92,9 @@ def self_test():
                              + [t for t, _ in g("links")] + [s[0] for s in g("literal")])
     # A tool can't be blamed for a row whose first column is empty text only, so blank cells are kept in the perfect answer too.
     G, B = score_docs(good, T), score_docs(bad, T)
+    wrapped = read("See the [board\nlist](https://example.com/b).\n\n## What's new\n")
+    assert wrapped["links"] == [["board list", "https://example.com/b"]], "a link may wrap onto the next line"
+    assert wrapped["headings"] == [[2, norm("What’s new")]], "straight and curly quotes are the same heading"
     for k in G:
         assert G[k][0] == G[k][1], f"checker rejects a perfect answer: {k} {G[k]}"
         assert B[k][0] <= B[k][1] / 2, f"checker accepts a broken answer: {k} {B[k]}"
