@@ -1,0 +1,31 @@
+13 modules with unused exports
+/scratch/app/src/config.ts: AppConfig, StaleConfigShape
+/scratch/app/src/dates.ts: formatFiscalQuarter, daysToMs
+/scratch/app/src/legacy-csv-writer.ts: writeCsv
+/scratch/app/src/old-session-store.ts: ttl
+/scratch/app/src/public-api.ts: loadConfig, spawnWorker, PUBLIC_API_VERSION
+/scratch/app/src/routes.ts: unusedRouteNames
+/scratch/app/src/server.ts: restartServerLegacy
+/scratch/app/src/types.ts: RetiredInvoiceV1
+/scratch/app/src/helpers/debounce-copy.ts: debounceCopy
+/scratch/app/src/lazy/chart-panel.ts: drawChart
+/scratch/app/src/ui/abandoned-modal.ts: AbandonedModal
+/scratch/app/src/ui/index.ts: HoverTooltip
+/scratch/app/vitest.config.ts: default
+@@ export	AppConfig
+@@ export	StaleConfigShape
+@@ export	formatFiscalQuarter
+@@ export	daysToMs
+@@ export	writeCsv
+@@ export	ttl
+@@ export	loadConfig
+@@ export	spawnWorker
+@@ export	PUBLIC_API_VERSION
+@@ export	unusedRouteNames
+@@ export	restartServerLegacy
+@@ export	RetiredInvoiceV1
+@@ export	debounceCopy
+@@ export	drawChart
+@@ export	AbandonedModal
+@@ export	HoverTooltip
+@@ export	default

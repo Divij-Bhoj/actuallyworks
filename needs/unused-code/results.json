@@ -1,0 +1,402 @@
+{
+ "need": "unused-code",
+ "title": "Unused code and packages in TypeScript",
+ "short": "find unused code and packages in a TypeScript project",
+ "sentence": "Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.",
+ "order": 10,
+ "date": "2026-12-28",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349348",
+ "inputs": "One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.",
+ "limits": [
+  "One small project with no framework. Tools that know many frameworks can't show that here.",
+  "No configuration was written for any tool. Most of them get better with a few lines of it.",
+  "The installed packages are empty stand-ins with the right names, so nothing had to be downloaded."
+ ],
+ "changes": [],
+ "measures": [
+  {
+   "id": "files",
+   "label": "Dead files found",
+   "about": "Files nothing reaches, including two that only import each other"
+  },
+  {
+   "id": "exports",
+   "label": "Dead exports found",
+   "about": "Functions, constants and types exported but never imported"
+  },
+  {
+   "id": "packages",
+   "label": "Unused packages found",
+   "about": "Listed in package.json, used nowhere"
+  },
+  {
+   "id": "quiet",
+   "label": "Live code left alone",
+   "about": "Things in use that were not flagged"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "all",
+   "label": "files, exports and packages together",
+   "weakest": [
+    "files",
+    "exports",
+    "packages",
+    "quiet"
+   ],
+   "winner": "fallow",
+   "tied": [],
+   "because": "nothing below 0% (its weakest: dead exports found)"
+  },
+  {
+   "id": "exports",
+   "label": "unused exports",
+   "weakest": [
+    "exports",
+    "quiet"
+   ],
+   "winner": "ts-prune",
+   "tied": [],
+   "because": "nothing below 88.9% (its weakest: live code left alone); next was ts-unused-exports at 83.3% on live code left alone"
+  },
+  {
+   "id": "packages",
+   "label": "unused packages",
+   "weakest": [
+    "packages",
+    "quiet"
+   ],
+   "winner": "depcheck",
+   "tied": [],
+   "because": "nothing below 94.4% (its weakest: live code left alone); next was Fallow at 0% on unused packages found"
+  }
+ ],
+ "most_starred": {
+  "tool": "knip",
+  "stars": 12919,
+  "won": false,
+  "tied": false,
+  "how": "Didn't run: failed on every input"
+ },
+ "tools": [
+  {
+   "id": "knip",
+   "name": "Knip",
+   "repo": "webpro-nl/knip",
+   "version": "6.59.0",
+   "stars": 12919,
+   "about": "",
+   "install": "npm install knip",
+   "command": "knip --no-progress --reporter json > \"$OUT\" || [ $? -eq 1 ]\nnode -e '\n  const fs = require(\"fs\"), j = JSON.parse(fs.readFileSync(process.env.OUT)), o = new Set(), n = (x) => typeof x === \"string\" ? x : x.name ?? x.symbol ?? x.path;\n  for (const f of j.files ?? []) o.add(\"file\\t\" + n(f));\n  for (const i of j.issues ?? []) { for (const f of i.files ?? []) o.add(\"file\\t\" + n(f));\n    for (const k of [\"exports\", \"types\", \"nsExports\", \"nsTypes\"]) for (const x of i[k] ?? []) o.add(\"export\\t\" + n(x));\n    for (const k of [\"dependencies\", \"devDependencies\"]) for (const x of i[k] ?? []) o.add(\"package\\t\" + n(x)); }\n  fs.appendFileSync(process.env.OUT, \"\\n\" + [...o].map((x) => \"@@ \" + x).join(\"\\n\") + \"\\n\");'\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "failed on every input",
+   "scores": null,
+   "seconds": null,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349348",
+   "inputs_hash": "9cd855f68b9b14ff",
+   "tool_hash": "8c1470d8f0ae4b5d",
+   "check_hash": "2e5d5b13fcad1732",
+   "too_big": [],
+   "details": {}
+  },
+  {
+   "id": "fallow",
+   "name": "Fallow",
+   "repo": "fallow-rs/fallow",
+   "version": "4.1.0",
+   "stars": 5605,
+   "about": "",
+   "install": "npm install fallow",
+   "command": "fallow dead-code --format json > \"$OUT\" || [ $? -eq 1 ]\nnode -e '\n  const fs = require(\"fs\"), j = JSON.parse(fs.readFileSync(process.env.OUT)), o = new Set();\n  const walk = (v, key) => { if (Array.isArray(v)) { for (const x of v) { if (x && typeof x === \"object\") {\n      if (/unused_files/.test(key)) o.add(\"file\\t\" + (x.path ?? x.file));\n      else if (/unused_(exports|types)/.test(key)) o.add(\"export\\t\" + (x.export_name ?? x.name));\n      else if (/unused_.*dependencies/.test(key)) o.add(\"package\\t\" + (x.package_name ?? x.name)); } } }\n    else if (v && typeof v === \"object\") for (const [k, x] of Object.entries(v)) walk(x, k); };\n  walk(j, \"\"); fs.appendFileSync(process.env.OUT, \"\\n\" + [...o].map((x) => \"@@ \" + x).join(\"\\n\") + \"\\n\");'\n",
+   "tuned": false,
+   "note": "",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "files": {
+     "value": 0,
+     "of": 6
+    },
+    "exports": {
+     "value": 0,
+     "of": 8
+    },
+    "packages": {
+     "value": 0,
+     "of": 6
+    },
+    "quiet": {
+     "value": 0,
+     "of": 18
+    }
+   },
+   "seconds": 0.25,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349348",
+   "inputs_hash": "9cd855f68b9b14ff",
+   "tool_hash": "0aafd713e85e255c",
+   "check_hash": "2e5d5b13fcad1732",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "src/legacy-csv-writer.ts",
+     "src/old-session-store.ts",
+     "src/helpers/debounce-copy.ts",
+     "src/orphan-pair-a.ts",
+     "src/orphan-pair-b.ts",
+     "src/ui/abandoned-modal.ts",
+     "restartServerLegacy",
+     "unusedRouteNames",
+     "formatFiscalQuarter",
+     "daysToMs",
+     "roundHalfEven",
+     "HoverTooltip",
+     "StaleConfigShape",
+     "RetiredInvoiceV1",
+     "lodash",
+     "moment",
+     "uuid",
+     "axios",
+     "chalk",
+     "rimraf"
+    ],
+    "false_alarms": []
+   }
+  },
+  {
+   "id": "ts-prune",
+   "name": "ts-prune",
+   "repo": "nadeesha/ts-prune",
+   "version": "0.10.3",
+   "stars": 2061,
+   "about": "",
+   "install": "npm install ts-prune",
+   "command": "ts-prune > \"$OUT\"\nsed -nE 's/^[^ ]+:[0-9]+ - ([^ ]+).*$/@@ export\\t\\1/p' \"$OUT\" > /tmp/f && cat /tmp/f >> \"$OUT\"\n",
+   "tuned": false,
+   "note": "Looks at exports only, by design. The last release is from 2021.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "files": null,
+    "exports": {
+     "value": 8,
+     "of": 8
+    },
+    "packages": null,
+    "quiet": {
+     "value": 16,
+     "of": 18
+    }
+   },
+   "seconds": 0.63,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349348",
+   "inputs_hash": "9cd855f68b9b14ff",
+   "tool_hash": "6b75edf32522500c",
+   "check_hash": "2e5d5b13fcad1732",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "src/legacy-csv-writer.ts",
+     "src/old-session-store.ts",
+     "src/helpers/debounce-copy.ts",
+     "src/orphan-pair-a.ts",
+     "src/orphan-pair-b.ts",
+     "src/ui/abandoned-modal.ts",
+     "lodash",
+     "moment",
+     "uuid",
+     "axios",
+     "chalk",
+     "rimraf"
+    ],
+    "false_alarms": [
+     "PUBLIC_API_VERSION",
+     "spawnWorker"
+    ]
+   }
+  },
+  {
+   "id": "ts-unused-exports",
+   "name": "ts-unused-exports",
+   "repo": "pzavolinsky/ts-unused-exports",
+   "version": "11.0.1",
+   "stars": 796,
+   "about": "",
+   "install": "npm install ts-unused-exports",
+   "command": "ts-unused-exports tsconfig.json > \"$OUT\" 2>&1 || true\nsed -nE 's/^[^ ]+\\.tsx?: (.*)$/\\1/p' \"$OUT\" | tr ',' '\\n' | sed -E 's/^ *//; /^$/d; s/^/@@ export\\t/' > /tmp/f; cat /tmp/f >> \"$OUT\"\n",
+   "tuned": false,
+   "note": "Looks at exports only in its default mode.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "files": null,
+    "exports": {
+     "value": 7,
+     "of": 8
+    },
+    "packages": null,
+    "quiet": {
+     "value": 15,
+     "of": 18
+    }
+   },
+   "seconds": 0.2,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349348",
+   "inputs_hash": "9cd855f68b9b14ff",
+   "tool_hash": "15e75fdd5d7e1f4d",
+   "check_hash": "2e5d5b13fcad1732",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "src/legacy-csv-writer.ts",
+     "src/old-session-store.ts",
+     "src/helpers/debounce-copy.ts",
+     "src/orphan-pair-a.ts",
+     "src/orphan-pair-b.ts",
+     "src/ui/abandoned-modal.ts",
+     "roundHalfEven",
+     "lodash",
+     "moment",
+     "uuid",
+     "axios",
+     "chalk",
+     "rimraf"
+    ],
+    "false_alarms": [
+     "drawChart",
+     "PUBLIC_API_VERSION",
+     "spawnWorker"
+    ]
+   }
+  },
+  {
+   "id": "depcheck",
+   "name": "depcheck",
+   "repo": "depcheck/depcheck",
+   "version": "1.4.7",
+   "stars": 4890,
+   "about": "",
+   "install": "npm install depcheck",
+   "command": "depcheck --json > \"$OUT\" || true\nnode -e '\n  const fs = require(\"fs\"), j = JSON.parse(fs.readFileSync(process.env.OUT));\n  fs.appendFileSync(process.env.OUT, \"\\n\" + [...j.dependencies, ...j.devDependencies].map((x) => \"@@ package\\t\" + x).join(\"\\n\") + \"\\n\");'\n",
+   "tuned": false,
+   "note": "Looks at packages only, by design. The project is archived, and still widely installed.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "files": null,
+    "exports": null,
+    "packages": {
+     "value": 6,
+     "of": 6
+    },
+    "quiet": {
+     "value": 17,
+     "of": 18
+    }
+   },
+   "seconds": 0.48,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349348",
+   "inputs_hash": "9cd855f68b9b14ff",
+   "tool_hash": "0a012ff5b8865da3",
+   "check_hash": "2e5d5b13fcad1732",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "src/legacy-csv-writer.ts",
+     "src/old-session-store.ts",
+     "src/helpers/debounce-copy.ts",
+     "src/orphan-pair-a.ts",
+     "src/orphan-pair-b.ts",
+     "src/ui/abandoned-modal.ts",
+     "restartServerLegacy",
+     "unusedRouteNames",
+     "formatFiscalQuarter",
+     "daysToMs",
+     "roundHalfEven",
+     "HoverTooltip",
+     "StaleConfigShape",
+     "RetiredInvoiceV1"
+    ],
+    "false_alarms": [
+     "dotenv"
+    ]
+   }
+  },
+  {
+   "id": "unimported",
+   "name": "unimported",
+   "repo": "smeijer/unimported",
+   "version": "1.31.1",
+   "stars": 1959,
+   "about": "",
+   "install": "npm install unimported",
+   "command": "(unimported || true) 2>&1 | sed -E 's/\\x1b\\[[0-9;]*m//g' > \"$OUT\"\nawk '/unused dependencies/{k=\"package\"} /unimported files/{k=\"file\"} /unresolved/{k=\"\"} k && /^ *[0-9]+ *[│|]/{sub(/^ *[0-9]+ *[│|] */,\"\"); sub(/ *$/,\"\"); if ($0 !~ /unused|unimported/) print \"@@ \" k \"\\t\" $0}' \"$OUT\" > /tmp/f; cat /tmp/f >> \"$OUT\"\n",
+   "tuned": false,
+   "note": "Looks at files and packages, not exports. The project is archived.",
+   "caveats": [],
+   "status": "ok",
+   "scores": {
+    "files": {
+     "value": 0,
+     "of": 6
+    },
+    "exports": null,
+    "packages": {
+     "value": 0,
+     "of": 6
+    },
+    "quiet": {
+     "value": 0,
+     "of": 18
+    }
+   },
+   "seconds": 0.68,
+   "date": "2026-12-28",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349348",
+   "inputs_hash": "9cd855f68b9b14ff",
+   "tool_hash": "6d34f91bc823c1d5",
+   "check_hash": "2e5d5b13fcad1732",
+   "too_big": [],
+   "details": {
+    "missed": [
+     "src/legacy-csv-writer.ts",
+     "src/old-session-store.ts",
+     "src/helpers/debounce-copy.ts",
+     "src/orphan-pair-a.ts",
+     "src/orphan-pair-b.ts",
+     "src/ui/abandoned-modal.ts",
+     "restartServerLegacy",
+     "unusedRouteNames",
+     "formatFiscalQuarter",
+     "daysToMs",
+     "roundHalfEven",
+     "HoverTooltip",
+     "StaleConfigShape",
+     "RetiredInvoiceV1",
+     "lodash",
+     "moment",
+     "uuid",
+     "axios",
+     "chalk",
+     "rimraf"
+    ],
+    "false_alarms": []
+   }
+  }
+ ],
+ "not_tested": [
+  {
+   "name": "tsr",
+   "repo": "line/tsr",
+   "why": "Has to be told every entry point by hand, and the project is archived.",
+   "stars": 1280
+  }
+ ]
+}

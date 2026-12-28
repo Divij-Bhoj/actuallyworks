@@ -1,0 +1,54 @@
+- initializing
+
+       summary               unimported v1.31.1 (node)
+────────────────────────────────────────────────────────────────────────────────
+       entry file          : src/index.ts
+
+       unresolved imports  : 0
+       unused dependencies : 5
+       unimported files    : 10
+
+
+─────┬──────────────────────────────────────────────────────────────────────────
+     │ 5 unused dependencies
+─────┼──────────────────────────────────────────────────────────────────────────
+   1 │ dotenv
+   2 │ lodash
+   3 │ moment
+   4 │ uuid
+   5 │ axios
+─────┴──────────────────────────────────────────────────────────────────────────
+
+
+─────┬──────────────────────────────────────────────────────────────────────────
+     │ 10 unimported files
+─────┼──────────────────────────────────────────────────────────────────────────
+   1 │ src/cli-entry.ts
+   2 │ src/helpers/debounce-copy.ts
+   3 │ src/legacy-csv-writer.ts
+   4 │ src/old-session-store.ts
+   5 │ src/orphan-pair-a.ts
+   6 │ src/orphan-pair-b.ts
+   7 │ src/public-api.ts
+   8 │ src/spawn.ts
+   9 │ src/ui/abandoned-modal.ts
+  10 │ src/worker-script.ts
+─────┴──────────────────────────────────────────────────────────────────────────
+
+
+       Inspect the results and run npx unimported -u to update ignore lists
+@@ package	�� dotenv
+@@ package	�� lodash
+@@ package	�� moment
+@@ package	�� uuid
+@@ package	�� axios
+@@ file	�� src/cli-entry.ts
+@@ file	�� src/helpers/debounce-copy.ts
+@@ file	�� src/legacy-csv-writer.ts
+@@ file	�� src/old-session-store.ts
+@@ file	�� src/orphan-pair-a.ts
+@@ file	�� src/orphan-pair-b.ts
+@@ file	�� src/public-api.ts
+@@ file	�� src/spawn.ts
+@@ file	�� src/ui/abandoned-modal.ts
+@@ file	�� src/worker-script.ts

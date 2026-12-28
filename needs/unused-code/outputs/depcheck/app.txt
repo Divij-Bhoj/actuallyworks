@@ -1,0 +1,9 @@
+{"dependencies":["dotenv","lodash","moment","uuid","axios"],"devDependencies":["chalk","rimraf"],"missing":{},"using":{"typescript":["/scratch/app/package.json"],"vitest":["/scratch/app/package.json","/scratch/app/vitest.config.ts","/scratch/app/tests/money.test.ts"],"tsx":["/scratch/app/package.json"],"zod":["/scratch/app/src/routes.ts"],"express":["/scratch/app/src/server.ts"],"@types/express":["/scratch/app/src/server.ts"],"d3-scale":["/scratch/app/src/lazy/chart-panel.ts"]},"invalidFiles":{},"invalidDirs":{}}
+
+@@ package	dotenv
+@@ package	lodash
+@@ package	moment
+@@ package	uuid
+@@ package	axios
+@@ package	chalk
+@@ package	rimraf

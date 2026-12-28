@@ -1,0 +1,15 @@
+{
+ "need": "unused-code",
+ "tool": "fallow",
+ "version": "4.1.0",
+ "inputs_hash": "9cd855f68b9b14ff",
+ "tool_hash": "0aafd713e85e255c",
+ "status": "ok",
+ "cases": {
+  "app": {
+   "seconds": 0.252,
+   "exit": 0
+  }
+ },
+ "network": "none"
+}

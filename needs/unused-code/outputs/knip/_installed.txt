@@ -1,0 +1,4 @@
+app@1.0.0 /app
++-- knip@6.59.0
+`-- typescript@5.9.3
+
