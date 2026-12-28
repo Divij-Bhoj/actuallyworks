@@ -8,23 +8,23 @@ I made seven short PDFs with known text: a two-column article, a ruled invoice, 
 
 | Tool | Sentence order | Table rows right | Headings | Scan | Hindi | Seconds |
 |---|--:|--:|--:|--:|--:|--:|
-| MarkItDown | 66/66 | 0/13 | 0/7 | – | 3/6 | 0.38 |
-| Docling | 66/66 | 13/13 | 7/7 | 8/8 | 6/6 | 12.8 |
-| MinerU | 66/66 | 13/13 | 4/7 | 8/8 | 6/6 | 14.8 |
-| Marker | 66/66 | 13/13 | 6/7 | 8/8 | 6/6 | 15.9 |
-| OpenDataLoader PDF | 66/66 | 7/13 | 6/7 | – | 3/6 | 0.69 |
-| LiteParse | 66/66 | 13/13 | 7/7 | 3/8 | 6/6 | 0.24 |
-| PyMuPDF4LLM | 49/66 | 13/13 | 7/7 | – | 3/6 | 0.78 |
-| pdfplumber | 25/66 | – | – | – | 2/6 | 0.10 |
-| pypdf | 66/66 | – | – | – | 3/6 | 0.13 |
-| pdfminer.six | 66/66 | – | – | – | 3/6 | 0.11 |
+| MarkItDown | 66/66 | 0/13 | 0/7 | – | 3/6 | 0.35 |
+| Docling | 66/66 | 13/13 | 7/7 | 8/8 | 6/6 | 13.0 |
+| MinerU | 66/66 | 13/13 | 4/7 | 8/8 | 6/6 | 14.1 |
+| Marker | 66/66 | 13/13 | 6/7 | 8/8 | 6/6 | 6.2 |
+| OpenDataLoader PDF | 66/66 | 7/13 | 6/7 | – | 3/6 | 0.68 |
+| LiteParse | 66/66 | 13/13 | 7/7 | 3/8 | 6/6 | 0.18 |
+| PyMuPDF4LLM | 49/66 | 13/13 | 7/7 | – | 3/6 | 1.2 |
+| pdfplumber | 25/66 | – | – | – | 2/6 | 0.09 |
+| pypdf | 66/66 | – | – | – | 3/6 | 0.14 |
+| pdfminer.six | 66/66 | – | – | – | 3/6 | 0.15 |
 | pypdfium2 | 66/66 | – | – | – | 6/6 | 0.05 |
-| pdftotext | 60/66 | – | – | – | 6/6 | 0.01 |
+| pdftotext | 60/66 | – | – | – | 6/6 | 0.02 |
 
 "–" means the tool doesn't offer that, which isn't a failure.
 
-- Docling lost the least overall, but takes 12.8 seconds a file, model loading included.
-- LiteParse comes close in 0.24 seconds. Its weak spot is scans (3 of 8 sentences).
+- Docling lost the least overall, but takes 13.0 seconds a file, model loading included.
+- LiteParse comes close in 0.18 seconds. Its weak spot is scans (3 of 8 sentences).
 - MarkItDown, the most-starred at 205k, keeps the words in order but got 0 of 13 table rows fully right. It put quantity and price in one cell.
 - For plain text, pypdfium2 takes 0.05 seconds and had the order and the Hindi right.
 

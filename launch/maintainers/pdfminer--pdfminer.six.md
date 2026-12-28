@@ -6,7 +6,7 @@ Hello,
 
 actuallyworks runs open-source tools on the same files and publishes the results. pdfminer.six is in it. We plan to make it public in a few days, and wanted you to see your result first in case we got something wrong.
 
-**PDF to Markdown** (version 20260107): sentence order 66/66, table rows kept together 4/13, footnotes and page breaks 6/8, hindi sentences 3/6.
+**PDF to Markdown** (version 20260107): sentence order 66/66, table rows kept together 7/13, footnotes and page breaks 6/8, hindi sentences 3/6.
 
 How we ran it: `pdf2txt.py --outfile "$OUT" "$IN"`
 

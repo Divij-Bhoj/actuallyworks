@@ -4,8 +4,8 @@
 - id: documents
   title: Documents
   wanted:
-    - {job: Pull the tables out of a PDF, check: "Every cell matches the table the PDF was made from", tools: [camelot-dev/camelot, chezou/tabula-py, jsvine/pdfplumber, docling-project/docling, pymupdf/PyMuPDF], start: true}
-    - {job: Make a PDF smaller, check: "File size, with the text intact and the pages looking the same", tools: [qpdf/qpdf, pdfcpu/pdfcpu, pikepdf/pikepdf, pymupdf/PyMuPDF, ArtifexSoftware/ghostpdl], start: true}
+    - {job: Pull the tables out of a PDF, check: "Every cell matches the table the PDF was made from", tools: [camelot-dev/camelot, chezou/tabula-py, jsvine/pdfplumber, docling-project/docling, pymupdf/PyMuPDF], start: true, issue: 1}
+    - {job: Make a PDF smaller, check: "File size, with the text intact and the pages looking the same", tools: [qpdf/qpdf, pdfcpu/pdfcpu, pikepdf/pikepdf, pymupdf/PyMuPDF, ArtifexSoftware/ghostpdl], start: true, issue: 2}
     - {job: Merge and split PDFs, check: "Page order, links and bookmarks survive", tools: [qpdf/qpdf, pdfcpu/pdfcpu, py-pdf/pypdf, pikepdf/pikepdf, pymupdf/PyMuPDF]}
     - {job: Turn HTML into a PDF, check: "Text, links, page breaks and layout against a reference", tools: [Kozea/WeasyPrint, puppeteer/puppeteer, gotenberg/gotenberg, vivliostyle/vivliostyle-cli, microsoft/playwright]}
     - {job: Turn Markdown into a PDF, check: "Headings, tables, code and links all arrive", tools: [jgm/pandoc, simonhaenisch/md-to-pdf, quarto-dev/quarto-cli, vivliostyle/vivliostyle-cli, typst/typst]}
@@ -17,8 +17,8 @@
 - id: web
   title: Web pages
   wanted:
-    - {job: Find the dead links on a site, check: "Planted broken links found, working ones left alone", tools: [lycheeverse/lychee, linkchecker/linkchecker, stevenvachon/broken-link-checker, raviqqe/muffet, JustinBeckwith/linkinator], start: true}
-    - {job: Clean unsafe HTML, check: "Known attacks removed, harmless markup kept", tools: [cure53/DOMPurify, messense/nh3, microcosm-cc/bluemonday], start: true}
+    - {job: Find the dead links on a site, check: "Planted broken links found, working ones left alone", tools: [lycheeverse/lychee, linkchecker/linkchecker, stevenvachon/broken-link-checker, raviqqe/muffet, JustinBeckwith/linkinator], start: true, issue: 3}
+    - {job: Clean unsafe HTML, check: "Known attacks removed, harmless markup kept", tools: [cure53/DOMPurify, messense/nh3, microcosm-cc/bluemonday], start: true, issue: 4}
     - {job: Save a web page as one file, check: "It looks the same with the network off", tools: [gildas-lormeau/SingleFile, Y2Z/monolith, go-shiori/obelisk, ArchiveBox/ArchiveBox]}
     - {job: Take a screenshot of a whole page, check: "Lazy images loaded, nothing cut off, sticky bars drawn once", tools: [microsoft/playwright, puppeteer/puppeteer, simonw/shot-scraper, sindresorhus/capture-website-cli, sindresorhus/pageres]}
     - {job: Crawl every page of a site, check: "Pages reached on a site we made, including awkward links", tools: [scrapy/scrapy, apify/crawlee, gocolly/colly, unclecode/crawl4ai, projectdiscovery/katana]}
@@ -29,8 +29,8 @@
 - id: images
   title: Images
   wanted:
-    - {job: Read barcodes and QR codes, check: "Codes read from clean, tilted, blurred and dark pictures", tools: [zxing-cpp/zxing-cpp, mchehab/zbar, zxing/zxing, cozmo/jsQR, opencv/opencv], start: true}
-    - {job: Make a PNG smaller, check: "File size, with every pixel the same or a measured difference", tools: [oxipng/oxipng, kornelski/pngquant, google/zopfli, fhanau/Efficient-Compression-Tool, lovell/sharp], start: true}
+    - {job: Read barcodes and QR codes, check: "Codes read from clean, tilted, blurred and dark pictures", tools: [zxing-cpp/zxing-cpp, mchehab/zbar, zxing/zxing, cozmo/jsQR, opencv/opencv], start: true, issue: 5}
+    - {job: Make a PNG smaller, check: "File size, with every pixel the same or a measured difference", tools: [oxipng/oxipng, kornelski/pngquant, google/zopfli, fhanau/Efficient-Compression-Tool, lovell/sharp], start: true, issue: 6}
     - {job: Make a JPEG smaller, check: "File size at the same measured likeness", tools: [mozilla/mozjpeg, google/jpegli, tjko/jpegoptim, lovell/sharp]}
     - {job: Make an SVG smaller, check: "File size, with the drawing unchanged", tools: [svg/svgo, scour-project/scour, tdewolff/minify]}
     - {job: Turn a picture into an SVG, check: "Likeness when drawn back, and how many shapes it took", tools: [visioncortex/vtracer, jankovicsandras/imagetracerjs, autotrace/autotrace, tatarize/potrace]}
@@ -41,8 +41,8 @@
 - id: audio-video
   title: Audio and video
   wanted:
-    - {job: Find where speech starts and stops, check: "Marked times, in quiet and in noise", tools: [snakers4/silero-vad, wiseman/py-webrtcvad, TEN-framework/ten-vad, ricky0123/vad, k2-fsa/sherpa-onnx], start: true}
-    - {job: Find the cuts in a video, check: "Frame numbers of cuts and fades we put in", tools: [Breakthrough/PySceneDetect, soCzech/TransNetV2, slhck/scenecut-extractor, FFmpeg/FFmpeg], start: true}
+    - {job: Find where speech starts and stops, check: "Marked times, in quiet and in noise", tools: [snakers4/silero-vad, wiseman/py-webrtcvad, TEN-framework/ten-vad, ricky0123/vad, k2-fsa/sherpa-onnx], start: true, issue: 7}
+    - {job: Find the cuts in a video, check: "Frame numbers of cuts and fades we put in", tools: [Breakthrough/PySceneDetect, soCzech/TransNetV2, slhck/scenecut-extractor, FFmpeg/FFmpeg], start: true, issue: 8}
     - {job: Take noise out of a recording, check: "Measured likeness to the clean recording", tools: [Rikorose/DeepFilterNet, xiph/rnnoise, timsainb/noisereduce, speechbrain/speechbrain]}
     - {job: Split a song into voice and instruments, check: "Measured likeness to the separate tracks it was mixed from", tools: [adefossez/demucs, deezer/spleeter, nomadkaraoke/python-audio-separator, sigsep/open-unmix-pytorch]}
     - {job: Tell who spoke when, check: "Minutes given to the right speaker", tools: [pyannote/pyannote-audio, speechbrain/speechbrain, NVIDIA-NeMo/Speech, k2-fsa/sherpa-onnx, MahmoudAshraf97/whisper-diarization]}
@@ -54,9 +54,9 @@
 - id: language
   title: Text and language
   wanted:
-    - {job: Tell which language a text is in, check: "Right answer on long, short and mixed texts", tools: [pemistahl/lingua-py, Mimino666/langdetect, wooorm/franc], start: true}
-    - {job: Guess a file's text encoding, check: "The text decodes to exactly what was written", tools: [jawah/charset_normalizer, chardet/chardet, runk/node-chardet, hsivonen/chardetng, PyYoshi/cChardet], start: true}
-    - {job: Split a text into sentences, check: "Breaks in the right place around abbreviations, quotes and lists", tools: [nipunsadvilkar/pySBD, segment-any-text/wtpsplit, explosion/spaCy, nltk/nltk, stanfordnlp/stanza], start: true}
+    - {job: Tell which language a text is in, check: "Right answer on long, short and mixed texts", tools: [pemistahl/lingua-py, Mimino666/langdetect, wooorm/franc], start: true, issue: 9}
+    - {job: Guess a file's text encoding, check: "The text decodes to exactly what was written", tools: [jawah/charset_normalizer, chardet/chardet, runk/node-chardet, hsivonen/chardetng, PyYoshi/cChardet], start: true, issue: 10}
+    - {job: Split a text into sentences, check: "Breaks in the right place around abbreviations, quotes and lists", tools: [nipunsadvilkar/pySBD, segment-any-text/wtpsplit, explosion/spaCy, nltk/nltk, stanfordnlp/stanza], start: true, issue: 11}
     - {job: Translate offline, check: "Names, numbers and set phrases right, plus a standard score", tools: [argosopentech/argos-translate, LibreTranslate/LibreTranslate, OpenNMT/CTranslate2, Helsinki-NLP/Opus-MT, browsermt/bergamot-translator]}
     - {job: "Find names, places and dates in a text", check: "Marked words found, others left alone", tools: [explosion/spaCy, flairNLP/flair, urchade/GLiNER, stanfordnlp/stanza, nltk/nltk]}
     - {job: Fix spelling mistakes, check: "Planted mistakes fixed, correct words left alone", tools: [languagetool-org/languagetool, wolfgarbe/SymSpell, barrust/pyspellchecker, hunspell/hunspell, bakwc/JamSpell]}
@@ -65,20 +65,20 @@
 - id: data
   title: Data
   wanted:
-    - {job: Fix broken JSON, check: "The repaired file equals the one we broke", tools: [mangiucugna/json_repair, josdejong/jsonrepair, json5/json5, RyanMarcus/dirty-json], start: true}
-    - {job: Turn a messy CSV into JSON, check: "Every value right through quotes, line breaks and odd separators", tools: [johnkerl/miller, wireservice/csvkit, dathere/qsv, mholt/PapaParse, adaltas/node-csv], start: true}
+    - {job: Fix broken JSON, check: "The repaired file equals the one we broke", tools: [mangiucugna/json_repair, josdejong/jsonrepair, json5/json5, RyanMarcus/dirty-json], start: true, issue: 12}
+    - {job: Turn a messy CSV into JSON, check: "Every value right through quotes, line breaks and odd separators", tools: [johnkerl/miller, wireservice/csvkit, dathere/qsv, mholt/PapaParse, adaltas/node-csv], start: true, issue: 13}
     - {job: Read an Excel file, check: "Values, dates, formulas and merged cells", tools: [tafia/calamine, dimastbk/python-calamine, exceljs/exceljs, qax-os/excelize, pola-rs/polars]}
     - {job: Ask a CSV questions in SQL, check: "The answers match, including dates and empty values", tools: [duckdb/duckdb, harelba/q, cube2222/octosql, simonw/sqlite-utils, dathere/qsv]}
     - {job: Find records that mean the same thing, check: "Planted duplicates paired, different people kept apart", tools: [dedupeio/dedupe, moj-analytical-services/splink, J535D165/recordlinkage, zinggAI/zingg]}
     - {job: Check JSON against a schema, check: "The official test suite, and how clear the error is", tools: [ajv-validator/ajv, python-jsonschema/jsonschema, Stranger6667/jsonschema, santhosh-tekuri/jsonschema, networknt/json-schema-validator]}
-    - {job: Understand dates written any way, check: "The right day from hundreds of spellings", tools: [scrapinghub/dateparser, dateutil/dateutil, wanasit/chrono, araddon/dateparse], start: true}
+    - {job: Understand dates written any way, check: "The right day from hundreds of spellings", tools: [scrapinghub/dateparser, dateutil/dateutil, wanasit/chrono, araddon/dateparse], start: true, issue: 14}
     - {job: Compare two JSON files, check: "Every planted change, and no noise from reordered keys", tools: [josephburnett/jd, benjamine/jsondiffpatch, qlustered/deepdiff, andreyvit/json-diff]}
     - {job: Read phone numbers, check: "Country, type and tidy form for numbers from fifty countries", tools: [google/libphonenumber, daviddrysdale/python-phonenumbers, catamphetamine/libphonenumber-js, nyaruka/phonenumbers]}
 - id: code
   title: Code
   wanted:
-    - {job: Find copied code, check: "Planted copies found, including renamed ones", tools: [kucherenko/jscpd, pmd/pmd, mibk/dupl, platisd/duplicate-code-detection-tool], start: true}
-    - {job: Find unused code in Python, check: "Planted dead code found, live code left alone", tools: [jendrikseipp/vulture, albertas/deadcode, astral-sh/ruff, PyCQA/pyflakes, asottile/dead], start: true}
+    - {job: Find copied code, check: "Planted copies found, including renamed ones", tools: [kucherenko/jscpd, pmd/pmd, mibk/dupl, platisd/duplicate-code-detection-tool], start: true, issue: 15}
+    - {job: Find unused code in Python, check: "Planted dead code found, live code left alone", tools: [jendrikseipp/vulture, albertas/deadcode, astral-sh/ruff, PyCQA/pyflakes, asottile/dead], start: true, issue: 16}
     - {job: Count lines of code, check: "Code, comments and blanks in tricky files", tools: [XAMPPRocky/tokei, AlDanial/cloc, boyter/scc, hhatto/gocloc, cgag/loc]}
     - {job: Search a big codebase, check: "Every match found, ignored files skipped, and how long it took", tools: [BurntSushi/ripgrep, ggreer/the_silver_searcher, Genivia/ugrep, beyondgrep/ack3, monochromegane/the_platinum_searcher]}
     - {job: Find circular imports, check: "Planted circles found and named", tools: [pahen/madge, sverweij/dependency-cruiser, import-linter/import-linter, aackerman/circular-dependency-plugin]}
@@ -90,8 +90,8 @@
 - id: security
   title: Security
   wanted:
-    - {job: Find mistakes in a Dockerfile, check: "Planted mistakes found, good files passed", tools: [hadolint/hadolint, goodwithtech/dockle, replicatedhq/dockerfilelint, aquasecurity/trivy, bridgecrewio/checkov], start: true}
-    - {job: Find risky GitHub Actions workflows, check: "Planted holes found, safe workflows passed", tools: [zizmorcore/zizmor, rhysd/actionlint, boostsecurityio/poutine, synacktiv/octoscan, bridgecrewio/checkov], start: true}
+    - {job: Find mistakes in a Dockerfile, check: "Planted mistakes found, good files passed", tools: [hadolint/hadolint, goodwithtech/dockle, replicatedhq/dockerfilelint, aquasecurity/trivy, bridgecrewio/checkov], start: true, issue: 17}
+    - {job: Find risky GitHub Actions workflows, check: "Planted holes found, safe workflows passed", tools: [zizmorcore/zizmor, rhysd/actionlint, boostsecurityio/poutine, synacktiv/octoscan, bridgecrewio/checkov], start: true, issue: 18}
     - {job: Find packages with known holes, check: "Known bad versions found in ten kinds of lock file", tools: [google/osv-scanner, aquasecurity/trivy, anchore/grype, pypa/pip-audit, DependencyTrack/dependency-track]}
     - {job: Find security bugs in Python, check: "Planted bugs found, safe look-alikes left alone", tools: [PyCQA/bandit, semgrep/semgrep, github/codeql, Bearer/bearer]}
     - {job: Find unsafe cloud settings, check: "Planted mistakes in Terraform files, good files passed", tools: [bridgecrewio/checkov, aquasecurity/trivy, Checkmarx/kics, aquasecurity/tfsec]}
@@ -100,8 +100,8 @@
 - id: ai
   title: AI and coding agents
   wanted:
-    - {job: Pack a repo into one prompt, check: "Every file whole, ignored files and secrets left out", tools: [yamadashy/repomix, coderamp-labs/gitingest, mufeedvh/code2prompt, simonw/files-to-prompt], start: true}
-    - {job: Split long documents into chunks, check: "Sentences, tables and code blocks stay whole within the limit", tools: [feyninc/chonkie, langchain-ai/langchain, run-llama/llama_index, benbrandt/text-splitter, aurelio-labs/semantic-chunkers], start: true}
+    - {job: Pack a repo into one prompt, check: "Every file whole, ignored files and secrets left out", tools: [yamadashy/repomix, coderamp-labs/gitingest, mufeedvh/code2prompt, simonw/files-to-prompt], start: true, issue: 19}
+    - {job: Split long documents into chunks, check: "Sentences, tables and code blocks stay whole within the limit", tools: [feyninc/chonkie, langchain-ai/langchain, run-llama/llama_index, benbrandt/text-splitter, aurelio-labs/semantic-chunkers], start: true, issue: 20}
     - {job: Find the nearest vectors, check: "Share of true neighbours found, and how fast", tools: [facebookresearch/faiss, nmslib/hnswlib, spotify/annoy, unum-cloud/USearch, lancedb/lancedb]}
     - {job: Count tokens without calling a model, check: "The same count as the model's own tokenizer", tools: [openai/tiktoken, huggingface/tokenizers, niieani/gpt-tokenizer, zurawiki/tiktoken-rs]}
     - {job: Make a small model answer in strict JSON, check: "Share of answers that fit the schema", tools: [dottxt-ai/outlines, guidance-ai/guidance, noamgat/lm-format-enforcer, 567-labs/instructor, ggml-org/llama.cpp]}
@@ -110,16 +110,16 @@
 - id: search
   title: Search and databases
   wanted:
-    - {job: Match misspelled names, check: "The right name first, across typos and word order", tools: [rapidfuzz/RapidFuzz, seatgeek/thefuzz, krisk/Fuse, farzher/fuzzysort, wolfgarbe/SymSpell], start: true}
+    - {job: Match misspelled names, check: "The right name first, across typos and word order", tools: [rapidfuzz/RapidFuzz, seatgeek/thefuzz, krisk/Fuse, farzher/fuzzysort, wolfgarbe/SymSpell], start: true, issue: 21}
     - {job: Translate SQL between databases, check: "The translated query gives the same rows", tools: [tobymao/sqlglot, jOOQ/jOOQ, apache/calcite, apache/datafusion-sqlparser-rs]}
     - {job: Add search to a small site, check: "The right page first, with typos and half-typed words", tools: [meilisearch/meilisearch, typesense/typesense, lucaong/minisearch, nextapps-de/flexsearch, oramasearch/orama, valeriansaliou/sonic]}
-    - {job: Format SQL, check: "Same meaning, and a second run changes nothing", tools: [sqlfluff/sqlfluff, sql-formatter-org/sql-formatter, andialbrecht/sqlparse, darold/pgFormatter], start: true}
+    - {job: Format SQL, check: "Same meaning, and a second run changes nothing", tools: [sqlfluff/sqlfluff, sql-formatter-org/sql-formatter, andialbrecht/sqlparse, darold/pgFormatter], start: true, issue: 22}
     - {job: Compare two database schemas, check: "Running the suggested changes makes them equal", tools: [ariga/atlas, sqldef/sqldef, djrobstep/migra, pgplex/pgschema, stripe/pg-schema-diff]}
 - id: files
   title: Files and backup
   wanted:
-    - {job: Find duplicate files, check: "Exact copies found, near copies and links left alone", tools: [pkolaczk/fclones, sahib/rmlint, qarmin/czkawka, adrianlopezroche/fdupes, arsenetar/dupeguru], start: true}
-    - {job: Tell what kind of file this is, check: "Right type with the name and ending removed", tools: [google/magika, ahupp/python-magic, sindresorhus/file-type, h2non/filetype.py, richardlehane/siegfried], start: true}
+    - {job: Find duplicate files, check: "Exact copies found, near copies and links left alone", tools: [pkolaczk/fclones, sahib/rmlint, qarmin/czkawka, adrianlopezroche/fdupes, arsenetar/dupeguru], start: true, issue: 23}
+    - {job: Tell what kind of file this is, check: "Right type with the name and ending removed", tools: [google/magika, ahupp/python-magic, sindresorhus/file-type, h2non/filetype.py, richardlehane/siegfried], start: true, issue: 24}
     - {job: Back up a folder and get it back, check: "Every byte, date, link and permission after a restore", tools: [restic/restic, borgbackup/borg, kopia/kopia, gilbertchen/duplicacy, bup/bup]}
     - {job: Compress a folder, check: "Size and time, across text, code and photos", tools: [meta/zstd, google/brotli, lz4/lz4, tukaani-project/xz, mcmilk/7-Zip-zstd]}
     - {job: Keep two folders the same, check: "Right result after edits, renames and deletions on both sides", tools: [rclone/rclone, bcpierce00/unison, RsyncProject/rsync, deajan/osync]}
@@ -127,7 +127,7 @@
 - id: science
   title: Maths and science
   wanted:
-    - {job: Convert units, check: "Right to the last digit, with temperatures and mixed units", tools: [hgrecco/pint, josdejong/mathjs, sharkdp/numbat, Qalculate/libqalculate], start: true}
+    - {job: Convert units, check: "Right to the last digit, with temperatures and mixed units", tools: [hgrecco/pint, josdejong/mathjs, sharkdp/numbat, Qalculate/libqalculate], start: true, issue: 25}
     - {job: Read a formula from a picture, check: "The LaTeX draws the same formula", tools: [lukas-blecher/LaTeX-OCR, breezedeus/Pix2Text, OleehyO/TexTeller, PaddlePaddle/PaddleOCR, datalab-to/surya]}
     - {job: Pull the references out of a paper, check: "Authors, titles, years and DOIs", tools: [grobidOrg/grobid, inukshuk/anystyle, allenai/science-parse, docling-project/docling]}
     - {job: Solve a planning problem, check: "Known best answers, and how long it took", tools: [ERGO-Code/HiGHS, coin-or/Cbc, google/or-tools, scipopt/scip]}
@@ -136,7 +136,7 @@
 - id: maps
   title: Maps and places
   wanted:
-    - {job: Find the time zone of a place, check: "Right zone at borders, coasts and islands", tools: [jannikmi/timezonefinder, ringsaturn/tzf, evansiroky/node-geo-tz, RomanIakovlev/timeshape], start: true}
+    - {job: Find the time zone of a place, check: "Right zone at borders, coasts and islands", tools: [jannikmi/timezonefinder, ringsaturn/tzf, evansiroky/node-geo-tz, RomanIakovlev/timeshape], start: true, issue: 26}
     - {job: Read a postal address, check: "Street, town and code from thirty countries", tools: [openvenues/libpostal, datamade/usaddress, GreenBuildingRegistry/usaddress-scourgify, OpenCageData/address-formatting]}
     - {job: Find the nearest town offline, check: "Right town and country for known points", tools: [thampiman/reverse-geocoder, komoot/photon, osm-search/Nominatim, richardpenman/reverse_geocode]}
     - {job: Plan a route, check: "Legal turns and known shortest times on a small map", tools: [Project-OSRM/osrm-backend, valhalla/valhalla, graphhopper/graphhopper, GIScience/openrouteservice, abrensch/brouter]}
@@ -145,15 +145,15 @@
   title: Diagrams and design
   wanted:
     - {job: Draw a diagram from text, check: "Every box, label and arrow there, and none overlapping", tools: [mermaid-js/mermaid, plantuml/plantuml, d2lang/d2, skanaar/nomnoml, blockdiag/blockdiag]}
-    - {job: Colour source code for a page, check: "Known words, strings and comments marked right", tools: [highlightjs/highlight.js, PrismJS/prism, shikijs/shiki, pygments/pygments, alecthomas/chroma], start: true}
+    - {job: Colour source code for a page, check: "Known words, strings and comments marked right", tools: [highlightjs/highlight.js, PrismJS/prism, shikijs/shiki, pygments/pygments, alecthomas/chroma], start: true, issue: 27}
     - {job: Draw formulas on a web page, check: "Known formulas look right, and how long they take", tools: [KaTeX/KaTeX, mathjax/MathJax, ronkok/Temml, typst/typst]}
     - {job: Cut a font down to the letters you use, check: "File size, with the text looking the same", tools: [fonttools/fonttools, harfbuzz/harfbuzz, papandreou/subset-font, zachleat/glyphhanger]}
     - {job: Repair a 3D model for printing, check: "Closed and solid, with its shape kept", tools: [mikedh/trimesh, cnr-isti-vclab/PyMeshLab, MeshInspector/MeshLib, elalish/manifold, pyvista/pymeshfix]}
 - id: servers
   title: Testing and servers
   wanted:
-    - {job: Compare two screenshots, check: "Real changes found, font smoothing ignored", tools: [mapbox/pixelmatch, dmtrKovalenko/odiff, rsmbl/Resemble.js, n7olkachev/imgdiff], start: true}
-    - {job: Find mistakes in shell scripts, check: "Planted mistakes found, good scripts passed", tools: [koalaman/shellcheck, mvdan/sh, openstack/bashate, anordal/shellharden], start: true}
+    - {job: Compare two screenshots, check: "Real changes found, font smoothing ignored", tools: [mapbox/pixelmatch, dmtrKovalenko/odiff, rsmbl/Resemble.js, n7olkachev/imgdiff], start: true, issue: 28}
+    - {job: Find mistakes in shell scripts, check: "Planted mistakes found, good scripts passed", tools: [koalaman/shellcheck, mvdan/sh, openstack/bashate, anordal/shellharden], start: true, issue: 29}
     - {job: Load-test a web server, check: "Hits the rate asked for, and reports a delay we planted", tools: [grafana/k6, locustio/locust, tsenart/vegeta, hatoo/oha, wg/wrk, rakyll/hey]}
     - {job: Find mistakes in Kubernetes files, check: "Planted mistakes found, good files passed", tools: [yannh/kubeconform, stackrox/kube-linter, zegl/kube-score, FairwindsOps/polaris]}
     - {job: Group similar log lines, check: "Lines from the same message land together", tools: [logpai/Drain3, logpai/logparser, tstack/lnav, vectordotdev/vector]}
