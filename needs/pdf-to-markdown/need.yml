@@ -9,6 +9,7 @@ limits:
   - Seconds include starting the program and loading its models, because that is what one conversion costs.
   - Tools that return plain text by design show "–" for tables and headings. That means "doesn't offer this", not "broken".
 changes:
+  - "28 December 2026: the test reused one temporary folder between files, so OpenDataLoader was scored on another file's output. That was our fault. Every run now gets an empty folder, and everyone was run again."
   - "28 December 2026: an earlier three-document version of this test was run before this repo existed. Its order check was changed once after results were seen, because the first version missed shuffled columns, and everyone was re-run."
   - "28 December 2026: four documents and four measures were added, and HTML tables were accepted alongside pipe tables, before any tool was run on them. The rules for picking winners were written knowing the earlier three-document results."
 inputs: committed
