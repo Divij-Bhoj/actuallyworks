@@ -14,6 +14,7 @@ One line each, newest at the bottom. All dates are 2026.
 - 28 Dec: Python tools run on 3.12, because some candidates don't install on newer versions yet.
 - 28 Dec: There is no website. The repo shows everything itself: each test page compares the outputs, and one JSON file holds the data. That leaves less to maintain and nothing to host.
 - 28 Dec: Commits made by the scheduled jobs carry the owner's name. Each one that adds results links to the run that produced them.
+- 28 Dec: The repo was moved to a fresh copy just before launch, to keep a private email address out of it. Files, dates and messages are the same, but links to test runs in commits from before the move no longer open. Every test was run again after it.
 
 ## Choosing tools and files
 
