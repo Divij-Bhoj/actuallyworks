@@ -107,6 +107,7 @@ tools:
       open(OUT, "w").write(d.hyp().hypstr if d.hyp() else "")
 show: clip07-noisy
 broke:
+  - {tool: pocketsphinx, file: clip07-noisy.txt, find: "understand beach", lines: 1, say: "Loses the meaning once there is noise: \"understand speech\" became \"understand beach\"."}
   - {tool: moonshine, file: clip07-noisy.txt, find: "sincerity", lines: 1, say: "Repeats the last word when there is noise."}
   - {tool: vosk, file: clip07-noisy.txt, find: "or nevertheless", lines: 1, say: "Hears short words wrong, which can turn a sentence around: \"are nevertheless\" became \"or nevertheless\"."}
 not_tested:
