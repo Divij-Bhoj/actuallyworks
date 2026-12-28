@@ -1,15 +1,18 @@
-$ docker build  (13s, exit 0)
+$ docker build  (14s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
 #1 transferring dockerfile: 550B done
 #1 DONE 0.0s
 
-#2 [auth] library/debian:pull token for registry-1.docker.io
-#2 DONE 0.0s
+#2 [internal] load metadata for docker.io/library/debian:trixie-slim
+#2 ...
 
-#3 [internal] load metadata for docker.io/library/debian:trixie-slim
-#3 DONE 0.3s
+#3 [auth] library/debian:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/debian:trixie-slim
+#2 DONE 0.8s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -21,28 +24,27 @@ $ docker build  (13s, exit 0)
 
 #6 [1/7] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 #6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 done
-#6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 7.34MB / 29.93MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
 #6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 16.78MB / 29.93MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 27.26MB / 29.93MB 0.3s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.5s done
-#6 DONE 0.9s
+#6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.9s done
+#6 DONE 1.2s
 
 #7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 1.950 debconf: unable to initialize frontend: Dialog
-#7 1.950 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 1.950 debconf: falling back to frontend: Readline
-#7 1.951 debconf: unable to initialize frontend: Readline
-#7 1.951 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
-#7 1.951 debconf: falling back to frontend: Teletype
-#7 1.953 debconf: unable to initialize frontend: Teletype
-#7 1.953 debconf: (This frontend requires a controlling tty.)
-#7 1.953 debconf: falling back to frontend: Noninteractive
-#7 DONE 3.8s
+#7 2.696 debconf: unable to initialize frontend: Dialog
+#7 2.696 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.696 debconf: falling back to frontend: Readline
+#7 2.696 debconf: unable to initialize frontend: Readline
+#7 2.696 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
+#7 2.696 debconf: falling back to frontend: Teletype
+#7 2.701 debconf: unable to initialize frontend: Teletype
+#7 2.701 debconf: (This frontend requires a controlling tty.)
+#7 2.701 debconf: falling back to frontend: Noninteractive
+#7 DONE 5.7s
 
 #8 [3/7] WORKDIR /app
 #8 DONE 0.0s
@@ -51,17 +53,17 @@ $ docker build  (13s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/7] RUN apt-get install -y -qq --no-install-recommends poppler-utils >/dev/null && dpkg-query -W poppler-utils | tee /installed.txt
-#10 1.005 debconf: unable to initialize frontend: Dialog
-#10 1.005 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#10 1.005 debconf: falling back to frontend: Readline
-#10 1.006 debconf: unable to initialize frontend: Readline
-#10 1.006 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 53.)
-#10 1.006 debconf: falling back to frontend: Teletype
-#10 1.008 debconf: unable to initialize frontend: Teletype
-#10 1.008 debconf: (This frontend requires a controlling tty.)
-#10 1.008 debconf: falling back to frontend: Noninteractive
-#10 3.283 poppler-utils	25.03.0-5+deb13u4
-#10 DONE 3.3s
+#10 1.582 debconf: unable to initialize frontend: Dialog
+#10 1.582 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#10 1.582 debconf: falling back to frontend: Readline
+#10 1.583 debconf: unable to initialize frontend: Readline
+#10 1.583 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 53.)
+#10 1.583 debconf: falling back to frontend: Teletype
+#10 1.587 debconf: unable to initialize frontend: Teletype
+#10 1.587 debconf: (This frontend requires a controlling tty.)
+#10 1.587 debconf: falling back to frontend: Noninteractive
+#10 5.221 poppler-utils	25.03.0-5+deb13u4
+#10 DONE 5.3s
 
 #11 [6/7] COPY setup.sh /setup.sh
 #11 DONE 0.0s
@@ -70,10 +72,11 @@ $ docker build  (13s, exit 0)
 #12 DONE 0.0s
 
 #13 exporting to image
-#13 exporting layers 0.1s done
-#13 writing image sha256:a655e5571488b17d2f1ae3dba12642472fd715bbaec80053e2c0b513c63f3568 done
+#13 exporting layers
+#13 exporting layers 0.9s done
+#13 writing image sha256:5841546d7fe8bd23db712ab022e491a188b901a3661d2c478667d4b638a49daf done
 #13 naming to docker.io/library/aw-pdf-to-markdown-pdftotext done
-#13 DONE 0.1s
+#13 DONE 0.9s
 
 $ docker run --network none  (exit 0)
 

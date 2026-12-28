@@ -2,36 +2,36 @@
  "need": "pdf-to-markdown",
  "tool": "mineru",
  "version": "4.5.6",
- "inputs_hash": "5a8df43123e8c4b3",
+ "inputs_hash": "7e0192f4097d147f",
  "tool_hash": "4ec36c591f1cc581",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 12.733,
+   "seconds": 12.104,
    "exit": 0
   },
   "hindi": {
-   "seconds": 7.531,
+   "seconds": 7.279,
    "exit": 0
   },
   "invoice": {
-   "seconds": 7.62,
+   "seconds": 7.192,
    "exit": 0
   },
   "merged": {
-   "seconds": 7.291,
+   "seconds": 7.174,
    "exit": 0
   },
   "paper": {
-   "seconds": 7.965,
+   "seconds": 7.687,
    "exit": 0
   },
   "scan": {
-   "seconds": 39.138,
+   "seconds": 36.259,
    "exit": 0
   },
   "survey": {
-   "seconds": 21.51,
+   "seconds": 20.839,
    "exit": 0
   }
  },

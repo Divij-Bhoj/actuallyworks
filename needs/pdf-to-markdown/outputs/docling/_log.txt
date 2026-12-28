@@ -1,15 +1,15 @@
-$ docker build  (113s, exit 0)
+$ docker build  (118s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
-#1 transferring dockerfile: 827B done
+#1 transferring dockerfile: 827B 0.0s done
 #1 DONE 0.0s
 
 #2 [auth] library/python:pull token for registry-1.docker.io
 #2 DONE 0.0s
 
 #3 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#3 DONE 0.4s
+#3 DONE 0.5s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -21,50 +21,48 @@ $ docker build  (113s, exit 0)
 
 #6 [ 1/10] FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 #6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
 #6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.3s
 #6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
 #6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.4s done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s done
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.5s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.1s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.3s done
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0B / 248B 0.3s
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.7s done
-#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
 #6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
 #6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.4s done
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
-#6 DONE 3.2s
+#6 DONE 2.7s
 
 #7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl libgl1 libglib2.0-0 >/dev/null
-#7 2.961 debconf: unable to initialize frontend: Dialog
-#7 2.961 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.961 debconf: falling back to frontend: Readline
-#7 2.961 debconf: unable to initialize frontend: Readline
-#7 2.961 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 62.)
-#7 2.961 debconf: falling back to frontend: Teletype
-#7 2.965 debconf: unable to initialize frontend: Teletype
-#7 2.965 debconf: (This frontend requires a controlling tty.)
-#7 2.965 debconf: falling back to frontend: Noninteractive
-#7 DONE 8.8s
+#7 3.114 debconf: unable to initialize frontend: Dialog
+#7 3.114 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 3.114 debconf: falling back to frontend: Readline
+#7 3.114 debconf: unable to initialize frontend: Readline
+#7 3.114 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 62.)
+#7 3.114 debconf: falling back to frontend: Teletype
+#7 3.118 debconf: unable to initialize frontend: Teletype
+#7 3.118 debconf: (This frontend requires a controlling tty.)
+#7 3.118 debconf: falling back to frontend: Noninteractive
+#7 DONE 9.1s
 
 #8 [ 3/10] WORKDIR /app
-#8 DONE 0.1s
+#8 DONE 0.0s
 
 #9 [ 4/10] COPY adapter/ /adapter/
 #9 DONE 0.0s
 
 #10 [ 5/10] RUN pip install -q --extra-index-url https://download.pytorch.org/whl/cpu 'docling==2.159.2' 'torch<2.16'
-#10 DONE 63.2s
+#10 DONE 64.7s
 
 #11 [ 6/10] RUN pip freeze > /installed.txt
-#11 DONE 0.5s
+#11 DONE 0.4s
 
 #12 [ 7/10] COPY setup.sh /setup.sh
 #12 DONE 0.0s
@@ -76,125 +74,125 @@ $ docker build  (113s, exit 0)
 #14 DONE 0.0s
 
 #15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/scan.pdf OUT=/tmp/w/out.md CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#15 25.95 2026-12-28 11:43:57,819	INFO	docling.document_converter: Going to convert document batch...
-#15 25.95 2026-12-28 11:43:57,820	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 82925c1af0643cf63426e23e6108db67
-#15 25.95 2026-12-28 11:43:58,125	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-#15 25.95 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-#15 25.95 2026-12-28 11:43:58,258	WARNING	huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-#15 25.95 2026-12-28 11:44:00,012	INFO	docling.models.utils.hf_model_download: Downloaded model docling-project/docling-layout-heron to /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8 in 1.89 sec.
-#15 25.95 
+#15 28.38 2026-12-28 13:52:52,418	INFO	docling.document_converter: Going to convert document batch...
+#15 28.38 2026-12-28 13:52:52,419	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 47d9e87d3e64ddca78af54a37104deca
+#15 28.38 2026-12-28 13:52:52,782	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+#15 28.38 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+#15 28.38 2026-12-28 13:52:52,892	WARNING	huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+#15 28.38 2026-12-28 13:52:54,498	INFO	docling.models.utils.hf_model_download: Downloaded model docling-project/docling-layout-heron to /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8 in 1.72 sec.
+#15 28.38 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  95%|█████████▌| 733/770 [00:00<00:00, 7301.96it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7330.80it/s]
-#15 25.95 2026-12-28 11:44:00,388	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-#15 25.95 2026-12-28 11:44:02,964	INFO	docling.models.utils.hf_model_download: Downloaded model docling-project/docling-models to /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23 in 2.58 sec.
-#15 25.95 2026-12-28 11:44:03,240	INFO	docling.pipeline.base_pipeline: Processing document scan.pdf
-#15 25.95 2026-12-28 11:44:16,306	INFO	docling.document_converter: Finished converting document scan.pdf in 18.50 sec.
-#15 DONE 26.4s
+Loading weights:  73%|███████▎  | 559/770 [00:00<00:00, 5588.45it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5568.73it/s]
+#15 28.38 2026-12-28 13:52:54,955	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+#15 28.38 2026-12-28 13:52:57,436	INFO	docling.models.utils.hf_model_download: Downloaded model docling-project/docling-models to /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23 in 2.48 sec.
+#15 28.38 2026-12-28 13:52:57,741	INFO	docling.pipeline.base_pipeline: Processing document scan.pdf
+#15 28.38 2026-12-28 13:53:13,624	INFO	docling.document_converter: Finished converting document scan.pdf in 21.21 sec.
+#15 DONE 28.6s
 
 #16 exporting to image
 #16 exporting layers
 #16 exporting layers 9.1s done
-#16 writing image sha256:06d53458d472e95cbf8b6905fa09311a10780c12896d0614f656ee4ad0f8c61a done
+#16 writing image sha256:6c58b5f4de509aa0772827f0f23c36a0669b5d2459db61f93f35ad692e0c4741 done
 #16 naming to docker.io/library/aw-pdf-to-markdown-docling done
 #16 DONE 9.1s
 
 $ docker run --network none  (exit 0)
 
 --- footnotes
-2026-12-28 11:44:33,927	INFO	docling.document_converter: Going to convert document batch...
-2026-12-28 11:44:33,927	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 8f3fcaa8d7478cac062b087c73fd63fd
-2026-12-28 11:44:34,234	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-2026-12-28 11:44:34,244	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-12-28 13:53:30,009	INFO	docling.document_converter: Going to convert document batch...
+2026-12-28 13:53:30,010	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash b24ef04f203759a29d52782e701b0577
+2026-12-28 13:53:30,372	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-12-28 13:53:30,382	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  94%|█████████▍| 724/770 [00:00<00:00, 7237.73it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7277.38it/s]
-2026-12-28 11:44:34,613	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-2026-12-28 11:44:34,614	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
-2026-12-28 11:44:34,930	INFO	docling.pipeline.base_pipeline: Processing document footnotes.pdf
-2026-12-28 11:44:40,170	INFO	docling.document_converter: Finished converting document footnotes.pdf in 6.25 sec.
+Loading weights:  71%|███████   | 545/770 [00:00<00:00, 5432.60it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5422.02it/s]
+2026-12-28 13:53:30,837	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-12-28 13:53:30,838	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-12-28 13:53:31,166	INFO	docling.pipeline.base_pipeline: Processing document footnotes.pdf
+2026-12-28 13:53:35,587	INFO	docling.document_converter: Finished converting document footnotes.pdf in 5.59 sec.
 
 --- hindi
-2026-12-28 11:44:47,430	INFO	docling.document_converter: Going to convert document batch...
-2026-12-28 11:44:47,431	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 27e6c2731d76e22e26b31e3de420364b
-2026-12-28 11:44:47,735	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-2026-12-28 11:44:47,744	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-12-28 13:53:42,289	INFO	docling.document_converter: Going to convert document batch...
+2026-12-28 13:53:42,289	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 272c6f23a1be661bb7f830c6b9dae60d
+2026-12-28 13:53:42,655	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-12-28 13:53:42,665	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  95%|█████████▍| 731/770 [00:00<00:00, 7304.05it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7348.38it/s]
-2026-12-28 11:44:48,116	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-2026-12-28 11:44:48,117	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
-2026-12-28 11:44:48,438	INFO	docling.pipeline.base_pipeline: Processing document hindi.pdf
-2026-12-28 11:44:50,134	INFO	docling.document_converter: Finished converting document hindi.pdf in 2.71 sec.
+Loading weights:  73%|███████▎  | 561/770 [00:00<00:00, 5604.13it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5574.19it/s]
+2026-12-28 13:53:43,115	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-12-28 13:53:43,116	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-12-28 13:53:43,447	INFO	docling.pipeline.base_pipeline: Processing document hindi.pdf
+2026-12-28 13:53:44,799	INFO	docling.document_converter: Finished converting document hindi.pdf in 2.52 sec.
 
 --- invoice
-2026-12-28 11:44:57,344	INFO	docling.document_converter: Going to convert document batch...
-2026-12-28 11:44:57,345	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 8a090c10d38b8bdb5152ec976e11808a
-2026-12-28 11:44:57,649	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-2026-12-28 11:44:57,658	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-12-28 13:53:51,575	INFO	docling.document_converter: Going to convert document batch...
+2026-12-28 13:53:51,575	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 5c05221598a39119b5ea0f9117e64c03
+2026-12-28 13:53:51,936	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-12-28 13:53:51,946	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  92%|█████████▏| 705/770 [00:00<00:00, 7026.14it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7077.24it/s]
-2026-12-28 11:44:58,029	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-2026-12-28 11:44:58,031	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
-2026-12-28 11:44:58,364	INFO	docling.pipeline.base_pipeline: Processing document invoice.pdf
-2026-12-28 11:45:02,906	INFO	docling.document_converter: Finished converting document invoice.pdf in 5.57 sec.
+Loading weights:  69%|██████▉   | 533/770 [00:00<00:00, 5328.40it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5335.01it/s]
+2026-12-28 13:53:52,400	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-12-28 13:53:52,402	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-12-28 13:53:52,716	INFO	docling.pipeline.base_pipeline: Processing document invoice.pdf
+2026-12-28 13:53:56,839	INFO	docling.document_converter: Finished converting document invoice.pdf in 5.27 sec.
 
 --- merged
-2026-12-28 11:45:10,065	INFO	docling.document_converter: Going to convert document batch...
-2026-12-28 11:45:10,066	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash bb1380d8aa5fc2b43c10ab87b31b6bb8
-2026-12-28 11:45:10,375	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-2026-12-28 11:45:10,384	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-12-28 13:54:03,694	INFO	docling.document_converter: Going to convert document batch...
+2026-12-28 13:54:03,695	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 272c6f23a1be661bb7f830c6b9dae60d
+2026-12-28 13:54:04,058	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-12-28 13:54:04,069	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  95%|█████████▌| 735/770 [00:00<00:00, 7334.20it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7357.10it/s]
-2026-12-28 11:45:10,754	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-2026-12-28 11:45:10,756	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
-2026-12-28 11:45:11,052	INFO	docling.pipeline.base_pipeline: Processing document merged.pdf
-2026-12-28 11:45:18,139	INFO	docling.document_converter: Finished converting document merged.pdf in 8.08 sec.
+Loading weights:  71%|███████   | 547/770 [00:00<00:00, 5436.63it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5434.97it/s]
+2026-12-28 13:54:04,526	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-12-28 13:54:04,527	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-12-28 13:54:04,867	INFO	docling.pipeline.base_pipeline: Processing document merged.pdf
+2026-12-28 13:54:12,590	INFO	docling.document_converter: Finished converting document merged.pdf in 8.90 sec.
 
 --- paper
-2026-12-28 11:45:25,331	INFO	docling.document_converter: Going to convert document batch...
-2026-12-28 11:45:25,331	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 95ff4a164ccc30c62f1da9cf6accbbc0
-2026-12-28 11:45:25,633	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-2026-12-28 11:45:25,643	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-12-28 13:54:19,604	INFO	docling.document_converter: Going to convert document batch...
+2026-12-28 13:54:19,604	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 7e53cc3f1ebb9d237a9349634db78d79
+2026-12-28 13:54:19,962	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-12-28 13:54:19,973	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  95%|█████████▌| 732/770 [00:00<00:00, 7301.07it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7330.44it/s]
-2026-12-28 11:45:26,014	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-2026-12-28 11:45:26,015	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
-2026-12-28 11:45:26,318	INFO	docling.pipeline.base_pipeline: Processing document paper.pdf
-2026-12-28 11:45:27,976	INFO	docling.document_converter: Finished converting document paper.pdf in 2.65 sec.
+Loading weights:  69%|██████▊   | 528/770 [00:00<00:00, 5276.57it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5242.55it/s]
+2026-12-28 13:54:20,431	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-12-28 13:54:20,432	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-12-28 13:54:20,768	INFO	docling.pipeline.base_pipeline: Processing document paper.pdf
+2026-12-28 13:54:22,191	INFO	docling.document_converter: Finished converting document paper.pdf in 2.60 sec.
 
 --- scan
-2026-12-28 11:45:35,090	INFO	docling.document_converter: Going to convert document batch...
-2026-12-28 11:45:35,091	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 2dd39a0f7d80d0bb55616c1070d4c3fe
-2026-12-28 11:45:35,400	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-2026-12-28 11:45:35,409	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-12-28 13:54:29,025	INFO	docling.document_converter: Going to convert document batch...
+2026-12-28 13:54:29,026	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 909c8dcec0bc016f8eda7cf01c121fa2
+2026-12-28 13:54:29,392	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-12-28 13:54:29,402	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  94%|█████████▍| 724/770 [00:00<00:00, 7236.78it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7263.34it/s]
-2026-12-28 11:45:35,808	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-2026-12-28 11:45:35,810	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
-2026-12-28 11:45:36,130	INFO	docling.pipeline.base_pipeline: Processing document scan.pdf
-2026-12-28 11:45:43,494	INFO	docling.document_converter: Finished converting document scan.pdf in 8.41 sec.
+Loading weights:  70%|██████▉   | 537/770 [00:00<00:00, 5366.60it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5352.56it/s]
+2026-12-28 13:54:29,866	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-12-28 13:54:29,868	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-12-28 13:54:30,176	INFO	docling.pipeline.base_pipeline: Processing document scan.pdf
+2026-12-28 13:54:42,576	INFO	docling.document_converter: Finished converting document scan.pdf in 13.56 sec.
 
 --- survey
-2026-12-28 11:45:51,052	INFO	docling.document_converter: Going to convert document batch...
-2026-12-28 11:45:51,053	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 805e15520f08854c417733b84a80f432
-2026-12-28 11:45:51,360	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
-2026-12-28 11:45:51,370	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-12-28 13:54:49,564	INFO	docling.document_converter: Going to convert document batch...
+2026-12-28 13:54:49,565	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 272c6f23a1be661bb7f830c6b9dae60d
+2026-12-28 13:54:49,935	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-12-28 13:54:49,945	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /root/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
 
 Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
-Loading weights:  96%|█████████▌| 736/770 [00:00<00:00, 7353.03it/s]
-Loading weights: 100%|██████████| 770/770 [00:00<00:00, 7370.33it/s]
-2026-12-28 11:45:51,746	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
-2026-12-28 11:45:51,747	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
-2026-12-28 11:45:52,048	INFO	docling.pipeline.base_pipeline: Processing document survey.pdf
-2026-12-28 11:45:56,003	INFO	docling.document_converter: Finished converting document survey.pdf in 4.96 sec.
+Loading weights:  74%|███████▍  | 568/770 [00:00<00:00, 5641.71it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5663.78it/s]
+2026-12-28 13:54:50,398	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-12-28 13:54:50,400	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /root/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-12-28 13:54:50,705	INFO	docling.pipeline.base_pipeline: Processing document survey.pdf
+2026-12-28 13:54:54,258	INFO	docling.document_converter: Finished converting document survey.pdf in 4.70 sec.

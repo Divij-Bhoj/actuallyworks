@@ -12,18 +12,18 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Sentence order | Table rows kept together | Rows with every cell right | Headings marked | Rows beside merged cells | Footnotes and page breaks | Scanned sentences | Hindi sentences | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| [Docling](https://github.com/docling-project/docling) | [2.159.2](outputs/docling/_log.txt) | 73k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 7/8 | 8/8 | 6/6 | 12.8 |
-| [LiteParse](https://github.com/run-llama/liteparse) | [2.26.0](outputs/liteparse/_log.txt) | 14k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | 3/8 | 6/6 | 0.24 |
-| [Marker](https://github.com/datalab-to/marker) | [2.2.1](outputs/marker/_log.txt) | 41k | 66/66 | 13/13 | 13/13 | 6/7 | 8/8 | 6/8 | 8/8 | 6/6 | 15.9 |
-| [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) | [2.3](outputs/pymupdf4llm/_log.txt) | 2.3k | 49/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | – | 3/6 | 0.78 |
-| [MinerU](https://github.com/opendatalab/MinerU) | [4.5.6](outputs/mineru/_log.txt) | 88k | 66/66 | 13/13 | 13/13 | 4/7 | 8/8 | 6/8 | 8/8 | 6/6 | 14.8 |
-| [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) | [2.7.0](outputs/opendataloader-pdf/_log.txt) | 31k | 66/66 | 13/13 | 7/13 | 6/7 | 8/8 | 6/8 | – | 3/6 | 0.69 |
-| [MarkItDown](https://github.com/microsoft/markitdown) | [0.1.10](outputs/markitdown/_log.txt) | 205k | 66/66 | 13/13 | 0/13 | 0/7 | 8/8 | 6/8 | – | 3/6 | 0.38 |
+| [Docling](https://github.com/docling-project/docling) | [2.159.2](outputs/docling/_log.txt) | 73k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 7/8 | 8/8 | 6/6 | 13.0 |
+| [LiteParse](https://github.com/run-llama/liteparse) | [2.26.0](outputs/liteparse/_log.txt) | 14k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | 3/8 | 6/6 | 0.18 |
+| [Marker](https://github.com/datalab-to/marker) | [2.2.1](outputs/marker/_log.txt) | 41k | 66/66 | 13/13 | 13/13 | 6/7 | 8/8 | 6/8 | 8/8 | 6/6 | 6.2 |
+| [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) | [2.3](outputs/pymupdf4llm/_log.txt) | 2.3k | 49/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | – | 3/6 | 1.2 |
+| [MinerU](https://github.com/opendatalab/MinerU) | [4.5.6](outputs/mineru/_log.txt) | 88k | 66/66 | 13/13 | 13/13 | 4/7 | 8/8 | 6/8 | 8/8 | 6/6 | 14.1 |
+| [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) | [2.7.0](outputs/opendataloader-pdf/_log.txt) | 31k | 66/66 | 13/13 | 7/13 | 6/7 | 8/8 | 6/8 | – | 3/6 | 0.68 |
+| [MarkItDown](https://github.com/microsoft/markitdown) | [0.1.10](outputs/markitdown/_log.txt) | 205k | 66/66 | 13/13 | 0/13 | 0/7 | 8/8 | 6/8 | – | 3/6 | 0.35 |
 | [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) | [5.16.1](outputs/pypdfium2/_log.txt) | 891 | 66/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.05 |
-| pdftotext | [25.03](outputs/pdftotext/_log.txt) | – | 60/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.01 |
-| [pypdf](https://github.com/py-pdf/pypdf) | [7.4.2](outputs/pypdf/_log.txt) | 10k | 66/66 | 13/13 | – | – | – | 6/8 | – | 3/6 | 0.13 |
-| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | [20260107](outputs/pdfminer.six/_log.txt) | 7.1k | 66/66 | 4/13 | – | – | – | 6/8 | – | 3/6 | 0.11 |
-| [pdfplumber](https://github.com/jsvine/pdfplumber) | [0.11.11](outputs/pdfplumber/_log.txt) | 11k | 25/66 | 13/13 | – | – | – | 6/8 | – | 2/6 | 0.10 |
+| pdftotext | [25.03](outputs/pdftotext/_log.txt) | – | 60/66 | 12/13 | – | – | – | 6/8 | – | 6/6 | 0.02 |
+| [pypdf](https://github.com/py-pdf/pypdf) | [7.4.2](outputs/pypdf/_log.txt) | 10k | 66/66 | 13/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
+| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | [20260107](outputs/pdfminer.six/_log.txt) | 7.1k | 66/66 | 7/13 | – | – | – | 6/8 | – | 3/6 | 0.15 |
+| [pdfplumber](https://github.com/jsvine/pdfplumber) | [0.11.11](outputs/pdfplumber/_log.txt) | 11k | 25/66 | 13/13 | – | – | – | 6/8 | – | 2/6 | 0.09 |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -60,8 +60,8 @@ The same file, `invoice`, from every tool. [What went in](inputs/invoice.html).
 ```text
 | Item           | Qty Unit price | Tax Line total |
 | -------------- | -------------- | -------------- |
-| Desk lamp      | 4 ₹1,250.00    | 18% ₹5,900.00  |
-| Office chair   | 2 ₹7,499.00    | 18% ₹17,697.64 |
+| Desk lamp      | 4 $40.00       | 10% $176.00    |
+| Office chair   | 12 $185.00     | 10% $2,442.00  |
 ```
 
 **pdfplumber**: Reads straight across a two-column page, so sentences from both columns are mixed. ([whole file](outputs/pdfplumber/paper.md))
@@ -104,6 +104,7 @@ Seven short PDFs from three producers (Chrome, LibreOffice, ReportLab) - a two-c
 
 ## Changes made after seeing results
 
+- 28 December 2026: the made-up invoice was in rupees and is now in dollars, with everyday prices. The table has the same shape as before. The files were made again and everyone was run again.
 - 28 December 2026: marker was first the pick for scanned pages, on speed alone. Speed now settles a draw only at ten times as fast, because the same tool can take 2.6 times longer on another of GitHub's machines.
 - 28 December 2026: the test reused one temporary folder between files, so OpenDataLoader was scored on another file's output. That was our fault. Every run now gets an empty folder, and everyone was run again.
 - 28 December 2026: an earlier three-document version of this test was run before this repo existed. Its order check was changed once after results were seen, because the first version missed shuffled columns, and everyone was re-run.

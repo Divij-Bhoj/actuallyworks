@@ -2,36 +2,36 @@
  "need": "pdf-to-markdown",
  "tool": "opendataloader-pdf",
  "version": "2.7.0",
- "inputs_hash": "5a8df43123e8c4b3",
+ "inputs_hash": "7e0192f4097d147f",
  "tool_hash": "e6e1c7464f9b4fb8",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 0.602,
+   "seconds": 0.596,
    "exit": 0
   },
   "hindi": {
-   "seconds": 0.612,
+   "seconds": 0.594,
    "exit": 0
   },
   "invoice": {
-   "seconds": 0.614,
+   "seconds": 0.605,
    "exit": 0
   },
   "merged": {
-   "seconds": 0.598,
+   "seconds": 0.613,
    "exit": 0
   },
   "paper": {
-   "seconds": 0.778,
+   "seconds": 0.772,
    "exit": 0
   },
   "scan": {
-   "seconds": 0.902,
+   "seconds": 0.913,
    "exit": 0
   },
   "survey": {
-   "seconds": 0.693,
+   "seconds": 0.663,
    "exit": 0
   }
  },

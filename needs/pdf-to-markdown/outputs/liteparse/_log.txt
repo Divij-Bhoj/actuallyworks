@@ -1,15 +1,18 @@
-$ docker build  (12s, exit 0)
+$ docker build  (13s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
-#1 transferring dockerfile: 740B 0.0s done
+#1 transferring dockerfile: 740B done
 #1 DONE 0.0s
 
-#2 [auth] library/python:pull token for registry-1.docker.io
-#2 DONE 0.0s
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#2 ...
 
-#3 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#3 DONE 0.6s
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#2 DONE 0.9s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -17,53 +20,56 @@ $ docker build  (12s, exit 0)
 
 #5 [internal] load build context
 #5 transferring context: 178.72kB done
-#5 DONE 0.0s
+#5 DONE 0.1s
 
 #6 [ 1/10] FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 #6 resolve docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done
+#6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
 #6 sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd 1.75kB / 1.75kB done
 #6 sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9 5.66kB / 5.66kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 28.31MB / 29.93MB 0.1s
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 4.19MB / 12.13MB 0.1s
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0B / 248B 0.1s
-#6 sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 10.37kB / 10.37kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.1s done
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.1s done
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.1s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.2s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 3.15MB / 12.13MB 0.3s
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.4s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.5s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.5s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.5s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.9s done
-#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.7s done
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
 #6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
-#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.5s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.4s done
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
-#6 DONE 1.9s
+#6 DONE 2.9s
 
 #7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.650 debconf: unable to initialize frontend: Dialog
-#7 2.650 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.650 debconf: falling back to frontend: Readline
-#7 2.650 debconf: unable to initialize frontend: Readline
-#7 2.650 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
-#7 2.650 debconf: falling back to frontend: Teletype
-#7 2.655 debconf: unable to initialize frontend: Teletype
-#7 2.655 debconf: (This frontend requires a controlling tty.)
-#7 2.655 debconf: falling back to frontend: Noninteractive
-#7 DONE 3.9s
+#7 2.322 debconf: unable to initialize frontend: Dialog
+#7 2.322 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.322 debconf: falling back to frontend: Readline
+#7 2.323 debconf: unable to initialize frontend: Readline
+#7 2.323 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
+#7 2.323 debconf: falling back to frontend: Teletype
+#7 2.327 debconf: unable to initialize frontend: Teletype
+#7 2.327 debconf: (This frontend requires a controlling tty.)
+#7 2.327 debconf: falling back to frontend: Noninteractive
+#7 DONE 4.3s
 
 #8 [ 3/10] WORKDIR /app
-#8 DONE 0.0s
+#8 DONE 0.2s
 
 #9 [ 4/10] COPY adapter/ /adapter/
 #9 DONE 0.0s
 
 #10 [ 5/10] RUN pip install -q 'liteparse==2.26.0'
-#10 DONE 1.9s
+#10 DONE 2.1s
 
 #11 [ 6/10] RUN pip freeze > /installed.txt
-#11 DONE 0.4s
+#11 DONE 0.7s
 
 #12 [ 7/10] COPY setup.sh /setup.sh
 #12 DONE 0.0s
@@ -75,75 +81,75 @@ $ docker build  (12s, exit 0)
 #14 DONE 0.0s
 
 #15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/scan.pdf OUT=/tmp/w/out.md CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#15 1.165 [liteparse] extract: 1.8ms (1 pages)
-#15 1.165 [liteparse] ocr: 1008.8ms
-#15 1.165 [liteparse] project: 0.4ms
-#15 1.165 [liteparse] markdown: 0.2ms
-#15 1.165 [liteparse] total: 1011.3ms
-#15 1.165 [liteparse] wrote output to /tmp/w/out.md
-#15 DONE 1.2s
+#15 1.001 [liteparse] extract: 1.2ms (1 pages)
+#15 1.001 [liteparse] ocr: 844.4ms
+#15 1.001 [liteparse] project: 0.3ms
+#15 1.001 [liteparse] markdown: 0.2ms
+#15 1.001 [liteparse] total: 846.2ms
+#15 1.001 [liteparse] wrote output to /tmp/w/out.md
+#15 DONE 1.1s
 
 #16 exporting to image
 #16 exporting layers
-#16 exporting layers 0.9s done
-#16 writing image sha256:c921090f5d5ab9286e339691a71002daf2c770b802493e3cda0a25581baef2b2 done
+#16 exporting layers 0.7s done
+#16 writing image sha256:40144f02c36569889e2d4e5444ec1ccc3ba22b0c80d6ad669a74fd5cf6ef7c04 done
 #16 naming to docker.io/library/aw-pdf-to-markdown-liteparse done
-#16 DONE 0.9s
+#16 DONE 0.7s
 
 $ docker run --network none  (exit 0)
 
 --- footnotes
-[liteparse] extract: 5.5ms (3 pages)
-[liteparse] ocr: 331.9ms
-[liteparse] project: 0.3ms
+[liteparse] extract: 3.7ms (3 pages)
+[liteparse] ocr: 261.6ms
+[liteparse] project: 0.2ms
 [liteparse] markdown: 0.2ms
-[liteparse] total: 338.0ms
+[liteparse] total: 265.8ms
 [liteparse] wrote output to /out/footnotes.md
 
 --- hindi
-[liteparse] extract: 3.9ms (1 pages)
-[liteparse] ocr: 1.1ms
+[liteparse] extract: 3.0ms (1 pages)
+[liteparse] ocr: 1.0ms
 [liteparse] project: 0.2ms
-[liteparse] markdown: 0.1ms
-[liteparse] total: 5.5ms
+[liteparse] markdown: 0.2ms
+[liteparse] total: 4.4ms
 [liteparse] wrote output to /out/hindi.md
 
 --- invoice
-[liteparse] extract: 4.7ms (1 pages)
-[liteparse] ocr: 136.3ms
+[liteparse] extract: 4.4ms (1 pages)
+[liteparse] ocr: 111.3ms
 [liteparse] project: 0.4ms
-[liteparse] markdown: 0.5ms
-[liteparse] total: 142.0ms
+[liteparse] markdown: 0.3ms
+[liteparse] total: 116.6ms
 [liteparse] wrote output to /out/invoice.md
 
 --- merged
-[liteparse] extract: 4.3ms (1 pages)
-[liteparse] ocr: 135.3ms
-[liteparse] project: 0.4ms
-[liteparse] markdown: 0.6ms
-[liteparse] total: 140.8ms
+[liteparse] extract: 3.4ms (1 pages)
+[liteparse] ocr: 106.6ms
+[liteparse] project: 0.3ms
+[liteparse] markdown: 0.5ms
+[liteparse] total: 110.9ms
 [liteparse] wrote output to /out/merged.md
 
 --- paper
-[liteparse] extract: 10.9ms (1 pages)
-[liteparse] ocr: 1.7ms
-[liteparse] project: 0.4ms
-[liteparse] markdown: 0.4ms
-[liteparse] total: 13.4ms
+[liteparse] extract: 7.8ms (1 pages)
+[liteparse] ocr: 1.5ms
+[liteparse] project: 0.3ms
+[liteparse] markdown: 0.3ms
+[liteparse] total: 10.0ms
 [liteparse] wrote output to /out/paper.md
 
 --- scan
-[liteparse] extract: 1.6ms (1 pages)
-[liteparse] ocr: 670.5ms
-[liteparse] project: 0.4ms
+[liteparse] extract: 1.3ms (1 pages)
+[liteparse] ocr: 476.5ms
+[liteparse] project: 0.3ms
 [liteparse] markdown: 0.2ms
-[liteparse] total: 672.7ms
+[liteparse] total: 478.4ms
 [liteparse] wrote output to /out/scan.md
 
 --- survey
-[liteparse] extract: 3.8ms (1 pages)
-[liteparse] ocr: 130.3ms
+[liteparse] extract: 2.5ms (1 pages)
+[liteparse] ocr: 104.6ms
 [liteparse] project: 0.4ms
-[liteparse] markdown: 0.3ms
-[liteparse] total: 134.9ms
+[liteparse] markdown: 0.2ms
+[liteparse] total: 107.7ms
 [liteparse] wrote output to /out/survey.md

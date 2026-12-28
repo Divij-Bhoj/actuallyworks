@@ -2,36 +2,36 @@
  "need": "pdf-to-markdown",
  "tool": "docling",
  "version": "2.159.2",
- "inputs_hash": "5a8df43123e8c4b3",
+ "inputs_hash": "7e0192f4097d147f",
  "tool_hash": "ab951273911c0aee",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 13.447,
+   "seconds": 12.316,
    "exit": 0
   },
   "hindi": {
-   "seconds": 9.952,
+   "seconds": 9.223,
    "exit": 0
   },
   "invoice": {
-   "seconds": 12.729,
+   "seconds": 12.056,
    "exit": 0
   },
   "merged": {
-   "seconds": 15.278,
+   "seconds": 15.896,
    "exit": 0
   },
   "paper": {
-   "seconds": 9.769,
+   "seconds": 9.459,
    "exit": 0
   },
   "scan": {
-   "seconds": 15.702,
+   "seconds": 20.478,
    "exit": 0
   },
   "survey": {
-   "seconds": 12.385,
+   "seconds": 11.649,
    "exit": 0
   }
  },

@@ -2,36 +2,36 @@
  "need": "pdf-to-markdown",
  "tool": "pdfminer.six",
  "version": "20260107",
- "inputs_hash": "5a8df43123e8c4b3",
+ "inputs_hash": "7e0192f4097d147f",
  "tool_hash": "0317b06f9550a248",
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 0.108,
+   "seconds": 0.143,
    "exit": 0
   },
   "hindi": {
-   "seconds": 0.103,
+   "seconds": 0.145,
    "exit": 0
   },
   "invoice": {
-   "seconds": 0.104,
+   "seconds": 0.146,
    "exit": 0
   },
   "merged": {
-   "seconds": 0.102,
+   "seconds": 0.148,
    "exit": 0
   },
   "paper": {
-   "seconds": 0.13,
+   "seconds": 0.201,
    "exit": 0
   },
   "scan": {
-   "seconds": 0.09,
+   "seconds": 0.125,
    "exit": 0
   },
   "survey": {
-   "seconds": 0.1,
+   "seconds": 0.141,
    "exit": 0
   }
  },
