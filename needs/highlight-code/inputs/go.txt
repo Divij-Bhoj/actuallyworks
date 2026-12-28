@@ -1,0 +1,15 @@
+package main
+
+import "fmt"
+
+// Query keeps its "quotes" and // slashes
+const Query = `select "name"
+from orders -- // not a comment`
+
+func ranger(rows []Row) (total float64) {
+	for _, row := range rows {
+		total += row.funcs * 1.25 /* tax */
+	}
+	defer fmt.Println("done: \"%d\"", '\'', 42)
+	return total
+}

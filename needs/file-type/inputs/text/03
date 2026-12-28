@@ -1,0 +1,12 @@
+{
+  "name": "lamp",
+  "price": 40,
+  "tags": [
+    "new",
+    "home"
+  ],
+  "stock": {
+    "north": 3,
+    "south": 0
+  }
+}

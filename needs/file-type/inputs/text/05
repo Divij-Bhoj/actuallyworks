@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order id="1"><item>lamp</item><price>40</price></order>
+  <order id="2"><item>chair</item><price>185</price></order>
+</orders>

@@ -1,0 +1,14 @@
+[
+{"from": [[5, "foot"], [10, "inch"]], "to": "centimeter"},
+{"from": [[8, "pound"], [6, "ounce"]], "to": "kilogram"},
+{"from": [[2, "hour"], [45, "minute"]], "to": "minute"},
+{"from": [[9, "stone"], [4, "pound"]], "to": "kilogram"},
+{"from": [[65, "mile/hour"]], "to": "kilometer/hour"},
+{"from": [[10, "meter/second"]], "to": "mile/hour"},
+{"from": [[120, "foot^2"]], "to": "meter^2"},
+{"from": [[3, "meter^3"]], "to": "liter"},
+{"from": [[1.5, "gram/centimeter^3"]], "to": "kilogram/meter^3"},
+{"from": [[2.5, "kilowatt*hour"]], "to": "megajoule"},
+{"from": [[100, "megabit/second"]], "to": "megabyte/second"},
+{"from": [[8, "minute/mile"]], "to": "minute/kilometer"}
+]

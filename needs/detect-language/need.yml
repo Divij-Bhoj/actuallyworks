@@ -1,0 +1,100 @@
+title: Tell which language a text is in
+short: tell which language a text is in
+sentence: Name the language of a text, from two full sentences down to three words.
+area: language
+order: 11
+search: [language, detect, identify, translate, locale, i18n, text]
+inputs_about: "136 texts in 36 languages, in four lists. Every language has two everyday sentences, one very short question, and the first sentence again in capitals with a link, a name and an emoji around it. Fourteen languages that are easy to take for one another, such as Danish and Norwegian, have two more sentences each."
+limits:
+  - We wrote the sentences ourselves, about everyday things, and native speakers haven't checked all 36 languages. If one reads wrong to you, please open an issue.
+  - "Only languages that every tool lists are used, so tools get no credit here for covering more. franc and py3langid cover far more than 36."
+  - No text mixes two languages.
+  - Seconds include starting the program and loading its data.
+show: short
+cases: ["*.json"]
+output: json
+measures:
+  - {id: sentences, label: Two sentences, about: "Right language for two full sentences, in 36 languages"}
+  - {id: short, label: Short questions, about: "Right language for a question of about three words, in 36 languages"}
+  - {id: messy, label: Messy posts, about: "Right language for a sentence in capitals with a link, a name and an emoji around it"}
+  - {id: close, label: Close relatives, about: "Right language among lookalikes such as Danish and Norwegian, Czech and Slovak, or Russian and Bulgarian"}
+jobs:
+  - {id: all, label: any kind of text, weakest: [sentences, short, messy, close]}
+  - {id: short, label: very short texts, most: short}
+tools:
+  - id: lingua
+    name: Lingua
+    repo: pemistahl/lingua-py
+    from: pypi:lingua-language-detector
+    version: 2.2.0
+    py: |
+      import json; from lingua import LanguageDetectorBuilder
+      d = LanguageDetectorBuilder.from_all_languages().build()
+      a = [d.detect_language_of(t) for t in json.load(open(IN, encoding="utf-8"))]
+      json.dump([x and x.iso_code_639_1.name for x in a], open(OUT, "w"))
+  - id: langdetect
+    repo: Mimino666/langdetect
+    from: pypi:langdetect
+    version: 1.0.9
+    note: Its answers can change from run to run, so the seed is fixed the way its README says.
+    py: |
+      import json; from langdetect import DetectorFactory, detect
+      DetectorFactory.seed = 0
+      def one(t):
+          try: return detect(t)
+          except Exception: return None
+      json.dump([one(t) for t in json.load(open(IN, encoding="utf-8"))], open(OUT, "w"))
+  - id: franc
+    repo: wooorm/franc
+    from: npm:franc
+    version: 6.2.0
+    note: It answers "undetermined" for texts under ten characters unless told otherwise. Its README warns that short texts are unreliable.
+    js: |
+      import fs from "node:fs"; import { franc } from "franc";
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map((t) => franc(t))));
+  - id: py3langid
+    repo: adbar/py3langid
+    from: pypi:py3langid
+    version: 0.4.0
+    py: |
+      import json, py3langid as langid
+      json.dump([langid.classify(t)[0] for t in json.load(open(IN, encoding="utf-8"))], open(OUT, "w"))
+  - id: fast-langdetect
+    repo: LlmKira/fast-langdetect
+    from: pypi:fast-langdetect
+    version: 1.2.0
+    env: {FTLANG_CACHE: /models}
+    setup: mkdir -p /models
+    warm: short.json
+    note: Uses Facebook's fastText language model, the full one, fetched before the network is cut.
+    py: |
+      import json; from fast_langdetect import detect
+      json.dump([detect(t, model="auto", k=1)[0]["lang"] for t in json.load(open(IN, encoding="utf-8"))], open(OUT, "w"))
+  - id: pycld2
+    name: CLD2 (pycld2)
+    repo: aboSamoor/pycld2
+    from: pypi:pycld2
+    version: "0.42"
+    note: The detector from Google's Chrome browser, through its Python wrapper.
+    py: |
+      import json, pycld2
+      json.dump([pycld2.detect(t, isPlainText=True)[2][0][1] for t in json.load(open(IN, encoding="utf-8"))], open(OUT, "w"))
+  - id: eld
+    name: ELD
+    repo: nitotm/efficient-language-detector-js
+    from: npm:eld
+    version: 2.1.1
+    note: Uses its large database, the first one its README imports.
+    js: |
+      import fs from "node:fs"; import { eld } from "eld/large";
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map((t) => eld.detect(t).language)));
+  - id: tinyld
+    name: TinyLD
+    repo: komodojp/tinyld
+    from: npm:tinyld
+    version: 1.3.4
+    js: |
+      import fs from "node:fs"; import { detect } from "tinyld";
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map((t) => detect(t))));
+not_tested:
+  - {name: Google CLD3, repo: google/cld3, why: "Its own Python package has had no build for current Python versions since 2020."}

@@ -1,0 +1,426 @@
+{
+ "media": {
+  "01": {
+   "what": "png",
+   "ok": [
+    "image/png"
+   ]
+  },
+  "02": {
+   "what": "jpg",
+   "ok": [
+    "image/jpeg"
+   ]
+  },
+  "03": {
+   "what": "gif",
+   "ok": [
+    "image/gif"
+   ]
+  },
+  "04": {
+   "what": "webp",
+   "ok": [
+    "image/webp"
+   ]
+  },
+  "05": {
+   "what": "bmp",
+   "ok": [
+    "image/bmp",
+    "image/x-ms-bmp",
+    "image/x-bmp"
+   ]
+  },
+  "06": {
+   "what": "tiff",
+   "ok": [
+    "image/tiff"
+   ]
+  },
+  "07": {
+   "what": "ico",
+   "ok": [
+    "image/x-icon",
+    "image/vnd.microsoft.icon",
+    "image/ico"
+   ]
+  },
+  "08": {
+   "what": "avif",
+   "ok": [
+    "image/avif"
+   ]
+  },
+  "09": {
+   "what": "mp3",
+   "ok": [
+    "audio/mpeg",
+    "audio/mp3"
+   ]
+  },
+  "10": {
+   "what": "wav",
+   "ok": [
+    "audio/wav",
+    "audio/x-wav",
+    "audio/vnd.wave",
+    "audio/wave"
+   ]
+  },
+  "11": {
+   "what": "flac",
+   "ok": [
+    "audio/flac",
+    "audio/x-flac"
+   ]
+  },
+  "12": {
+   "what": "ogg",
+   "ok": [
+    "audio/ogg",
+    "application/ogg",
+    "audio/vorbis"
+   ]
+  },
+  "13": {
+   "what": "m4a",
+   "ok": [
+    "audio/mp4",
+    "audio/x-m4a",
+    "audio/m4a",
+    "video/mp4"
+   ]
+  },
+  "14": {
+   "what": "mp4",
+   "ok": [
+    "video/mp4"
+   ]
+  },
+  "15": {
+   "what": "webm",
+   "ok": [
+    "video/webm"
+   ]
+  },
+  "16": {
+   "what": "mkv",
+   "ok": [
+    "video/x-matroska",
+    "video/matroska",
+    "application/x-matroska"
+   ]
+  },
+  "17": {
+   "what": "avi",
+   "ok": [
+    "video/x-msvideo",
+    "video/avi",
+    "video/vnd.avi",
+    "video/msvideo"
+   ]
+  }
+ },
+ "documents": {
+  "01": {
+   "what": "pdf",
+   "ok": [
+    "application/pdf"
+   ]
+  },
+  "02": {
+   "what": "docx",
+   "ok": [
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+   ]
+  },
+  "03": {
+   "what": "xlsx",
+   "ok": [
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+   ]
+  },
+  "04": {
+   "what": "pptx",
+   "ok": [
+    "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+   ]
+  },
+  "05": {
+   "what": "odt",
+   "ok": [
+    "application/vnd.oasis.opendocument.text"
+   ]
+  },
+  "06": {
+   "what": "epub",
+   "ok": [
+    "application/epub+zip"
+   ]
+  },
+  "07": {
+   "what": "rtf",
+   "ok": [
+    "text/rtf",
+    "application/rtf"
+   ]
+  },
+  "08": {
+   "what": "zip",
+   "ok": [
+    "application/zip",
+    "application/x-zip-compressed",
+    "application/x-zip"
+   ]
+  },
+  "09": {
+   "what": "gz",
+   "ok": [
+    "application/gzip",
+    "application/x-gzip"
+   ]
+  },
+  "10": {
+   "what": "bz2",
+   "ok": [
+    "application/x-bzip2",
+    "application/bzip2",
+    "application/x-bzip"
+   ]
+  },
+  "11": {
+   "what": "xz",
+   "ok": [
+    "application/x-xz",
+    "application/xz"
+   ]
+  },
+  "12": {
+   "what": "tar",
+   "ok": [
+    "application/x-tar",
+    "application/tar",
+    "application/x-gtar"
+   ]
+  },
+  "13": {
+   "what": "sqlite",
+   "ok": [
+    "application/vnd.sqlite3",
+    "application/x-sqlite3",
+    "application/sqlite3",
+    "application/x-sqlite"
+   ]
+  },
+  "14": {
+   "what": "elf",
+   "ok": [
+    "application/x-executable",
+    "application/x-elf",
+    "application/x-executable-elf",
+    "application/x-sharedlib",
+    "application/x-pie-executable"
+   ]
+  },
+  "15": {
+   "what": "wasm",
+   "ok": [
+    "application/wasm"
+   ]
+  }
+ },
+ "text": {
+  "01": {
+   "what": "txt",
+   "ok": [
+    "text/plain"
+   ]
+  },
+  "02": {
+   "what": "html",
+   "ok": [
+    "text/html"
+   ]
+  },
+  "03": {
+   "what": "json",
+   "ok": [
+    "application/json"
+   ]
+  },
+  "04": {
+   "what": "csv",
+   "ok": [
+    "text/csv",
+    "application/csv"
+   ]
+  },
+  "05": {
+   "what": "xml",
+   "ok": [
+    "text/xml",
+    "application/xml"
+   ]
+  },
+  "06": {
+   "what": "svg",
+   "ok": [
+    "image/svg+xml",
+    "image/svg"
+   ]
+  },
+  "07": {
+   "what": "py",
+   "ok": [
+    "text/x-python",
+    "text/x-script.python",
+    "application/x-python",
+    "text/x-python3",
+    "application/x-python-code"
+   ]
+  },
+  "08": {
+   "what": "js",
+   "ok": [
+    "text/javascript",
+    "application/javascript",
+    "application/x-javascript"
+   ]
+  },
+  "09": {
+   "what": "sh",
+   "ok": [
+    "text/x-shellscript",
+    "application/x-sh",
+    "text/x-sh",
+    "application/x-shellscript",
+    "text/x-script.sh"
+   ]
+  },
+  "10": {
+   "what": "css",
+   "ok": [
+    "text/css"
+   ]
+  },
+  "11": {
+   "what": "md",
+   "ok": [
+    "text/markdown",
+    "text/x-markdown"
+   ]
+  },
+  "12": {
+   "what": "c",
+   "ok": [
+    "text/x-c",
+    "text/x-csrc",
+    "text/x-c++"
+   ]
+  },
+  "13": {
+   "what": "eml",
+   "ok": [
+    "message/rfc822"
+   ]
+  },
+  "14": {
+   "what": "yaml",
+   "ok": [
+    "application/yaml",
+    "application/x-yaml",
+    "text/yaml",
+    "text/x-yaml"
+   ]
+  }
+ },
+ "tricky": {
+  "01": {
+   "what": "gif-words",
+   "ok": [
+    "text/plain",
+    null
+   ]
+  },
+  "02": {
+   "what": "pk-words",
+   "ok": [
+    "text/plain",
+    null
+   ]
+  },
+  "03": {
+   "what": "bm-words",
+   "ok": [
+    "text/plain",
+    null
+   ]
+  },
+  "04": {
+   "what": "html-in-text",
+   "ok": [
+    "text/plain",
+    null
+   ]
+  },
+  "05": {
+   "what": "utf16",
+   "ok": [
+    "text/plain",
+    null
+   ]
+  },
+  "06": {
+   "what": "late-pdf",
+   "ok": [
+    "application/pdf"
+   ]
+  },
+  "07": {
+   "what": "flipped-docx",
+   "ok": [
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+   ]
+  },
+  "08": {
+   "what": "zip-of-docx",
+   "ok": [
+    "application/zip",
+    "application/x-zip-compressed",
+    "application/x-zip"
+   ]
+  },
+  "09": {
+   "what": "old-tar",
+   "ok": [
+    "application/x-tar",
+    "application/tar",
+    "application/x-gtar"
+   ]
+  },
+  "10": {
+   "what": "bare-mp3",
+   "ok": [
+    "audio/mpeg",
+    "audio/mp3"
+   ]
+  },
+  "11": {
+   "what": "cut-png",
+   "ok": [
+    "image/png"
+   ]
+  },
+  "12": {
+   "what": "empty",
+   "ok": [
+    "inode/x-empty",
+    "application/x-empty",
+    "text/plain",
+    null,
+    ""
+   ]
+  }
+ }
+}

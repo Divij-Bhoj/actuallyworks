@@ -1,0 +1,10 @@
+const cart = [];
+
+export function add(item, count = 1) {
+  const found = cart.find((x) => x.id === item.id);
+  if (found) found.count += count;
+  else cart.push({ ...item, count });
+  return cart.reduce((sum, x) => sum + x.price * x.count, 0);
+}
+
+document.querySelector("#buy").addEventListener("click", () => add({ id: 7, price: 40 }));

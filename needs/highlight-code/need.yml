@@ -1,0 +1,78 @@
+title: Colour source code
+short: colour source code for a web page
+sentence: Turn source code into HTML with the comments, strings, keywords and numbers marked, without being fooled by a quote inside a comment.
+area: design
+order: 17
+search: [syntax, highlight, highlighter, code, color, colour, blog, docs, html]
+inputs_about: "Ten short programs, in Python, JavaScript, TypeScript, Rust, Go, Java, SQL, Bash, CSS and HTML. They are full of awkward spots: quotes inside comments, comment signs inside links, code inside strings, and names that contain a keyword."
+limits:
+  - Ten languages out of the hundreds these tools know, and one short program in each.
+  - It checks the labels a tool gives, not how a theme looks. A tool can label a name in more detail than we ask, and that isn't scored.
+  - Only clear cases are marked. Built-in types and functions are left out, because tools fairly disagree on them.
+  - Seconds include starting the program, for one short file.
+show: javascript
+cases: ["*.txt"]
+output: html
+measures:
+  - {id: comments, label: Comments, about: "Every character of the comment is marked as a comment, and nothing less"}
+  - {id: strings, label: Text in quotes, about: "Strings, raw strings, text blocks and regular expressions marked from end to end"}
+  - {id: words, label: Keywords and numbers, about: "Words such as return and numbers such as 0xFF marked as what they are"}
+  - {id: plain, label: Names left alone, about: "Names such as class_name, and names inside a string's placeholders, aren't marked as keywords or text"}
+jobs:
+  - {id: all, label: marking code correctly, weakest: [comments, strings, words, plain]}
+tools:
+  - id: highlight.js
+    repo: highlightjs/highlight.js
+    from: npm:highlight.js
+    version: 11.13.0
+    js: |
+      import fs from "node:fs"; import hljs from "highlight.js";
+      const code = fs.readFileSync(IN, "utf8"), language = process.env.CASE === "html" ? "xml" : process.env.CASE;
+      fs.writeFileSync(OUT, `<pre><code class="hljs">${hljs.highlight(code, { language }).value}</code></pre>`);
+  - id: prism
+    name: Prism
+    repo: PrismJS/prism
+    from: npm:prismjs
+    version: 1.30.0
+    js: |
+      import fs from "node:fs"; import Prism from "prismjs"; import load from "prismjs/components/index.js";
+      const code = fs.readFileSync(IN, "utf8"), language = process.env.CASE; load([language]);
+      fs.writeFileSync(OUT, `<pre><code>${Prism.highlight(code, Prism.languages[language], language)}</code></pre>`);
+  - id: shiki
+    name: Shiki
+    repo: shikijs/shiki
+    from: npm:shiki
+    version: 4.8.2
+    note: Shiki writes colours, not labels. Its own explanation of each piece is used, which is what its colours are chosen from.
+    js: |
+      import fs from "node:fs"; import { codeToTokens } from "shiki";
+      const esc = (s) => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+      const { tokens } = await codeToTokens(fs.readFileSync(IN, "utf8"), { lang: process.env.CASE, theme: "github-light", includeExplanation: true });
+      const span = (x) => `<span class="${x.scopes.map((s) => s.scopeName.split(" ").map((n) => "tm:" + n).join(" ")).reverse().join(" ")}">${esc(x.content)}</span>`;
+      fs.writeFileSync(OUT, "<pre>" + tokens.map((line) => line.flatMap((t) => t.explanation.map(span)).join("")).join("\n") + "</pre>");
+  - id: pygments
+    name: Pygments
+    repo: pygments/pygments
+    from: pypi:Pygments
+    version: 2.21.1
+    run: pygmentize -l "$CASE" -f html -O encoding=utf-8 -o "$OUT" "$IN"
+  - id: chroma
+    name: Chroma
+    repo: alecthomas/chroma
+    from: github:chroma-{version}-linux-amd64.tar.gz
+    version: 3.1.1
+    install_hint: go install github.com/alecthomas/chroma/v3/cmd/chroma@latest
+    run: chroma --lexer="$CASE" --html --html-only "$IN" > "$OUT"
+  - id: starry-night
+    name: starry-night
+    repo: wooorm/starry-night
+    from: npm:@wooorm/starry-night
+    version: 3.12.0
+    with: ["hast-util-to-html@9.0.7"]
+    note: An open version of the highlighter GitHub uses. It gives numbers and other constants the same label, so its constants count as numbers here.
+    js: |
+      import fs from "node:fs"; import { common, createStarryNight } from "@wooorm/starry-night"; import { toHtml } from "hast-util-to-html";
+      const night = await createStarryNight(common);
+      fs.writeFileSync(OUT, `<pre>${toHtml(night.highlight(fs.readFileSync(IN, "utf8"), night.flagToScope(process.env.CASE)))}</pre>`);
+not_tested:
+  - {name: sugar-high, repo: huozhi/sugar-high, why: "Made for JavaScript, with a few other languages. The test uses ten."}

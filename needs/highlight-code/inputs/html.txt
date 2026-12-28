@@ -1,0 +1,12 @@
+<!doctype html>
+<!-- The "shop" page <b>isn't</b> ready -->
+<p title="a > b, it's <!-- fine -->">class of 2027, "return" by for free</p>
+<style>
+  /* inside style */
+  .card { width: 40px }
+</style>
+<script>
+  // inside script
+  const tag = "<b>bold</b>";
+  if (tag) show(tag, 3);
+</script>

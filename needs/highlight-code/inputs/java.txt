@@ -1,0 +1,14 @@
+package shop;
+
+/** Holds "one" order. */
+public final class Order extends Base {
+    private static final String finalPrice = "40 // dollars";
+    private String note = """
+        Dear "Ana",
+        /* thank you */
+        """;
+
+    public long newest(char mark) { // newest first
+        return mark == '"' ? 1_000L : 0x1F;
+    }
+}

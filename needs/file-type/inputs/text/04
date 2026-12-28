@@ -1,0 +1,5 @@
+customer,item,amount,date
+Ana,lamp,40.00,2026-03-01
+Ben,chair,185.00,2026-03-02
+Cho,desk,320.50,2026-03-02
+Dev,cable,12.00,2026-03-05

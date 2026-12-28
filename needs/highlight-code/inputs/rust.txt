@@ -1,0 +1,12 @@
+/* Comments /* can sit inside */ one another */
+use std::fmt;
+
+pub struct Name<'a> { r#type: u8, text: &'a str }
+
+impl<'a> Name<'a> {
+    pub fn matcher(&self) -> usize {
+        let raw = r#"She said "// hi""#;
+        let one = '"'; // a quote on its own
+        match self.r#type { 0 => 1_024, _ => raw.len() + 0x1f }
+    }
+}

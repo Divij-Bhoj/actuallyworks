@@ -1,0 +1,12 @@
+# Harbour
+
+A small tool that **packs** log files.
+
+## Install
+
+```sh
+pip install harbour
+```
+
+- [Docs](https://example.com/docs)
+- [Changes](CHANGES.md)

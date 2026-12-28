@@ -1,0 +1,14 @@
+[
+{"from": [[1, "imperial_gallon"]], "to": "liter"},
+{"from": [[1, "imperial_pint"]], "to": "milliliter"},
+{"from": [[10, "fluid_ounce"]], "to": "milliliter"},
+{"from": [[1, "troy_ounce"]], "to": "gram"},
+{"from": [[1, "short_ton"]], "to": "kilogram"},
+{"from": [[2000, "pound"]], "to": "metric_ton"},
+{"from": [[10, "nautical_mile"]], "to": "kilometer"},
+{"from": [[20, "knot"]], "to": "kilometer/hour"},
+{"from": [[1, "gigabyte"]], "to": "mebibyte"},
+{"from": [[16, "gibibyte"]], "to": "gigabyte"},
+{"from": [[1, "mebibyte"]], "to": "byte"},
+{"from": [[4, "light_year"]], "to": "kilometer"}
+]

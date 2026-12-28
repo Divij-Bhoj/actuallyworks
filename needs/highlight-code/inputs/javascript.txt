@@ -1,0 +1,13 @@
+// Prices are in cents: "4000" is $40
+import fs from "node:fs";
+
+/* A regular expression
+   isn't a // comment */
+const address = /https?:\/\/[^"'/]+/gi;
+const half = width / 2 / count;
+let text = `Total ${price * 1.5} // for "you"`;
+
+export async function newOrder(item) {
+  if (!item) throw new Error('it\'s /* empty */');
+  return item.classList ?? 0b1010; // return nothing
+}

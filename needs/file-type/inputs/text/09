@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+for f in *.log; do
+  gzip -9 "$f"
+done
+echo "packed $(ls *.gz | wc -l) files"

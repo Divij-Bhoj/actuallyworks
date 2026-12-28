@@ -1,0 +1,14 @@
+#!/bin/bash
+# Pack what's older than a week
+days=7
+for file in *.log; do
+  size=${#file}
+  if [[ $size -gt 3 ]]; then
+    echo 'no # comment here' # but here
+    done_file="$HOME/it's # fine"
+  fi
+done
+cat <<'END'
+for "you" # still text
+END
+exit 0

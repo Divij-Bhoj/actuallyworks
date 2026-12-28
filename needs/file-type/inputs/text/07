@@ -1,0 +1,15 @@
+import csv
+from pathlib import Path
+
+
+def totals(path):
+    """Adds up each customer's orders."""
+    seen = {}
+    with Path(path).open() as f:
+        for row in csv.DictReader(f):
+            seen[row["customer"]] = seen.get(row["customer"], 0) + float(row["amount"])
+    return seen
+
+
+if __name__ == "__main__":
+    print(totals("orders.csv"))

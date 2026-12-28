@@ -1,0 +1,298 @@
+{
+ "cities": [
+  [
+   "Tokyo",
+   "Asia/Tokyo"
+  ],
+  [
+   "Kathmandu",
+   "Asia/Kathmandu"
+  ],
+  [
+   "Delhi",
+   "Asia/Kolkata"
+  ],
+  [
+   "St John's",
+   "America/St_Johns"
+  ],
+  [
+   "Adelaide",
+   "Australia/Adelaide"
+  ],
+  [
+   "Caracas",
+   "America/Caracas"
+  ],
+  [
+   "Tehran",
+   "Asia/Tehran"
+  ],
+  [
+   "Nairobi",
+   "Africa/Nairobi"
+  ],
+  [
+   "London",
+   "Europe/London"
+  ],
+  [
+   "New York",
+   "America/New_York"
+  ],
+  [
+   "São Paulo",
+   "America/Sao_Paulo"
+  ],
+  [
+   "Cairo",
+   "Africa/Cairo"
+  ],
+  [
+   "Honolulu",
+   "Pacific/Honolulu"
+  ],
+  [
+   "Auckland",
+   "Pacific/Auckland"
+  ],
+  [
+   "Yangon",
+   "Asia/Yangon"
+  ],
+  [
+   "Kabul",
+   "Asia/Kabul"
+  ],
+  [
+   "Phoenix",
+   "America/Phoenix"
+  ],
+  [
+   "Anchorage",
+   "America/Anchorage"
+  ],
+  [
+   "Lagos",
+   "Africa/Lagos"
+  ],
+  [
+   "Samara",
+   "Europe/Samara"
+  ]
+ ],
+ "borders": [
+  [
+   "Tornio, Finland",
+   "Europe/Helsinki"
+  ],
+  [
+   "Haparanda, Sweden",
+   "Europe/Stockholm"
+  ],
+  [
+   "Badajoz, Spain",
+   "Europe/Madrid"
+  ],
+  [
+   "Elvas, Portugal",
+   "Europe/Lisbon"
+  ],
+  [
+   "Narva, Estonia",
+   "Europe/Tallinn"
+  ],
+  [
+   "Ivangorod, Russia",
+   "Europe/Moscow"
+  ],
+  [
+   "Blagoveshchensk, Russia",
+   "Asia/Yakutsk"
+  ],
+  [
+   "Heihe, China",
+   "Asia/Shanghai"
+  ],
+  [
+   "Amritsar, India",
+   "Asia/Kolkata"
+  ],
+  [
+   "Lahore, Pakistan",
+   "Asia/Karachi"
+  ],
+  [
+   "Agartala, India",
+   "Asia/Kolkata"
+  ],
+  [
+   "Akhaura, Bangladesh",
+   "Asia/Dhaka"
+  ],
+  [
+   "West Wendover, Nevada",
+   "America/Denver"
+  ],
+  [
+   "Wells, Nevada",
+   "America/Los_Angeles"
+  ],
+  [
+   "Chattanooga, Tennessee",
+   "America/New_York"
+  ],
+  [
+   "Jasper, Tennessee",
+   "America/Chicago"
+  ],
+  [
+   "Gary, Indiana",
+   "America/Chicago"
+  ],
+  [
+   "South Bend, Indiana",
+   "America/Indiana/Indianapolis"
+  ],
+  [
+   "Coolangatta, Queensland",
+   "Australia/Brisbane"
+  ],
+  [
+   "Tweed Heads, New South Wales",
+   "Australia/Sydney"
+  ],
+  [
+   "Mildura, Victoria",
+   "Australia/Melbourne"
+  ],
+  [
+   "Renmark, South Australia",
+   "Australia/Adelaide"
+  ]
+ ],
+ "islands": [
+  [
+   "Hanga Roa, Easter Island",
+   "Pacific/Easter"
+  ],
+  [
+   "Lord Howe Island",
+   "Australia/Lord_Howe"
+  ],
+  [
+   "Waitangi, Chatham Islands",
+   "Pacific/Chatham"
+  ],
+  [
+   "Las Palmas, Canary Islands",
+   "Atlantic/Canary"
+  ],
+  [
+   "Ponta Delgada, Azores",
+   "Atlantic/Azores"
+  ],
+  [
+   "Key West, Florida",
+   "America/New_York"
+  ],
+  [
+   "Puerto Ayora, Galápagos",
+   "Pacific/Galapagos"
+  ],
+  [
+   "Tarawa, Kiribati",
+   "Pacific/Tarawa"
+  ],
+  [
+   "Kiritimati, Kiribati",
+   "Pacific/Kiritimati"
+  ],
+  [
+   "Apia, Samoa",
+   "Pacific/Apia"
+  ],
+  [
+   "Pago Pago, American Samoa",
+   "Pacific/Pago_Pago"
+  ],
+  [
+   "Saint-Pierre",
+   "America/Miquelon"
+  ],
+  [
+   "Fernando de Noronha, Brazil",
+   "America/Noronha"
+  ],
+  [
+   "Malé, Maldives",
+   "Indian/Maldives"
+  ],
+  [
+   "Taiohae, Marquesas",
+   "Pacific/Marquesas"
+  ],
+  [
+   "Norfolk Island",
+   "Pacific/Norfolk"
+  ],
+  [
+   "Stanley, Falkland Islands",
+   "Atlantic/Stanley"
+  ],
+  [
+   "Venice, Italy",
+   "Europe/Rome"
+  ]
+ ],
+ "exceptions": [
+  [
+   "Window Rock, Arizona",
+   "America/Denver"
+  ],
+  [
+   "Kykotsmovi, Arizona",
+   "America/Phoenix"
+  ],
+  [
+   "Holbrook, Arizona",
+   "America/Phoenix"
+  ],
+  [
+   "Eucla, Western Australia",
+   "Australia/Eucla"
+  ],
+  [
+   "Broken Hill, New South Wales",
+   "Australia/Broken_Hill"
+  ],
+  [
+   "Ceuta, Spain",
+   "Africa/Ceuta"
+  ],
+  [
+   "Melilla, Spain",
+   "Africa/Ceuta"
+  ],
+  [
+   "Creston, British Columbia",
+   "America/Creston"
+  ],
+  [
+   "Atikokan, Ontario",
+   "America/Atikokan"
+  ],
+  [
+   "Blanc-Sablon, Quebec",
+   "America/Blanc-Sablon"
+  ],
+  [
+   "Mary's Harbour, Labrador",
+   "America/St_Johns"
+  ],
+  [
+   "Kaliningrad, Russia",
+   "Europe/Kaliningrad"
+  ]
+ ]
+}

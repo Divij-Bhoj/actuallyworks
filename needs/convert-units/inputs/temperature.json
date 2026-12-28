@@ -1,0 +1,10 @@
+[
+{"from": [[98.6, "fahrenheit"]], "to": "celsius"},
+{"from": [[350, "fahrenheit"]], "to": "celsius"},
+{"from": [[-40, "fahrenheit"]], "to": "celsius"},
+{"from": [[20, "celsius"]], "to": "fahrenheit"},
+{"from": [[0, "kelvin"]], "to": "celsius"},
+{"from": [[37, "celsius"]], "to": "kelvin"},
+{"from": [[-10, "celsius"]], "to": "fahrenheit"},
+{"from": [[451, "fahrenheit"]], "to": "kelvin"}
+]

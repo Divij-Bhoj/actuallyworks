@@ -1,0 +1,84 @@
+title: Match misspelled names
+short: match a misspelled name to the right one in a list
+sentence: Find the right person or company in a list when the name was typed wrong, cut short or turned around.
+area: search
+order: 13
+search: [fuzzy, match, search, names, typo, spelling, dedupe, levenshtein, similar]
+inputs_about: "A list of 50 made-up people and companies, and 68 ways of getting one of them wrong. Most names have a lookalike in the list, such as Harbour Lights Bakery and Harbour View Hotel."
+limits:
+  - Fifty names. Speed on a list of millions is a different question.
+  - Every name we ask for is in the list, so this doesn't show how well a tool says "none of these".
+  - Each tool ranks the list the way its own README shows. Most can be tuned further.
+  - Seconds include starting the program.
+show: typos
+cases: ["*.json"]
+output: json
+measures:
+  - {id: typos, label: Typing mistakes, about: "The right name first when letters are wrong, missing or swapped"}
+  - {id: order, label: Words turned around, about: "The right name first for last name first, with or without a comma"}
+  - {id: partial, label: Part of the name, about: "The right name first for initials, titles, short forms and missing words"}
+  - {id: letters, label: Capitals and accents, about: "The right name first when only capitals, accents or punctuation differ"}
+jobs:
+  - {id: all, label: names typed by people, weakest: [typos, order, partial, letters]}
+tools:
+  - id: rapidfuzz
+    name: RapidFuzz
+    repo: rapidfuzz/RapidFuzz
+    from: pypi:rapidfuzz
+    version: 4.0.1
+    note: Run with its default_process helper, which its README gives for ignoring capitals and punctuation.
+    py: |
+      import json; from rapidfuzz import process, utils
+      x = json.load(open(IN, encoding="utf-8"))
+      a = [process.extractOne(q, x["names"], processor=utils.default_process) for q in x["queries"]]
+      json.dump([r and r[0] for r in a], open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+  - id: thefuzz
+    name: TheFuzz
+    repo: seatgeek/thefuzz
+    from: pypi:thefuzz
+    version: 0.22.1
+    note: It uses RapidFuzz underneath.
+    py: |
+      import json; from thefuzz import process
+      x = json.load(open(IN, encoding="utf-8"))
+      a = [process.extractOne(q, x["names"]) for q in x["queries"]]
+      json.dump([r and r[0] for r in a], open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+  - id: fuse.js
+    name: Fuse.js
+    repo: krisk/Fuse
+    from: npm:fuse.js
+    version: 7.5.0
+    js: |
+      import fs from "node:fs"; import Fuse from "fuse.js";
+      const x = JSON.parse(fs.readFileSync(IN, "utf8")), fuse = new Fuse(x.names);
+      fs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuse.search(q)[0]?.item ?? null), null, 1));
+  - id: fuzzysort
+    repo: farzher/fuzzysort
+    from: npm:fuzzysort
+    version: 4.1.0
+    js: |
+      import fs from "node:fs"; import fuzzysort from "fuzzysort";
+      const x = JSON.parse(fs.readFileSync(IN, "utf8"));
+      fs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuzzysort.go(q, x.names)[0]?.target ?? null), null, 1));
+  - id: ufuzzy
+    name: uFuzzy
+    repo: leeoniya/uFuzzy
+    from: npm:@leeoniya/ufuzzy
+    version: 1.0.19
+    note: Run with the settings its README gives for typing mistakes (intraMode 1), accents (latinize) and words in any order.
+    js: |
+      import fs from "node:fs"; import uFuzzy from "@leeoniya/ufuzzy";
+      const x = JSON.parse(fs.readFileSync(IN, "utf8")), uf = new uFuzzy({ intraMode: 1 }), names = uFuzzy.latinize(x.names);
+      const one = (q) => { const [idxs, info, order] = uf.search(names, uFuzzy.latinize(q), 1); return idxs?.length ? x.names[order ? info.idx[order[0]] : idxs[0]] : null; };
+      fs.writeFileSync(OUT, JSON.stringify(x.queries.map(one), null, 1));
+  - id: fuzzball
+    name: fuzzball.js
+    repo: nol13/fuzzball.js
+    from: npm:fuzzball
+    version: 2.2.6
+    js: |
+      import fs from "node:fs"; import fuzz from "fuzzball";
+      const x = JSON.parse(fs.readFileSync(IN, "utf8"));
+      fs.writeFileSync(OUT, JSON.stringify(x.queries.map((q) => fuzz.extract(q, x.names, { limit: 1 })[0]?.[0] ?? null), null, 1));
+not_tested:
+  - {name: SymSpell, repo: wolfgarbe/SymSpell, why: "It corrects single words against a dictionary. It doesn't pick a name from a list."}

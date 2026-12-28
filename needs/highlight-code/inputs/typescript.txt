@@ -1,0 +1,11 @@
+/** What a customer "owns". */
+export interface Account<T extends object> {
+  readonly id: number;
+  interfaceName?: string; // optional
+}
+
+enum Size { Small = 1, Large = 20 }
+
+const path = "/* not a comment */";
+const line = `size ${path} is "ready"`;
+export function typed<T>(x: T): T { return x; }

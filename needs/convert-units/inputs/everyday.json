@@ -1,0 +1,16 @@
+[
+{"from": [[5, "mile"]], "to": "kilometer"},
+{"from": [[26.2, "mile"]], "to": "kilometer"},
+{"from": [[180, "pound"]], "to": "kilogram"},
+{"from": [[75, "kilogram"]], "to": "pound"},
+{"from": [[8, "ounce"]], "to": "gram"},
+{"from": [[2, "gallon"]], "to": "liter"},
+{"from": [[500, "milliliter"]], "to": "cup"},
+{"from": [[3, "tablespoon"]], "to": "milliliter"},
+{"from": [[10, "acre"]], "to": "hectare"},
+{"from": [[90, "minute"]], "to": "hour"},
+{"from": [[100, "yard"]], "to": "meter"},
+{"from": [[12, "inch"]], "to": "centimeter"},
+{"from": [[32, "psi"]], "to": "bar"},
+{"from": [[2, "atmosphere"]], "to": "psi"}
+]

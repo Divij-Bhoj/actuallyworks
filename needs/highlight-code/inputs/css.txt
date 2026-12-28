@@ -1,0 +1,9 @@
+/* The shop's "main" colours */
+.important > a[href^="https://"] {
+  margin: 12px auto;
+  background: url("/* lamp */.png");
+}
+
+@media (max-width: 700px) {
+  .card::after { content: "it's } here"; } /* } */
+}

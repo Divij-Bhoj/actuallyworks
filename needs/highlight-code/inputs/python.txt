@@ -1,0 +1,16 @@
+# Adds up "today's" orders
+from decimal import Decimal
+
+class Order:
+    """One order. # not a comment, def is not a keyword here"""
+
+    def total(self, items, rate=0.2):
+        link = "https://example.com/#orders"
+        quote = 'it\'s "fine"'
+        raw = r"C:\new\table"
+        class_name = f"Order "f"for "
+        label = f"total: {rate + 1} of # all"
+        return sum(items) * (1_000 + rate)  # in cents, "roughly"
+
+async def import_all(source):
+    await source.format(0xFF)

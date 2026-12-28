@@ -1,0 +1,9 @@
+-- Orders that aren't paid
+SELECT c.selected_name, SUM(o.amount) AS total
+FROM customers c
+JOIN orders o ON o.customer_id = c.id
+WHERE c.city = 'St John''s -- north' /* two quotes
+make one */
+  AND o.amount > 40.50
+GROUP BY c.group_id
+LIMIT 25;

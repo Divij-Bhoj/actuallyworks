@@ -1,0 +1,62 @@
+title: Find the time zone of a place
+short: find the time zone of a place on the map
+sentence: Turn a latitude and longitude into the time zone people there keep, with no network.
+area: maps
+order: 16
+search: [timezone, time zone, latitude, longitude, coordinates, gps, map, location]
+inputs_about: "72 real places as coordinates: 20 large cities, 11 pairs of towns on either side of a time border, 18 islands and coasts, and 12 places that keep a different time from the land around them."
+limits:
+  - Places where the time itself is disputed are left out.
+  - "An answer counts when its clocks agree with the right ones all through 2027, whatever name it uses. History before that isn't tested, and some tools give up older differences to stay small."
+  - Seconds include starting the program and loading its map.
+show: exceptions
+cases: ["*.json"]
+output: json
+measures:
+  - {id: cities, label: Large cities, about: "Right time for 20 cities"}
+  - {id: borders, label: Border towns, about: "Right time on both sides of 11 time borders, some only a river apart"}
+  - {id: islands, label: Islands and coasts, about: "Right time on 18 islands and shores"}
+  - {id: exceptions, label: Local exceptions, about: "Right time in 12 places that differ from the land around them, such as the Hopi and Navajo lands in Arizona"}
+jobs:
+  - {id: all, label: anywhere on land, weakest: [cities, borders, islands, exceptions]}
+tools:
+  - id: timezonefinder
+    repo: jannikmi/timezonefinder
+    from: pypi:timezonefinder
+    version: 9.2.0
+    py: |
+      import json; from timezonefinder import TimezoneFinder
+      tf = TimezoneFinder()
+      json.dump([tf.timezone_at(lng=lng, lat=lat) for lat, lng in json.load(open(IN))], open(OUT, "w"), indent=1)
+  - id: tzfpy
+    repo: ringsaturn/tzfpy
+    from: pypi:tzfpy
+    version: 2.2.0
+    note: The Python form of tzf, which also comes for Go and Rust.
+    py: |
+      import json; from tzfpy import get_tz
+      json.dump([get_tz(lng, lat) for lat, lng in json.load(open(IN))], open(OUT, "w"), indent=1)
+  - id: geo-tz
+    repo: evansiroky/node-geo-tz
+    from: npm:geo-tz
+    version: 8.1.11
+    js: |
+      import fs from "node:fs"; import { find } from "geo-tz";
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map(([lat, lng]) => find(lat, lng)[0] ?? null), null, 1));
+  - id: tz-lookup
+    repo: photostructure/tz-lookup
+    from: npm:@photostructure/tz-lookup
+    version: 11.8.0
+    note: Its README says it trades accuracy near borders for a very small size.
+    js: |
+      import fs from "node:fs"; import tzlookup from "@photostructure/tz-lookup";
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map(([lat, lng]) => tzlookup(lat, lng)), null, 1));
+  - id: timeshape
+    name: Timeshape
+    repo: RomanIakovlev/timeshape
+    from: maven:net.iakovlev:timeshape
+    version: 2026f.30
+    install_hint: "Maven: net.iakovlev:timeshape"
+    setup: cd /adapter && mvn -q -B package dependency:copy-dependencies -DoutputDirectory=target/lib && ls target/lib > /installed.txt
+    run: java -cp "/adapter/target/classes:/adapter/target/lib/*" Find "$IN" "$OUT"
+not_tested: []

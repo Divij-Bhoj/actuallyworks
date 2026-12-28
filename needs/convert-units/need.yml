@@ -1,0 +1,99 @@
+title: Convert units
+short: convert units
+sentence: Turn one unit into another, from miles and cups to temperatures, speeds and gibibytes.
+area: science
+order: 15
+search: [units, convert, measurement, metric, imperial, temperature, miles, kilometres, calculator]
+inputs_about: "46 conversions: 14 everyday ones, 8 temperatures, 12 with more than one unit such as feet and inches or miles per hour, and 12 where a lookalike unit gives a wrong answer, such as US and imperial gallons."
+limits:
+  - Units whose size depends on who you ask, such as calories and horsepower, are left out.
+  - Each tool was given its own names for the units. A unit it doesn't know counts as a missing answer.
+  - Five significant digits are enough, because some tools round what they print.
+  - Seconds include starting the program. Command-line tools start once for every conversion.
+show: lookalikes
+cases: ["*.json"]
+output: json
+measures:
+  - {id: everyday, label: Everyday units, about: "Length, weight, volume, area, time and pressure"}
+  - {id: temperature, label: Temperatures, about: "Celsius, Fahrenheit and kelvin, including below zero"}
+  - {id: combined, label: Combined units, about: "Sums such as 5 feet 10 inches, and units such as miles per hour"}
+  - {id: lookalikes, label: Lookalike units, about: "Imperial against US gallons, troy ounces, short tons, megabytes against mebibytes"}
+jobs:
+  - {id: all, label: any conversion, weakest: [everyday, temperature, combined, lookalikes]}
+  - {id: simple, label: simple conversions, weakest: [everyday, temperature]}
+tools:
+  - id: pint
+    name: Pint
+    repo: hgrecco/pint
+    from: pypi:pint
+    version: 0.26.2
+    py: |
+      import json, pint
+      Q = pint.UnitRegistry().Quantity
+      def one(a):
+          try:
+              total = Q(*a["from"][0])
+              for p in a["from"][1:]: total += Q(*p)
+              return float(total.to(a["to"]).magnitude)
+          except Exception: return None
+      json.dump([one(a) for a in json.load(open(IN))], open(OUT, "w"), indent=1)
+  - id: mathjs
+    name: math.js
+    repo: josdejong/mathjs
+    from: npm:mathjs
+    version: 15.3.0
+    js: |
+      import fs from "node:fs"; import { create, all } from "mathjs";
+      const math = create(all), names = { pound: "lbm", fluid_ounce: "fluidounce", metric_ton: "tonne", short_ton: "ton", atmosphere: "atm", byte: "B", megabyte: "MB", gigabyte: "GB", mebibyte: "MiB", gibibyte: "GiB", megabit: "Mb" };
+      const u = (s) => s.replace(/[a-z_]+/g, (w) => names[w] ?? w);
+      const one = (a) => { try { return a.from.map(([v, x]) => math.unit(v, u(x))).reduce((p, q) => math.add(p, q)).toNumber(u(a.to)); } catch { return null; } };
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map(one), null, 1));
+  - id: numbat
+    name: Numbat
+    repo: sharkdp/numbat
+    from: github:numbat_{version}_amd64.deb
+    version: 1.24.0
+    install_hint: cargo install numbat-cli
+    apt: [python3]
+    run: python3 /adapter/ask.py "$IN" "$OUT"
+  - id: qalculate
+    name: Qalculate! (qalc)
+    repo: Qalculate/libqalculate
+    from: apt:qalc
+    version: "5.5.2"
+    install_hint: apt install qalc
+    note: The version Debian ships. The project publishes no Linux programs of its own.
+    apt: [python3]
+    run: python3 /adapter/ask.py "$IN" "$OUT"
+  - id: gnu-units
+    name: GNU Units
+    from: apt:units
+    version: "2.24"
+    install_hint: apt install units
+    note: The version Debian ships. The project isn't on GitHub, so it has no stars to show.
+    apt: [python3]
+    run: python3 /adapter/ask.py "$IN" "$OUT"
+  - id: js-quantities
+    name: JS-quantities
+    repo: gentooboontoo/js-quantities
+    from: npm:js-quantities
+    version: 1.9.0
+    js: |
+      import fs from "node:fs"; import Qty from "js-quantities";
+      const names = { celsius: "tempC", fahrenheit: "tempF", kelvin: "tempK", imperial_gallon: "gallon-imp", imperial_pint: "pint-imp", fluid_ounce: "fluid-ounce", metric_ton: "metric-ton", short_ton: "short-ton", nautical_mile: "naut-mile", light_year: "light-year" };
+      const u = (s) => s.replace(/[a-z_]+/g, (w) => names[w] ?? w);
+      const one = (a) => { try { return a.from.map(([v, x]) => Qty(v, u(x))).reduce((p, q) => p.add(q)).to(u(a.to)).scalar; } catch { return null; } };
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map(one), null, 1));
+  - id: convert
+    repo: jonahsnider/convert
+    from: npm:convert
+    version: 8.3.0
+    skips: [combined]
+    note: It converts one simple unit at a time and doesn't offer speeds or sums.
+    js: |
+      import fs from "node:fs"; import { convert } from "convert";
+      const names = { fluid_ounce: "US fluid ounce", metric_ton: "tonne", light_year: "light-year" };
+      const u = (s) => names[s] ?? s.replaceAll("_", " ");
+      const one = (a) => { try { return a.from.length > 1 ? null : convert(a.from[0][0], u(a.from[0][1])).to(u(a.to)); } catch { return null; } };
+      fs.writeFileSync(OUT, JSON.stringify(JSON.parse(fs.readFileSync(IN, "utf8")).map(one), null, 1));
+not_tested: []
