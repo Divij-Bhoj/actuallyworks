@@ -2,40 +2,40 @@
  "need": "article-text",
  "tool": "defuddle",
  "version": "0.19.13",
- "inputs_hash": "8cef520684d95513",
- "tool_hash": "7262cb205e8c39ba",
+ "inputs_hash": "b782e0e652acd846",
+ "tool_hash": "23cf1b838b67d9b6",
  "status": "ok",
  "cases": {
   "blog": {
-   "seconds": 0.271,
+   "seconds": 0.212,
    "exit": 0
   },
   "brbr": {
-   "seconds": 0.251,
+   "seconds": 0.194,
    "exit": 0
   },
   "docs": {
-   "seconds": 0.271,
+   "seconds": 0.212,
    "exit": 0
   },
   "interview": {
-   "seconds": 0.286,
+   "seconds": 0.203,
    "exit": 0
   },
   "news": {
-   "seconds": 0.282,
+   "seconds": 0.191,
    "exit": 0
   },
   "recipe": {
-   "seconds": 0.273,
+   "seconds": 0.214,
    "exit": 0
   },
   "short": {
-   "seconds": 0.264,
+   "seconds": 0.195,
    "exit": 0
   },
   "spanish": {
-   "seconds": 0.275,
+   "seconds": 0.2,
    "exit": 0
   }
  },

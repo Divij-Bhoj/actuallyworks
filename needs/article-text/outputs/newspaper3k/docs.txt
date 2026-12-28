@@ -8,6 +8,8 @@ Setting it to zero turns automatic restarts off.
 
 Restarts
 
-Jobs that were running when a worker stopped are placed back at the front of the queue.
+Each worker writes a short heartbeat to the log so that slow jobs can be told apart from stuck ones.
 
-They keep their original identifier, so logs from both attempts can be matched.
+The heartbeat costs very little and should be left on in production. Queues are read in the order in which they appear in the file. If two queues share a name, the second one is ignored and a warning is printed.
+
+Jobs that were running when a worker stopped are placed back at the front of the queue. They keep their original identifier, so logs from both attempts can be matched.

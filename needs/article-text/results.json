@@ -5,14 +5,16 @@
  "sentence": "Get the article from a web page, all of it, without the menus, ads, comments and cookie notices.",
  "order": 5,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
  "inputs": "Eight hand-written pages built in eight different ways, from tidy HTML5 to nested unnamed boxes, line breaks instead of paragraphs, and tables for layout. One is in Spanish.",
  "limits": [
   "The pages are made up, so every sentence can be labelled. Real sites are bigger, stranger and often need JavaScript first.",
   "A tool that is careful on short pages may return nothing for them. That counts here, and may be what you want elsewhere.",
   "Seconds include starting the program."
  ],
- "changes": [],
+ "changes": [
+  "28 December 2026: in the first version of these pages every paragraph was one short sentence. Real articles aren't written like that, and tools that judge a paragraph by its length threw the articles away (jusText returned nothing at all). The pages were rewritten with longer articles and normal paragraphs after those results were seen, and everyone was run again. The scoring didn't change."
+ ],
  "measures": [
   {
    "id": "kept",
@@ -38,9 +40,9 @@
     "kept",
     "clean"
    ],
-   "winner": "goose3",
+   "winner": "defuddle",
    "tied": [],
-   "because": "nothing below 88.3% (its weakest: article sentences kept); next was defuddle at 85.7% on clutter left out"
+   "because": "nothing below 85.7% (its weakest: clutter left out); next was goose3 at 86.7% on clutter left out"
   }
  ],
  "most_starred": {
@@ -48,7 +50,7 @@
   "stars": 15201,
   "won": false,
   "tied": false,
-  "how": "No. 3 of 8. 82.7% on clutter left out"
+  "how": "No. 3 of 8. 77.6% on clutter left out"
  },
  "tools": [
   {
@@ -66,11 +68,11 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 52,
-     "of": 60
+     "value": 80,
+     "of": 87
     },
     "clean": {
-     "value": 81,
+     "value": 76,
      "of": 98
     },
     "perfect": {
@@ -78,11 +80,11 @@
      "of": 8
     }
    },
-   "seconds": 0.29,
+   "seconds": 0.3,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "261d498218e2e000",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "40c7dd65d8a942ba",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}
@@ -102,11 +104,11 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 46,
-     "of": 60
+     "value": 66,
+     "of": 87
     },
     "clean": {
-     "value": 78,
+     "value": 80,
      "of": 98
     },
     "perfect": {
@@ -114,11 +116,11 @@
      "of": 8
     }
    },
-   "seconds": 0.44,
+   "seconds": 0.43,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "f912df68b3f2e35f",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "b1eca37d4d698695",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}
@@ -138,8 +140,8 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 57,
-     "of": 60
+     "value": 84,
+     "of": 87
     },
     "clean": {
      "value": 69,
@@ -152,9 +154,9 @@
    },
    "seconds": 0.38,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "4cce3026517e53c2",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "23b85aa8d7831611",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}
@@ -174,8 +176,8 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 60,
-     "of": 60
+     "value": 87,
+     "of": 87
     },
     "clean": {
      "value": 84,
@@ -186,11 +188,11 @@
      "of": 8
     }
    },
-   "seconds": 0.27,
+   "seconds": 0.2,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "7262cb205e8c39ba",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "23cf1b838b67d9b6",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}
@@ -210,8 +212,8 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 58,
-     "of": 60
+     "value": 85,
+     "of": 87
     },
     "clean": {
      "value": 74,
@@ -222,11 +224,11 @@
      "of": 8
     }
    },
-   "seconds": 0.16,
+   "seconds": 0.2,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "90d751f2257545dd",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "0d067ab66f8110ff",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}
@@ -246,8 +248,8 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 60,
-     "of": 60
+     "value": 87,
+     "of": 87
     },
     "clean": {
      "value": 73,
@@ -258,11 +260,11 @@
      "of": 8
     }
    },
-   "seconds": 0.1,
+   "seconds": 0.11,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "8c65fd9a7e6196cd",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "a7adc39d890f1b0f",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}
@@ -282,23 +284,23 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 53,
-     "of": 60
+     "value": 79,
+     "of": 87
     },
     "clean": {
-     "value": 90,
+     "value": 85,
      "of": 98
     },
     "perfect": {
-     "value": 5,
+     "value": 4,
      "of": 8
     }
    },
    "seconds": 0.13,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "f864b8032e4b4fc3",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "621a1d4279a8f266",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}
@@ -318,23 +320,23 @@
    "status": "ok",
    "scores": {
     "kept": {
-     "value": 0,
-     "of": 60
+     "value": 61,
+     "of": 87
     },
     "clean": {
-     "value": 0,
+     "value": 59,
      "of": 98
     },
     "perfect": {
-     "value": 0,
+     "value": 2,
      "of": 8
     }
    },
    "seconds": 0.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274167300",
-   "inputs_hash": "8cef520684d95513",
-   "tool_hash": "2cbe6c61460b3e96",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "inputs_hash": "b782e0e652acd846",
+   "tool_hash": "b1f53a4ec8f86e2a",
    "check_hash": "5b7d9970aecb270b",
    "too_big": [],
    "details": {}

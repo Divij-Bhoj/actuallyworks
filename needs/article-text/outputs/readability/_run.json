@@ -2,8 +2,8 @@
  "need": "article-text",
  "tool": "readability",
  "version": "0.6.0",
- "inputs_hash": "8cef520684d95513",
- "tool_hash": "4cce3026517e53c2",
+ "inputs_hash": "b782e0e652acd846",
+ "tool_hash": "23b85aa8d7831611",
  "status": "ok",
  "cases": {
   "blog": {
@@ -11,31 +11,31 @@
    "exit": 0
   },
   "brbr": {
-   "seconds": 0.375,
+   "seconds": 0.387,
    "exit": 0
   },
   "docs": {
-   "seconds": 0.384,
+   "seconds": 0.387,
    "exit": 0
   },
   "interview": {
-   "seconds": 0.375,
+   "seconds": 0.379,
    "exit": 0
   },
   "news": {
-   "seconds": 0.383,
+   "seconds": 0.373,
    "exit": 0
   },
   "recipe": {
-   "seconds": 0.382,
+   "seconds": 0.369,
    "exit": 0
   },
   "short": {
-   "seconds": 0.401,
+   "seconds": 0.396,
    "exit": 0
   },
   "spanish": {
-   "seconds": 0.381,
+   "seconds": 0.37,
    "exit": 0
   }
  },

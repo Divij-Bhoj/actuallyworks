@@ -2,6 +2,6 @@ The scheduler starts one worker for each queue listed in the settings file. A wo
 • You can change that delay with the restart_after option.
 • Setting it to zero turns automatic restarts off.
 
-Jobs that were running when a worker stopped are placed back at the front of the queue.
+The heartbeat costs very little and should be left on in production. Queues are read in the order in which they appear in the file. If two queues share a name, the second one is ignored and a warning is printed.
 
-They keep their original identifier, so logs from both attempts can be matched.
+Jobs that were running when a worker stopped are placed back at the front of the queue. They keep their original identifier, so logs from both attempts can be matched.

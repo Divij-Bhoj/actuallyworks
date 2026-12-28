@@ -2,40 +2,40 @@
  "need": "article-text",
  "tool": "goose3",
  "version": "3.1.22",
- "inputs_hash": "8cef520684d95513",
- "tool_hash": "f864b8032e4b4fc3",
+ "inputs_hash": "b782e0e652acd846",
+ "tool_hash": "621a1d4279a8f266",
  "status": "ok",
  "cases": {
   "blog": {
-   "seconds": 0.134,
-   "exit": 0
-  },
-  "brbr": {
-   "seconds": 0.135,
-   "exit": 0
-  },
-  "docs": {
-   "seconds": 0.134,
-   "exit": 0
-  },
-  "interview": {
-   "seconds": 0.134,
-   "exit": 0
-  },
-  "news": {
    "seconds": 0.132,
    "exit": 0
   },
+  "brbr": {
+   "seconds": 0.132,
+   "exit": 0
+  },
+  "docs": {
+   "seconds": 0.127,
+   "exit": 0
+  },
+  "interview": {
+   "seconds": 0.133,
+   "exit": 0
+  },
+  "news": {
+   "seconds": 0.126,
+   "exit": 0
+  },
   "recipe": {
-   "seconds": 0.131,
+   "seconds": 0.125,
    "exit": 0
   },
   "short": {
-   "seconds": 0.127,
+   "seconds": 0.126,
    "exit": 0
   },
   "spanish": {
-   "seconds": 0.127,
+   "seconds": 0.13,
    "exit": 0
   }
  },

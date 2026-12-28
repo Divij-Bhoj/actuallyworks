@@ -1,7 +1,4 @@
-<html><body><div><article><h1>La biblioteca abrirá los domingos</h1><p>La biblioteca municipal abrirá también los domingos a partir de marzo.</p>
-<p>El cambio responde a una petición firmada por más de dos mil vecinos.</p>
-<p>Durante el primer mes habrá talleres gratuitos de encuadernación.</p><div class="publicidad"><p>Advertisement: save forty percent on garden furniture this weekend only.</p>
-<p>Sponsored: the mattress that doctors talk about.</p></div><p>El horario de verano no se modificará por ahora.</p>
-<p>Las salas de estudio podrán reservarse por teléfono o en el mostrador.</p>
-<p>El ayuntamiento calcula que el gasto adicional será pequeño.</p>
-<p>La directora espera que las familias aprovechen las mañanas.</p></article></div></body></html>
+<html><body><div><article><h1>La biblioteca abrirá los domingos</h1><p>La biblioteca municipal abrirá también los domingos a partir de marzo. El cambio responde a una petición firmada por más de dos mil vecinos. Durante el primer mes habrá talleres gratuitos de encuadernación.</p>
+<p>El horario de verano no se modificará por ahora. La medida se probó el año pasado en dos barrios con buenos resultados. Entonces la asistencia creció casi un tercio respecto a los meses anteriores.</p><div class="publicidad"><p>Advertisement: save forty percent on garden furniture this weekend only.</p>
+<p>Sponsored: the mattress that doctors talk about.</p></div><p>El personal trabajará en turnos rotativos acordados con los sindicatos. También se renovarán los ordenadores de la planta baja antes del verano. Las salas de estudio podrán reservarse por teléfono o en el mostrador.</p>
+<p>El ayuntamiento calcula que el gasto adicional será pequeño. La directora espera que las familias aprovechen las mañanas.</p></article></div></body></html>
