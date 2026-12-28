@@ -1,3 +1,40 @@
-    Finished `release` profile [optimized] target(s) in 2m 28s
+   Compiling rten-gemm v0.28.0
+   Compiling rten-vecmath v0.28.0
+   Compiling miniz_oxide v0.8.9
+   Compiling num_cpus v1.17.0
+   Compiling fdeflate v0.3.7
+   Compiling rustls-webpki v0.103.16
+   Compiling pxfm v0.1.30
+   Compiling quick-error v2.0.1
+   Compiling zune-core v0.5.3
+   Compiling byteorder-lite v0.1.0
+   Compiling bitflags v2.13.2
+   Compiling subtle v2.6.1
+   Compiling base64 v0.23.1
+   Compiling anyhow v1.0.104
+   Compiling serde_json v1.0.154
+   Compiling rten-onnx v0.28.0
+   Compiling once_cell v1.21.4
+   Compiling rustc-hash v2.1.3
+   Compiling ureq-proto v0.7.1
+   Compiling rten v0.28.0
+   Compiling moxcms v0.8.1
+   Compiling png v0.18.1
+   Compiling image-webp v0.2.4
+   Compiling zune-jpeg v0.5.15
+   Compiling rten-imageproc v0.28.0
+   Compiling rten-sequence v0.28.0
+   Compiling webpki-roots v1.0.11
+   Compiling bytemuck v1.25.2
+   Compiling utf8-zero v0.8.1
+   Compiling memchr v2.8.3
+   Compiling percent-encoding v2.3.2
+   Compiling ureq v3.5.1
+   Compiling image v0.25.10
+   Compiling home v0.5.12
+   Compiling lexopt v0.3.2
+   Compiling ocrs v0.14.0
+   Compiling ocrs-cli v0.14.0
+    Finished `release` profile [optimized] target(s) in 1m 15s
   Installing /usr/local/bin/ocrs
    Installed package `ocrs-cli v0.14.0` (executable `ocrs`)

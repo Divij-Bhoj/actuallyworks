@@ -7,23 +7,23 @@
  "status": "ok",
  "cases": {
   "guide": {
-   "seconds": 0.021,
-   "exit": 0
-  },
-  "literal": {
-   "seconds": 0.019,
-   "exit": 0
-  },
-  "messy": {
-   "seconds": 0.019,
-   "exit": 0
-  },
-  "plain-table": {
    "seconds": 0.014,
    "exit": 0
   },
+  "literal": {
+   "seconds": 0.009,
+   "exit": 0
+  },
+  "messy": {
+   "seconds": 0.011,
+   "exit": 0
+  },
+  "plain-table": {
+   "seconds": 0.007,
+   "exit": 0
+  },
   "release": {
-   "seconds": 0.023,
+   "seconds": 0.012,
    "exit": 0
   }
  },

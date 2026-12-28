@@ -4,7 +4,7 @@ Turn a PDF into Markdown that keeps the text in order, the tables as tables and 
 
 - **For Markdown with tables and headings: [Docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, LiteParse, got 75% on footnotes and page breaks, against 87.5%.
 - **For plain text in the right order: [Docling](https://github.com/docling-project/docling).** Nothing below 87.5% (its weakest: footnotes and page breaks). The next best, MarkItDown, got 75% on footnotes and page breaks, against 87.5%.
-- **For scanned pages: [Marker](https://github.com/datalab-to/marker).** 100% scanned sentences. 2 others did as well but took longer than its 6.15 s per file.
+- **For scanned pages: no clear winner** between MinerU, Docling, Marker. 3 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -12,18 +12,18 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Sentence order | Table rows kept together | Rows with every cell right | Headings marked | Rows beside merged cells | Footnotes and page breaks | Scanned sentences | Hindi sentences | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| [Docling](https://github.com/docling-project/docling) | [2.159.2](outputs/docling/_log.txt) | 73k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 7/8 | 8/8 | 6/6 | 12.9 |
-| [LiteParse](https://github.com/run-llama/liteparse) | [2.26.0](outputs/liteparse/_log.txt) | 14k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | 3/8 | 6/6 | 0.14 |
-| [Marker](https://github.com/datalab-to/marker) | [2.2.1](outputs/marker/_log.txt) | 41k | 66/66 | 13/13 | 13/13 | 6/7 | 8/8 | 6/8 | 8/8 | 6/6 | 6.2 |
-| [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) | [2.3](outputs/pymupdf4llm/_log.txt) | 2.3k | 49/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | – | 3/6 | 0.80 |
-| [MinerU](https://github.com/opendatalab/MinerU) | [4.5.6](outputs/mineru/_log.txt) | 88k | 66/66 | 13/13 | 13/13 | 4/7 | 8/8 | 6/8 | 8/8 | 6/6 | 15.6 |
-| [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) | [2.7.0](outputs/opendataloader-pdf/_log.txt) | 31k | 66/66 | 13/13 | 7/13 | 6/7 | 8/8 | 6/8 | – | 3/6 | 0.85 |
-| [MarkItDown](https://github.com/microsoft/markitdown) | [0.1.10](outputs/markitdown/_log.txt) | 205k | 66/66 | 13/13 | 0/13 | 0/7 | 8/8 | 6/8 | – | 3/6 | 0.32 |
+| [Docling](https://github.com/docling-project/docling) | [2.159.2](outputs/docling/_log.txt) | 73k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 7/8 | 8/8 | 6/6 | 12.8 |
+| [LiteParse](https://github.com/run-llama/liteparse) | [2.26.0](outputs/liteparse/_log.txt) | 14k | 66/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | 3/8 | 6/6 | 0.24 |
+| [Marker](https://github.com/datalab-to/marker) | [2.2.1](outputs/marker/_log.txt) | 41k | 66/66 | 13/13 | 13/13 | 6/7 | 8/8 | 6/8 | 8/8 | 6/6 | 15.9 |
+| [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) | [2.3](outputs/pymupdf4llm/_log.txt) | 2.3k | 49/66 | 13/13 | 13/13 | 7/7 | 8/8 | 6/8 | – | 3/6 | 0.78 |
+| [MinerU](https://github.com/opendatalab/MinerU) | [4.5.6](outputs/mineru/_log.txt) | 88k | 66/66 | 13/13 | 13/13 | 4/7 | 8/8 | 6/8 | 8/8 | 6/6 | 14.8 |
+| [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) | [2.7.0](outputs/opendataloader-pdf/_log.txt) | 31k | 66/66 | 13/13 | 7/13 | 6/7 | 8/8 | 6/8 | – | 3/6 | 0.69 |
+| [MarkItDown](https://github.com/microsoft/markitdown) | [0.1.10](outputs/markitdown/_log.txt) | 205k | 66/66 | 13/13 | 0/13 | 0/7 | 8/8 | 6/8 | – | 3/6 | 0.38 |
 | [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) | [5.16.1](outputs/pypdfium2/_log.txt) | 891 | 66/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.05 |
 | pdftotext | [25.03](outputs/pdftotext/_log.txt) | – | 60/66 | 13/13 | – | – | – | 6/8 | – | 6/6 | 0.01 |
-| [pypdf](https://github.com/py-pdf/pypdf) | [7.4.2](outputs/pypdf/_log.txt) | 10k | 66/66 | 13/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
-| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | [20260107](outputs/pdfminer.six/_log.txt) | 7.1k | 66/66 | 4/13 | – | – | – | 6/8 | – | 3/6 | 0.14 |
-| [pdfplumber](https://github.com/jsvine/pdfplumber) | [0.11.11](outputs/pdfplumber/_log.txt) | 11k | 25/66 | 13/13 | – | – | – | 6/8 | – | 2/6 | 0.12 |
+| [pypdf](https://github.com/py-pdf/pypdf) | [7.4.2](outputs/pypdf/_log.txt) | 10k | 66/66 | 13/13 | – | – | – | 6/8 | – | 3/6 | 0.13 |
+| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | [20260107](outputs/pdfminer.six/_log.txt) | 7.1k | 66/66 | 4/13 | – | – | – | 6/8 | – | 3/6 | 0.11 |
+| [pdfplumber](https://github.com/jsvine/pdfplumber) | [0.11.11](outputs/pdfplumber/_log.txt) | 11k | 25/66 | 13/13 | – | – | – | 6/8 | – | 2/6 | 0.10 |
 
 – means the tool doesn't offer this. It is not a failure.
 

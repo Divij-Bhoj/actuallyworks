@@ -1,18 +1,15 @@
-$ docker build  (193s, exit 0)
+$ docker build  (126s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
 #1 transferring dockerfile: 745B 0.0s done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#2 ...
+#2 [auth] library/python:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/python:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
-#2 DONE 0.9s
+#3 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#3 DONE 0.6s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -30,34 +27,32 @@ $ docker build  (193s, exit 0)
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
 #6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.1s
 #6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.1s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 19.92MB / 29.93MB 0.2s
-#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0B / 248B 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 25.17MB / 29.93MB 0.2s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 3.15MB / 12.13MB 0.2s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 4.19MB / 12.13MB 0.3s
-#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.2s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.3s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.1s done
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.2s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.9s done
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
 #6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
 #6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
-#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.6s done
-#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.5s done
 #6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
-#6 DONE 2.6s
+#6 DONE 2.0s
 
 #7 [ 2/10] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.837 debconf: unable to initialize frontend: Dialog
-#7 2.837 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.837 debconf: falling back to frontend: Readline
-#7 2.838 debconf: unable to initialize frontend: Readline
-#7 2.838 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
-#7 2.838 debconf: falling back to frontend: Teletype
-#7 2.844 debconf: unable to initialize frontend: Teletype
-#7 2.844 debconf: (This frontend requires a controlling tty.)
-#7 2.844 debconf: falling back to frontend: Noninteractive
-#7 DONE 4.3s
+#7 2.748 debconf: unable to initialize frontend: Dialog
+#7 2.748 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.748 debconf: falling back to frontend: Readline
+#7 2.748 debconf: unable to initialize frontend: Readline
+#7 2.748 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
+#7 2.748 debconf: falling back to frontend: Teletype
+#7 2.753 debconf: unable to initialize frontend: Teletype
+#7 2.753 debconf: (This frontend requires a controlling tty.)
+#7 2.753 debconf: falling back to frontend: Noninteractive
+#7 DONE 3.9s
 
 #8 [ 3/10] WORKDIR /app
 #8 DONE 0.0s
@@ -66,7 +61,7 @@ $ docker build  (193s, exit 0)
 #9 DONE 0.0s
 
 #10 [ 5/10] RUN pip install -q 'rembg[cpu,cli]==2.0.98'
-#10 DONE 34.0s
+#10 DONE 31.3s
 
 #11 [ 6/10] RUN pip freeze > /installed.txt
 #11 DONE 0.5s
@@ -81,73 +76,67 @@ $ docker build  (193s, exit 0)
 #14 DONE 0.0s
 
 #15 [10/10] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/mug.jpg OUT=/tmp/w/out.png CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#15 134.0 [0;93m2026-12-28 10:51:58.031286402 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-#15 134.0 Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/bria-rmbg-2.0.onnx' to file '/root/.rembg/models/bria-rmbg/bria-rmbg.onnx'.
-#15 134.0 
+#15 81.85 [0;93m2026-12-28 11:44:56.153739224 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+#15 81.85 Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/bria-rmbg-2.0.onnx' to file '/root/.rembg/models/bria-rmbg/bria-rmbg.onnx'.
+#15 81.85 
 bria-rmbg.onnx:   0%|          | 0.00/977M [00:00<?, ?B/s]
-bria-rmbg.onnx:   3%|▎         | 26.0M/977M [00:00<00:03, 272MB/s]
-bria-rmbg.onnx:   6%|▌         | 60.0M/977M [00:00<00:02, 321MB/s]
-bria-rmbg.onnx:  10%|▉         | 96.0M/977M [00:00<00:02, 346MB/s]
-bria-rmbg.onnx:  14%|█▎        | 133M/977M [00:00<00:02, 359MB/s] 
-bria-rmbg.onnx:  18%|█▊        | 171M/977M [00:00<00:02, 368MB/s]
-bria-rmbg.onnx:  21%|██        | 207M/977M [00:00<00:02, 367MB/s]
-bria-rmbg.onnx:  25%|██▍       | 243M/977M [00:00<00:02, 335MB/s]
-bria-rmbg.onnx:  28%|██▊       | 276M/977M [00:00<00:02, 336MB/s]
-bria-rmbg.onnx:  32%|███▏      | 317M/977M [00:00<00:01, 362MB/s]
-bria-rmbg.onnx:  37%|███▋      | 357M/977M [00:01<00:01, 377MB/s]
-bria-rmbg.onnx:  40%|████      | 394M/977M [00:01<00:01, 375MB/s]
-bria-rmbg.onnx:  45%|████▍     | 436M/977M [00:01<00:01, 394MB/s]
-bria-rmbg.onnx:  49%|████▉     | 478M/977M [00:01<00:01, 407MB/s]
-bria-rmbg.onnx:  53%|█████▎    | 517M/977M [00:01<00:01, 401MB/s]
-bria-rmbg.onnx:  57%|█████▋    | 559M/977M [00:01<00:01, 411MB/s]
-bria-rmbg.onnx:  62%|██████▏   | 601M/977M [00:01<00:00, 417MB/s]
-bria-rmbg.onnx:  66%|██████▌   | 641M/977M [00:01<00:00, 411MB/s]
-bria-rmbg.onnx:  70%|██████▉   | 681M/977M [00:01<00:00, 400MB/s]
-bria-rmbg.onnx:  74%|███████▎  | 720M/977M [00:01<00:00, 402MB/s]
-bria-rmbg.onnx:  78%|███████▊  | 759M/977M [00:02<00:00, 380MB/s]
-bria-rmbg.onnx:  82%|████████▏ | 800M/977M [00:02<00:00, 393MB/s]
-bria-rmbg.onnx:  86%|████████▌ | 838M/977M [00:02<00:00, 393MB/s]
-bria-rmbg.onnx:  90%|████████▉ | 876M/977M [00:02<00:00, 377MB/s]
-bria-rmbg.onnx:  94%|█████████▍| 917M/977M [00:02<00:00, 390MB/s]
-bria-rmbg.onnx:  98%|█████████▊| 956M/977M [00:02<00:00, 395MB/s]
-bria-rmbg.onnx: 100%|██████████| 977M/977M [00:02<00:00, 384MB/s]
-#15 DONE 134.1s
+bria-rmbg.onnx:   2%|▏         | 16.0M/977M [00:00<00:06, 165MB/s]
+bria-rmbg.onnx:   5%|▌         | 51.0M/977M [00:00<00:03, 282MB/s]
+bria-rmbg.onnx:  11%|█         | 105M/977M [00:00<00:02, 408MB/s] 
+bria-rmbg.onnx:  16%|█▌        | 158M/977M [00:00<00:01, 465MB/s]
+bria-rmbg.onnx:  22%|██▏       | 211M/977M [00:00<00:01, 495MB/s]
+bria-rmbg.onnx:  27%|██▋       | 264M/977M [00:00<00:01, 513MB/s]
+bria-rmbg.onnx:  32%|███▏      | 317M/977M [00:00<00:01, 524MB/s]
+bria-rmbg.onnx:  38%|███▊      | 370M/977M [00:00<00:01, 533MB/s]
+bria-rmbg.onnx:  43%|████▎     | 422M/977M [00:00<00:01, 536MB/s]
+bria-rmbg.onnx:  49%|████▊     | 475M/977M [00:01<00:00, 541MB/s]
+bria-rmbg.onnx:  54%|█████▍    | 527M/977M [00:01<00:00, 534MB/s]
+bria-rmbg.onnx:  59%|█████▉    | 579M/977M [00:01<00:00, 535MB/s]
+bria-rmbg.onnx:  65%|██████▍   | 631M/977M [00:01<00:00, 533MB/s]
+bria-rmbg.onnx:  70%|███████   | 684M/977M [00:01<00:00, 537MB/s]
+bria-rmbg.onnx:  75%|███████▌  | 736M/977M [00:01<00:00, 536MB/s]
+bria-rmbg.onnx:  81%|████████  | 788M/977M [00:01<00:00, 529MB/s]
+bria-rmbg.onnx:  86%|████████▌ | 839M/977M [00:01<00:00, 529MB/s]
+bria-rmbg.onnx:  91%|█████████ | 890M/977M [00:01<00:00, 525MB/s]
+bria-rmbg.onnx:  96%|█████████▋| 941M/977M [00:01<00:00, 527MB/s]
+bria-rmbg.onnx: 100%|██████████| 977M/977M [00:02<00:00, 510MB/s]
+#15 DONE 81.9s
 
 #16 exporting to image
 #16 exporting layers
-#16 exporting layers 15.4s done
-#16 writing image sha256:935151f35e06bdb2e7e36b1aa34f841814b2f3812dc19c921d26f259ccf87325 done
+#16 exporting layers 4.9s done
+#16 writing image sha256:346307112749d760e3ef4ffc4e571177494b1bd5403527cc52b786e9c30e7361 done
 #16 naming to docker.io/library/aw-background-removal-rembg done
-#16 DONE 15.4s
+#16 DONE 4.9s
 
 $ docker run --network none  (exit 0)
 
 --- backpack
-[0;93m2026-12-28 10:54:27.934826359 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:46:22.986560876 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- basket
-[0;93m2026-12-28 10:55:39.147145374 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:47:22.969791169 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- boot
-[0;93m2026-12-28 10:56:48.599213806 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:48:21.987279938 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- headset
-[0;93m2026-12-28 10:57:58.709621848 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:49:20.686183350 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- horse
-[0;93m2026-12-28 10:59:09.602669463 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:50:20.573182758 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- lamp
-[0;93m2026-12-28 11:00:20.057010229 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:51:20.281591111 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- lion
-[0;93m2026-12-28 11:01:28.849724891 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:52:19.884838605 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- mug
-[0;93m2026-12-28 11:02:40.164807420 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:53:20.073843228 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- scissors
-[0;93m2026-12-28 11:03:51.222342948 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:54:19.981437104 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 
 --- teapot
-[0;93m2026-12-28 11:05:01.903982320 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:55:19.491947874 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m

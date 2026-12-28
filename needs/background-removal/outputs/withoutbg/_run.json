@@ -7,43 +7,43 @@
  "status": "ok",
  "cases": {
   "backpack": {
-   "seconds": 26.334,
+   "seconds": 37.627,
    "exit": 0
   },
   "basket": {
-   "seconds": 27.029,
+   "seconds": 37.753,
    "exit": 0
   },
   "boot": {
-   "seconds": 26.16,
+   "seconds": 37.739,
    "exit": 0
   },
   "headset": {
-   "seconds": 26.015,
+   "seconds": 37.589,
    "exit": 0
   },
   "horse": {
-   "seconds": 3.22,
+   "seconds": 4.77,
    "exit": 0
   },
   "lamp": {
-   "seconds": 26.067,
+   "seconds": 37.696,
    "exit": 0
   },
   "lion": {
-   "seconds": 26.267,
+   "seconds": 37.562,
    "exit": 0
   },
   "mug": {
-   "seconds": 26.108,
+   "seconds": 37.713,
    "exit": 0
   },
   "scissors": {
-   "seconds": 26.02,
+   "seconds": 37.932,
    "exit": 0
   },
   "teapot": {
-   "seconds": 26.102,
+   "seconds": 37.686,
    "exit": 0
   }
  },

@@ -7,27 +7,27 @@
  "status": "ok",
  "cases": {
   "brochure": {
-   "seconds": 0.478,
+   "seconds": 0.61,
    "exit": 0
   },
   "invoice": {
-   "seconds": 0.444,
+   "seconds": 0.586,
    "exit": 0
   },
   "letter": {
-   "seconds": 0.415,
+   "seconds": 0.589,
    "exit": 0
   },
   "report": {
-   "seconds": 0.483,
+   "seconds": 0.644,
    "exit": 0
   },
   "scripts": {
-   "seconds": 0.415,
+   "seconds": 0.557,
    "exit": 0
   },
   "timetable": {
-   "seconds": 0.511,
+   "seconds": 0.632,
    "exit": 0
   }
  },

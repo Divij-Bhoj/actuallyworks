@@ -7,7 +7,7 @@
  "status": "ok",
  "cases": {
   "app": {
-   "seconds": 0.752,
+   "seconds": 0.509,
    "exit": 0
   }
  },

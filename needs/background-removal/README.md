@@ -2,7 +2,7 @@
 
 Cut the main object out of a photo and leave the background transparent, offline.
 
-- **For clean cut-outs: no clear winner** between withoutbg, transparent-background. 2 tools were too close to separate. rembg did as well but took at least twice as long.
+- **For clean cut-outs: [transparent-background](https://github.com/plemeri/transparent-background).** Nothing below 96.5% (its weakest: overlap on its worst picture). 2 others did as well but took longer than its 17.08 s per file.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -10,12 +10,12 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Overlap with the true outline | Overlap on its worst picture | Pictures at least 95% right | Seconds |
 |---|---|--:|--:|--:|--:|--:|
-| [withoutbg](https://github.com/withoutbg/withoutbg-python) | [1.6.0](outputs/withoutbg/_log.txt) | 1.3k | 99.2% | 97.3% | 10/10 | 23.9 |
-| [transparent-background](https://github.com/plemeri/transparent-background) | [1.3.4](outputs/transparent-background/_log.txt) | 1.3k | 98.8% | 96.5% | 10/10 | 38.6 |
-| [rembg](https://github.com/danielgatis/rembg) | [2.0.98](outputs/rembg/_log.txt) | 26k | 98.6% | 96% | 10/10 | 70.5 |
-| [CarveKit](https://github.com/OPHoperHPO/image-background-remove-tool) | [4.1.2](outputs/carvekit/_log.txt) | 1.5k | 92% | 28.6% | 9/10 | 12.1 |
-| [IMG.LY background-removal](https://github.com/imgly/background-removal-js) | [1.4.5](outputs/background-removal-js/_log.txt) | 7.4k | 89.3% | 5.5% | 9/10 | 6.7 |
-| [backgroundremover](https://github.com/nadermx/backgroundremover) | [0.4.5](outputs/backgroundremover/_log.txt) | 8.2k | 88.5% | 6.3% | 9/10 | 6.7 |
+| [transparent-background](https://github.com/plemeri/transparent-background) | [1.3.4](outputs/transparent-background/_log.txt) | 1.3k | 98.8% | 96.5% | 10/10 | 17.1 |
+| [withoutbg](https://github.com/withoutbg/withoutbg-python) | [1.6.0](outputs/withoutbg/_log.txt) | 1.3k | 99.2% | 97.3% | 10/10 | 34.4 |
+| [rembg](https://github.com/danielgatis/rembg) | [2.0.98](outputs/rembg/_log.txt) | 26k | 98.6% | 96% | 10/10 | 59.6 |
+| [CarveKit](https://github.com/OPHoperHPO/image-background-remove-tool) | [4.1.2](outputs/carvekit/_log.txt) | 1.5k | 92% | 28.6% | 9/10 | 11.9 |
+| [IMG.LY background-removal](https://github.com/imgly/background-removal-js) | [1.4.5](outputs/background-removal-js/_log.txt) | 7.4k | 89.3% | 5.5% | 9/10 | 7.3 |
+| [backgroundremover](https://github.com/nadermx/backgroundremover) | [0.4.5](outputs/backgroundremover/_log.txt) | 8.2k | 88.5% | 6.3% | 9/10 | 4.1 |
 
 – means the tool doesn't offer this. It is not a failure.
 
@@ -27,7 +27,7 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | | | | |
 |---|---|---|---|
-| **The photo**<br><img src="inputs/scissors.jpg" width="200" alt="The photo: scissors"> | **withoutbg**<br><img src="outputs/withoutbg/scissors.png" width="200" alt="withoutbg: scissors"> | **transparent-background**<br><img src="outputs/transparent-background/scissors.png" width="200" alt="transparent-background: scissors"> | **rembg**<br><img src="outputs/rembg/scissors.png" width="200" alt="rembg: scissors"> |
+| **The photo**<br><img src="inputs/scissors.jpg" width="200" alt="The photo: scissors"> | **transparent-background**<br><img src="outputs/transparent-background/scissors.png" width="200" alt="transparent-background: scissors"> | **withoutbg**<br><img src="outputs/withoutbg/scissors.png" width="200" alt="withoutbg: scissors"> | **rembg**<br><img src="outputs/rembg/scissors.png" width="200" alt="rembg: scissors"> |
 | **CarveKit**<br><img src="outputs/carvekit/scissors.png" width="200" alt="CarveKit: scissors"> | **IMG.LY background-removal**<br><img src="outputs/background-removal-js/scissors.png" width="200" alt="IMG.LY background-removal: scissors"> | **backgroundremover**<br><img src="outputs/backgroundremover/scissors.png" width="200" alt="backgroundremover: scissors"> |  |
 
 ## What broke
@@ -70,6 +70,6 @@ With Docker and Python 3 installed:
 python3 run.py background-removal
 ```
 
-Add a tool's name to run only that one, such as `python3 run.py background-removal withoutbg`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
+Add a tool's name to run only that one, such as `python3 run.py background-removal transparent-background`. The exact commands are in [need.yml](need.yml) and the scoring is in [check.py](check.py).
 
 <sub>This page is generated from [results.json](results.json). Edits here are overwritten.</sub>

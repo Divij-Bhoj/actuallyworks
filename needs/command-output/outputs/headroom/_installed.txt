@@ -21,9 +21,9 @@ headroom-ai==0.46.0
 hf-xet==1.8.2
 hpack==4.2.0
 httpcore==1.0.9
-httpcore2==2.18.2
+httpcore2==2.18.3
 httpx==0.29.0
-httpx2==2.18.2
+httpx2==2.18.3
 huggingface_hub==2.8.0
 hyperframe==6.2.1
 idna==3.22

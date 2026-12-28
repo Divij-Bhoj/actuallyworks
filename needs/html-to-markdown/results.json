@@ -5,7 +5,7 @@
  "sentence": "Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.",
  "order": 4,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52286265531",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "Five small HTML pages - a how-to guide, release notes, a table with no header row, text full of characters Markdown treats as formatting, and untidy HTML exported from an editor.",
  "limits": [
   "Five hand-written pages, not a sample of the live web.",
@@ -70,12 +70,12 @@
    "most": "tables",
    "winner": "pandoc",
    "tied": [],
-   "because": "100% table rows. 2 others did as well but took longer than its 0.02 s per file"
+   "because": "100% table rows. 2 others did as well but took longer than its 0.01 s per file"
   }
  ],
  "most_starred": {
   "tool": "markitdown",
-  "stars": 204977,
+  "stars": 204985,
   "won": false,
   "tied": false,
   "slower": false,
@@ -87,7 +87,7 @@
    "name": "MarkItDown",
    "repo": "microsoft/markitdown",
    "version": "0.1.10",
-   "stars": 204977,
+   "stars": 204985,
    "about": "",
    "install": "pip install markitdown",
    "command": "markitdown \"$IN\" -o \"$OUT\"",
@@ -121,9 +121,9 @@
      "of": 6
     }
    },
-   "seconds": 0.3,
+   "seconds": 0.41,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "56a1186d088a7f38",
    "check_hash": "9045c644ee91a0da",
@@ -169,9 +169,9 @@
      "of": 6
     }
    },
-   "seconds": 0.02,
+   "seconds": 0.01,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "bb68749fbbd3dce9",
    "check_hash": "9045c644ee91a0da",
@@ -219,7 +219,7 @@
    },
    "seconds": 0.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "9c1cbb537965fa6f",
    "check_hash": "9045c644ee91a0da",
@@ -265,9 +265,9 @@
      "of": 6
     }
    },
-   "seconds": 0.07,
+   "seconds": 0.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "2ce88a88c0a11b82",
    "check_hash": "9045c644ee91a0da",
@@ -315,7 +315,7 @@
    },
    "seconds": 0.01,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "47117f986bf2442a",
    "check_hash": "9045c644ee91a0da",
@@ -361,9 +361,9 @@
      "of": 6
     }
    },
-   "seconds": 0.01,
+   "seconds": 0.0,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "c661b40ff5c3325e",
    "check_hash": "9045c644ee91a0da",
@@ -409,9 +409,9 @@
      "of": 6
     }
    },
-   "seconds": 0.11,
+   "seconds": 0.07,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "b1bd3833bd145505",
    "check_hash": "9045c644ee91a0da",
@@ -457,9 +457,9 @@
      "of": 6
     }
    },
-   "seconds": 0.03,
+   "seconds": 0.04,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "137d9deb6b336ef9",
    "check_hash": "9045c644ee91a0da",
@@ -471,7 +471,7 @@
    "name": "html-to-markdown (Xberg)",
    "repo": "xberg-io/html-to-markdown",
    "version": "4.2.1",
-   "stars": 907,
+   "stars": 908,
    "about": "",
    "install": "pip install html-to-markdown",
    "command": "from html_to_markdown import convert\nr = convert(open(IN, encoding=\"utf-8\").read())\nopen(OUT, \"w\", encoding=\"utf-8\").write(r if isinstance(r, str) else r.content)\n",
@@ -505,9 +505,9 @@
      "of": 6
     }
    },
-   "seconds": 0.04,
+   "seconds": 0.05,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "235c8b10f7c4929a",
    "check_hash": "9045c644ee91a0da",
@@ -553,9 +553,9 @@
      "of": 6
     }
    },
-   "seconds": 0.08,
+   "seconds": 0.05,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679545",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "79fb4326a5c8dffe",
    "tool_hash": "99dce5927bd20152",
    "check_hash": "9045c644ee91a0da",

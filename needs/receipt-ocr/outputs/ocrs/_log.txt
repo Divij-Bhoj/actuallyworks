@@ -1,18 +1,15 @@
-$ docker build  (170s, exit 0)
+$ docker build  (91s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
-#1 transferring dockerfile: 785B done
+#1 transferring dockerfile: 786B done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/rust:1-slim-trixie
-#2 ...
+#2 [auth] library/rust:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/rust:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/rust:1-slim-trixie
-#2 DONE 0.8s
+#3 [internal] load metadata for docker.io/library/rust:1-slim-trixie
+#3 DONE 0.6s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -28,35 +25,34 @@ $ docker build  (170s, exit 0)
 #6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 0B / 299.50MB 0.1s
 #6 sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e 9.07kB / 9.07kB done
 #6 sha256:997d77b94b731f0a9fb2ece9f9f7619dd524f7239b141e6d5d6b39ef1b218a1b 1.36kB / 1.36kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 17.83MB / 29.93MB 0.2s
 #6 sha256:d7903ec3881ab71dc435dd2d7aaf107767dae67984f8b79af6aaf8df66efb9a4 3.46kB / 3.46kB done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 25.17MB / 29.93MB 0.2s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 17.83MB / 299.50MB 0.2s
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 63.96MB / 299.50MB 0.4s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 98.57MB / 299.50MB 0.5s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 140.51MB / 299.50MB 0.6s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 178.26MB / 299.50MB 0.7s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 221.25MB / 299.50MB 0.8s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 263.19MB / 299.50MB 0.9s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 298.84MB / 299.50MB 1.0s
-#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 2.2s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 2.1s done
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 68.16MB / 299.50MB 0.3s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 115.34MB / 299.50MB 0.4s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 162.53MB / 299.50MB 0.5s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 210.76MB / 299.50MB 0.6s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 260.05MB / 299.50MB 0.7s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 0.9s
+#6 sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 299.50MB / 299.50MB 1.2s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.0s done
 #6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 0.1s
-#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 5.2s
-#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 5.6s done
-#6 DONE 11.2s
+#6 extracting sha256:23a3b9cbe892482f4dcfbfe89dce15f9003757971e990ee71486b36463e85520 4.4s done
+#6 DONE 8.1s
 
 #7 [2/9] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.632 debconf: unable to initialize frontend: Dialog
-#7 2.632 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.633 debconf: falling back to frontend: Readline
-#7 2.633 debconf: unable to initialize frontend: Readline
-#7 2.633 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 21.)
-#7 2.633 debconf: falling back to frontend: Teletype
-#7 2.638 debconf: unable to initialize frontend: Teletype
-#7 2.638 debconf: (This frontend requires a controlling tty.)
-#7 2.638 debconf: falling back to frontend: Noninteractive
-#7 DONE 3.8s
+#7 2.570 debconf: unable to initialize frontend: Dialog
+#7 2.570 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.570 debconf: falling back to frontend: Readline
+#7 2.571 debconf: unable to initialize frontend: Readline
+#7 2.571 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 21.)
+#7 2.571 debconf: falling back to frontend: Teletype
+#7 2.575 debconf: unable to initialize frontend: Teletype
+#7 2.575 debconf: (This frontend requires a controlling tty.)
+#7 2.575 debconf: falling back to frontend: Noninteractive
+#7 DONE 3.7s
 
 #8 [3/9] WORKDIR /app
 #8 DONE 0.0s
@@ -64,11 +60,48 @@ $ docker build  (170s, exit 0)
 #9 [4/9] COPY adapter/ /adapter/
 #9 DONE 0.0s
 
-#10 [5/9] RUN cargo install 'ocrs-cli' --version '0.14.0' --locked --root /usr/local 2>&1 | tail -3 | tee /installed.txt
-#10 148.4     Finished `release` profile [optimized] target(s) in 2m 28s
-#10 148.4   Installing /usr/local/bin/ocrs
-#10 148.4    Installed package `ocrs-cli v0.14.0` (executable `ocrs`)
-#10 DONE 148.4s
+#10 [5/9] RUN cargo install 'ocrs-cli' --version '0.14.0' --locked --root /usr/local 2>&1 | tail -40 | tee /installed.txt
+#10 75.50    Compiling rten-gemm v0.28.0
+#10 75.50    Compiling rten-vecmath v0.28.0
+#10 75.50    Compiling miniz_oxide v0.8.9
+#10 75.50    Compiling num_cpus v1.17.0
+#10 75.50    Compiling fdeflate v0.3.7
+#10 75.50    Compiling rustls-webpki v0.103.16
+#10 75.50    Compiling pxfm v0.1.30
+#10 75.50    Compiling quick-error v2.0.1
+#10 75.50    Compiling zune-core v0.5.3
+#10 75.50    Compiling byteorder-lite v0.1.0
+#10 75.50    Compiling bitflags v2.13.2
+#10 75.50    Compiling subtle v2.6.1
+#10 75.50    Compiling base64 v0.23.1
+#10 75.50    Compiling anyhow v1.0.104
+#10 75.50    Compiling serde_json v1.0.154
+#10 75.50    Compiling rten-onnx v0.28.0
+#10 75.50    Compiling once_cell v1.21.4
+#10 75.50    Compiling rustc-hash v2.1.3
+#10 75.50    Compiling ureq-proto v0.7.1
+#10 75.50    Compiling rten v0.28.0
+#10 75.50    Compiling moxcms v0.8.1
+#10 75.50    Compiling png v0.18.1
+#10 75.50    Compiling image-webp v0.2.4
+#10 75.50    Compiling zune-jpeg v0.5.15
+#10 75.50    Compiling rten-imageproc v0.28.0
+#10 75.50    Compiling rten-sequence v0.28.0
+#10 75.50    Compiling webpki-roots v1.0.11
+#10 75.50    Compiling bytemuck v1.25.2
+#10 75.50    Compiling utf8-zero v0.8.1
+#10 75.50    Compiling memchr v2.8.3
+#10 75.50    Compiling percent-encoding v2.3.2
+#10 75.50    Compiling ureq v3.5.1
+#10 75.50    Compiling image v0.25.10
+#10 75.50    Compiling home v0.5.12
+#10 75.50    Compiling lexopt v0.3.2
+#10 75.50    Compiling ocrs v0.14.0
+#10 75.50    Compiling ocrs-cli v0.14.0
+#10 75.50     Finished `release` profile [optimized] target(s) in 1m 15s
+#10 75.50   Installing /usr/local/bin/ocrs
+#10 75.50    Installed package `ocrs-cli v0.14.0` (executable `ocrs`)
+#10 DONE 75.5s
 
 #11 [6/9] COPY setup.sh /setup.sh
 #11 DONE 0.0s
@@ -80,16 +113,16 @@ $ docker build  (170s, exit 0)
 #13 DONE 0.0s
 
 #14 [9/9] RUN mkdir -p /tmp/w /fresh && cd /tmp/w && cp -r /warm/* . && export FRESH=/fresh IN=/tmp/w/receipt1-print.jpg OUT=/tmp/w/out.txt CASE=warm; (bash /harness/run.sh 2>&1 || echo 'WARM-UP RUN FAILED') | tail -40; rm -rf /tmp/w /fresh/*
-#14 1.825 Downloading https://ocrs-models.s3-accelerate.amazonaws.com/text-detection.onnx...
-#14 1.825 Downloading https://ocrs-models.s3-accelerate.amazonaws.com/text-recognition.onnx...
-#14 DONE 1.8s
+#14 1.200 Downloading https://ocrs-models.s3-accelerate.amazonaws.com/text-detection.onnx...
+#14 1.200 Downloading https://ocrs-models.s3-accelerate.amazonaws.com/text-recognition.onnx...
+#14 DONE 1.2s
 
 #15 exporting to image
 #15 exporting layers
-#15 exporting layers 3.0s done
-#15 writing image sha256:bf4a8dbfb37cd84ba851e9ac727f0c3f723f4c95fefcad902a1d4148df5e2ed3 done
+#15 exporting layers 1.6s done
+#15 writing image sha256:bf7c7608ca5f8d5141122f368fb26d94ab1b5a4101946ec50fbe4a843900831d done
 #15 naming to docker.io/library/aw-receipt-ocr-ocrs done
-#15 DONE 3.0s
+#15 DONE 1.6s
 
 $ docker run --network none  (exit 0)
 

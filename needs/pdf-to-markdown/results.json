@@ -5,7 +5,7 @@
  "sentence": "Turn a PDF into Markdown that keeps the text in order, the tables as tables and the headings as headings.",
  "order": 1,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52286265531",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "Seven short PDFs from three producers (Chrome, LibreOffice, ReportLab) - a two-column article, a ruled invoice, a table without lines, a scan, footnotes across a page break, merged cells and a page of Hindi.",
  "limits": [
   "Seven short documents is a small sample. Long, messy, real-world PDFs will behave differently.",
@@ -91,14 +91,18 @@
    "id": "scans",
    "label": "scanned pages",
    "most": "scan",
-   "winner": "marker",
-   "tied": [],
-   "because": "100% scanned sentences. 2 others did as well but took longer than its 6.15 s per file"
+   "winner": null,
+   "tied": [
+    "mineru",
+    "docling",
+    "marker"
+   ],
+   "because": "3 tools were too close to separate"
   }
  ],
  "most_starred": {
   "tool": "markitdown",
-  "stars": 204977,
+  "stars": 204984,
   "won": false,
   "tied": false,
   "slower": false,
@@ -110,7 +114,7 @@
    "name": "MarkItDown",
    "repo": "microsoft/markitdown",
    "version": "0.1.10",
-   "stars": 204977,
+   "stars": 204984,
    "about": "",
    "install": "pip install \"markitdown[pdf]\"",
    "command": "markitdown \"$IN\" -o \"$OUT\"",
@@ -149,9 +153,9 @@
      "of": 6
     }
    },
-   "seconds": 0.32,
+   "seconds": 0.38,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "afd4b0c66c119a72",
    "check_hash": "bb49c7d728023813",
@@ -163,7 +167,7 @@
    "name": "Docling",
    "repo": "docling-project/docling",
    "version": "2.159.2",
-   "stars": 72523,
+   "stars": 72524,
    "about": "",
    "install": "pip install docling",
    "command": "docling \"$IN\" --to md --image-export-mode placeholder --output $FRESH && cp \"$FRESH/$(basename \"${IN%.pdf}\").md\" \"$OUT\"",
@@ -207,9 +211,9 @@
      "of": 6
     }
    },
-   "seconds": 12.92,
+   "seconds": 12.75,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "ab951273911c0aee",
    "check_hash": "bb49c7d728023813",
@@ -221,7 +225,7 @@
    "name": "MinerU",
    "repo": "opendatalab/MinerU",
    "version": "4.5.6",
-   "stars": 87780,
+   "stars": 87802,
    "about": "",
    "install": "pip install mineru",
    "command": "mineru-kit parse \"$IN\" -o \"$OUT\" --tier standard",
@@ -263,9 +267,9 @@
      "of": 6
     }
    },
-   "seconds": 15.62,
+   "seconds": 14.83,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "4ec36c591f1cc581",
    "check_hash": "bb49c7d728023813",
@@ -319,9 +323,9 @@
      "of": 6
     }
    },
-   "seconds": 6.15,
+   "seconds": 15.93,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "f75d050b9e3dd472",
    "check_hash": "bb49c7d728023813",
@@ -372,9 +376,9 @@
      "of": 6
     }
    },
-   "seconds": 0.85,
+   "seconds": 0.69,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274715638",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "e6e1c7464f9b4fb8",
    "check_hash": "bb49c7d728023813",
@@ -428,9 +432,9 @@
      "of": 6
     }
    },
-   "seconds": 0.14,
+   "seconds": 0.24,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "f72e693a93393394",
    "check_hash": "bb49c7d728023813",
@@ -481,9 +485,9 @@
      "of": 6
     }
    },
-   "seconds": 0.8,
+   "seconds": 0.78,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "a39d61915169584c",
    "check_hash": "bb49c7d728023813",
@@ -525,9 +529,9 @@
      "of": 6
     }
    },
-   "seconds": 0.12,
+   "seconds": 0.1,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "1c584728c98f66e8",
    "check_hash": "bb49c7d728023813",
@@ -569,9 +573,9 @@
      "of": 6
     }
    },
-   "seconds": 0.14,
+   "seconds": 0.13,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "c337f5c45371972e",
    "check_hash": "bb49c7d728023813",
@@ -613,9 +617,9 @@
      "of": 6
     }
    },
-   "seconds": 0.14,
+   "seconds": 0.11,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "0317b06f9550a248",
    "check_hash": "bb49c7d728023813",
@@ -659,7 +663,7 @@
    },
    "seconds": 0.05,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "db44146795846761",
    "check_hash": "bb49c7d728023813",
@@ -703,7 +707,7 @@
    },
    "seconds": 0.01,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376648",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "5a8df43123e8c4b3",
    "tool_hash": "58f17739180f6fb8",
    "check_hash": "bb49c7d728023813",

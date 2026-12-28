@@ -15,5 +15,5 @@ src/session.ts(218,3): error TS2339: Property 'quantity' does not exist on type 
 src/theme.ts(63,52): error TS2322: Type 'string' is not assignable to type 'number'.
 src/theme.ts(64,40): error TS18048: 'x.extra' is possibly 'undefined'.
 TypeScript: 16 errors in 7 files
-Top codes: TS2322 (6x), TS18048 (6x), TS2307 (1x), TS2339 (1x), TS2345 (1x)
+Top codes: TS2322 (6x), TS18048 (6x), TS2339 (1x), TS2345 (1x), TS2307 (1x)
 [full output: rtk recall 19be97da00c33de7]

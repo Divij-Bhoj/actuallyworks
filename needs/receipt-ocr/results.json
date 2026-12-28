@@ -5,7 +5,7 @@
  "sentence": "Read every item, price and total from a picture of a receipt, on an ordinary computer, offline.",
  "order": 6,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "Eight made-up shop receipts in eight typefaces, each once as a clean print and once \"photographed\" - bent, tilted, unevenly lit, blurred and noisy.",
  "limits": [
   "The photographs are simulated. Real ones add creases, faded ink, fingers and shadows.",
@@ -44,7 +44,7 @@
    ],
    "winner": "rapidocr",
    "tied": [],
-   "because": "nothing below 98.4% (its weakest: items read from photos). 2 others did as well but took longer than its 2.25 s per file"
+   "because": "nothing below 98.4% (its weakest: items read from photos). 2 others did as well but took longer than its 2.11 s per file"
   },
   {
    "id": "prints",
@@ -52,7 +52,7 @@
    "most": "clean",
    "winner": "rapidocr",
    "tied": [],
-   "because": "100% items read from clean prints. 2 others did as well but took longer than its 2.25 s per file"
+   "because": "100% items read from clean prints. 2 others did as well but took longer than its 2.11 s per file"
   }
  ],
  "most_starred": {
@@ -61,7 +61,7 @@
   "won": false,
   "tied": false,
   "slower": true,
-  "how": "As good as the winner, but slower (4.85 s against 2.25 s)"
+  "how": "As good as the winner, but slower (11.17 s against 2.11 s)"
  },
  "tools": [
   {
@@ -93,9 +93,9 @@
      "of": 16
     }
    },
-   "seconds": 4.85,
+   "seconds": 11.17,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276763757",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "0e62e033cdbf65f1",
    "check_hash": "45670940e762e527",
@@ -129,9 +129,9 @@
      "of": 16
     }
    },
-   "seconds": 0.32,
+   "seconds": 0.3,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "d8805e25f181bfef",
    "check_hash": "45670940e762e527",
@@ -165,9 +165,9 @@
      "of": 16
     }
    },
-   "seconds": 0.53,
+   "seconds": 0.29,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276763757",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "423f667efaac59b7",
    "check_hash": "45670940e762e527",
@@ -201,9 +201,9 @@
      "of": 16
     }
    },
-   "seconds": 0.73,
+   "seconds": 0.6,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "d60317a4aced6aec",
    "check_hash": "45670940e762e527",
@@ -237,9 +237,9 @@
      "of": 16
     }
    },
-   "seconds": 7.23,
+   "seconds": 5.86,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "4d1f45a037da86b0",
    "check_hash": "45670940e762e527",
@@ -251,7 +251,7 @@
    "name": "RapidOCR",
    "repo": "RapidAI/RapidOCR",
    "version": "3.10.1",
-   "stars": 8940,
+   "stars": 8941,
    "about": "",
    "install": "pip install rapidocr",
    "command": "from rapidocr import RapidOCR\nopen(OUT, \"w\").write(\"\\n\".join(RapidOCR()(IN).txts or []))\n",
@@ -273,9 +273,9 @@
      "of": 16
     }
    },
-   "seconds": 2.25,
+   "seconds": 2.11,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "3144cdce9d59fc5b",
    "check_hash": "45670940e762e527",
@@ -309,9 +309,9 @@
      "of": 16
     }
    },
-   "seconds": 11.64,
+   "seconds": 6.51,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "cda314826fa93621",
    "check_hash": "45670940e762e527",
@@ -345,9 +345,9 @@
      "of": 16
     }
    },
-   "seconds": 1.16,
+   "seconds": 0.6,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275349354",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "d308394a32b20fd5",
    "tool_hash": "4fa65d2bfc56963a",
    "check_hash": "45670940e762e527",

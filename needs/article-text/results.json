@@ -5,7 +5,7 @@
  "sentence": "Get the article from a web page, all of it, without the menus, ads, comments and cookie notices.",
  "order": 5,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "Eight hand-written pages built in eight different ways, from tidy HTML5 to nested unnamed boxes, line breaks instead of paragraphs, and tables for layout. One is in Spanish.",
  "limits": [
   "The pages are made up, so every sentence can be labelled. Real sites are bigger, stranger and often need JavaScript first.",
@@ -81,9 +81,9 @@
      "of": 8
     }
    },
-   "seconds": 0.3,
+   "seconds": 0.24,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "40c7dd65d8a942ba",
    "check_hash": "5b7d9970aecb270b",
@@ -117,9 +117,9 @@
      "of": 8
     }
    },
-   "seconds": 0.43,
+   "seconds": 0.37,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "b1eca37d4d698695",
    "check_hash": "5b7d9970aecb270b",
@@ -153,9 +153,9 @@
      "of": 8
     }
    },
-   "seconds": 0.38,
+   "seconds": 0.45,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "23b85aa8d7831611",
    "check_hash": "5b7d9970aecb270b",
@@ -189,9 +189,9 @@
      "of": 8
     }
    },
-   "seconds": 0.2,
+   "seconds": 0.19,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "23cf1b838b67d9b6",
    "check_hash": "5b7d9970aecb270b",
@@ -225,9 +225,9 @@
      "of": 8
     }
    },
-   "seconds": 0.2,
+   "seconds": 0.18,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "0d067ab66f8110ff",
    "check_hash": "5b7d9970aecb270b",
@@ -261,9 +261,9 @@
      "of": 8
     }
    },
-   "seconds": 0.11,
+   "seconds": 0.06,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "a7adc39d890f1b0f",
    "check_hash": "5b7d9970aecb270b",
@@ -299,7 +299,7 @@
    },
    "seconds": 0.13,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "621a1d4279a8f266",
    "check_hash": "5b7d9970aecb270b",
@@ -333,9 +333,9 @@
      "of": 8
     }
    },
-   "seconds": 0.08,
+   "seconds": 0.07,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274679759",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "b782e0e652acd846",
    "tool_hash": "b1f53a4ec8f86e2a",
    "check_hash": "5b7d9970aecb270b",

@@ -10,14 +10,14 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Article sentences kept | Clutter left out | Pages with no mistake | Seconds |
 |---|---|--:|--:|--:|--:|--:|
-| [Defuddle](https://github.com/kepano/defuddle) | [0.19.13](outputs/defuddle/_log.txt) | 11k | 87/87 | 84/98 | 4/8 | 0.20 |
+| [Defuddle](https://github.com/kepano/defuddle) | [0.19.13](outputs/defuddle/_log.txt) | 11k | 87/87 | 84/98 | 4/8 | 0.19 |
 | [goose3](https://github.com/goose3/goose3) | [3.1.22](outputs/goose3/_log.txt) | 916 | 79/87 | 85/98 | 4/8 | 0.13 |
-| [newspaper3k](https://github.com/codelucas/newspaper) | [0.2.8](outputs/newspaper3k/_log.txt) | 15k | 80/87 | 76/98 | 2/8 | 0.30 |
-| [Trafilatura](https://github.com/adbar/trafilatura) | [2.4.0](outputs/trafilatura/_log.txt) | 7.4k | 85/87 | 74/98 | 2/8 | 0.20 |
-| [newspaper4k](https://github.com/AndyTheFactory/newspaper4k) | [0.9.6.1](outputs/newspaper4k/_log.txt) | 1.2k | 66/87 | 80/98 | 4/8 | 0.43 |
-| [readability-lxml](https://github.com/buriy/python-readability) | [0.9](outputs/readability-lxml/_log.txt) | 2.9k | 87/87 | 73/98 | 2/8 | 0.11 |
-| [Mozilla Readability](https://github.com/mozilla/readability) | [0.6.0](outputs/readability/_log.txt) | 12k | 84/87 | 69/98 | 2/8 | 0.38 |
-| [jusText](https://github.com/miso-belica/jusText) | [5.1.1](outputs/justext/_log.txt) | 836 | 61/87 | 59/98 | 2/8 | 0.08 |
+| [newspaper3k](https://github.com/codelucas/newspaper) | [0.2.8](outputs/newspaper3k/_log.txt) | 15k | 80/87 | 76/98 | 2/8 | 0.24 |
+| [Trafilatura](https://github.com/adbar/trafilatura) | [2.4.0](outputs/trafilatura/_log.txt) | 7.4k | 85/87 | 74/98 | 2/8 | 0.18 |
+| [newspaper4k](https://github.com/AndyTheFactory/newspaper4k) | [0.9.6.1](outputs/newspaper4k/_log.txt) | 1.2k | 66/87 | 80/98 | 4/8 | 0.37 |
+| [readability-lxml](https://github.com/buriy/python-readability) | [0.9](outputs/readability-lxml/_log.txt) | 2.9k | 87/87 | 73/98 | 2/8 | 0.06 |
+| [Mozilla Readability](https://github.com/mozilla/readability) | [0.6.0](outputs/readability/_log.txt) | 12k | 84/87 | 69/98 | 2/8 | 0.45 |
+| [jusText](https://github.com/miso-belica/jusText) | [5.1.1](outputs/justext/_log.txt) | 836 | 61/87 | 59/98 | 2/8 | 0.07 |
 
 – means the tool doesn't offer this. It is not a failure.
 

@@ -5,7 +5,7 @@
  "sentence": "Find the files, exports and packages a TypeScript project no longer uses, without flagging the ones it does.",
  "order": 10,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "One small TypeScript project with 6 dead files, 8 dead exports and 6 unused packages, plus 18 live things that look dead - code loaded with a dynamic import, a worker, a command in package.json, type-only imports, packages used only in scripts.",
  "limits": [
   "One small project with no framework. Tools that know many frameworks can't show that here.",
@@ -49,7 +49,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. Knip did as well but took longer than its 0.21 s per file"
+   "because": "full marks on every check. Knip did as well but took longer than its 0.18 s per file"
   },
   {
    "id": "exports",
@@ -60,7 +60,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. Knip did as well but took longer than its 0.21 s per file"
+   "because": "full marks on every check. Knip did as well but took longer than its 0.18 s per file"
   },
   {
    "id": "packages",
@@ -71,7 +71,7 @@
    ],
    "winner": "fallow",
    "tied": [],
-   "because": "full marks on every check. Knip did as well but took longer than its 0.21 s per file"
+   "because": "full marks on every check. Knip did as well but took longer than its 0.18 s per file"
   }
  ],
  "most_starred": {
@@ -80,7 +80,7 @@
   "won": false,
   "tied": false,
   "slower": true,
-  "how": "As good as the winner, but slower (0.62 s against 0.21 s)"
+  "how": "As good as the winner, but slower (0.36 s against 0.18 s)"
  },
  "tools": [
   {
@@ -114,9 +114,9 @@
      "of": 18
     }
    },
-   "seconds": 0.62,
+   "seconds": 0.36,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "8c1470d8f0ae4b5d",
    "check_hash": "2e5d5b13fcad1732",
@@ -157,9 +157,9 @@
      "of": 18
     }
    },
-   "seconds": 0.21,
+   "seconds": 0.18,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "c7c69d4081473ed7",
    "check_hash": "2e5d5b13fcad1732",
@@ -194,9 +194,9 @@
      "of": 18
     }
    },
-   "seconds": 0.75,
+   "seconds": 0.51,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "6b75edf32522500c",
    "check_hash": "2e5d5b13fcad1732",
@@ -247,9 +247,9 @@
      "of": 18
     }
    },
-   "seconds": 0.28,
+   "seconds": 0.27,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "15e75fdd5d7e1f4d",
    "check_hash": "2e5d5b13fcad1732",
@@ -302,9 +302,9 @@
      "of": 18
     }
    },
-   "seconds": 0.5,
+   "seconds": 0.35,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "0a012ff5b8865da3",
    "check_hash": "2e5d5b13fcad1732",
@@ -359,9 +359,9 @@
      "of": 18
     }
    },
-   "seconds": 0.68,
+   "seconds": 0.57,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276960321",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "36bf2d924ddc33f4",
    "tool_hash": "0697c798471cfd96",
    "check_hash": "2e5d5b13fcad1732",

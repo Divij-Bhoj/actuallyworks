@@ -7,35 +7,35 @@
  "status": "ok",
  "cases": {
   "blog": {
-   "seconds": 0.434,
+   "seconds": 0.384,
    "exit": 0
   },
   "brbr": {
-   "seconds": 0.43,
+   "seconds": 0.376,
    "exit": 0
   },
   "docs": {
-   "seconds": 0.438,
+   "seconds": 0.377,
    "exit": 0
   },
   "interview": {
-   "seconds": 0.426,
+   "seconds": 0.371,
    "exit": 0
   },
   "news": {
-   "seconds": 0.434,
+   "seconds": 0.373,
    "exit": 0
   },
   "recipe": {
-   "seconds": 0.431,
+   "seconds": 0.372,
    "exit": 0
   },
   "short": {
-   "seconds": 0.428,
+   "seconds": 0.372,
    "exit": 0
   },
   "spanish": {
-   "seconds": 0.423,
+   "seconds": 0.374,
    "exit": 0
   }
  },

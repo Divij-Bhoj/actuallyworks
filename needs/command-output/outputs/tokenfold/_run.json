@@ -7,35 +7,35 @@
  "status": "ok",
  "cases": {
   "cargo-build": {
-   "seconds": 0.208,
+   "seconds": 0.201,
    "exit": 0
   },
   "cargo-test": {
-   "seconds": 0.208,
+   "seconds": 0.2,
    "exit": 0
   },
   "docker-logs": {
-   "seconds": 0.247,
+   "seconds": 0.213,
    "exit": 0
   },
   "git-diff": {
-   "seconds": 0.222,
-   "exit": 0
-  },
-  "make": {
-   "seconds": 0.219,
-   "exit": 0
-  },
-  "npm-test": {
-   "seconds": 0.207,
-   "exit": 0
-  },
-  "pytest": {
    "seconds": 0.212,
    "exit": 0
   },
+  "make": {
+   "seconds": 0.207,
+   "exit": 0
+  },
+  "npm-test": {
+   "seconds": 0.198,
+   "exit": 0
+  },
+  "pytest": {
+   "seconds": 0.201,
+   "exit": 0
+  },
   "tsc": {
-   "seconds": 0.211,
+   "seconds": 0.202,
    "exit": 0
   }
  },

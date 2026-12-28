@@ -3,7 +3,7 @@
 Turn a recording into text on an ordinary computer with no graphics card and no internet.
 
 - **For accuracy: [Whisper](https://github.com/openai/whisper).** Nothing below 97% (its weakest: words right with background noise). The next best, sherpa-onnx, got 95.5% on words right with background noise, against 97%.
-- **For speed with at least 90% of words right: no clear winner** between whisper.cpp, sherpa-onnx, Moonshine Voice. 3 tools were too close to separate.
+- **For speed with at least 90% of words right: no clear winner** between whisper.cpp, sherpa-onnx. 2 tools were too close to separate.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -11,13 +11,13 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Words right in clear audio | Words right with background noise | Seconds |
 |---|---|--:|--:|--:|--:|
-| [Whisper](https://github.com/openai/whisper) | [20250625](outputs/whisper/_log.txt) | 117k | 98% | 97% | 44.7 |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | [2.0.4](outputs/sherpa-onnx/_log.txt) | 17k | 99% | 95.5% | 3.5 |
-| [Moonshine Voice](https://github.com/moonshine-ai/moonshine) | [0.1.6](outputs/moonshine/_log.txt) | 12k | 94.4% | 92.9% | 2.1 |
-| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [1.2.1](outputs/faster-whisper/_log.txt) | 28k | 95.5% | 90.4% | 7.7 |
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | [1.9.6](outputs/whisper.cpp/_log.txt) | 57k | 94.9% | 88.9% | 2.1 |
-| [Vosk](https://github.com/alphacep/vosk-api) | [0.3.45](outputs/vosk/_log.txt) | 15k | 85.4% | 71.2% | 2.1 |
-| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | [5.1.1](outputs/pocketsphinx/_log.txt) | 4.4k | 62.1% | 18.2% | 4.0 |
+| [Whisper](https://github.com/openai/whisper) | [20250625](outputs/whisper/_log.txt) | 117k | 98% | 97% | 40.5 |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | [2.0.4](outputs/sherpa-onnx/_log.txt) | 17k | 99% | 95.5% | 1.6 |
+| [Moonshine Voice](https://github.com/moonshine-ai/moonshine) | [0.1.6](outputs/moonshine/_log.txt) | 12k | 94.4% | 92.9% | 3.7 |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [1.2.1](outputs/faster-whisper/_log.txt) | 28k | 95.5% | 90.4% | 6.3 |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | [1.9.6](outputs/whisper.cpp/_log.txt) | 57k | 94.9% | 88.9% | 3.0 |
+| [Vosk](https://github.com/alphacep/vosk-api) | [0.3.45](outputs/vosk/_log.txt) | 15k | 85.4% | 71.2% | 1.8 |
+| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | [5.1.1](outputs/pocketsphinx/_log.txt) | 4.4k | 62.1% | 18.2% | 2.0 |
 
 – means the tool doesn't offer this. It is not a failure.
 

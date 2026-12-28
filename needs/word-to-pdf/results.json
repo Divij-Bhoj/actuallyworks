@@ -5,7 +5,7 @@
  "sentence": "Turn a .docx into a PDF that looks the way an office suite would print it, without installing one.",
  "order": 3,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52283689355",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "Six Word files - a letter, an invoice with merged cells, a report with lists and page numbers, a two-column brochure with a picture, a timetable that turns landscape and runs over a page, and a page in four alphabets.",
  "limits": [
   "The likeness score is strict about position. A page that looks right but sits a few millimetres higher, as some of dxpdf's do, loses a lot of it.",
@@ -58,7 +58,7 @@
   "won": false,
   "tied": false,
   "slower": true,
-  "how": "As good as the winner, but slower (4.02 s against 0.02 s)"
+  "how": "As good as the winner, but slower (3.2 s against 0.02 s)"
  },
  "tools": [
   {
@@ -92,9 +92,9 @@
      "of": 100
     }
    },
-   "seconds": 4.02,
+   "seconds": 3.2,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "dc683f0530ddb102",
    "check_hash": "74f804d8a59a96a4",
@@ -165,9 +165,9 @@
      "of": 100
     }
    },
-   "seconds": 1.1,
+   "seconds": 0.97,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "8039b32a284987c2",
    "check_hash": "74f804d8a59a96a4",
@@ -240,7 +240,7 @@
    },
    "seconds": 0.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "8b7c6a7bb007ad1d",
    "check_hash": "74f804d8a59a96a4",
@@ -311,9 +311,9 @@
      "of": 100
     }
    },
-   "seconds": 0.23,
+   "seconds": 0.21,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "dc101aed53ffefe8",
    "check_hash": "74f804d8a59a96a4",
@@ -386,7 +386,7 @@
    },
    "seconds": 0.02,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "27e128ebe53c49d9",
    "check_hash": "74f804d8a59a96a4",
@@ -457,9 +457,9 @@
      "of": 100
     }
    },
-   "seconds": 0.14,
+   "seconds": 0.17,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "023f303fdf519c83",
    "check_hash": "74f804d8a59a96a4",
@@ -530,9 +530,9 @@
      "of": 100
     }
    },
-   "seconds": 0.07,
+   "seconds": 0.06,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376855",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "de71d25136c52b21",
    "check_hash": "74f804d8a59a96a4",
@@ -603,9 +603,9 @@
      "of": 100
     }
    },
-   "seconds": 0.46,
+   "seconds": 0.6,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52274869029",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "288e095d416023f1",
    "tool_hash": "68b44c4e798162d4",
    "check_hash": "74f804d8a59a96a4",

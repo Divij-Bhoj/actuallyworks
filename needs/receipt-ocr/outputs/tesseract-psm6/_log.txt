@@ -1,4 +1,4 @@
-$ docker build  (18s, exit 0)
+$ docker build  (14s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
@@ -24,23 +24,24 @@ $ docker build  (18s, exit 0)
 #6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
 #6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.1s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
-#6 DONE 1.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 7.34MB / 29.93MB 0.1s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 27.26MB / 29.93MB 0.3s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.5s done
+#6 DONE 1.0s
 
 #7 [2/7] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl >/dev/null
-#7 2.230 debconf: unable to initialize frontend: Dialog
-#7 2.230 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.231 debconf: falling back to frontend: Readline
-#7 2.231 debconf: unable to initialize frontend: Readline
-#7 2.231 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
-#7 2.231 debconf: falling back to frontend: Teletype
-#7 2.235 debconf: unable to initialize frontend: Teletype
-#7 2.235 debconf: (This frontend requires a controlling tty.)
-#7 2.235 debconf: falling back to frontend: Noninteractive
-#7 DONE 6.7s
+#7 2.004 debconf: unable to initialize frontend: Dialog
+#7 2.004 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.004 debconf: falling back to frontend: Readline
+#7 2.004 debconf: unable to initialize frontend: Readline
+#7 2.004 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 25.)
+#7 2.004 debconf: falling back to frontend: Teletype
+#7 2.006 debconf: unable to initialize frontend: Teletype
+#7 2.006 debconf: (This frontend requires a controlling tty.)
+#7 2.006 debconf: falling back to frontend: Noninteractive
+#7 DONE 3.8s
 
 #8 [3/7] WORKDIR /app
 #8 DONE 0.0s
@@ -49,17 +50,17 @@ $ docker build  (18s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/7] RUN apt-get install -y -qq --no-install-recommends tesseract-ocr >/dev/null && dpkg-query -W tesseract-ocr | tee /installed.txt
-#10 1.311 debconf: unable to initialize frontend: Dialog
-#10 1.311 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#10 1.311 debconf: falling back to frontend: Readline
-#10 1.312 debconf: unable to initialize frontend: Readline
-#10 1.312 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 49.)
-#10 1.312 debconf: falling back to frontend: Teletype
-#10 1.316 debconf: unable to initialize frontend: Teletype
-#10 1.316 debconf: (This frontend requires a controlling tty.)
-#10 1.316 debconf: falling back to frontend: Noninteractive
-#10 7.144 tesseract-ocr	5.5.0-1+b1
-#10 DONE 8.1s
+#10 0.985 debconf: unable to initialize frontend: Dialog
+#10 0.985 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#10 0.985 debconf: falling back to frontend: Readline
+#10 0.986 debconf: unable to initialize frontend: Readline
+#10 0.986 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 49.)
+#10 0.986 debconf: falling back to frontend: Teletype
+#10 0.988 debconf: unable to initialize frontend: Teletype
+#10 0.988 debconf: (This frontend requires a controlling tty.)
+#10 0.988 debconf: falling back to frontend: Noninteractive
+#10 5.222 tesseract-ocr	5.5.0-1+b1
+#10 DONE 5.3s
 
 #11 [6/7] COPY setup.sh /setup.sh
 #11 DONE 0.0s
@@ -69,10 +70,10 @@ $ docker build  (18s, exit 0)
 
 #13 exporting to image
 #13 exporting layers
-#13 exporting layers 0.7s done
-#13 writing image sha256:1c7eca092512376ba67b876b935585963898a6dee2f5841400a93c258ded7745 done
+#13 exporting layers 0.2s done
+#13 writing image sha256:bfb2f975f17a12aab321fe955adc8aa74852d2972061802fb2c258ad3770d49e done
 #13 naming to docker.io/library/aw-receipt-ocr-tesseract-psm6 done
-#13 DONE 0.7s
+#13 DONE 0.2s
 
 $ docker run --network none  (exit 0)
 

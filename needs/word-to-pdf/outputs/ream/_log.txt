@@ -1,18 +1,15 @@
-$ docker build  (18s, exit 0)
+$ docker build  (14s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
 #1 transferring dockerfile: 860B done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/debian:trixie-slim
-#2 ...
+#2 [auth] library/debian:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/debian:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/debian:trixie-slim
-#2 DONE 1.0s
+#3 [internal] load metadata for docker.io/library/debian:trixie-slim
+#3 DONE 0.7s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -24,27 +21,27 @@ $ docker build  (18s, exit 0)
 
 #6 [1/8] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 #6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 done
-#6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
 #6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.1s
 #6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.36MB / 29.93MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.5s done
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.8s done
-#6 DONE 1.5s
+#6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
+#6 DONE 1.0s
 
 #7 [2/8] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl fonts-liberation fonts-dejavu fontconfig fonts-noto-cjk >/dev/null
-#7 2.934 debconf: unable to initialize frontend: Dialog
-#7 2.934 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.934 debconf: falling back to frontend: Readline
-#7 2.934 debconf: unable to initialize frontend: Readline
-#7 2.935 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
-#7 2.935 debconf: falling back to frontend: Teletype
-#7 2.939 debconf: unable to initialize frontend: Teletype
-#7 2.939 debconf: (This frontend requires a controlling tty.)
-#7 2.939 debconf: falling back to frontend: Noninteractive
-#7 DONE 13.0s
+#7 2.795 debconf: unable to initialize frontend: Dialog
+#7 2.795 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.795 debconf: falling back to frontend: Readline
+#7 2.795 debconf: unable to initialize frontend: Readline
+#7 2.795 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
+#7 2.795 debconf: falling back to frontend: Teletype
+#7 2.799 debconf: unable to initialize frontend: Teletype
+#7 2.799 debconf: (This frontend requires a controlling tty.)
+#7 2.799 debconf: falling back to frontend: Noninteractive
+#7 DONE 10.4s
 
 #8 [3/8] WORKDIR /app
 #8 DONE 0.0s
@@ -53,42 +50,42 @@ $ docker build  (18s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/8] RUN mkdir -p /opt/tool && cd /opt/tool && curl -fsSL --retry 3 -o 'ream-linux-x86_64.tar.gz' 'https://github.com/tanlei888/ream/releases/download/v0.2.0/ream-linux-x86_64.tar.gz' && sha256sum 'ream-linux-x86_64.tar.gz' | tee /installed.txt
-#10 0.538 e53999707ffc4603278988dd0e61ab91027c1838e7ae5e404d5bc2e6664930db  ream-linux-x86_64.tar.gz
-#10 DONE 0.6s
+#10 0.458 e53999707ffc4603278988dd0e61ab91027c1838e7ae5e404d5bc2e6664930db  ream-linux-x86_64.tar.gz
+#10 DONE 0.5s
 
 #11 [6/8] RUN cd /opt/tool && tar xzf 'ream-linux-x86_64.tar.gz' && find . -type f -perm -u+x ! -name '*.so*' -exec ln -sf "$PWD/{}" /usr/local/bin/ ;
 #11 DONE 0.2s
 
 #12 [7/8] COPY setup.sh /setup.sh
-#12 DONE 0.1s
+#12 DONE 0.0s
 
 #13 [8/8] COPY harness/ /harness/
 #13 DONE 0.0s
 
 #14 exporting to image
 #14 exporting layers
-#14 exporting layers 0.9s done
-#14 writing image sha256:8b980a3b3a0ab8b3a0f150db1a40ea1365246e2486989b929a27a4089b57e0a3 done
+#14 exporting layers 0.5s done
+#14 writing image sha256:6a4a4f346639a8f85699b66f5d58c67c8bcea8ef8d91ac76f1b3f1c6a542e320 done
 #14 naming to docker.io/library/aw-word-to-pdf-ream done
-#14 DONE 0.9s
+#14 DONE 0.5s
 
 $ docker run --network none  (exit 0)
 
 --- brochure
-pages=1 lines=32 glyphs=747 tables=0 skippedTables=0 images=1 charts=0 skippedImages=0 fonts=6 font=6876 bytes pdf=12581 bytes  load=43.5ms(scan=19.4,read=1.4) parse=14.3ms layout=0.5ms subset=0.7ms write=10.4ms total=69.9ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
+pages=1 lines=32 glyphs=747 tables=0 skippedTables=0 images=1 charts=0 skippedImages=0 fonts=6 font=6876 bytes pdf=12581 bytes  load=35.1ms(scan=15.8,read=1.3) parse=12.4ms layout=0.4ms subset=0.7ms write=8.9ms total=58.0ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
 
 --- invoice
-pages=1 lines=25 glyphs=217 tables=1 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=10244 bytes pdf=10709 bytes  load=43.5ms(scan=19.2,read=1.6) parse=14.6ms layout=0.3ms subset=0.5ms write=1.5ms total=60.8ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
+pages=1 lines=25 glyphs=217 tables=1 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=10244 bytes pdf=10709 bytes  load=35.6ms(scan=15.9,read=1.5) parse=13.1ms layout=0.3ms subset=0.5ms write=1.4ms total=51.4ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
 
 --- letter
-pages=1 lines=7 glyphs=265 tables=0 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=8708 bytes pdf=9584 bytes  load=42.4ms(scan=18.6,read=1.3) parse=14.4ms layout=0.4ms subset=0.3ms write=1.3ms total=59.3ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
+pages=1 lines=7 glyphs=265 tables=0 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=8708 bytes pdf=9584 bytes  load=35.0ms(scan=15.5,read=1.2) parse=12.5ms layout=0.3ms subset=0.3ms write=1.3ms total=49.9ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
 
 --- report
-pages=4 lines=65 glyphs=3921 tables=0 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=8984 bytes pdf=12793 bytes  load=41.9ms(scan=18.7,read=1.3) parse=14.3ms layout=3.0ms subset=0.5ms write=2.9ms total=63.4ms uncoveredCodepoints=0 unsupportedObjects=1 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
+pages=4 lines=65 glyphs=3921 tables=0 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=8984 bytes pdf=12793 bytes  load=35.9ms(scan=16.2,read=1.3) parse=13.1ms layout=2.2ms subset=0.4ms write=2.8ms total=55.1ms uncoveredCodepoints=0 unsupportedObjects=1 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
 convert: PARTIAL output (skipped tables=0, skipped images=0, uncovered codepoints=0, unsupported objects=1, unsupported complex text=false, revision parts=0, dynamic control parts=0)
 
 --- scripts
-pages=1 lines=6 glyphs=133 tables=0 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=8 font=14392 bytes pdf=11087 bytes  load=45.3ms(scan=19.6,read=1.9) parse=13.8ms layout=0.2ms subset=0.7ms write=1.5ms total=62.0ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
+pages=1 lines=6 glyphs=133 tables=0 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=8 font=14392 bytes pdf=11087 bytes  load=37.4ms(scan=16.7,read=1.6) parse=11.8ms layout=0.2ms subset=0.7ms write=1.4ms total=51.8ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
 
 --- timetable
-pages=3 lines=266 glyphs=1379 tables=1 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=8912 bytes pdf=12951 bytes  load=43.0ms(scan=18.4,read=1.7) parse=16.7ms layout=1.8ms subset=0.4ms write=2.6ms total=65.5ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0
+pages=3 lines=266 glyphs=1379 tables=1 skippedTables=0 images=0 charts=0 skippedImages=0 fonts=6 font=8912 bytes pdf=12951 bytes  load=34.8ms(scan=15.5,read=1.5) parse=14.8ms layout=1.5ms subset=0.4ms write=2.5ms total=54.9ms uncoveredCodepoints=0 unsupportedObjects=0 unsupportedComplexText=false revisionParts=0 dynamicControlParts=0

@@ -1,4 +1,4 @@
-$ docker build  (56s, exit 0)
+$ docker build  (53s, exit 0)
 ████████████████████████████---| 94.1% Complete
 Progress: |███████████████████████████████████████████████---| 94.2% Complete
 Progress: |███████████████████████████████████████████████---| 94.2% Complete
@@ -89,10 +89,10 @@ Progress: |███████████████████████
 Progress: |█████████████████████████████████████████████████-| 99.2% Complete
 Progress: |█████████████████████████████████████████████████-| 99.2% Complete
 Progress: |█████████████████████████████████████████████████-| 99.3% Complete/usr/local/lib/python3.12/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
-#15 7.300   w_ih = torch.quantize_per_tensor(
-#15 7.300 /usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
-#15 7.300   super().__init__(loader)
-#15 7.300 
+#15 6.559   w_ih = torch.quantize_per_tensor(
+#15 6.559 /usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+#15 6.559   super().__init__(loader)
+#15 6.559 
 Progress: |█████████████████████████████████████████████████-| 99.4% Complete
 Progress: |█████████████████████████████████████████████████-| 99.4% Complete
 Progress: |█████████████████████████████████████████████████-| 99.5% Complete
@@ -105,14 +105,14 @@ Progress: |███████████████████████
 Progress: |█████████████████████████████████████████████████-| 99.9% Complete
 Progress: |█████████████████████████████████████████████████-| 99.9% Complete
 Progress: |██████████████████████████████████████████████████| 100.0% Complete
-#15 DONE 7.3s
+#15 DONE 6.6s
 
 #16 exporting to image
 #16 exporting layers
-#16 exporting layers 3.2s done
-#16 writing image sha256:78113d333f35db007f16757ad442221da1188aa50a9b851f592f060a221627cb done
+#16 exporting layers 3.3s done
+#16 writing image sha256:9134d18954735f16b0b46163b65546a8dc90836dda830604c2bddff129473830 done
 #16 naming to docker.io/library/aw-receipt-ocr-easyocr done
-#16 DONE 3.2s
+#16 DONE 3.3s
 
 $ docker run --network none  (exit 0)
 

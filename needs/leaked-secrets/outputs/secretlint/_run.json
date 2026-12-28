@@ -7,7 +7,7 @@
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 0.144,
+   "seconds": 0.114,
    "exit": 0
   }
  },

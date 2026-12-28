@@ -7,31 +7,31 @@
  "status": "ok",
  "cases": {
   "footnotes": {
-   "seconds": 6.679,
+   "seconds": 16.446,
    "exit": 0
   },
   "hindi": {
-   "seconds": 6.306,
+   "seconds": 15.815,
    "exit": 0
   },
   "invoice": {
-   "seconds": 6.082,
+   "seconds": 16.332,
    "exit": 0
   },
   "merged": {
-   "seconds": 5.886,
+   "seconds": 15.5,
    "exit": 0
   },
   "paper": {
-   "seconds": 5.818,
+   "seconds": 15.632,
    "exit": 0
   },
   "scan": {
-   "seconds": 6.066,
+   "seconds": 15.998,
    "exit": 0
   },
   "survey": {
-   "seconds": 6.204,
+   "seconds": 15.764,
    "exit": 0
   }
  },

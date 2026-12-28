@@ -5,7 +5,7 @@
  "sentence": "Cut the main object out of a photo and leave the background transparent, offline.",
  "order": 8,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52282295860",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "Ten pictures of scanned real objects (a horse figure, a lamp, scissors, a teapot and so on) placed in photos of real places, so the exact outline is known.",
  "limits": [
   "The pictures are composed, not taken. There are no people, animals with fur or hair, which are the hardest cases.",
@@ -42,21 +42,18 @@
     "overlap",
     "worst"
    ],
-   "winner": null,
-   "tied": [
-    "withoutbg",
-    "transparent-background"
-   ],
-   "because": "2 tools were too close to separate. rembg did as well but took at least twice as long"
+   "winner": "transparent-background",
+   "tied": [],
+   "because": "nothing below 96.5% (its weakest: overlap on its worst picture). 2 others did as well but took longer than its 17.08 s per file"
   }
  ],
  "most_starred": {
   "tool": "rembg",
-  "stars": 26442,
+  "stars": 26443,
   "won": false,
   "tied": false,
   "slower": true,
-  "how": "As good as the best, but slower (70.53 s against 23.93 s)"
+  "how": "As good as the winner, but slower (59.61 s against 17.08 s)"
  },
  "tools": [
   {
@@ -64,7 +61,7 @@
    "name": "rembg",
    "repo": "danielgatis/rembg",
    "version": "2.0.98",
-   "stars": 26442,
+   "stars": 26443,
    "about": "",
    "install": "pip install \"rembg[cpu,cli]\"",
    "command": "rembg i \"$IN\" \"$OUT\"",
@@ -88,9 +85,9 @@
      "of": 10
     }
    },
-   "seconds": 70.53,
+   "seconds": 59.61,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279445477",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "39eb72efe7a51dc3",
    "tool_hash": "c6583c07f422a0b8",
    "check_hash": "b080f8591001e3b4",
@@ -139,9 +136,9 @@
      "of": 10
     }
    },
-   "seconds": 6.66,
+   "seconds": 4.13,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279445477",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "39eb72efe7a51dc3",
    "tool_hash": "e2a95048542f5474",
    "check_hash": "b080f8591001e3b4",
@@ -188,9 +185,9 @@
      "of": 10
     }
    },
-   "seconds": 6.67,
+   "seconds": 7.32,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52282295860",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "39eb72efe7a51dc3",
    "tool_hash": "e8992508774aa029",
    "check_hash": "b080f8591001e3b4",
@@ -237,9 +234,9 @@
      "of": 10
     }
    },
-   "seconds": 38.59,
+   "seconds": 17.08,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279445477",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "39eb72efe7a51dc3",
    "tool_hash": "53da2674fa923ddf",
    "check_hash": "b080f8591001e3b4",
@@ -286,9 +283,9 @@
      "of": 10
     }
    },
-   "seconds": 12.14,
+   "seconds": 11.88,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279445477",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "39eb72efe7a51dc3",
    "tool_hash": "6fe846bbed5b1939",
    "check_hash": "b080f8591001e3b4",
@@ -337,9 +334,9 @@
      "of": 10
     }
    },
-   "seconds": 23.93,
+   "seconds": 34.41,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52279445477",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "39eb72efe7a51dc3",
    "tool_hash": "5502d00123518d92",
    "check_hash": "b080f8591001e3b4",

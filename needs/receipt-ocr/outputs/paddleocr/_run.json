@@ -7,67 +7,67 @@
  "status": "ok",
  "cases": {
   "receipt1-photo": {
-   "seconds": 4.665,
+   "seconds": 11.28,
    "exit": 0
   },
   "receipt1-print": {
-   "seconds": 4.486,
+   "seconds": 10.384,
    "exit": 0
   },
   "receipt2-photo": {
-   "seconds": 4.541,
+   "seconds": 11.463,
    "exit": 0
   },
   "receipt2-print": {
-   "seconds": 4.547,
+   "seconds": 10.846,
    "exit": 0
   },
   "receipt3-photo": {
-   "seconds": 5.285,
+   "seconds": 12.311,
    "exit": 0
   },
   "receipt3-print": {
-   "seconds": 5.011,
+   "seconds": 11.588,
    "exit": 0
   },
   "receipt4-photo": {
-   "seconds": 5.107,
+   "seconds": 11.758,
    "exit": 0
   },
   "receipt4-print": {
-   "seconds": 4.799,
+   "seconds": 11.12,
    "exit": 0
   },
   "receipt5-photo": {
-   "seconds": 4.947,
+   "seconds": 11.844,
    "exit": 0
   },
   "receipt5-print": {
-   "seconds": 4.812,
+   "seconds": 11.237,
    "exit": 0
   },
   "receipt6-photo": {
-   "seconds": 5.243,
+   "seconds": 11.717,
    "exit": 0
   },
   "receipt6-print": {
-   "seconds": 4.998,
+   "seconds": 11.175,
    "exit": 0
   },
   "receipt7-photo": {
-   "seconds": 4.969,
+   "seconds": 10.795,
    "exit": 0
   },
   "receipt7-print": {
-   "seconds": 4.92,
+   "seconds": 10.965,
    "exit": 0
   },
   "receipt8-photo": {
-   "seconds": 4.736,
+   "seconds": 10.325,
    "exit": 0
   },
   "receipt8-print": {
-   "seconds": 4.579,
+   "seconds": 9.836,
    "exit": 0
   }
  },

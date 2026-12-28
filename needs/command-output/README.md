@@ -11,14 +11,14 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Planted facts kept | Tokens saved | Seconds |
 |---|---|--:|--:|--:|--:|
-| [Headroom](https://github.com/headroomlabs-ai/headroom) | [0.46.0](outputs/headroom/_log.txt) | 83k | 38/40 | 31.9% | 0.51 |
-| [Tokenfold](https://github.com/snchimata/tokenfold) | [0.7.0](outputs/tokenfold/_log.txt) | 926 | 38/40 | 9.8% | 0.22 |
-| [LeanCTX](https://github.com/yvgude/lean-ctx) | [3.12.30](outputs/lean-ctx/_log.txt) | 4.1k | 40/40 | 7.9% | 0.16 |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) | [0.46.0](outputs/headroom/_log.txt) | 83k | 38/40 | 31.9% | 0.62 |
+| [Tokenfold](https://github.com/snchimata/tokenfold) | [0.7.0](outputs/tokenfold/_log.txt) | 926 | 38/40 | 9.8% | 0.20 |
+| [LeanCTX](https://github.com/yvgude/lean-ctx) | [3.12.30](outputs/lean-ctx/_log.txt) | 4.1k | 40/40 | 7.9% | 0.23 |
 | [LogStrip](https://github.com/mrwogu/logstrip) | [2.0.0](outputs/logstrip/_log.txt) | 8 | 28/40 | 58.6% | 0.12 |
-| [rtk](https://github.com/rtk-ai/rtk) | [1.4.0](outputs/rtk/_log.txt) | 91k | 35/40 | 32.1% | 0.04 |
-| [tokf](https://github.com/mpecan/tokf) | [0.2.55](outputs/tokf/_log.txt) | 206 | 29/40 | 45.7% | 0.03 |
-| [chop](https://github.com/AgusRdz/chop) | [1.39.6](outputs/chop/_log.txt) | 50 | 37/40 | 13.9% | 0.02 |
-| [ztk](https://github.com/codejunkie99/ztk) | [0.3.1](outputs/ztk/_log.txt) | 216 | 24/40 | 39.2% | 0.02 |
+| [rtk](https://github.com/rtk-ai/rtk) | [1.4.0](outputs/rtk/_log.txt) | 91k | 35/40 | 32.1% | 0.03 |
+| [tokf](https://github.com/mpecan/tokf) | [0.2.55](outputs/tokf/_log.txt) | 206 | 29/40 | 45.7% | 0.02 |
+| [chop](https://github.com/AgusRdz/chop) | [1.39.6](outputs/chop/_log.txt) | 50 | 37/40 | 13.9% | 0.03 |
+| [ztk](https://github.com/codejunkie99/ztk) | [0.3.1](outputs/ztk/_log.txt) | 216 | 24/40 | 39.2% | 0.01 |
 
 – means the tool doesn't offer this. It is not a failure.
 

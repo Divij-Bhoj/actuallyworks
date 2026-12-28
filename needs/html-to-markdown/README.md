@@ -3,7 +3,7 @@
 Turn a web page's HTML into Markdown without losing headings, nested lists, tables, code or links.
 
 - **For keeping the whole structure: [Pandoc](https://github.com/jgm/pandoc).** Full marks on every check. The next best, html-to-markdown (Xberg), got 83.3% on literal characters, against 100%.
-- **For tables: [Pandoc](https://github.com/jgm/pandoc).** 100% table rows. 2 others did as well but took longer than its 0.02 s per file.
+- **For tables: [Pandoc](https://github.com/jgm/pandoc).** 100% table rows. 2 others did as well but took longer than its 0.01 s per file.
 
 Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its log.
 
@@ -11,14 +11,14 @@ Tested 28 December 2026. Every tool's [raw output](outputs) is here, with its lo
 
 | Tool | Version (log) | Stars | Headings | List items | Table rows | Code | Links | Literal characters | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| [Pandoc](https://github.com/jgm/pandoc) | [3.15](outputs/pandoc/_log.txt) | 47k | 13/13 | 13/13 | 11/11 | 4/4 | 6/6 | 6/6 | 0.02 |
-| [html-to-markdown (Go) + table option](https://github.com/JohannesKaufmann/html-to-markdown) *(tuned)* | [2.5.3](outputs/html-to-markdown-go-table/_log.txt) | 3.9k | 13/13 | 13/13 | 11/11 | 4/4 | 6/6 | 6/6 | 0.01 |
-| [html-to-markdown (Xberg)](https://github.com/xberg-io/html-to-markdown) | [4.2.1](outputs/html-to-markdown/_log.txt) | 907 | 12/13 | 11/13 | 11/11 | 4/4 | 6/6 | 5/6 | 0.04 |
-| [node-html-markdown](https://github.com/crosstype/node-html-markdown) | [2.0.0](outputs/node-html-markdown/_log.txt) | 272 | 13/13 | 9/13 | 11/11 | 4/4 | 5/6 | 5/6 | 0.08 |
-| [html2text](https://github.com/Alir3z4/html2text) | [2025.4.15](outputs/html2text/_log.txt) | 2.2k | 13/13 | 13/13 | 10/11 | 4/4 | 5/6 | 3/6 | 0.03 |
-| [turndown + GFM plugin](https://github.com/mixmark-io/turndown) *(tuned)* | [7.2.5](outputs/turndown-gfm/_log.txt) | 12k | 13/13 | 11/13 | 4/11 | 4/4 | 6/6 | 5/6 | 0.07 |
-| [MarkItDown](https://github.com/microsoft/markitdown) | [0.1.10](outputs/markitdown/_log.txt) | 205k | 13/13 | 11/13 | 10/11 | 4/4 | 6/6 | 2/6 | 0.30 |
-| [markdownify](https://github.com/matthewwithanm/python-markdownify) | [1.2.4](outputs/markdownify/_log.txt) | 2.3k | 13/13 | 11/13 | 10/11 | 4/4 | 5/6 | 2/6 | 0.11 |
+| [Pandoc](https://github.com/jgm/pandoc) | [3.15](outputs/pandoc/_log.txt) | 47k | 13/13 | 13/13 | 11/11 | 4/4 | 6/6 | 6/6 | 0.01 |
+| [html-to-markdown (Go) + table option](https://github.com/JohannesKaufmann/html-to-markdown) *(tuned)* | [2.5.3](outputs/html-to-markdown-go-table/_log.txt) | 3.9k | 13/13 | 13/13 | 11/11 | 4/4 | 6/6 | 6/6 | 0.00 |
+| [html-to-markdown (Xberg)](https://github.com/xberg-io/html-to-markdown) | [4.2.1](outputs/html-to-markdown/_log.txt) | 908 | 12/13 | 11/13 | 11/11 | 4/4 | 6/6 | 5/6 | 0.05 |
+| [node-html-markdown](https://github.com/crosstype/node-html-markdown) | [2.0.0](outputs/node-html-markdown/_log.txt) | 272 | 13/13 | 9/13 | 11/11 | 4/4 | 5/6 | 5/6 | 0.05 |
+| [html2text](https://github.com/Alir3z4/html2text) | [2025.4.15](outputs/html2text/_log.txt) | 2.2k | 13/13 | 13/13 | 10/11 | 4/4 | 5/6 | 3/6 | 0.04 |
+| [turndown + GFM plugin](https://github.com/mixmark-io/turndown) *(tuned)* | [7.2.5](outputs/turndown-gfm/_log.txt) | 12k | 13/13 | 11/13 | 4/11 | 4/4 | 6/6 | 5/6 | 0.08 |
+| [MarkItDown](https://github.com/microsoft/markitdown) | [0.1.10](outputs/markitdown/_log.txt) | 205k | 13/13 | 11/13 | 10/11 | 4/4 | 6/6 | 2/6 | 0.41 |
+| [markdownify](https://github.com/matthewwithanm/python-markdownify) | [1.2.4](outputs/markdownify/_log.txt) | 2.3k | 13/13 | 11/13 | 10/11 | 4/4 | 5/6 | 2/6 | 0.07 |
 | [html-to-markdown (Go)](https://github.com/JohannesKaufmann/html-to-markdown) | [2.5.3](outputs/html-to-markdown-go/_log.txt) | 3.9k | 13/13 | 13/13 | 0/11 | 4/4 | 6/6 | 6/6 | 0.01 |
 | [Turndown](https://github.com/mixmark-io/turndown) | [7.2.5](outputs/turndown/_log.txt) | 12k | 13/13 | 11/13 | 0/11 | 4/4 | 6/6 | 5/6 | 0.08 |
 

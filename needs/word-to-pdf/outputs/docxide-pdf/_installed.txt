@@ -1,3 +1,40 @@
-    Finished `release` profile [optimized] target(s) in 4m 38s
+   Compiling zune-jpeg v0.5.12
+   Compiling kurbo v0.12.0
+   Compiling moxcms v0.7.11
+   Compiling tiff v0.10.3
+   Compiling gif v0.14.1
+   Compiling thiserror-impl v2.0.21
+   Compiling png v0.18.1
+   Compiling regex v1.12.3
+   Compiling litrs v1.1.0
+   Compiling clap_lex v1.0.0
+   Compiling byteorder-lite v0.1.0
+   Compiling strsim v0.11.1
+   Compiling heck v0.5.0
+   Compiling clap_derive v4.5.55
+   Compiling clap_builder v4.5.60
+   Compiling image v0.25.9
+   Compiling document-features v0.2.12
+   Compiling env_filter v1.0.0
+   Compiling write-fonts v0.43.0
+   Compiling skrifa v0.37.0
+   Compiling typed-path v0.13.0
+   Compiling itoa v1.0.17
+   Compiling jiff v0.2.22
+   Compiling rustc-hash v2.1.1
+   Compiling ryu v1.0.23
+   Compiling pdf-writer v0.14.0
+   Compiling subsetter v0.2.3
+   Compiling env_logger v0.11.9
+   Compiling zip v9.4.1
+   Compiling fast_image_resize v6.2.0
+   Compiling clap v4.5.60
+   Compiling memmap2 v0.9.10
+   Compiling roxmltree v0.21.1
+   Compiling unicode-linebreak v0.1.5
+   Compiling jpeg-encoder v0.7.1
+   Compiling ttf-parser v0.25.1
+   Compiling docxide-pdf v0.23.4
+    Finished `release` profile [optimized] target(s) in 2m 28s
   Installing /usr/local/bin/docxide-pdf
    Installed package `docxide-pdf v0.23.4` (executable `docxide-pdf`)

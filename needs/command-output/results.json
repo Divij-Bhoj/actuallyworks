@@ -5,7 +5,7 @@
  "sentence": "Cut the tokens in test, build and log output before a coding agent reads it, without losing the line that matters.",
  "order": 2,
  "date": "2026-12-28",
- "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52286265531",
+ "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
  "inputs": "Eight recorded command outputs (pytest, cargo test, cargo build, tsc, npm test, docker logs, git diff, make), each with five planted facts such as an error code or a line number.",
  "limits": [
   "Eight outputs of a few hundred lines. Longer logs save more.",
@@ -54,7 +54,7 @@
  ],
  "most_starred": {
   "tool": "rtk",
-  "stars": 91453,
+  "stars": 91457,
   "won": false,
   "tied": false,
   "slower": false,
@@ -66,7 +66,7 @@
    "name": "rtk",
    "repo": "rtk-ai/rtk",
    "version": "1.4.0",
-   "stars": 91453,
+   "stars": 91457,
    "about": "",
    "install": "https://github.com/rtk-ai/rtk/releases",
    "command": "(rtk $CMD 2>&1 || true) | cat > \"$OUT\"",
@@ -84,9 +84,9 @@
      "of": 100
     }
    },
-   "seconds": 0.04,
+   "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "ce5ff7c71c6d0301",
    "check_hash": "b9ed1e9b29681620",
@@ -173,9 +173,9 @@
      "of": 100
     }
    },
-   "seconds": 0.51,
+   "seconds": 0.62,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "45296a3688002490",
    "check_hash": "b9ed1e9b29681620",
@@ -260,9 +260,9 @@
      "of": 100
     }
    },
-   "seconds": 0.16,
+   "seconds": 0.23,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "ea1ecd46c5befa1e",
    "check_hash": "b9ed1e9b29681620",
@@ -343,9 +343,9 @@
      "of": 100
     }
    },
-   "seconds": 0.22,
+   "seconds": 0.2,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "9fe7f0075b0fea8d",
    "check_hash": "b9ed1e9b29681620",
@@ -430,9 +430,9 @@
      "of": 100
     }
    },
-   "seconds": 0.02,
+   "seconds": 0.01,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "bd2cb10e8f4e0540",
    "check_hash": "b9ed1e9b29681620",
@@ -533,9 +533,9 @@
      "of": 100
     }
    },
-   "seconds": 0.03,
+   "seconds": 0.02,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277636872",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "7d9309d1c19928fe",
    "check_hash": "b9ed1e9b29681620",
@@ -631,9 +631,9 @@
      "of": 100
     }
    },
-   "seconds": 0.02,
+   "seconds": 0.03,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52276376879",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "e4d259587c9a2728",
    "check_hash": "b9ed1e9b29681620",
@@ -720,7 +720,7 @@
    },
    "seconds": 0.12,
    "date": "2026-12-28",
-   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52275114686",
+   "run_url": "https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52287558410",
    "inputs_hash": "cc98822b21cd57dc",
    "tool_hash": "58545137a9ba9c79",
    "check_hash": "b9ed1e9b29681620",
