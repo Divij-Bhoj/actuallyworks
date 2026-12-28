@@ -10,7 +10,7 @@
   1:38  error  [ANTHROPIC_API_KEY] found Anthropic Claude API key: ************************************************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-anthropic
 
 /scratch/repo/app/hf.py
-  1:13  error  [HUGGINGFAC[masked]] found Hugging Face User Access Token: *************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-huggingface
+  1:13  error  [HUGGINGFACE_USER_ACCESS_TOKEN] found Hugging Face User Access Token: *************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-huggingface
 
 /scratch/repo/app/llm.ts
   1:37  error  [OPENAI_TOKEN] found OpenAI API token: ********************************************************************************************************************************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-openai

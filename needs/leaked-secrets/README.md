@@ -2,22 +2,22 @@
 
 Find the keys, tokens and passwords committed to a git repo, including deleted ones, without crying wolf.
 
-- **For scanning a repo and its history: [gitleaks](https://github.com/gitleaks/gitleaks).** Nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone.
-- **For scanning current files only: [gitleaks](https://github.com/gitleaks/gitleaks).** Nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone.
+- **For scanning a repo and its history: [gitleaks](https://github.com/gitleaks/gitleaks).** Nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone, against 95.8%.
+- **For scanning current files only: [gitleaks](https://github.com/gitleaks/gitleaks).** Nothing below 87.5% (its weakest: planted keys found). The next best, Betterleaks, got 83.3% on look-alikes left alone, against 95.8%.
 
-Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/leaked-secrets/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52277209727).
+Tested 28 December 2026. [Compare the outputs side by side](https://divij-bhoj.github.io/actuallyworks/leaked-secrets/), or read the [raw files](outputs) and the [full log](https://github.com/Divij-Bhoj/actuallyworks/actions/runs/52278212439).
 
 ## Scores
 
 | Tool | Version | Stars | Planted keys found | Deleted keys found | Look-alikes left alone | Seconds |
 |---|---|--:|--:|--:|--:|--:|
-| [gitleaks](https://github.com/gitleaks/gitleaks) | 8.30.1 | 32k | 21/24 | 6/6 | 23/24 | 0.33 |
-| [Betterleaks](https://github.com/betterleaks/betterleaks) | 2.0.3 | 3.7k | 22/24 | 6/6 | 20/24 | 0.53 |
-| [Kingfisher](https://github.com/mongodb/kingfisher) | 2.25.0 | 1.4k | 18/24 | 5/6 | 24/24 | 6.0 |
-| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | 3.101.0 | 30k | 16/24 | 5/6 | 23/24 | 8.6 |
+| [gitleaks](https://github.com/gitleaks/gitleaks) | 8.30.1 | 32k | 21/24 | 6/6 | 23/24 | 0.42 |
+| [Betterleaks](https://github.com/betterleaks/betterleaks) | 2.0.3 | 3.7k | 22/24 | 6/6 | 20/24 | 0.55 |
+| [Kingfisher](https://github.com/mongodb/kingfisher) | 2.25.0 | 1.4k | 18/24 | 5/6 | 24/24 | 5.7 |
+| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | 3.101.0 | 30k | 16/24 | 5/6 | 23/24 | 8.4 |
 | [ripsecrets](https://github.com/sirwart/ripsecrets) | 0.1.11 | 914 | 17/24 | – | 22/24 | 0.08 |
-| [secretlint](https://github.com/secretlint/secretlint) | 15.4.0 | 1.5k | 15/24 | – | 24/24 | 0.18 |
-| [detect-secrets](https://github.com/Yelp/detect-secrets) | 1.5.0 | 4.7k | 20/24 | – | 18/24 | 0.25 |
+| [secretlint](https://github.com/secretlint/secretlint) | 15.4.0 | 1.5k | 15/24 | – | 24/24 | 0.15 |
+| [detect-secrets](https://github.com/Yelp/detect-secrets) | 1.5.0 | 4.7k | 20/24 | – | 18/24 | 0.22 |
 
 – means the tool doesn't offer this. It is not a failure.
 

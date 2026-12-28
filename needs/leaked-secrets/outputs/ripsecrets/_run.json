@@ -2,12 +2,12 @@
  "need": "leaked-secrets",
  "tool": "ripsecrets",
  "version": "0.1.11",
- "inputs_hash": "76f69ddab9e46bb2",
+ "inputs_hash": "7e173b1f65933715",
  "tool_hash": "5dafa6196738fec2",
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 0.083,
+   "seconds": 0.081,
    "exit": 0
   }
  },

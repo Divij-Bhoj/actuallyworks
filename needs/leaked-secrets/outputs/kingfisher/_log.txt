@@ -1,4 +1,4 @@
-$ docker build  (14s, exit 0)
+$ docker build  (12s, exit 0)
 #0 building with "default" instance using docker driver
 
 #1 [internal] load build definition from Dockerfile
@@ -9,7 +9,7 @@ $ docker build  (14s, exit 0)
 #2 DONE 0.0s
 
 #3 [internal] load metadata for docker.io/library/debian:trixie-slim
-#3 DONE 0.4s
+#3 DONE 0.3s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 2B done
@@ -20,28 +20,28 @@ $ docker build  (14s, exit 0)
 #5 DONE 0.0s
 
 #6 [1/8] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
-#6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 0.0s done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.05MB / 29.93MB 0.1s
+#6 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 7.34MB / 29.93MB 0.1s
 #6 sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 8.97kB / 8.97kB done
 #6 sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 1.02kB / 1.02kB done
 #6 sha256:f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23 451B / 451B done
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.36MB / 29.93MB 0.2s
-#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.2s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 27.26MB / 29.93MB 0.3s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
 #6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.1s
-#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.4s done
-#6 DONE 1.7s
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.5s done
+#6 DONE 1.0s
 
 #7 [2/8] RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends bash ca-certificates coreutils curl git >/dev/null
-#7 2.699 debconf: unable to initialize frontend: Dialog
-#7 2.699 debconf: (TERM is not set, so the dialog frontend is not usable.)
-#7 2.699 debconf: falling back to frontend: Readline
-#7 2.700 debconf: unable to initialize frontend: Readline
-#7 2.700 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
-#7 2.700 debconf: falling back to frontend: Teletype
-#7 2.705 debconf: unable to initialize frontend: Teletype
-#7 2.705 debconf: (This frontend requires a controlling tty.)
-#7 2.705 debconf: falling back to frontend: Noninteractive
-#7 DONE 8.5s
+#7 2.286 debconf: unable to initialize frontend: Dialog
+#7 2.286 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 2.286 debconf: falling back to frontend: Readline
+#7 2.286 debconf: unable to initialize frontend: Readline
+#7 2.286 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 37.)
+#7 2.286 debconf: falling back to frontend: Teletype
+#7 2.289 debconf: unable to initialize frontend: Teletype
+#7 2.289 debconf: (This frontend requires a controlling tty.)
+#7 2.289 debconf: falling back to frontend: Noninteractive
+#7 DONE 6.1s
 
 #8 [3/8] WORKDIR /app
 #8 DONE 0.0s
@@ -50,11 +50,11 @@ $ docker build  (14s, exit 0)
 #9 DONE 0.0s
 
 #10 [5/8] RUN mkdir -p /opt/tool && cd /opt/tool && curl -fsSL --retry 3 -o 'kingfisher-linux-x64.tgz' 'https://github.com/mongodb/kingfisher/releases/download/v2.25.0/kingfisher-linux-x64.tgz' && sha256sum 'kingfisher-linux-x64.tgz' | tee /installed.txt
-#10 0.470 b228b9c0a16a0e41ea8fb55fc9fe07fe45424508fa350a2833226a971988c9aa  kingfisher-linux-x64.tgz
-#10 DONE 0.5s
+#10 0.282 b228b9c0a16a0e41ea8fb55fc9fe07fe45424508fa350a2833226a971988c9aa  kingfisher-linux-x64.tgz
+#10 DONE 0.3s
 
 #11 [6/8] RUN cd /opt/tool && tar xzf 'kingfisher-linux-x64.tgz' && find . -type f -perm -u+x ! -name '*.so*' -exec ln -sf "$PWD/{}" /usr/local/bin/ ;
-#11 DONE 0.4s
+#11 DONE 0.3s
 
 #12 [7/8] COPY setup.sh /setup.sh
 #12 DONE 0.0s
@@ -64,10 +64,10 @@ $ docker build  (14s, exit 0)
 
 #14 exporting to image
 #14 exporting layers
-#14 exporting layers 1.6s done
-#14 writing image sha256:dee9669f20bee131c732d4a3f6537b5be916a1383f9a2b6a2026ee889fb8483c done
+#14 exporting layers 0.3s done
+#14 writing image sha256:bfe143921b0f5f13a9e6433cca6ab6609851b77e62fd33b8f4088c17b1d58059 done
 #14 naming to docker.io/library/aw-leaked-secrets-kingfisher done
-#14 DONE 1.6s
+#14 DONE 0.3s
 
 $ docker run --network none  (exit 0)
 

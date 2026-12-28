@@ -1,7 +1,7 @@
 /scratch/repo/ci/bot.yml:2:  GH_PAT: gith[masked]
 /scratch/repo/scripts/release.sh:2:export GITH[masked]
-/scratch/repo/infra/main.tf:3:  access_key = "AKIA[masked]"
 /scratch/repo/docs/webhook.md:1:POST to `https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX`.
+/scratch/repo/infra/main.tf:3:  access_key = "AKIA[masked]"
 /scratch/repo/docs/aws-example.md:2:`aws_[masked] = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY` to try it.
 /scratch/repo/deploy/credentials.ini:2:aws_access_key_id = AKIA[masked]
 /scratch/repo/deploy/credentials.ini:3:aws_[masked] = 9wu9[masked]

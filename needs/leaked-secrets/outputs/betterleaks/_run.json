@@ -2,12 +2,12 @@
  "need": "leaked-secrets",
  "tool": "betterleaks",
  "version": "2.0.3",
- "inputs_hash": "76f69ddab9e46bb2",
+ "inputs_hash": "7e173b1f65933715",
  "tool_hash": "3457daa931fc7d6f",
  "status": "ok",
  "cases": {
   "repo": {
-   "seconds": 0.532,
+   "seconds": 0.545,
    "exit": 0
   }
  },
