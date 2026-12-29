@@ -83,3 +83,6 @@ Best, worst and most-starred for each test, opened by hand.
 - 28 Dec, screenshots: Resemble.js (best balance) lets through a missing thin line, but raises the fewest false alarms. pixelmatch (most-starred) finds 19 of 20 changes and objects to text drawn a fraction of a pixel over. looks-same (worst on false alarms) misses nothing and objects to most redrawn pages.
 - 28 Dec, agents: we asked Claude Code to choose a tool for every job, hoping to open the README with the result. The guess that it picks by popularity was wrong and the main number flips under fair changes, so the README stays as it was. The answers are in `agents/`. It is the one set of numbers here that didn't come from GitHub Actions.
 - 29 Dec, agents: we asked Opus and Sonnet about all 104 wanted jobs too, to see whether they name tools that are archived or don't exist. Haiku was left out because few people code with it. The round had no web search, and the write-up says so.
+- 29 Dec: `check` and a Claude Code plugin. Other tools already find archived dependencies; this one also says where another tool did better in our tests. It installs from GitHub, so nothing is on npm.
+- 29 Dec: past GitHub's 60 lookups an hour, `check` asks ecosyste.ms. An old "not archived" there counts as unknown.
+- 29 Dec: Claude is credited as co-author from here on, because it wrote most of the code.

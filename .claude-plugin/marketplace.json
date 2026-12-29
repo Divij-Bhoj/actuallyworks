@@ -1,0 +1,12 @@
+{
+  "name": "actuallyworks",
+  "description": "Checks an open-source tool before your coding agent installs it",
+  "owner": { "name": "DIVIJ BHOJ", "url": "https://github.com/Divij-Bhoj" },
+  "plugins": [
+    {
+      "name": "actuallyworks",
+      "source": "./cli",
+      "description": "Before adding a dependency, checks that it isn't archived or deprecated, and whether another tool did better on the same files."
+    }
+  ]
+}

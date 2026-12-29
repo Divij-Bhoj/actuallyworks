@@ -1,0 +1,8 @@
+{
+  "name": "actuallyworks",
+  "description": "Before adding a dependency, checks that it isn't archived or deprecated, and whether another tool did better on the same files.",
+  "author": { "name": "DIVIJ BHOJ", "url": "https://github.com/Divij-Bhoj" },
+  "homepage": "https://github.com/Divij-Bhoj/actuallyworks",
+  "repository": "https://github.com/Divij-Bhoj/actuallyworks",
+  "license": "MIT"
+}

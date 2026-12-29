@@ -86,9 +86,8 @@ def front(rs):
 <section><h2>Look at the answers, not the stars</h2><p>The same invoice, read by the most-starred tool and by the pick. Every test has the raw answers side by side, so you can judge for yourself.</p><a href="pdf-to-markdown/index.html"><img class="shot" src="picture.png" alt="A PDF invoice, what MarkItDown made of it and what Docling made of it" loading="lazy" width="2560" height="1000"></a></section>
 <section class="help"><h2>Help it cover everything</h2><p>{len(rs)} jobs are tested and {n} are waiting, in {len(A)} areas. Most need someone who knows the subject.</p>{waiting}
 <ul><li><b>1 minute</b><a href="{HOME}/issues?q=is%3Aopen+label%3A%22test+request%22">Vote for the tests you want</a></li><li><b>15 minutes</b><a href="{HOME}/blob/main/CONTRIBUTING.md#add-a-tool">Add a tool to a test, in five lines</a></li><li><b>An afternoon</b><a href="{HOME}/tree/main/template">Build a new test from a working template</a></li></ul></section>
-<section><h2>Use it from the command line</h2><p>Needs Node 18 or newer. Coding agents can read <a href="{HOME}/blob/main/skill/SKILL.md">SKILL.md</a>.</p><pre tabindex="0">git clone --depth 1 {HOME}
-cd actuallyworks
-node cli/index.js pdf to markdown</pre></section></div>"""
+<section><h2>Use it from the command line</h2><p>Needs Node 18 or newer. The first line checks your own project for archived dependencies. There is also <a href="{HOME}#check-your-own-project">a plugin for Claude Code</a>.</p><pre tabindex="0">npx github:Divij-Bhoj/actuallyworks check
+npx github:Divij-Bhoj/actuallyworks pdf to markdown</pre></section></div>"""
     page("index.html", "actuallyworks: which open-source tool actually works", f"{h['text']} {len(rs)} everyday jobs, each tested on the same files.", body, "", hero=hero)
 
 

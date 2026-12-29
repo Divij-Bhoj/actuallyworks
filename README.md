@@ -10,6 +10,31 @@ Awesome lists tell you what exists. This tells you what works.
 
 ![A PDF invoice, and what two tools made of it](images/picture.png)
 
+## Check your own project
+
+Which of your dependencies are archived or deprecated, and where did another tool do better on the same files? In your project's folder (needs Node 18 or newer and git):
+
+```bash
+npx github:Divij-Bhoj/actuallyworks check
+```
+
+```text
+2 of 46 archived or deprecated
+
+  langchain-community  archived by its owner, last code 2026-06-19
+    https://github.com/langchain-ai/langchain-community
+```
+
+It reads `package.json`, `requirements*.txt` and `pyproject.toml`. Nothing is installed in your project. The names of your packages are looked up on npm, PyPI, GitHub and [ecosyste.ms](https://ecosyste.ms), and nothing else is sent.
+
+**In Claude Code**, this plugin tells Claude to check a package before adding it:
+
+```text
+/plugin install actuallyworks --marketplace Divij-Bhoj/actuallyworks
+```
+
+Why: [asked for a tool to spot prompt injection](agents/WIDE.md), Claude named the same archived project six times out of six.
+
 ## The picks
 
 <!-- table:start -->
@@ -155,15 +180,9 @@ Star this so you can find it the next time you're choosing a library.
 
 ## Use it
 
-- **Command line** (needs Node 18 or newer):
-
-  ```bash
-  git clone --depth 1 https://github.com/Divij-Bhoj/actuallyworks
-  cd actuallyworks
-  node cli/index.js pdf to markdown
-  ```
-
-- **Coding agents:** [SKILL.md](skill/SKILL.md)
+- **Find the pick for a job:** `npx github:Divij-Bhoj/actuallyworks pdf to markdown`
+- **Check some packages:** `npx github:Divij-Bhoj/actuallyworks check npm:turndown pypi:llm-guard`. It exits with 1 if one is archived or deprecated.
+- **Coding agents:** the plugin above, or [SKILL.md](cli/skills/actuallyworks/SKILL.md)
 - **Data:** [one JSON file](DATA.md)
 - **Repeat a test** (needs Docker and Python 3): `python3 run.py html-to-markdown`
 
@@ -188,5 +207,6 @@ No votes yet.
 - Samples are small. A win means "best on these files".
 - Defaults only, on two processor cores. Maintainers can [send better settings](CONTRIBUTING.md).
 - Not listed means not tested, not failed.
+- `check` looks at the packages you list, not at theirs. We haven't measured how much the plugin changes what Claude installs.
 
-No sponsors, affiliate links or paid places. [MIT](LICENSE).
+No sponsors, affiliate links or paid places. Built with [Claude Code](https://claude.com/claude-code), scored by scripts. [MIT](LICENSE).

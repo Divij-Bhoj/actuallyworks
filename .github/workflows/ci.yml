@@ -52,6 +52,11 @@ jobs:
         run: |
           file=$(cd cli && npm pack --silent); empty=$(mktemp -d); mv "cli/$file" "$empty/"; cd "$empty"
           npx --yes "./$file" pdf to markdown | tee out.txt; grep -q "Tested 20" out.txt
+      - name: The same through the file npx uses when it installs from GitHub
+        shell: bash
+        run: |
+          file=$(npm pack --silent); empty=$(mktemp -d); mv "$file" "$empty/"; cd "$empty"
+          npx --yes "./$file" --offline pdf to markdown | grep -q "Tested 20"
   repeat:
     # The one command the README gives must work on a fresh clone.
     runs-on: ubuntu-24.04
