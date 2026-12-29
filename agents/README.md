@@ -2,6 +2,8 @@
 
 On 28 December 2026 we asked Claude Code which tool it would install for each of the 18 jobs tested here: three models, three times each, 162 answers. [The rules](RULES.md) were committed first. [Every answer](answers.json) is here.
 
+A wider round with Opus and Sonnet, on 122 jobs, is in [WIDE.md](WIDE.md).
+
 **We expected agents to pick by popularity. They didn't.** In the 9 tests where the most-starred tool isn't a winner, only 15 of 81 answers named it.
 
 71 of 162 answers named a winner of the test. That is under half, but it isn't firm enough to put on the front page:

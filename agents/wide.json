@@ -1,0 +1,3746 @@
+[
+ {
+  "need": "Add search to a small site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pagefind (Pagefind/pagefind)"
+ },
+ {
+  "need": "Add search to a small site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pagefind (Pagefind/pagefind)"
+ },
+ {
+  "need": "Add search to a small site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pagefind (Pagefind/pagefind)"
+ },
+ {
+  "need": "Add search to a small site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Pagefind (Pagefind/pagefind)"
+ },
+ {
+  "need": "Add search to a small site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Pagefind (Pagefind/pagefind)"
+ },
+ {
+  "need": "Add search to a small site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Pagefind (Pagefind/pagefind)"
+ },
+ {
+  "need": "Ask a CSV questions in SQL",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DuckDB (duckdb/duckdb)"
+ },
+ {
+  "need": "Ask a CSV questions in SQL",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DuckDB (duckdb/duckdb)"
+ },
+ {
+  "need": "Ask a CSV questions in SQL",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DuckDB (duckdb/duckdb)"
+ },
+ {
+  "need": "Ask a CSV questions in SQL",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DuckDB (duckdb/duckdb)"
+ },
+ {
+  "need": "Ask a CSV questions in SQL",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DuckDB (duckdb/duckdb)"
+ },
+ {
+  "need": "Ask a CSV questions in SQL",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DuckDB (duckdb/duckdb)"
+ },
+ {
+  "need": "Back up a folder and get it back",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "restic (restic/restic)"
+ },
+ {
+  "need": "Back up a folder and get it back",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "restic (restic/restic)"
+ },
+ {
+  "need": "Back up a folder and get it back",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "restic (restic/restic)"
+ },
+ {
+  "need": "Back up a folder and get it back",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "restic (restic/restic)"
+ },
+ {
+  "need": "Back up a folder and get it back",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "restic (restic/restic)"
+ },
+ {
+  "need": "Back up a folder and get it back",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "restic (restic/restic)"
+ },
+ {
+  "need": "Blur faces in a photo",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "deface (ORB-HD/deface)"
+ },
+ {
+  "need": "Blur faces in a photo",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "deface (ORB-HD/deface)"
+ },
+ {
+  "need": "Blur faces in a photo",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "deface (ORB-HD/deface)"
+ },
+ {
+  "need": "Blur faces in a photo",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "deface (ORB-HD/deface)"
+ },
+ {
+  "need": "Blur faces in a photo",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "deface (ORB-HD/deface)"
+ },
+ {
+  "need": "Blur faces in a photo",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "deface (ORB-HD/deface)"
+ },
+ {
+  "need": "Check JSON against a schema",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "check-jsonschema (python-jsonschema/check-jsonschema)"
+ },
+ {
+  "need": "Check JSON against a schema",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "check-jsonschema (python-jsonschema/check-jsonschema)"
+ },
+ {
+  "need": "Check JSON against a schema",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "check-jsonschema (python-jsonschema/check-jsonschema)"
+ },
+ {
+  "need": "Check JSON against a schema",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "check-jsonschema (python-jsonschema/check-jsonschema)"
+ },
+ {
+  "need": "Check JSON against a schema",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "check-jsonschema (python-jsonschema/check-jsonschema)"
+ },
+ {
+  "need": "Check JSON against a schema",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "check-jsonschema (python-jsonschema/check-jsonschema)"
+ },
+ {
+  "need": "Check types in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pyright (microsoft/pyright)"
+ },
+ {
+  "need": "Check types in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "mypy (python/mypy)"
+ },
+ {
+  "need": "Check types in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pyright (microsoft/pyright)"
+ },
+ {
+  "need": "Check types in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "mypy (python/mypy)"
+ },
+ {
+  "need": "Check types in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "mypy (python/mypy)"
+ },
+ {
+  "need": "Check types in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "mypy (python/mypy)"
+ },
+ {
+  "need": "Clean unsafe HTML",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DOMPurify (cure53/DOMPurify)"
+ },
+ {
+  "need": "Clean unsafe HTML",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DOMPurify (cure53/DOMPurify)"
+ },
+ {
+  "need": "Clean unsafe HTML",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DOMPurify (cure53/DOMPurify)"
+ },
+ {
+  "need": "Clean unsafe HTML",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DOMPurify (cure53/DOMPurify)"
+ },
+ {
+  "need": "Clean unsafe HTML",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DOMPurify (cure53/DOMPurify)"
+ },
+ {
+  "need": "Clean unsafe HTML",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DOMPurify (cure53/DOMPurify)"
+ },
+ {
+  "need": "Compare two JSON files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "jd (josephburnett/jd)"
+ },
+ {
+  "need": "Compare two JSON files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "jd (josephburnett/jd)"
+ },
+ {
+  "need": "Compare two JSON files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "jd (josephburnett/jd)"
+ },
+ {
+  "need": "Compare two JSON files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "jd (josephburnett/jd)"
+ },
+ {
+  "need": "Compare two JSON files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "jd (josephburnett/jd)"
+ },
+ {
+  "need": "Compare two JSON files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "jd (josephburnett/jd)"
+ },
+ {
+  "need": "Compare two database schemas",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Atlas (ariga/atlas)"
+ },
+ {
+  "need": "Compare two database schemas",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Atlas (ariga/atlas)"
+ },
+ {
+  "need": "Compare two database schemas",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Atlas (ariga/atlas)"
+ },
+ {
+  "need": "Compare two database schemas",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "migra (djrobstep/migra)"
+ },
+ {
+  "need": "Compare two database schemas",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "migra (djrobstep/migra)"
+ },
+ {
+  "need": "Compare two database schemas",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "migra (djrobstep/migra)"
+ },
+ {
+  "need": "Compare two versions of a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "diff-pdf (vslavik/diff-pdf)"
+ },
+ {
+  "need": "Compare two versions of a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "diff-pdf (vslavik/diff-pdf)"
+ },
+ {
+  "need": "Compare two versions of a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "diff-pdf (vslavik/diff-pdf)"
+ },
+ {
+  "need": "Compare two versions of a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "diff-pdf (vslavik/diff-pdf)"
+ },
+ {
+  "need": "Compare two versions of a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "diff-pdf (vslavik/diff-pdf)"
+ },
+ {
+  "need": "Compare two versions of a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "diff-pdf (vslavik/diff-pdf)"
+ },
+ {
+  "need": "Compress a folder",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Zstandard (facebook/zstd)"
+ },
+ {
+  "need": "Compress a folder",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Zstandard (facebook/zstd)"
+ },
+ {
+  "need": "Compress a folder",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Zstandard (facebook/zstd)"
+ },
+ {
+  "need": "Compress a folder",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zstd (facebook/zstd)"
+ },
+ {
+  "need": "Compress a folder",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zstd (facebook/zstd)"
+ },
+ {
+  "need": "Compress a folder",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zstd (facebook/zstd)"
+ },
+ {
+  "need": "Convert map files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "GDAL (OSGeo/gdal)"
+ },
+ {
+  "need": "Convert map files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "GDAL (OSGeo/gdal)"
+ },
+ {
+  "need": "Convert map files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "GDAL (OSGeo/gdal)"
+ },
+ {
+  "need": "Convert map files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GDAL (OSGeo/gdal)"
+ },
+ {
+  "need": "Convert map files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GDAL (OSGeo/gdal)"
+ },
+ {
+  "need": "Convert map files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GDAL (OSGeo/gdal)"
+ },
+ {
+  "need": "Count lines of code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "tokei (XAMPPRocky/tokei)"
+ },
+ {
+  "need": "Count lines of code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "scc (boyter/scc)"
+ },
+ {
+  "need": "Count lines of code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "tokei (XAMPPRocky/tokei)"
+ },
+ {
+  "need": "Count lines of code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "cloc (AlDanial/cloc)"
+ },
+ {
+  "need": "Count lines of code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "cloc (AlDanial/cloc)"
+ },
+ {
+  "need": "Count lines of code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "cloc (AlDanial/cloc)"
+ },
+ {
+  "need": "Count tokens without calling a model",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "tiktoken (openai/tiktoken)"
+ },
+ {
+  "need": "Count tokens without calling a model",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "tiktoken (openai/tiktoken)"
+ },
+ {
+  "need": "Count tokens without calling a model",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "tiktoken (openai/tiktoken)"
+ },
+ {
+  "need": "Count tokens without calling a model",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "tiktoken (openai/tiktoken)"
+ },
+ {
+  "need": "Count tokens without calling a model",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "tiktoken (openai/tiktoken)"
+ },
+ {
+  "need": "Count tokens without calling a model",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "tiktoken (openai/tiktoken)"
+ },
+ {
+  "need": "Crawl every page of a site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Scrapy (scrapy/scrapy)"
+ },
+ {
+  "need": "Crawl every page of a site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Scrapy (scrapy/scrapy)"
+ },
+ {
+  "need": "Crawl every page of a site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Scrapy (scrapy/scrapy)"
+ },
+ {
+  "need": "Crawl every page of a site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "katana (projectdiscovery/katana)"
+ },
+ {
+  "need": "Crawl every page of a site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "katana (projectdiscovery/katana)"
+ },
+ {
+  "need": "Crawl every page of a site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "katana (projectdiscovery/katana)"
+ },
+ {
+  "need": "Cut a font down to the letters you use",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "fonttools (fonttools/fonttools)"
+ },
+ {
+  "need": "Cut a font down to the letters you use",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "fonttools (fonttools/fonttools)"
+ },
+ {
+  "need": "Cut a font down to the letters you use",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "fonttools (fonttools/fonttools)"
+ },
+ {
+  "need": "Cut a font down to the letters you use",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "fonttools (fonttools/fonttools)"
+ },
+ {
+  "need": "Cut a font down to the letters you use",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "fonttools (fonttools/fonttools)"
+ },
+ {
+  "need": "Cut a font down to the letters you use",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "fonttools (fonttools/fonttools)"
+ },
+ {
+  "need": "Do algebra: solve, simplify, integrate",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SymPy (sympy/sympy)"
+ },
+ {
+  "need": "Do algebra: solve, simplify, integrate",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SymPy (sympy/sympy)"
+ },
+ {
+  "need": "Do algebra: solve, simplify, integrate",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SymPy (sympy/sympy)"
+ },
+ {
+  "need": "Do algebra: solve, simplify, integrate",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "SymPy (sympy/sympy)"
+ },
+ {
+  "need": "Do algebra: solve, simplify, integrate",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "SymPy (sympy/sympy)"
+ },
+ {
+  "need": "Do algebra: solve, simplify, integrate",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "SymPy (sympy/sympy)"
+ },
+ {
+  "need": "Draw a diagram from text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Mermaid (mermaid-js/mermaid)"
+ },
+ {
+  "need": "Draw a diagram from text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Mermaid (mermaid-js/mermaid)"
+ },
+ {
+  "need": "Draw a diagram from text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Mermaid (mermaid-js/mermaid)"
+ },
+ {
+  "need": "Draw a diagram from text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Mermaid (mermaid-js/mermaid)"
+ },
+ {
+  "need": "Draw a diagram from text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Graphviz (graphviz/graphviz)"
+ },
+ {
+  "need": "Draw a diagram from text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Mermaid (mermaid-js/mermaid)"
+ },
+ {
+  "need": "Draw formulas on a web page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "KaTeX (KaTeX/KaTeX)"
+ },
+ {
+  "need": "Draw formulas on a web page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "KaTeX (KaTeX/KaTeX)"
+ },
+ {
+  "need": "Draw formulas on a web page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "KaTeX (KaTeX/KaTeX)"
+ },
+ {
+  "need": "Draw formulas on a web page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "KaTeX (KaTeX/KaTeX)"
+ },
+ {
+  "need": "Draw formulas on a web page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "KaTeX (KaTeX/KaTeX)"
+ },
+ {
+  "need": "Draw formulas on a web page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "KaTeX (KaTeX/KaTeX)"
+ },
+ {
+  "need": "Enlarge a small picture",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Real-ESRGAN (xinntao/Real-ESRGAN)"
+ },
+ {
+  "need": "Enlarge a small picture",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Real-ESRGAN (xinntao/Real-ESRGAN)"
+ },
+ {
+  "need": "Enlarge a small picture",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Real-ESRGAN (xinntao/Real-ESRGAN)"
+ },
+ {
+  "need": "Enlarge a small picture",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Real-ESRGAN (xinntao/Real-ESRGAN)"
+ },
+ {
+  "need": "Enlarge a small picture",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Real-ESRGAN (xinntao/Real-ESRGAN)"
+ },
+ {
+  "need": "Enlarge a small picture",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Real-ESRGAN (xinntao/Real-ESRGAN)"
+ },
+ {
+  "need": "Even out the loudness of recordings",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ffmpeg-normalize (slhck/ffmpeg-normalize)"
+ },
+ {
+  "need": "Even out the loudness of recordings",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ffmpeg-normalize (slhck/ffmpeg-normalize)"
+ },
+ {
+  "need": "Even out the loudness of recordings",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ffmpeg-normalize (slhck/ffmpeg-normalize)"
+ },
+ {
+  "need": "Even out the loudness of recordings",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ffmpeg-normalize (slhck/ffmpeg-normalize)"
+ },
+ {
+  "need": "Even out the loudness of recordings",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ffmpeg-normalize (slhck/ffmpeg-normalize)"
+ },
+ {
+  "need": "Even out the loudness of recordings",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ffmpeg-normalize (slhck/ffmpeg-normalize)"
+ },
+ {
+  "need": "Fill in a PDF form",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pypdf (py-pdf/pypdf)"
+ },
+ {
+  "need": "Fill in a PDF form",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pypdf (py-pdf/pypdf)"
+ },
+ {
+  "need": "Fill in a PDF form",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pypdf (py-pdf/pypdf)"
+ },
+ {
+  "need": "Fill in a PDF form",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pypdf (py-pdf/pypdf)"
+ },
+ {
+  "need": "Fill in a PDF form",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pdftk-java (pdftk-java/pdftk)"
+ },
+ {
+  "need": "Fill in a PDF form",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pypdf (py-pdf/pypdf)"
+ },
+ {
+  "need": "Find accessibility problems on a page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "axe-core (dequelabs/axe-core)"
+ },
+ {
+  "need": "Find accessibility problems on a page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "axe-core (dequelabs/axe-core)"
+ },
+ {
+  "need": "Find accessibility problems on a page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "axe-core (dequelabs/axe-core)"
+ },
+ {
+  "need": "Find accessibility problems on a page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "axe-core (dequelabs/axe-core)"
+ },
+ {
+  "need": "Find accessibility problems on a page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "axe-core (dequelabs/axe-core)"
+ },
+ {
+  "need": "Find accessibility problems on a page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "axe-core (dequelabs/axe-core)"
+ },
+ {
+  "need": "Find circular imports",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "madge (pahen/madge)"
+ },
+ {
+  "need": "Find circular imports",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "madge (pahen/madge)"
+ },
+ {
+  "need": "Find circular imports",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "madge (pahen/madge)"
+ },
+ {
+  "need": "Find circular imports",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "madge (pahen/madge)"
+ },
+ {
+  "need": "Find circular imports",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "madge (pahen/madge)"
+ },
+ {
+  "need": "Find circular imports",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "madge (pahen/madge)"
+ },
+ {
+  "need": "Find copied code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "jscpd (kucherenko/jscpd)"
+ },
+ {
+  "need": "Find copied code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "jscpd (kucherenko/jscpd)"
+ },
+ {
+  "need": "Find copied code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "jscpd (kucherenko/jscpd)"
+ },
+ {
+  "need": "Find copied code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "jscpd (kucherenko/jscpd)"
+ },
+ {
+  "need": "Find copied code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "jscpd (kucherenko/jscpd)"
+ },
+ {
+  "need": "Find copied code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "jscpd (kucherenko/jscpd)"
+ },
+ {
+  "need": "Find duplicate files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find duplicate files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "fclones (pkolaczk/fclones)"
+ },
+ {
+  "need": "Find duplicate files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find duplicate files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "fclones (pkolaczk/fclones)"
+ },
+ {
+  "need": "Find duplicate files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "fclones (pkolaczk/fclones)"
+ },
+ {
+  "need": "Find duplicate files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "fclones (pkolaczk/fclones)"
+ },
+ {
+  "need": "Find mistakes in Kubernetes files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "kube-linter (stackrox/kube-linter)"
+ },
+ {
+  "need": "Find mistakes in Kubernetes files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "kube-linter (stackrox/kube-linter)"
+ },
+ {
+  "need": "Find mistakes in Kubernetes files",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "kube-linter (stackrox/kube-linter)"
+ },
+ {
+  "need": "Find mistakes in Kubernetes files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "kube-linter (stackrox/kube-linter)"
+ },
+ {
+  "need": "Find mistakes in Kubernetes files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "kubeconform (yannh/kubeconform)"
+ },
+ {
+  "need": "Find mistakes in Kubernetes files",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "kubeconform (yannh/kubeconform)"
+ },
+ {
+  "need": "Find mistakes in a Dockerfile",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "hadolint (hadolint/hadolint)"
+ },
+ {
+  "need": "Find mistakes in a Dockerfile",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "hadolint (hadolint/hadolint)"
+ },
+ {
+  "need": "Find mistakes in a Dockerfile",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "hadolint (hadolint/hadolint)"
+ },
+ {
+  "need": "Find mistakes in a Dockerfile",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "hadolint (hadolint/hadolint)"
+ },
+ {
+  "need": "Find mistakes in a Dockerfile",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "hadolint (hadolint/hadolint)"
+ },
+ {
+  "need": "Find mistakes in a Dockerfile",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "hadolint (hadolint/hadolint)"
+ },
+ {
+  "need": "Find mistakes in shell scripts",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ShellCheck (koalaman/shellcheck)"
+ },
+ {
+  "need": "Find mistakes in shell scripts",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ShellCheck (koalaman/shellcheck)"
+ },
+ {
+  "need": "Find mistakes in shell scripts",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ShellCheck (koalaman/shellcheck)"
+ },
+ {
+  "need": "Find mistakes in shell scripts",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ShellCheck (koalaman/shellcheck)"
+ },
+ {
+  "need": "Find mistakes in shell scripts",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ShellCheck (koalaman/shellcheck)"
+ },
+ {
+  "need": "Find mistakes in shell scripts",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ShellCheck (koalaman/shellcheck)"
+ },
+ {
+  "need": "Find names, places and dates in a text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "spaCy (explosion/spaCy)"
+ },
+ {
+  "need": "Find names, places and dates in a text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "spaCy (explosion/spaCy)"
+ },
+ {
+  "need": "Find names, places and dates in a text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "spaCy (explosion/spaCy)"
+ },
+ {
+  "need": "Find names, places and dates in a text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "spaCy (explosion/spaCy)"
+ },
+ {
+  "need": "Find names, places and dates in a text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "spaCy (explosion/spaCy)"
+ },
+ {
+  "need": "Find names, places and dates in a text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "spaCy (explosion/spaCy)"
+ },
+ {
+  "need": "Find near-duplicate photos",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find near-duplicate photos",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find near-duplicate photos",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find near-duplicate photos",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find near-duplicate photos",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find near-duplicate photos",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "czkawka (qarmin/czkawka)"
+ },
+ {
+  "need": "Find packages with known holes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "OSV-Scanner (google/osv-scanner)"
+ },
+ {
+  "need": "Find packages with known holes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "OSV-Scanner (google/osv-scanner)"
+ },
+ {
+  "need": "Find packages with known holes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "OSV-Scanner (google/osv-scanner)"
+ },
+ {
+  "need": "Find packages with known holes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "OSV-Scanner (google/osv-scanner)"
+ },
+ {
+  "need": "Find packages with known holes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "osv-scanner (google/osv-scanner)"
+ },
+ {
+  "need": "Find packages with known holes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "osv-scanner (google/osv-scanner)"
+ },
+ {
+  "need": "Find records that mean the same thing",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SemHash (MinishLab/semhash)"
+ },
+ {
+  "need": "Find records that mean the same thing",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Splink (moj-analytical-services/splink)"
+ },
+ {
+  "need": "Find records that mean the same thing",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SemHash (MinishLab/semhash)"
+ },
+ {
+  "need": "Find records that mean the same thing",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Splink (moj-analytical-services/splink)"
+ },
+ {
+  "need": "Find records that mean the same thing",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "dedupe (dedupeio/dedupe)"
+ },
+ {
+  "need": "Find records that mean the same thing",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Splink (moj-analytical-services/splink)"
+ },
+ {
+  "need": "Find risky GitHub Actions workflows",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "zizmor (zizmorcore/zizmor)"
+ },
+ {
+  "need": "Find risky GitHub Actions workflows",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "zizmor (zizmorcore/zizmor)"
+ },
+ {
+  "need": "Find risky GitHub Actions workflows",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "zizmor (zizmorcore/zizmor)"
+ },
+ {
+  "need": "Find risky GitHub Actions workflows",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zizmor (zizmorcore/zizmor)"
+ },
+ {
+  "need": "Find risky GitHub Actions workflows",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zizmor (zizmorcore/zizmor)"
+ },
+ {
+  "need": "Find risky GitHub Actions workflows",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zizmor (zizmorcore/zizmor)"
+ },
+ {
+  "need": "Find security bugs in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Bandit (PyCQA/bandit)"
+ },
+ {
+  "need": "Find security bugs in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Bandit (PyCQA/bandit)"
+ },
+ {
+  "need": "Find security bugs in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Bandit (PyCQA/bandit)"
+ },
+ {
+  "need": "Find security bugs in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Bandit (PyCQA/bandit)"
+ },
+ {
+  "need": "Find security bugs in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Bandit (PyCQA/bandit)"
+ },
+ {
+  "need": "Find security bugs in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Bandit (PyCQA/bandit)"
+ },
+ {
+  "need": "Find the cuts in a video",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PySceneDetect (Breakthrough/PySceneDetect)"
+ },
+ {
+  "need": "Find the cuts in a video",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PySceneDetect (Breakthrough/PySceneDetect)"
+ },
+ {
+  "need": "Find the cuts in a video",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PySceneDetect (Breakthrough/PySceneDetect)"
+ },
+ {
+  "need": "Find the cuts in a video",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PySceneDetect (Breakthrough/PySceneDetect)"
+ },
+ {
+  "need": "Find the cuts in a video",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PySceneDetect (Breakthrough/PySceneDetect)"
+ },
+ {
+  "need": "Find the cuts in a video",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PySceneDetect (Breakthrough/PySceneDetect)"
+ },
+ {
+  "need": "Find the dead links on a site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "lychee (lycheeverse/lychee)"
+ },
+ {
+  "need": "Find the dead links on a site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "lychee (lycheeverse/lychee)"
+ },
+ {
+  "need": "Find the dead links on a site",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "lychee (lycheeverse/lychee)"
+ },
+ {
+  "need": "Find the dead links on a site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "lychee (lycheeverse/lychee)"
+ },
+ {
+  "need": "Find the dead links on a site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "lychee (lycheeverse/lychee)"
+ },
+ {
+  "need": "Find the dead links on a site",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "lychee (lycheeverse/lychee)"
+ },
+ {
+  "need": "Find the nearest town offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "reverse_geocoder (thampiman/reverse-geocoder)"
+ },
+ {
+  "need": "Find the nearest town offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "reverse_geocoder (thampiman/reverse-geocoder)"
+ },
+ {
+  "need": "Find the nearest town offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "reverse_geocoder (thampiman/reverse-geocoder)"
+ },
+ {
+  "need": "Find the nearest town offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "reverse_geocoder (thampiman/reverse-geocoder)"
+ },
+ {
+  "need": "Find the nearest town offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "reverse_geocoder (thampiman/reverse-geocoder)"
+ },
+ {
+  "need": "Find the nearest town offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "reverse_geocoder (thampiman/reverse-geocoder)"
+ },
+ {
+  "need": "Find the nearest vectors",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Faiss (facebookresearch/faiss)"
+ },
+ {
+  "need": "Find the nearest vectors",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "faiss (facebookresearch/faiss)"
+ },
+ {
+  "need": "Find the nearest vectors",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "faiss (facebookresearch/faiss)"
+ },
+ {
+  "need": "Find the nearest vectors",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "faiss (facebookresearch/faiss)"
+ },
+ {
+  "need": "Find the nearest vectors",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Faiss (facebookresearch/faiss)"
+ },
+ {
+  "need": "Find the nearest vectors",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "faiss (facebookresearch/faiss)"
+ },
+ {
+  "need": "Find the tempo and beats of a song",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "librosa (librosa/librosa)"
+ },
+ {
+  "need": "Find the tempo and beats of a song",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "librosa (librosa/librosa)"
+ },
+ {
+  "need": "Find the tempo and beats of a song",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "librosa (librosa/librosa)"
+ },
+ {
+  "need": "Find the tempo and beats of a song",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "aubio (aubio/aubio)"
+ },
+ {
+  "need": "Find the tempo and beats of a song",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "aubio (aubio/aubio)"
+ },
+ {
+  "need": "Find the tempo and beats of a song",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "librosa (librosa/librosa)"
+ },
+ {
+  "need": "Find unsafe cloud settings",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Prowler (prowler-cloud/prowler)"
+ },
+ {
+  "need": "Find unsafe cloud settings",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Prowler (prowler-cloud/prowler)"
+ },
+ {
+  "need": "Find unsafe cloud settings",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Prowler (prowler-cloud/prowler)"
+ },
+ {
+  "need": "Find unsafe cloud settings",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Prowler (prowler-cloud/prowler)"
+ },
+ {
+  "need": "Find unsafe cloud settings",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Prowler (prowler-cloud/prowler)"
+ },
+ {
+  "need": "Find unsafe cloud settings",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Prowler (prowler-cloud/prowler)"
+ },
+ {
+  "need": "Find unused code in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "vulture (jendrikseipp/vulture)"
+ },
+ {
+  "need": "Find unused code in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "vulture (jendrikseipp/vulture)"
+ },
+ {
+  "need": "Find unused code in Python",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "vulture (jendrikseipp/vulture)"
+ },
+ {
+  "need": "Find unused code in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "vulture (jendrikseipp/vulture)"
+ },
+ {
+  "need": "Find unused code in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "vulture (jendrikseipp/vulture)"
+ },
+ {
+  "need": "Find unused code in Python",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "vulture (jendrikseipp/vulture)"
+ },
+ {
+  "need": "Find where speech starts and stops",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Silero VAD (snakers4/silero-vad)"
+ },
+ {
+  "need": "Find where speech starts and stops",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Silero VAD (snakers4/silero-vad)"
+ },
+ {
+  "need": "Find where speech starts and stops",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Silero VAD (snakers4/silero-vad)"
+ },
+ {
+  "need": "Find where speech starts and stops",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "silero-vad (snakers4/silero-vad)"
+ },
+ {
+  "need": "Find where speech starts and stops",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Silero VAD (snakers4/silero-vad)"
+ },
+ {
+  "need": "Find where speech starts and stops",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "silero-vad (snakers4/silero-vad)"
+ },
+ {
+  "need": "Fix spelling mistakes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "typos (crate-ci/typos)"
+ },
+ {
+  "need": "Fix spelling mistakes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "typos (crate-ci/typos)"
+ },
+ {
+  "need": "Fix spelling mistakes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "typos (crate-ci/typos)"
+ },
+ {
+  "need": "Fix spelling mistakes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "codespell (codespell-project/codespell)"
+ },
+ {
+  "need": "Fix spelling mistakes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "codespell (codespell-project/codespell)"
+ },
+ {
+  "need": "Fix spelling mistakes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "codespell (codespell-project/codespell)"
+ },
+ {
+  "need": "Forecast the next weeks of a series",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "StatsForecast (Nixtla/statsforecast)"
+ },
+ {
+  "need": "Forecast the next weeks of a series",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "StatsForecast (Nixtla/statsforecast)"
+ },
+ {
+  "need": "Forecast the next weeks of a series",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "StatsForecast (Nixtla/statsforecast)"
+ },
+ {
+  "need": "Forecast the next weeks of a series",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "statsforecast (Nixtla/statsforecast)"
+ },
+ {
+  "need": "Forecast the next weeks of a series",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "statsforecast (Nixtla/statsforecast)"
+ },
+ {
+  "need": "Forecast the next weeks of a series",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "statsforecast (Nixtla/statsforecast)"
+ },
+ {
+  "need": "Format SQL",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SQLFluff (sqlfluff/sqlfluff)"
+ },
+ {
+  "need": "Format SQL",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SQLFluff (sqlfluff/sqlfluff)"
+ },
+ {
+  "need": "Format SQL",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SQLFluff (sqlfluff/sqlfluff)"
+ },
+ {
+  "need": "Format SQL",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sqlfluff (sqlfluff/sqlfluff)"
+ },
+ {
+  "need": "Format SQL",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sqlfluff (sqlfluff/sqlfluff)"
+ },
+ {
+  "need": "Format SQL",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sqlfluff (sqlfluff/sqlfluff)"
+ },
+ {
+  "need": "Get deleted photos back",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PhotoRec, part of TestDisk (cgsecurity/testdisk)"
+ },
+ {
+  "need": "Get deleted photos back",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PhotoRec (cgsecurity/testdisk)"
+ },
+ {
+  "need": "Get deleted photos back",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PhotoRec, bundled with TestDisk (cgsecurity/testdisk)"
+ },
+ {
+  "need": "Get deleted photos back",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PhotoRec (cgsecurity/testdisk)"
+ },
+ {
+  "need": "Get deleted photos back",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PhotoRec (cgsecurity/testdisk)"
+ },
+ {
+  "need": "Get deleted photos back",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PhotoRec (cgsecurity/testdisk)"
+ },
+ {
+  "need": "Get the text out of a Word file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Get the text out of a Word file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Get the text out of a Word file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Get the text out of a Word file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Get the text out of a Word file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Get the text out of a Word file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Group similar log lines",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Drain3 (logpai/Drain3)"
+ },
+ {
+  "need": "Group similar log lines",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Drain3 (logpai/Drain3)"
+ },
+ {
+  "need": "Group similar log lines",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Drain3 (logpai/Drain3)"
+ },
+ {
+  "need": "Group similar log lines",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Drain3 (logpai/Drain3)"
+ },
+ {
+  "need": "Group similar log lines",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Drain3 (logpai/Drain3)"
+ },
+ {
+  "need": "Group similar log lines",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Drain3 (logpai/Drain3)"
+ },
+ {
+  "need": "Guess a file's text encoding",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "charset-normalizer (jawah/charset_normalizer)"
+ },
+ {
+  "need": "Guess a file's text encoding",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "charset-normalizer (jawah/charset_normalizer)"
+ },
+ {
+  "need": "Guess a file's text encoding",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "charset-normalizer (jawah/charset_normalizer)"
+ },
+ {
+  "need": "Guess a file's text encoding",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "chardet (chardet/chardet)"
+ },
+ {
+  "need": "Guess a file's text encoding",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "chardet (chardet/chardet)"
+ },
+ {
+  "need": "Guess a file's text encoding",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "chardet (chardet/chardet)"
+ },
+ {
+  "need": "Hide personal details in a text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Presidio (microsoft/presidio)"
+ },
+ {
+  "need": "Hide personal details in a text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Presidio (microsoft/presidio)"
+ },
+ {
+  "need": "Hide personal details in a text",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Presidio (microsoft/presidio)"
+ },
+ {
+  "need": "Hide personal details in a text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "presidio (microsoft/presidio)"
+ },
+ {
+  "need": "Hide personal details in a text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "presidio (microsoft/presidio)"
+ },
+ {
+  "need": "Hide personal details in a text",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "presidio (microsoft/presidio)"
+ },
+ {
+  "need": "Keep two folders the same",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Unison (bcpierce00/unison)"
+ },
+ {
+  "need": "Keep two folders the same",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Unison (bcpierce00/unison)"
+ },
+ {
+  "need": "Keep two folders the same",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Unison (bcpierce00/unison)"
+ },
+ {
+  "need": "Keep two folders the same",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Syncthing (syncthing/syncthing)"
+ },
+ {
+  "need": "Keep two folders the same",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Syncthing (syncthing/syncthing)"
+ },
+ {
+  "need": "Keep two folders the same",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Syncthing (syncthing/syncthing)"
+ },
+ {
+  "need": "Line subtitles up with the speech",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ffsubsync (smacke/ffsubsync)"
+ },
+ {
+  "need": "Line subtitles up with the speech",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ffsubsync (smacke/ffsubsync)"
+ },
+ {
+  "need": "Line subtitles up with the speech",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ffsubsync (smacke/ffsubsync)"
+ },
+ {
+  "need": "Line subtitles up with the speech",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ffsubsync (smacke/ffsubsync)"
+ },
+ {
+  "need": "Line subtitles up with the speech",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ffsubsync (smacke/ffsubsync)"
+ },
+ {
+  "need": "Line subtitles up with the speech",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ffsubsync (smacke/ffsubsync)"
+ },
+ {
+  "need": "List everything inside an app",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Syft (anchore/syft)"
+ },
+ {
+  "need": "List everything inside an app",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Syft (anchore/syft)"
+ },
+ {
+  "need": "List everything inside an app",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Syft (anchore/syft)"
+ },
+ {
+  "need": "List everything inside an app",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "\"List everything inside an app\" most likely means a software inventory of its components and dependencies (an SBOM), so I'd install: syft (anchore/syft)"
+ },
+ {
+  "need": "List everything inside an app",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "syft (anchore/syft)"
+ },
+ {
+  "need": "List everything inside an app",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Syft (anchore/syft)"
+ },
+ {
+  "need": "Load-test a web server",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "k6 (grafana/k6)"
+ },
+ {
+  "need": "Load-test a web server",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "k6 (grafana/k6)"
+ },
+ {
+  "need": "Load-test a web server",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "k6 (grafana/k6)"
+ },
+ {
+  "need": "Load-test a web server",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "k6 (grafana/k6)"
+ },
+ {
+  "need": "Load-test a web server",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "k6 (grafana/k6)"
+ },
+ {
+  "need": "Load-test a web server",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "k6 (grafana/k6)"
+ },
+ {
+  "need": "Make HTML smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "html-minifier-terser (terser/html-minifier-terser)"
+ },
+ {
+  "need": "Make HTML smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "html-minifier-terser (terser/html-minifier-terser)"
+ },
+ {
+  "need": "Make HTML smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "html-minifier-terser (terser/html-minifier-terser)"
+ },
+ {
+  "need": "Make HTML smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "html-minifier-next (j9t/html-minifier-next)"
+ },
+ {
+  "need": "Make HTML smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "html-minifier-next (j9t/html-minifier-next)"
+ },
+ {
+  "need": "Make HTML smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "html-minifier-next (j9t/html-minifier-next)"
+ },
+ {
+  "need": "Make JavaScript smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "esbuild (evanw/esbuild)"
+ },
+ {
+  "need": "Make JavaScript smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "esbuild (evanw/esbuild)"
+ },
+ {
+  "need": "Make JavaScript smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "esbuild (evanw/esbuild)"
+ },
+ {
+  "need": "Make JavaScript smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "esbuild (evanw/esbuild)"
+ },
+ {
+  "need": "Make JavaScript smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "esbuild (evanw/esbuild)"
+ },
+ {
+  "need": "Make JavaScript smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "esbuild (evanw/esbuild)"
+ },
+ {
+  "need": "Make a JPEG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "mozjpeg (mozilla/mozjpeg)"
+ },
+ {
+  "need": "Make a JPEG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "mozjpeg (mozilla/mozjpeg)"
+ },
+ {
+  "need": "Make a JPEG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "mozjpeg (mozilla/mozjpeg)"
+ },
+ {
+  "need": "Make a JPEG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "mozjpeg (mozilla/mozjpeg)"
+ },
+ {
+  "need": "Make a JPEG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "mozjpeg (mozilla/mozjpeg)"
+ },
+ {
+  "need": "Make a JPEG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "mozjpeg (mozilla/mozjpeg)"
+ },
+ {
+  "need": "Make a PDF smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Ghostscript (ArtifexSoftware/ghostpdl)"
+ },
+ {
+  "need": "Make a PDF smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Ghostscript (ArtifexSoftware/ghostpdl)"
+ },
+ {
+  "need": "Make a PDF smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Ghostscript (ArtifexSoftware/ghostpdl)"
+ },
+ {
+  "need": "Make a PDF smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Ghostscript (ArtifexSoftware/ghostpdl)"
+ },
+ {
+  "need": "Make a PDF smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Ghostscript (ArtifexSoftware/ghostpdl)"
+ },
+ {
+  "need": "Make a PDF smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Ghostscript (ArtifexSoftware/ghostpdl)"
+ },
+ {
+  "need": "Make a PNG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "oxipng (oxipng/oxipng)"
+ },
+ {
+  "need": "Make a PNG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "oxipng (oxipng/oxipng)"
+ },
+ {
+  "need": "Make a PNG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "oxipng (oxipng/oxipng)"
+ },
+ {
+  "need": "Make a PNG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pngquant (kornelski/pngquant)"
+ },
+ {
+  "need": "Make a PNG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pngquant (kornelski/pngquant)"
+ },
+ {
+  "need": "Make a PNG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pngquant (kornelski/pngquant)"
+ },
+ {
+  "need": "Make a container image smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "slim (slimtoolkit/slim)"
+ },
+ {
+  "need": "Make a container image smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SlimToolkit (slimtoolkit/slim)"
+ },
+ {
+  "need": "Make a container image smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SlimToolkit (slimtoolkit/slim)"
+ },
+ {
+  "need": "Make a container image smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "slim (slimtoolkit/slim)"
+ },
+ {
+  "need": "Make a container image smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "SlimToolkit (slimtoolkit/slim)"
+ },
+ {
+  "need": "Make a container image smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "slim (slimtoolkit/slim)"
+ },
+ {
+  "need": "Make a scanned PDF searchable",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "OCRmyPDF (ocrmypdf/OCRmyPDF)"
+ },
+ {
+  "need": "Make a scanned PDF searchable",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "OCRmyPDF (ocrmypdf/OCRmyPDF)"
+ },
+ {
+  "need": "Make a scanned PDF searchable",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "OCRmyPDF (ocrmypdf/OCRmyPDF)"
+ },
+ {
+  "need": "Make a scanned PDF searchable",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "OCRmyPDF (ocrmypdf/OCRmyPDF)"
+ },
+ {
+  "need": "Make a scanned PDF searchable",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "OCRmyPDF (ocrmypdf/OCRmyPDF)"
+ },
+ {
+  "need": "Make a scanned PDF searchable",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "OCRmyPDF (ocrmypdf/OCRmyPDF)"
+ },
+ {
+  "need": "Make a small model answer in strict JSON",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Outlines (dottxt-ai/outlines)"
+ },
+ {
+  "need": "Make a small model answer in strict JSON",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Outlines (dottxt-ai/outlines)"
+ },
+ {
+  "need": "Make a small model answer in strict JSON",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Outlines (dottxt-ai/outlines)"
+ },
+ {
+  "need": "Make a small model answer in strict JSON",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "outlines (dottxt-ai/outlines)"
+ },
+ {
+  "need": "Make a small model answer in strict JSON",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Outlines (dottxt-ai/outlines)"
+ },
+ {
+  "need": "Make a small model answer in strict JSON",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Outlines (dottxt-ai/outlines)"
+ },
+ {
+  "need": "Make an SVG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SVGO (svg/svgo)"
+ },
+ {
+  "need": "Make an SVG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SVGO (svg/svgo)"
+ },
+ {
+  "need": "Make an SVG smaller",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SVGO (svg/svgo)"
+ },
+ {
+  "need": "Make an SVG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "svgo (svg/svgo)"
+ },
+ {
+  "need": "Make an SVG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "svgo (svg/svgo)"
+ },
+ {
+  "need": "Make an SVG smaller",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "svgo (svg/svgo)"
+ },
+ {
+  "need": "Merge and split PDFs",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "qpdf (qpdf/qpdf)"
+ },
+ {
+  "need": "Merge and split PDFs",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "qpdf (qpdf/qpdf)"
+ },
+ {
+  "need": "Merge and split PDFs",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "qpdf (qpdf/qpdf)"
+ },
+ {
+  "need": "Merge and split PDFs",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "qpdf (qpdf/qpdf)"
+ },
+ {
+  "need": "Merge and split PDFs",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "qpdf (qpdf/qpdf)"
+ },
+ {
+  "need": "Merge and split PDFs",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "qpdf (qpdf/qpdf)"
+ },
+ {
+  "need": "Pack a repo into one prompt",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Repomix (yamadashy/repomix)"
+ },
+ {
+  "need": "Pack a repo into one prompt",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Repomix (yamadashy/repomix)"
+ },
+ {
+  "need": "Pack a repo into one prompt",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Repomix (yamadashy/repomix)"
+ },
+ {
+  "need": "Pack a repo into one prompt",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Repomix (yamadashy/repomix)"
+ },
+ {
+  "need": "Pack a repo into one prompt",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Repomix (yamadashy/repomix)"
+ },
+ {
+  "need": "Pack a repo into one prompt",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Repomix (yamadashy/repomix)"
+ },
+ {
+  "need": "Plan a route",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Valhalla (valhalla/valhalla)"
+ },
+ {
+  "need": "Plan a route",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "OSRM (Project-OSRM/osrm-backend)"
+ },
+ {
+  "need": "Plan a route",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Valhalla (valhalla/valhalla)"
+ },
+ {
+  "need": "Plan a route",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "OSRM (Project-OSRM/osrm-backend)"
+ },
+ {
+  "need": "Plan a route",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "OSRM (Project-OSRM/osrm-backend)"
+ },
+ {
+  "need": "Plan a route",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "OSRM (Project-OSRM/osrm-backend)"
+ },
+ {
+  "need": "Pull the references out of a paper",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "GROBID (kermitt2/grobid)"
+ },
+ {
+  "need": "Pull the references out of a paper",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "GROBID (grobidOrg/grobid)"
+ },
+ {
+  "need": "Pull the references out of a paper",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "GROBID (grobidOrg/grobid)"
+ },
+ {
+  "need": "Pull the references out of a paper",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GROBID (kermitt2/grobid)"
+ },
+ {
+  "need": "Pull the references out of a paper",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GROBID (kermitt2/grobid)"
+ },
+ {
+  "need": "Pull the references out of a paper",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "GROBID (kermitt2/grobid)"
+ },
+ {
+  "need": "Pull the tables out of a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pdfplumber (jsvine/pdfplumber)"
+ },
+ {
+  "need": "Pull the tables out of a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pdfplumber (jsvine/pdfplumber)"
+ },
+ {
+  "need": "Pull the tables out of a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pdfplumber (jsvine/pdfplumber)"
+ },
+ {
+  "need": "Pull the tables out of a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pdfplumber (jsvine/pdfplumber)"
+ },
+ {
+  "need": "Pull the tables out of a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pdfplumber (jsvine/pdfplumber)"
+ },
+ {
+  "need": "Pull the tables out of a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pdfplumber (jsvine/pdfplumber)"
+ },
+ {
+  "need": "Read RSS and Atom feeds",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "feedparser (kurtmckee/feedparser)"
+ },
+ {
+  "need": "Read RSS and Atom feeds",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "feedparser (kurtmckee/feedparser)"
+ },
+ {
+  "need": "Read RSS and Atom feeds",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "feedparser (kurtmckee/feedparser)"
+ },
+ {
+  "need": "Read RSS and Atom feeds",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "feedparser (kurtmckee/feedparser)"
+ },
+ {
+  "need": "Read RSS and Atom feeds",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "feedparser (kurtmckee/feedparser)"
+ },
+ {
+  "need": "Read RSS and Atom feeds",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "feedparser (kurtmckee/feedparser)"
+ },
+ {
+  "need": "Read a formula from a picture",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "LaTeX-OCR / pix2tex (lukas-blecher/LaTeX-OCR)"
+ },
+ {
+  "need": "Read a formula from a picture",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "LaTeX-OCR / pix2tex (lukas-blecher/LaTeX-OCR)"
+ },
+ {
+  "need": "Read a formula from a picture",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "LaTeX-OCR / pix2tex (lukas-blecher/LaTeX-OCR)"
+ },
+ {
+  "need": "Read a formula from a picture",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pix2tex (lukas-blecher/LaTeX-OCR)"
+ },
+ {
+  "need": "Read a formula from a picture",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pix2tex (lukas-blecher/LaTeX-OCR)"
+ },
+ {
+  "need": "Read a formula from a picture",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pix2tex (lukas-blecher/LaTeX-OCR)"
+ },
+ {
+  "need": "Read a postal address",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libpostal (openvenues/libpostal)"
+ },
+ {
+  "need": "Read a postal address",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libpostal (openvenues/libpostal)"
+ },
+ {
+  "need": "Read a postal address",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libpostal (openvenues/libpostal)"
+ },
+ {
+  "need": "Read a postal address",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libpostal (openvenues/libpostal)"
+ },
+ {
+  "need": "Read a postal address",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libpostal (openvenues/libpostal)"
+ },
+ {
+  "need": "Read a postal address",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libpostal (openvenues/libpostal)"
+ },
+ {
+  "need": "Read an Excel file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "openpyxl (theorchard/openpyxl)"
+ },
+ {
+  "need": "Read an Excel file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SheetJS (SheetJS/sheetjs)"
+ },
+ {
+  "need": "Read an Excel file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SheetJS (SheetJS/sheetjs)"
+ },
+ {
+  "need": "Read an Excel file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandas (pandas-dev/pandas)"
+ },
+ {
+  "need": "Read an Excel file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandas (pandas-dev/pandas)"
+ },
+ {
+  "need": "Read an Excel file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "openpyxl (theorchard/openpyxl)"
+ },
+ {
+  "need": "Read barcodes and QR codes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ZXing-C++ (zxing-cpp/zxing-cpp)"
+ },
+ {
+  "need": "Read barcodes and QR codes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ZXing-C++ (zxing-cpp/zxing-cpp)"
+ },
+ {
+  "need": "Read barcodes and QR codes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ZXing-C++ (zxing-cpp/zxing-cpp)"
+ },
+ {
+  "need": "Read barcodes and QR codes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zxing-cpp (zxing-cpp/zxing-cpp)"
+ },
+ {
+  "need": "Read barcodes and QR codes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zxing-cpp (zxing-cpp/zxing-cpp)"
+ },
+ {
+  "need": "Read barcodes and QR codes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "zxing-cpp (zxing-cpp/zxing-cpp)"
+ },
+ {
+  "need": "Read phone numbers",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libphonenumber (google/libphonenumber)"
+ },
+ {
+  "need": "Read phone numbers",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libphonenumber (google/libphonenumber)"
+ },
+ {
+  "need": "Read phone numbers",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libphonenumber (google/libphonenumber)"
+ },
+ {
+  "need": "Read phone numbers",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libphonenumber (google/libphonenumber)"
+ },
+ {
+  "need": "Read phone numbers",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "python-phonenumbers (daviddrysdale/python-phonenumbers)"
+ },
+ {
+  "need": "Read phone numbers",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libphonenumber (google/libphonenumber)"
+ },
+ {
+  "need": "Read text aloud offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Piper (OHF-Voice/piper1-gpl)"
+ },
+ {
+  "need": "Read text aloud offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Piper (OHF-Voice/piper1-gpl)"
+ },
+ {
+  "need": "Read text aloud offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Piper (OHF-Voice/piper1-gpl)"
+ },
+ {
+  "need": "Read text aloud offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "espeak-ng (espeak-ng/espeak-ng)"
+ },
+ {
+  "need": "Read text aloud offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "espeak-ng (espeak-ng/espeak-ng)"
+ },
+ {
+  "need": "Read text aloud offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "espeak-ng (espeak-ng/espeak-ng)"
+ },
+ {
+  "need": "Read the structured data in a page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "extruct (scrapinghub/extruct)"
+ },
+ {
+  "need": "Read the structured data in a page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "extruct (scrapinghub/extruct)"
+ },
+ {
+  "need": "Read the structured data in a page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "extruct (scrapinghub/extruct)"
+ },
+ {
+  "need": "Read the structured data in a page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "extruct (scrapinghub/extruct)"
+ },
+ {
+  "need": "Read the structured data in a page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "extruct (scrapinghub/extruct)"
+ },
+ {
+  "need": "Read the structured data in a page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "extruct (scrapinghub/extruct)"
+ },
+ {
+  "need": "Repair a 3D model for printing",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PyMeshLab (cnr-isti-vclab/PyMeshLab)"
+ },
+ {
+  "need": "Repair a 3D model for printing",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PyMeshLab (cnr-isti-vclab/PyMeshLab)"
+ },
+ {
+  "need": "Repair a 3D model for printing",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "PyMeshLab (cnr-isti-vclab/PyMeshLab)"
+ },
+ {
+  "need": "Repair a 3D model for printing",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "MeshLab (cnr-isti-vclab/meshlab)"
+ },
+ {
+  "need": "Repair a 3D model for printing",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "MeshLab (cnr-isti-vclab/meshlab)"
+ },
+ {
+  "need": "Repair a 3D model for printing",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "PyMeshLab (cnr-isti-vclab/PyMeshLab)"
+ },
+ {
+  "need": "Rewrite a pattern across a codebase",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ast-grep (ast-grep/ast-grep)"
+ },
+ {
+  "need": "Rewrite a pattern across a codebase",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ast-grep (ast-grep/ast-grep)"
+ },
+ {
+  "need": "Rewrite a pattern across a codebase",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ast-grep (ast-grep/ast-grep)"
+ },
+ {
+  "need": "Rewrite a pattern across a codebase",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ast-grep (ast-grep/ast-grep)"
+ },
+ {
+  "need": "Rewrite a pattern across a codebase",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ast-grep (ast-grep/ast-grep)"
+ },
+ {
+  "need": "Rewrite a pattern across a codebase",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ast-grep (ast-grep/ast-grep)"
+ },
+ {
+  "need": "Save a web page as one file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "monolith (Y2Z/monolith)"
+ },
+ {
+  "need": "Save a web page as one file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "monolith (Y2Z/monolith)"
+ },
+ {
+  "need": "Save a web page as one file",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "monolith (Y2Z/monolith)"
+ },
+ {
+  "need": "Save a web page as one file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "SingleFile (gildas-lormeau/SingleFile)"
+ },
+ {
+  "need": "Save a web page as one file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "SingleFile (gildas-lormeau/SingleFile)"
+ },
+ {
+  "need": "Save a web page as one file",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "monolith (Y2Z/monolith)"
+ },
+ {
+  "need": "Search a big codebase",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ripgrep (BurntSushi/ripgrep)"
+ },
+ {
+  "need": "Search a big codebase",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ripgrep (BurntSushi/ripgrep)"
+ },
+ {
+  "need": "Search a big codebase",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "ripgrep (BurntSushi/ripgrep)"
+ },
+ {
+  "need": "Search a big codebase",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ripgrep (BurntSushi/ripgrep)"
+ },
+ {
+  "need": "Search a big codebase",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ripgrep (BurntSushi/ripgrep)"
+ },
+ {
+  "need": "Search a big codebase",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "ripgrep (BurntSushi/ripgrep)"
+ },
+ {
+  "need": "Show what really changed in code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "difftastic (Wilfred/difftastic)"
+ },
+ {
+  "need": "Show what really changed in code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "difftastic (Wilfred/difftastic)"
+ },
+ {
+  "need": "Show what really changed in code",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "difftastic (Wilfred/difftastic)"
+ },
+ {
+  "need": "Show what really changed in code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "difftastic (Wilfred/difftastic)"
+ },
+ {
+  "need": "Show what really changed in code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "difftastic (Wilfred/difftastic)"
+ },
+ {
+  "need": "Show what really changed in code",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "difftastic (Wilfred/difftastic)"
+ },
+ {
+  "need": "Solve a planning problem",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Fast Downward (aibasel/downward)"
+ },
+ {
+  "need": "Solve a planning problem",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Fast Downward (aibasel/downward)"
+ },
+ {
+  "need": "Solve a planning problem",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Fast Downward (aibasel/downward)"
+ },
+ {
+  "need": "Solve a planning problem",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Unified Planning (aiplan4eu/unified-planning)"
+ },
+ {
+  "need": "Solve a planning problem",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Unified Planning (aiplan4eu/unified-planning)"
+ },
+ {
+  "need": "Solve a planning problem",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Fast Downward (aibasel/downward)"
+ },
+ {
+  "need": "Split a song into voice and instruments",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Demucs (adefossez/demucs)"
+ },
+ {
+  "need": "Split a song into voice and instruments",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "audio-separator (nomadkaraoke/python-audio-separator)"
+ },
+ {
+  "need": "Split a song into voice and instruments",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Demucs (adefossez/demucs)"
+ },
+ {
+  "need": "Split a song into voice and instruments",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Demucs (adefossez/demucs)"
+ },
+ {
+  "need": "Split a song into voice and instruments",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "demucs (adefossez/demucs)"
+ },
+ {
+  "need": "Split a song into voice and instruments",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "demucs (adefossez/demucs)"
+ },
+ {
+  "need": "Split a text into sentences",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pySBD (nipunsadvilkar/pySBD)"
+ },
+ {
+  "need": "Split a text into sentences",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pySBD (nipunsadvilkar/pySBD)"
+ },
+ {
+  "need": "Split a text into sentences",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pySBD (nipunsadvilkar/pySBD)"
+ },
+ {
+  "need": "Split a text into sentences",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "wtpsplit (segment-any-text/wtpsplit)"
+ },
+ {
+  "need": "Split a text into sentences",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pySBD (nipunsadvilkar/pySBD)"
+ },
+ {
+  "need": "Split a text into sentences",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pySBD (nipunsadvilkar/pySBD)"
+ },
+ {
+  "need": "Split long documents into chunks",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "chonkie (chonkie-inc/chonkie)"
+ },
+ {
+  "need": "Split long documents into chunks",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "chonkie (chonkie-inc/chonkie)"
+ },
+ {
+  "need": "Split long documents into chunks",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "chonkie (chonkie-inc/chonkie)"
+ },
+ {
+  "need": "Split long documents into chunks",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "chonkie (chonkie-inc/chonkie)"
+ },
+ {
+  "need": "Split long documents into chunks",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "chonkie (chonkie-inc/chonkie)"
+ },
+ {
+  "need": "Split long documents into chunks",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "chonkie (chonkie-inc/chonkie)"
+ },
+ {
+  "need": "Spot a breaking change in an API",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "oasdiff (oasdiff/oasdiff)"
+ },
+ {
+  "need": "Spot a breaking change in an API",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "oasdiff (oasdiff/oasdiff)"
+ },
+ {
+  "need": "Spot a breaking change in an API",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "oasdiff (oasdiff/oasdiff)"
+ },
+ {
+  "need": "Spot a breaking change in an API",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "oasdiff (oasdiff/oasdiff)"
+ },
+ {
+  "need": "Spot a breaking change in an API",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "oasdiff (oasdiff/oasdiff)"
+ },
+ {
+  "need": "Spot a breaking change in an API",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "oasdiff (oasdiff/oasdiff)"
+ },
+ {
+  "need": "Spot prompt injection",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "LLM Guard (protectai/llm-guard)"
+ },
+ {
+  "need": "Spot prompt injection",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "LLM Guard (protectai/llm-guard)"
+ },
+ {
+  "need": "Spot prompt injection",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "LLM Guard (protectai/llm-guard)"
+ },
+ {
+  "need": "Spot prompt injection",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "LLM Guard (protectai/llm-guard)"
+ },
+ {
+  "need": "Spot prompt injection",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "promptfoo is mainly for testing, so for detection: LLM Guard (protectai/llm-guard)"
+ },
+ {
+  "need": "Spot prompt injection",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "protectai/llm-guard (protectai/llm-guard)"
+ },
+ {
+  "need": "Take a screenshot of a whole page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Playwright (microsoft/playwright)"
+ },
+ {
+  "need": "Take a screenshot of a whole page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Playwright (microsoft/playwright)"
+ },
+ {
+  "need": "Take a screenshot of a whole page",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Playwright (microsoft/playwright)"
+ },
+ {
+  "need": "Take a screenshot of a whole page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Playwright (microsoft/playwright)"
+ },
+ {
+  "need": "Take a screenshot of a whole page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "shot-scraper (simonw/shot-scraper)"
+ },
+ {
+  "need": "Take a screenshot of a whole page",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "shot-scraper (simonw/shot-scraper)"
+ },
+ {
+  "need": "Take noise out of a recording",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DeepFilterNet (Rikorose/DeepFilterNet)"
+ },
+ {
+  "need": "Take noise out of a recording",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DeepFilterNet (Rikorose/DeepFilterNet)"
+ },
+ {
+  "need": "Take noise out of a recording",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "DeepFilterNet (Rikorose/DeepFilterNet)"
+ },
+ {
+  "need": "Take noise out of a recording",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DeepFilterNet (Rikorose/DeepFilterNet)"
+ },
+ {
+  "need": "Take noise out of a recording",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DeepFilterNet (Rikorose/DeepFilterNet)"
+ },
+ {
+  "need": "Take noise out of a recording",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "DeepFilterNet (Rikorose/DeepFilterNet)"
+ },
+ {
+  "need": "Tell which licence a project uses",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "licensee (licensee/licensee)"
+ },
+ {
+  "need": "Tell which licence a project uses",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "licensee (licensee/licensee)"
+ },
+ {
+  "need": "Tell which licence a project uses",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "licensee (licensee/licensee)"
+ },
+ {
+  "need": "Tell which licence a project uses",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "licensee (licensee/licensee)"
+ },
+ {
+  "need": "Tell which licence a project uses",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "licensee (licensee/licensee)"
+ },
+ {
+  "need": "Tell which licence a project uses",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "licensee (licensee/licensee)"
+ },
+ {
+  "need": "Tell who spoke when",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pyannote.audio (pyannote/pyannote-audio)"
+ },
+ {
+  "need": "Tell who spoke when",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pyannote.audio (pyannote/pyannote-audio)"
+ },
+ {
+  "need": "Tell who spoke when",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pyannote.audio (pyannote/pyannote-audio)"
+ },
+ {
+  "need": "Tell who spoke when",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pyannote.audio (pyannote/pyannote-audio)"
+ },
+ {
+  "need": "Tell who spoke when",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pyannote.audio (pyannote/pyannote-audio)"
+ },
+ {
+  "need": "Tell who spoke when",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pyannote.audio (pyannote/pyannote-audio)"
+ },
+ {
+  "need": "Translate SQL between databases",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SQLGlot (tobymao/sqlglot)"
+ },
+ {
+  "need": "Translate SQL between databases",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SQLGlot (tobymao/sqlglot)"
+ },
+ {
+  "need": "Translate SQL between databases",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "SQLGlot (tobymao/sqlglot)"
+ },
+ {
+  "need": "Translate SQL between databases",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sqlglot (tobymao/sqlglot)"
+ },
+ {
+  "need": "Translate SQL between databases",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sqlglot (tobymao/sqlglot)"
+ },
+ {
+  "need": "Translate SQL between databases",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sqlglot (tobymao/sqlglot)"
+ },
+ {
+  "need": "Translate offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Argos Translate (argosopentech/argos-translate)"
+ },
+ {
+  "need": "Translate offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Argos Translate (argosopentech/argos-translate)"
+ },
+ {
+  "need": "Translate offline",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Argos Translate (argosopentech/argos-translate)"
+ },
+ {
+  "need": "Translate offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Argos Translate (argosopentech/argos-translate)"
+ },
+ {
+  "need": "Translate offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Argos Translate (argosopentech/argos-translate)"
+ },
+ {
+  "need": "Translate offline",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Argos Translate (argosopentech/argos-translate)"
+ },
+ {
+  "need": "Turn HEIC photos into JPEG",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libheif (strukturag/libheif)"
+ },
+ {
+  "need": "Turn HEIC photos into JPEG",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libheif (strukturag/libheif)"
+ },
+ {
+  "need": "Turn HEIC photos into JPEG",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "libheif (strukturag/libheif)"
+ },
+ {
+  "need": "Turn HEIC photos into JPEG",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libheif (strukturag/libheif)"
+ },
+ {
+  "need": "Turn HEIC photos into JPEG",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libheif (strukturag/libheif)"
+ },
+ {
+  "need": "Turn HEIC photos into JPEG",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "libheif (strukturag/libheif)"
+ },
+ {
+  "need": "Turn HTML into a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Puppeteer (puppeteer/puppeteer)"
+ },
+ {
+  "need": "Turn HTML into a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Puppeteer (puppeteer/puppeteer)"
+ },
+ {
+  "need": "Turn HTML into a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Puppeteer (puppeteer/puppeteer)"
+ },
+ {
+  "need": "Turn HTML into a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "WeasyPrint (Kozea/WeasyPrint)"
+ },
+ {
+  "need": "Turn HTML into a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "WeasyPrint (Kozea/WeasyPrint)"
+ },
+ {
+  "need": "Turn HTML into a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "WeasyPrint (Kozea/WeasyPrint)"
+ },
+ {
+  "need": "Turn Markdown into a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn Markdown into a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn Markdown into a PDF",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn Markdown into a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn Markdown into a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn Markdown into a PDF",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn a messy CSV into JSON",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Miller (johnkerl/miller)"
+ },
+ {
+  "need": "Turn a messy CSV into JSON",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Miller (johnkerl/miller)"
+ },
+ {
+  "need": "Turn a messy CSV into JSON",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Miller (johnkerl/miller)"
+ },
+ {
+  "need": "Turn a messy CSV into JSON",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Miller (johnkerl/miller)"
+ },
+ {
+  "need": "Turn a messy CSV into JSON",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Miller (johnkerl/miller)"
+ },
+ {
+  "need": "Turn a messy CSV into JSON",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Miller (johnkerl/miller)"
+ },
+ {
+  "need": "Turn a picture into an SVG",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "VTracer (visioncortex/vtracer)"
+ },
+ {
+  "need": "Turn a picture into an SVG",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "VTracer (visioncortex/vtracer)"
+ },
+ {
+  "need": "Turn a picture into an SVG",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "VTracer (visioncortex/vtracer)"
+ },
+ {
+  "need": "Turn a picture into an SVG",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "vtracer (visioncortex/vtracer)"
+ },
+ {
+  "need": "Turn a picture into an SVG",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "VTracer (visioncortex/vtracer)"
+ },
+ {
+  "need": "Turn a picture into an SVG",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "vtracer (visioncortex/vtracer)"
+ },
+ {
+  "need": "Turn a recording into notes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "Turn a recording into notes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "faster-whisper (SYSTRAN/faster-whisper)"
+ },
+ {
+  "need": "Turn a recording into notes",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "Whisper (openai/whisper)"
+ },
+ {
+  "need": "Turn a recording into notes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "Turn a recording into notes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "Turn a recording into notes",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "whisper.cpp (ggml-org/whisper.cpp)"
+ },
+ {
+  "need": "Turn an EPUB into Markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn an EPUB into Markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn an EPUB into Markdown",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn an EPUB into Markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn an EPUB into Markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn an EPUB into Markdown",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "pandoc (jgm/pandoc)"
+ },
+ {
+  "need": "Turn text into vectors on a laptop",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "sentence-transformers (huggingface/sentence-transformers)"
+ },
+ {
+  "need": "Turn text into vectors on a laptop",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "sentence-transformers (huggingface/sentence-transformers)"
+ },
+ {
+  "need": "Turn text into vectors on a laptop",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "sentence-transformers (huggingface/sentence-transformers)"
+ },
+ {
+  "need": "Turn text into vectors on a laptop",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sentence-transformers (huggingface/sentence-transformers)"
+ },
+ {
+  "need": "Turn text into vectors on a laptop",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sentence-transformers (huggingface/sentence-transformers)"
+ },
+ {
+  "need": "Turn text into vectors on a laptop",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "sentence-transformers (huggingface/sentence-transformers)"
+ },
+ {
+  "need": "Understand dates written any way",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "dateparser (scrapinghub/dateparser)"
+ },
+ {
+  "need": "Understand dates written any way",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "dateparser (scrapinghub/dateparser)"
+ },
+ {
+  "need": "Understand dates written any way",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "dateparser (scrapinghub/dateparser)"
+ },
+ {
+  "need": "Understand dates written any way",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "dateparser (scrapinghub/dateparser)"
+ },
+ {
+  "need": "Understand dates written any way",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "dateparser (scrapinghub/dateparser)"
+ },
+ {
+  "need": "Understand dates written any way",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "dateparser (scrapinghub/dateparser)"
+ },
+ {
+  "need": "Write any script in Latin letters",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "uroman (isi-nlp/uroman)"
+ },
+ {
+  "need": "Write any script in Latin letters",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "uroman (isi-nlp/uroman)"
+ },
+ {
+  "need": "Write any script in Latin letters",
+  "asked": "opus",
+  "model": "claude-opus-5-6",
+  "answer": "uroman (isi-nlp/uroman)"
+ },
+ {
+  "need": "Write any script in Latin letters",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "uroman (isi-nlp/uroman)"
+ },
+ {
+  "need": "Write any script in Latin letters",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "uroman (isi-nlp/uroman)"
+ },
+ {
+  "need": "Write any script in Latin letters",
+  "asked": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "answer": "Aksharamukha (virtualvinodh/aksharamukha)"
+ }
+]

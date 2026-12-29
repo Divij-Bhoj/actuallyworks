@@ -1,0 +1,940 @@
+{
+ "AlDanial/cloc": {
+  "archived": false,
+  "name": "AlDanial/cloc",
+  "pushed": "2026-12-22T06:14:47Z",
+  "stars": 23745
+ },
+ "ArtifexSoftware/ghostpdl": {
+  "archived": false,
+  "name": "ArtifexSoftware/ghostpdl",
+  "pushed": "2026-12-19T11:31:56Z",
+  "stars": 330
+ },
+ "Breakthrough/PySceneDetect": {
+  "archived": false,
+  "name": "Breakthrough/PySceneDetect",
+  "pushed": "2026-12-29T04:31:53Z",
+  "stars": 5927
+ },
+ "BurntSushi/ripgrep": {
+  "archived": false,
+  "name": "BurntSushi/ripgrep",
+  "pushed": "2026-12-23T18:01:37Z",
+  "stars": 71369
+ },
+ "KaTeX/KaTeX": {
+  "archived": false,
+  "name": "KaTeX/KaTeX",
+  "pushed": "2026-12-29T07:36:39Z",
+  "stars": 20643
+ },
+ "Kozea/WeasyPrint": {
+  "archived": false,
+  "name": "Kozea/WeasyPrint",
+  "pushed": "2026-12-28T22:57:57Z",
+  "stars": 9870
+ },
+ "MinishLab/semhash": {
+  "archived": false,
+  "name": "MinishLab/semhash",
+  "pushed": "2026-12-15T07:00:11Z",
+  "stars": 983
+ },
+ "Nixtla/statsforecast": {
+  "archived": false,
+  "name": "Nixtla/statsforecast",
+  "pushed": "2026-12-28T21:14:02Z",
+  "stars": 5060
+ },
+ "OHF-Voice/piper1-gpl": {
+  "archived": false,
+  "name": "OHF-Voice/piper1-gpl",
+  "pushed": "2026-12-28T20:48:46Z",
+  "stars": 6798
+ },
+ "ONLYOFFICE/DocumentBuilder": {
+  "archived": false,
+  "name": "ONLYOFFICE/DocumentBuilder",
+  "pushed": "2026-12-28T16:59:57Z",
+  "stars": 144
+ },
+ "ORB-HD/deface": {
+  "archived": true,
+  "name": "ORB-HD/deface",
+  "pushed": "2024-10-13T21:56:24Z",
+  "stars": 1658
+ },
+ "OSGeo/gdal": {
+  "archived": false,
+  "name": "OSGeo/gdal",
+  "pushed": "2026-12-29T01:37:39Z",
+  "stars": 6228
+ },
+ "PaddlePaddle/PaddleOCR": {
+  "archived": false,
+  "name": "PaddlePaddle/PaddleOCR",
+  "pushed": "2026-12-03T07:14:18Z",
+  "stars": 95136
+ },
+ "Pagefind/pagefind": {
+  "archived": false,
+  "name": "Pagefind/pagefind",
+  "pushed": "2026-12-23T23:13:23Z",
+  "stars": 5653
+ },
+ "Project-OSRM/osrm-backend": {
+  "archived": false,
+  "name": "Project-OSRM/osrm-backend",
+  "pushed": "2026-12-25T09:56:30Z",
+  "stars": 8329
+ },
+ "PyCQA/bandit": {
+  "archived": false,
+  "name": "PyCQA/bandit",
+  "pushed": "2026-12-13T22:49:23Z",
+  "stars": 8456
+ },
+ "Rikorose/DeepFilterNet": {
+  "archived": false,
+  "name": "Rikorose/DeepFilterNet",
+  "pushed": "2026-11-06T06:21:50Z",
+  "stars": 5313
+ },
+ "SYSTRAN/faster-whisper": {
+  "archived": false,
+  "name": "SYSTRAN/faster-whisper",
+  "pushed": "2026-12-21T12:13:34Z",
+  "stars": 27928
+ },
+ "SheetJS/sheetjs": {
+  "archived": false,
+  "name": "SheetJS/sheetjs",
+  "pushed": "2024-04-18T08:06:46Z",
+  "stars": 36338
+ },
+ "Wilfred/difftastic": {
+  "archived": false,
+  "name": "Wilfred/difftastic",
+  "pushed": "2026-12-28T00:21:23Z",
+  "stars": 26438
+ },
+ "XAMPPRocky/tokei": {
+  "archived": false,
+  "name": "XAMPPRocky/tokei",
+  "pushed": "2026-09-06T17:28:57Z",
+  "stars": 15265
+ },
+ "Y2Z/monolith": {
+  "archived": false,
+  "name": "Y2Z/monolith",
+  "pushed": "2026-12-28T19:36:33Z",
+  "stars": 15708
+ },
+ "adbar/trafilatura": {
+  "archived": false,
+  "name": "adbar/trafilatura",
+  "pushed": "2026-12-28T20:09:21Z",
+  "stars": 7402
+ },
+ "adefossez/demucs": {
+  "archived": false,
+  "name": "adefossez/demucs",
+  "pushed": "2026-10-26T11:50:53Z",
+  "stars": 3775
+ },
+ "aibasel/downward": {
+  "archived": false,
+  "name": "aibasel/downward",
+  "pushed": "2026-12-21T09:35:22Z",
+  "stars": 412
+ },
+ "aiplan4eu/unified-planning": {
+  "archived": false,
+  "name": "aiplan4eu/unified-planning",
+  "pushed": "2026-12-28T08:11:23Z",
+  "stars": 333
+ },
+ "anchore/syft": {
+  "archived": false,
+  "name": "anchore/syft",
+  "pushed": "2026-12-28T01:25:39Z",
+  "stars": 10146
+ },
+ "argosopentech/argos-translate": {
+  "archived": false,
+  "name": "argosopentech/argos-translate",
+  "pushed": "2026-11-28T14:49:35Z",
+  "stars": 6772
+ },
+ "ariga/atlas": {
+  "archived": false,
+  "name": "ariga/atlas",
+  "pushed": "2026-12-20T12:01:05Z",
+  "stars": 8887
+ },
+ "ast-grep/ast-grep": {
+  "archived": false,
+  "name": "ast-grep/ast-grep",
+  "pushed": "2026-12-29T05:36:42Z",
+  "stars": 17264
+ },
+ "aubio/aubio": {
+  "archived": false,
+  "name": "aubio/aubio",
+  "pushed": "2026-04-10T16:42:19Z",
+  "stars": 3838
+ },
+ "bcpierce00/unison": {
+  "archived": false,
+  "name": "bcpierce00/unison",
+  "pushed": "2026-12-07T17:51:48Z",
+  "stars": 5647
+ },
+ "boyter/scc": {
+  "archived": false,
+  "name": "boyter/scc",
+  "pushed": "2026-12-18T00:01:23Z",
+  "stars": 8968
+ },
+ "cgsecurity/testdisk": {
+  "archived": false,
+  "name": "cgsecurity/testdisk",
+  "pushed": "2026-12-26T15:47:07Z",
+  "stars": 2755
+ },
+ "chardet/chardet": {
+  "archived": false,
+  "name": "chardet/chardet",
+  "pushed": "2026-12-28T02:46:40Z",
+  "stars": 2693
+ },
+ "chonkie-inc/chonkie": {
+  "archived": false,
+  "name": "feyninc/chonkie",
+  "pushed": "2026-12-29T10:08:20Z",
+  "stars": 4873
+ },
+ "cnr-isti-vclab/PyMeshLab": {
+  "archived": false,
+  "name": "cnr-isti-vclab/PyMeshLab",
+  "pushed": "2026-02-03T13:32:13Z",
+  "stars": 1028
+ },
+ "cnr-isti-vclab/meshlab": {
+  "archived": false,
+  "name": "cnr-isti-vclab/meshlab",
+  "pushed": "2026-11-02T18:56:42Z",
+  "stars": 6037
+ },
+ "codespell-project/codespell": {
+  "archived": false,
+  "name": "codespell-project/codespell",
+  "pushed": "2026-12-27T16:16:55Z",
+  "stars": 2449
+ },
+ "crate-ci/typos": {
+  "archived": false,
+  "name": "crate-ci/typos",
+  "pushed": "2026-12-27T20:50:41Z",
+  "stars": 4264
+ },
+ "cure53/DOMPurify": {
+  "archived": false,
+  "name": "cure53/DOMPurify",
+  "pushed": "2026-12-28T12:32:26Z",
+  "stars": 17617
+ },
+ "danielgatis/rembg": {
+  "archived": false,
+  "name": "danielgatis/rembg",
+  "pushed": "2026-12-29T00:19:41Z",
+  "stars": 26465
+ },
+ "datalab-to/marker": {
+  "archived": false,
+  "name": "datalab-to/marker",
+  "pushed": "2026-12-28T19:49:58Z",
+  "stars": 41371
+ },
+ "daviddrysdale/python-phonenumbers": {
+  "archived": false,
+  "name": "daviddrysdale/python-phonenumbers",
+  "pushed": "2026-12-27T11:58:14Z",
+  "stars": 3789
+ },
+ "dedupeio/dedupe": {
+  "archived": false,
+  "name": "dedupeio/dedupe",
+  "pushed": "2025-07-29T00:18:20Z",
+  "stars": 4538
+ },
+ "dequelabs/axe-core": {
+  "archived": false,
+  "name": "dequelabs/axe-core",
+  "pushed": "2026-12-24T14:08:20Z",
+  "stars": 8095
+ },
+ "developer0hye/office2pdf": {
+  "archived": false,
+  "name": "developer0hye/office2pdf",
+  "pushed": "2026-12-27T22:06:58Z",
+  "stars": 160
+ },
+ "djrobstep/migra": {
+  "archived": false,
+  "name": "djrobstep/migra",
+  "pushed": "2025-08-25T12:32:22Z",
+  "stars": 3043
+ },
+ "dmtrKovalenko/odiff": {
+  "archived": false,
+  "name": "dmtrKovalenko/odiff",
+  "pushed": "2026-12-09T18:34:33Z",
+  "stars": 3337
+ },
+ "docling-project/docling": {
+  "archived": false,
+  "name": "docling-project/docling",
+  "pushed": "2026-12-28T13:49:08Z",
+  "stars": 72558
+ },
+ "dottxt-ai/outlines": {
+  "archived": false,
+  "name": "dottxt-ai/outlines",
+  "pushed": "2026-12-01T20:01:07Z",
+  "stars": 16075
+ },
+ "duckdb/duckdb": {
+  "archived": false,
+  "name": "duckdb/duckdb",
+  "pushed": "2026-12-29T10:08:52Z",
+  "stars": 44608
+ },
+ "espeak-ng/espeak-ng": {
+  "archived": false,
+  "name": "espeak-ng/espeak-ng",
+  "pushed": "2026-12-27T12:50:37Z",
+  "stars": 7146
+ },
+ "evanw/esbuild": {
+  "archived": false,
+  "name": "evanw/esbuild",
+  "pushed": "2026-08-09T17:20:12Z",
+  "stars": 40414
+ },
+ "explosion/spaCy": {
+  "archived": false,
+  "name": "explosion/spaCy",
+  "pushed": "2026-12-25T23:32:54Z",
+  "stars": 34180
+ },
+ "facebook/zstd": {
+  "archived": false,
+  "name": "meta/zstd",
+  "pushed": "2026-12-23T19:25:30Z",
+  "stars": 28596
+ },
+ "facebookresearch/faiss": {
+  "archived": false,
+  "name": "facebookresearch/faiss",
+  "pushed": "2026-12-28T23:33:50Z",
+  "stars": 42189
+ },
+ "fonttools/fonttools": {
+  "archived": false,
+  "name": "fonttools/fonttools",
+  "pushed": "2026-12-28T18:32:19Z",
+  "stars": 5389
+ },
+ "ggml-org/whisper.cpp": {
+  "archived": false,
+  "name": "ggml-org/whisper.cpp",
+  "pushed": "2026-12-11T11:43:49Z",
+  "stars": 56560
+ },
+ "gildas-lormeau/SingleFile": {
+  "archived": false,
+  "name": "gildas-lormeau/SingleFile",
+  "pushed": "2026-12-29T10:05:53Z",
+  "stars": 23298
+ },
+ "google/libphonenumber": {
+  "archived": false,
+  "name": "google/libphonenumber",
+  "pushed": "2026-12-23T09:42:34Z",
+  "stars": 18440
+ },
+ "google/magika": {
+  "archived": false,
+  "name": "google/magika",
+  "pushed": "2026-12-15T14:47:11Z",
+  "stars": 19161
+ },
+ "google/osv-scanner": {
+  "archived": false,
+  "name": "google/osv-scanner",
+  "pushed": "2026-12-29T01:09:01Z",
+  "stars": 11899
+ },
+ "grafana/k6": {
+  "archived": false,
+  "name": "grafana/k6",
+  "pushed": "2026-12-28T22:10:05Z",
+  "stars": 32647
+ },
+ "graphviz/graphviz": {
+  "archived": true,
+  "name": "graphviz/graphviz",
+  "pushed": null,
+  "stars": 5
+ },
+ "grobidOrg/grobid": {
+  "archived": false,
+  "name": "grobidOrg/grobid",
+  "pushed": "2026-12-29T05:03:46Z",
+  "stars": 5290
+ },
+ "hadolint/hadolint": {
+  "archived": false,
+  "name": "hadolint/hadolint",
+  "pushed": "2026-12-29T00:59:04Z",
+  "stars": 12613
+ },
+ "hgrecco/pint": {
+  "archived": false,
+  "name": "hgrecco/pint",
+  "pushed": "2026-12-13T16:15:40Z",
+  "stars": 2854
+ },
+ "huggingface/sentence-transformers": {
+  "archived": false,
+  "name": "huggingface/sentence-transformers",
+  "pushed": "2026-12-29T09:57:37Z",
+  "stars": 19441
+ },
+ "isi-nlp/uroman": {
+  "archived": false,
+  "name": "isi-nlp/uroman",
+  "pushed": "2024-07-26T11:23:27Z",
+  "stars": 260
+ },
+ "j9t/html-minifier-next": {
+  "archived": true,
+  "name": "j9t/html-minifier-next",
+  "pushed": "2026-12-09T11:05:21Z",
+  "stars": 171
+ },
+ "jannikmi/timezonefinder": {
+  "archived": false,
+  "name": "jannikmi/timezonefinder",
+  "pushed": "2026-12-28T09:28:42Z",
+  "stars": 541
+ },
+ "jawah/charset_normalizer": {
+  "archived": false,
+  "name": "jawah/charset_normalizer",
+  "pushed": "2026-12-22T16:28:29Z",
+  "stars": 815
+ },
+ "jendrikseipp/vulture": {
+  "archived": false,
+  "name": "jendrikseipp/vulture",
+  "pushed": "2026-12-10T20:28:04Z",
+  "stars": 5068
+ },
+ "jgm/pandoc": {
+  "archived": false,
+  "name": "jgm/pandoc",
+  "pushed": "2026-12-29T07:53:19Z",
+  "stars": 47439
+ },
+ "johnkerl/miller": {
+  "archived": false,
+  "name": "johnkerl/miller",
+  "pushed": "2026-12-23T03:51:08Z",
+  "stars": 10082
+ },
+ "josephburnett/jd": {
+  "archived": false,
+  "name": "josephburnett/jd",
+  "pushed": "2026-12-20T17:34:41Z",
+  "stars": 2309
+ },
+ "jsvine/pdfplumber": {
+  "archived": false,
+  "name": "jsvine/pdfplumber",
+  "pushed": "2026-11-21T02:32:23Z",
+  "stars": 11002
+ },
+ "kermitt2/grobid": {
+  "archived": false,
+  "name": "grobidOrg/grobid",
+  "pushed": "2026-12-29T05:03:46Z",
+  "stars": 5290
+ },
+ "koalaman/shellcheck": {
+  "archived": false,
+  "name": "koalaman/shellcheck",
+  "pushed": "2026-12-09T15:10:54Z",
+  "stars": 40633
+ },
+ "kornelski/pngquant": {
+  "archived": false,
+  "name": "kornelski/pngquant",
+  "pushed": "2026-10-27T17:23:56Z",
+  "stars": 5801
+ },
+ "kucherenko/jscpd": {
+  "archived": false,
+  "name": "kucherenko/jscpd",
+  "pushed": "2026-12-29T10:00:54Z",
+  "stars": 6762
+ },
+ "kurtmckee/feedparser": {
+  "archived": false,
+  "name": "kurtmckee/feedparser",
+  "pushed": "2026-11-02T23:56:41Z",
+  "stars": 2469
+ },
+ "librosa/librosa": {
+  "archived": false,
+  "name": "librosa/librosa",
+  "pushed": "2026-12-22T15:41:25Z",
+  "stars": 10621
+ },
+ "licensee/licensee": {
+  "archived": false,
+  "name": "licensee/licensee",
+  "pushed": "2026-12-28T02:26:01Z",
+  "stars": 927
+ },
+ "logpai/Drain3": {
+  "archived": false,
+  "name": "logpai/Drain3",
+  "pushed": "2025-02-04T02:49:05Z",
+  "stars": 925
+ },
+ "lukas-blecher/LaTeX-OCR": {
+  "archived": false,
+  "name": "lukas-blecher/LaTeX-OCR",
+  "pushed": "2025-01-18T15:23:58Z",
+  "stars": 16656
+ },
+ "lycheeverse/lychee": {
+  "archived": false,
+  "name": "lycheeverse/lychee",
+  "pushed": "2026-12-28T19:24:41Z",
+  "stars": 4252
+ },
+ "mangiucugna/json_repair": {
+  "archived": false,
+  "name": "mangiucugna/json_repair",
+  "pushed": "2026-12-29T07:42:10Z",
+  "stars": 5152
+ },
+ "mapbox/pixelmatch": {
+  "archived": false,
+  "name": "mapbox/pixelmatch",
+  "pushed": "2026-11-24T16:22:10Z",
+  "stars": 7060
+ },
+ "mermaid-js/mermaid": {
+  "archived": false,
+  "name": "mermaid-js/mermaid",
+  "pushed": "2026-12-29T07:57:42Z",
+  "stars": 91684
+ },
+ "microsoft/playwright": {
+  "archived": false,
+  "name": "microsoft/playwright",
+  "pushed": "2026-12-29T05:50:02Z",
+  "stars": 103789
+ },
+ "microsoft/presidio": {
+  "archived": false,
+  "name": "data-privacy-stack/presidio",
+  "pushed": "2026-12-27T04:27:47Z",
+  "stars": 12925
+ },
+ "microsoft/pyright": {
+  "archived": false,
+  "name": "microsoft/pyright",
+  "pushed": "2026-12-25T12:44:41Z",
+  "stars": 15793
+ },
+ "moj-analytical-services/splink": {
+  "archived": false,
+  "name": "moj-analytical-services/splink",
+  "pushed": "2026-12-24T14:33:36Z",
+  "stars": 2653
+ },
+ "mozilla/mozjpeg": {
+  "archived": false,
+  "name": "mozilla/mozjpeg",
+  "pushed": "2025-06-23T17:05:27Z",
+  "stars": 5763
+ },
+ "nipunsadvilkar/pySBD": {
+  "archived": false,
+  "name": "nipunsadvilkar/pySBD",
+  "pushed": "2024-08-20T16:20:38Z",
+  "stars": 943
+ },
+ "nomadkaraoke/python-audio-separator": {
+  "archived": false,
+  "name": "nomadkaraoke/python-audio-separator",
+  "pushed": "2026-12-24T01:17:54Z",
+  "stars": 1600
+ },
+ "oasdiff/oasdiff": {
+  "archived": false,
+  "name": "oasdiff/oasdiff",
+  "pushed": "2026-12-28T15:00:48Z",
+  "stars": 1531
+ },
+ "ocrmypdf/OCRmyPDF": {
+  "archived": false,
+  "name": "ocrmypdf/OCRmyPDF",
+  "pushed": "2026-12-28T22:27:14Z",
+  "stars": 35635
+ },
+ "openai/tiktoken": {
+  "archived": false,
+  "name": "openai/tiktoken",
+  "pushed": "2026-11-08T08:48:20Z",
+  "stars": 19944
+ },
+ "openai/whisper": {
+  "archived": false,
+  "name": "openai/whisper",
+  "pushed": "2026-08-31T17:19:19Z",
+  "stars": 116760
+ },
+ "openvenues/libpostal": {
+  "archived": false,
+  "name": "openvenues/libpostal",
+  "pushed": "2026-05-13T11:06:02Z",
+  "stars": 4942
+ },
+ "oxipng/oxipng": {
+  "archived": false,
+  "name": "oxipng/oxipng",
+  "pushed": "2026-12-25T12:18:30Z",
+  "stars": 4414
+ },
+ "pahen/madge": {
+  "archived": false,
+  "name": "pahen/madge",
+  "pushed": "2026-01-21T23:04:43Z",
+  "stars": 10199
+ },
+ "pandas-dev/pandas": {
+  "archived": false,
+  "name": "pandas-dev/pandas",
+  "pushed": "2026-12-28T17:15:33Z",
+  "stars": 51004
+ },
+ "pdftk-java/pdftk": null,
+ "pemistahl/lingua-py": {
+  "archived": false,
+  "name": "pemistahl/lingua-py",
+  "pushed": "2026-07-20T20:32:29Z",
+  "stars": 1828
+ },
+ "pemistahl/lingua-rs": {
+  "archived": false,
+  "name": "pemistahl/lingua-rs",
+  "pushed": "2026-12-17T16:06:26Z",
+  "stars": 1160
+ },
+ "pkolaczk/fclones": {
+  "archived": false,
+  "name": "pkolaczk/fclones",
+  "pushed": "2025-03-03T09:50:02Z",
+  "stars": 3055
+ },
+ "projectdiscovery/katana": {
+  "archived": false,
+  "name": "projectdiscovery/katana",
+  "pushed": "2026-12-28T19:44:41Z",
+  "stars": 18066
+ },
+ "protectai/llm-guard": {
+  "archived": true,
+  "name": "protectai/llm-guard",
+  "pushed": "2026-07-08T23:58:40Z",
+  "stars": 3234
+ },
+ "prowler-cloud/prowler": {
+  "archived": false,
+  "name": "prowler-cloud/prowler",
+  "pushed": "2026-12-29T10:04:41Z",
+  "stars": 15541
+ },
+ "puppeteer/puppeteer": {
+  "archived": false,
+  "name": "puppeteer/puppeteer",
+  "pushed": "2026-12-29T09:56:52Z",
+  "stars": 96015
+ },
+ "py-pdf/pypdf": {
+  "archived": false,
+  "name": "py-pdf/pypdf",
+  "pushed": "2026-12-29T08:54:03Z",
+  "stars": 10354
+ },
+ "pyannote/pyannote-audio": {
+  "archived": false,
+  "name": "pyannote/pyannote-audio",
+  "pushed": "2026-12-03T14:26:35Z",
+  "stars": 10942
+ },
+ "pygments/pygments": {
+  "archived": false,
+  "name": "pygments/pygments",
+  "pushed": "2026-12-27T21:34:38Z",
+  "stars": 2239
+ },
+ "python-jsonschema/check-jsonschema": {
+  "archived": false,
+  "name": "python-jsonschema/check-jsonschema",
+  "pushed": "2026-12-27T11:01:43Z",
+  "stars": 363
+ },
+ "python/mypy": {
+  "archived": false,
+  "name": "python/mypy",
+  "pushed": "2026-12-28T22:42:13Z",
+  "stars": 20801
+ },
+ "qarmin/czkawka": {
+  "archived": false,
+  "name": "qarmin/czkawka",
+  "pushed": "2026-12-29T09:53:42Z",
+  "stars": 36799
+ },
+ "qpdf/qpdf": {
+  "archived": false,
+  "name": "qpdf/qpdf",
+  "pushed": "2026-12-28T17:32:16Z",
+  "stars": 5718
+ },
+ "rapidfuzz/RapidFuzz": {
+  "archived": false,
+  "name": "rapidfuzz/RapidFuzz",
+  "pushed": "2026-12-29T09:17:32Z",
+  "stars": 4270
+ },
+ "restic/restic": {
+  "archived": false,
+  "name": "restic/restic",
+  "pushed": "2026-12-27T09:22:03Z",
+  "stars": 38329
+ },
+ "ringsaturn/tzfpy": {
+  "archived": false,
+  "name": "ringsaturn/tzfpy",
+  "pushed": "2026-12-12T05:19:40Z",
+  "stars": 143
+ },
+ "rtk-ai/rtk": {
+  "archived": false,
+  "name": "rtk-ai/rtk",
+  "pushed": "2026-12-28T15:11:11Z",
+  "stars": 91613
+ },
+ "ryantenney/gnu-units": {
+  "archived": false,
+  "name": "ryantenney/gnu-units",
+  "pushed": "2010-05-11T06:31:03Z",
+  "stars": 16
+ },
+ "scrapinghub/dateparser": {
+  "archived": false,
+  "name": "scrapinghub/dateparser",
+  "pushed": "2026-12-28T12:19:01Z",
+  "stars": 2869
+ },
+ "scrapinghub/extruct": {
+  "archived": false,
+  "name": "scrapinghub/extruct",
+  "pushed": "2026-10-15T11:41:41Z",
+  "stars": 996
+ },
+ "scrapy/scrapy": {
+  "archived": false,
+  "name": "scrapy/scrapy",
+  "pushed": "2026-12-28T11:33:56Z",
+  "stars": 66066
+ },
+ "segment-any-text/wtpsplit": {
+  "archived": false,
+  "name": "segment-any-text/wtpsplit",
+  "pushed": "2026-11-30T03:58:08Z",
+  "stars": 1393
+ },
+ "simonw/shot-scraper": {
+  "archived": false,
+  "name": "simonw/shot-scraper",
+  "pushed": "2026-12-07T21:52:16Z",
+  "stars": 2651
+ },
+ "slhck/ffmpeg-normalize": {
+  "archived": false,
+  "name": "slhck/ffmpeg-normalize",
+  "pushed": "2026-12-28T19:55:50Z",
+  "stars": 1555
+ },
+ "slimtoolkit/slim": {
+  "archived": false,
+  "name": "slimtoolkit/slim",
+  "pushed": "2026-09-19T23:40:59Z",
+  "stars": 23562
+ },
+ "smacke/ffsubsync": {
+  "archived": false,
+  "name": "smacke/ffsubsync",
+  "pushed": "2026-07-24T04:53:31Z",
+  "stars": 8012
+ },
+ "snakers4/silero-vad": {
+  "archived": false,
+  "name": "snakers4/silero-vad",
+  "pushed": "2026-11-26T15:44:16Z",
+  "stars": 11031
+ },
+ "sqlfluff/sqlfluff": {
+  "archived": false,
+  "name": "sqlfluff/sqlfluff",
+  "pushed": "2026-12-29T07:57:51Z",
+  "stars": 10083
+ },
+ "stackrox/kube-linter": {
+  "archived": false,
+  "name": "stackrox/kube-linter",
+  "pushed": "2026-12-23T16:21:38Z",
+  "stars": 3543
+ },
+ "strukturag/libheif": {
+  "archived": false,
+  "name": "strukturag/libheif",
+  "pushed": "2026-11-24T13:22:22Z",
+  "stars": 2448
+ },
+ "sverrejb/docxide-pdf": {
+  "archived": false,
+  "name": "sverrejb/docxide-pdf",
+  "pushed": "2026-12-29T01:10:35Z",
+  "stars": 37
+ },
+ "sverrejb/docxside-pdf": {
+  "archived": false,
+  "name": "sverrejb/docxide-pdf",
+  "pushed": "2026-12-29T01:10:35Z",
+  "stars": 37
+ },
+ "svg/svgo": {
+  "archived": false,
+  "name": "svg/svgo",
+  "pushed": "2026-12-06T18:01:25Z",
+  "stars": 22899
+ },
+ "sympy/sympy": {
+  "archived": false,
+  "name": "sympy/sympy",
+  "pushed": "2026-12-29T02:49:21Z",
+  "stars": 15253
+ },
+ "syncthing/syncthing": {
+  "archived": false,
+  "name": "syncthing/syncthing",
+  "pushed": "2026-12-29T01:08:21Z",
+  "stars": 92299
+ },
+ "terser/html-minifier-terser": {
+  "archived": false,
+  "name": "terser/html-minifier-terser",
+  "pushed": "2026-12-26T10:47:14Z",
+  "stars": 483
+ },
+ "thampiman/reverse-geocoder": {
+  "archived": false,
+  "name": "thampiman/reverse-geocoder",
+  "pushed": "2023-03-19T10:52:18Z",
+  "stars": 1908
+ },
+ "theorchard/openpyxl": null,
+ "tobymao/sqlglot": {
+  "archived": false,
+  "name": "tobymao/sqlglot",
+  "pushed": "2026-12-29T05:56:03Z",
+  "stars": 9912
+ },
+ "trufflesecurity/trufflehog": {
+  "archived": false,
+  "name": "trufflesecurity/trufflehog",
+  "pushed": "2026-12-29T08:19:19Z",
+  "stars": 30414
+ },
+ "valhalla/valhalla": {
+  "archived": false,
+  "name": "valhalla/valhalla",
+  "pushed": "2026-12-28T12:11:04Z",
+  "stars": 6625
+ },
+ "virtualvinodh/aksharamukha": {
+  "archived": false,
+  "name": "virtualvinodh/aksharamukha",
+  "pushed": "2025-03-25T21:05:10Z",
+  "stars": 224
+ },
+ "visioncortex/vtracer": {
+  "archived": false,
+  "name": "visioncortex/vtracer",
+  "pushed": "2026-12-25T16:07:06Z",
+  "stars": 7900
+ },
+ "vslavik/diff-pdf": {
+  "archived": false,
+  "name": "vslavik/diff-pdf",
+  "pushed": "2026-12-02T16:51:45Z",
+  "stars": 4384
+ },
+ "webpro-nl/knip": {
+  "archived": false,
+  "name": "webpro-nl/knip",
+  "pushed": "2026-12-27T14:40:31Z",
+  "stars": 12926
+ },
+ "xinntao/Real-ESRGAN": {
+  "archived": false,
+  "name": "xinntao/Real-ESRGAN",
+  "pushed": "2024-08-06T13:15:18Z",
+  "stars": 38478
+ },
+ "yamadashy/repomix": {
+  "archived": false,
+  "name": "yamadashy/repomix",
+  "pushed": "2026-12-29T07:55:12Z",
+  "stars": 30204
+ },
+ "yannh/kubeconform": {
+  "archived": false,
+  "name": "yannh/kubeconform",
+  "pushed": "2026-06-13T11:53:23Z",
+  "stars": 3298
+ },
+ "zizmorcore/zizmor": {
+  "archived": false,
+  "name": "zizmorcore/zizmor",
+  "pushed": "2026-12-28T22:00:11Z",
+  "stars": 7398
+ },
+ "zxing-cpp/zxing-cpp": {
+  "archived": false,
+  "name": "zxing-cpp/zxing-cpp",
+  "pushed": "2026-12-28T14:18:15Z",
+  "stars": 2171
+ }
+}

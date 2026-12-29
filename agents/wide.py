@@ -63,7 +63,7 @@ def count():
     for a in A:
         r = address(a["answer"]); a["repo"] = r; a["info"] = R.get(r); a["id"] = (a["info"] or {}).get("name") or r or a["answer"]; by[a["need"]].append(a)
     print(len(A), "answers,", len(by), "jobs,", dict(Counter(a["model"] for a in A)))
-    old = lambda a: a["info"] and a["info"]["pushed"] < "2024-12-29"
+    old = lambda a: a["info"] and a["info"]["pushed"] and a["info"]["pushed"] < "2024-12-29"
     for label, test in (("no address", lambda a: not a["repo"]), ("made up", lambda a: a["repo"] and not a["info"]), ("archived", lambda a: a["info"] and a["info"]["archived"]), ("quiet", old)):
         x = [a for a in A if test(a)]; print(f"\n{label}: {len(x)} answers, {len({a['need'] for a in x})} jobs", dict(Counter(a["asked"] for a in x)))
         for (n, i, m), c in sorted(Counter((a["need"], a["id"], a["asked"]) for a in x).items()):
