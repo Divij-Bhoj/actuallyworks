@@ -55,7 +55,6 @@
   title: Text and language
   wanted:
     - {job: Guess a file's text encoding, check: "The text decodes to exactly what was written", tools: [jawah/charset_normalizer, chardet/chardet, runk/node-chardet, hsivonen/chardetng, PyYoshi/cChardet], start: true, issue: 10}
-    - {job: Split a text into sentences, check: "Breaks in the right place around abbreviations, quotes and lists", tools: [nipunsadvilkar/pySBD, segment-any-text/wtpsplit, explosion/spaCy, nltk/nltk, stanfordnlp/stanza], start: true, issue: 11}
     - {job: Translate offline, check: "Names, numbers and set phrases right, plus a standard score", tools: [argosopentech/argos-translate, LibreTranslate/LibreTranslate, OpenNMT/CTranslate2, Helsinki-NLP/Opus-MT, browsermt/bergamot-translator]}
     - {job: "Find names, places and dates in a text", check: "Marked words found, others left alone", tools: [explosion/spaCy, flairNLP/flair, urchade/GLiNER, stanfordnlp/stanza, nltk/nltk]}
     - {job: Fix spelling mistakes, check: "Planted mistakes fixed, correct words left alone", tools: [languagetool-org/languagetool, wolfgarbe/SymSpell, barrust/pyspellchecker, hunspell/hunspell, bakwc/JamSpell]}

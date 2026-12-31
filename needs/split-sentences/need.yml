@@ -1,0 +1,83 @@
+title: Split a text into sentences
+short: split a text into sentences
+sentence: Split a text into sentences, with breaks in the right place around abbreviations, quotes and lists.
+area: language
+by: []
+search: [sentence, split, segment, tokenize, nlp, text]
+inputs_about: Three short texts with sentence breaks that trip up simple rules - abbreviations, quotes, and a list.
+limits:
+  - Three short English texts we wrote ourselves, not a real-world sample.
+  - The right break can be debatable in some cases; these were picked so the answer is clear.
+cases: ["*.txt"]
+output: json
+show: abbreviations
+measures:
+  - {id: abbreviations, label: Abbreviations, about: "Sentences that end with abbreviations like D.C., p.m. and Jr. are not cut short"}
+  - {id: quotes, label: Quotes, about: "Quoted speech keeps its sentence breaks in the right place"}
+  - {id: list, label: Lists, about: "A short list keeps one sentence per item, even with abbreviations inside"}
+jobs:
+  - {id: all, label: getting every break right, weakest: [abbreviations, quotes, list]}
+
+tools:
+  - id: pysbd
+    name: pySBD
+    repo: nipunsadvilkar/pySBD
+    from: pypi:pysbd
+    version: 0.3.4
+    py: |
+      import json, pysbd
+      text = open(IN, encoding="utf-8").read()
+      json.dump(pysbd.Segmenter(language="en", clean=False).segment(text), open(OUT, "w"))
+  - id: wtpsplit
+    name: wtpsplit
+    repo: segment-any-text/wtpsplit
+    from: pypi:wtpsplit
+    version: 2.1.6
+    env: {HF_HOME: /models}
+    setup: mkdir -p /models
+    warm: abbreviations.txt
+    note: Uses its sat-3l-sm model, fetched before the network is cut.
+    py: |
+      import json; from wtpsplit import SaT
+      sat = SaT("sat-3l-sm")
+      json.dump(list(sat.split(open(IN, encoding="utf-8").read())), open(OUT, "w"))
+  - id: spacy
+    name: spaCy
+    repo: explosion/spaCy
+    from: pypi:spacy
+    version: 3.8.11
+    setup: python -m spacy download en_core_web_sm --quiet
+    warm: abbreviations.txt
+    note: Uses the small English model (en_core_web_sm) with its default pipeline.
+    py: |
+      import json, spacy
+      nlp = spacy.load("en_core_web_sm")
+      text = open(IN, encoding="utf-8").read()
+      json.dump([s.text for s in nlp(text).sents], open(OUT, "w"))
+  - id: nltk
+    name: NLTK
+    repo: nltk/nltk
+    from: pypi:nltk
+    version: 3.9.2
+    setup: python -c "import nltk; nltk.download('punkt_tab', quiet=True)"
+    warm: abbreviations.txt
+    note: Uses its Punkt sentence tokenizer with the default English model.
+    py: |
+      import json, nltk
+      text = open(IN, encoding="utf-8").read()
+      json.dump(nltk.sent_tokenize(text), open(OUT, "w"))
+  - id: stanza
+    name: Stanza
+    repo: stanfordnlp/stanza
+    from: pypi:stanza
+    version: 1.11.0
+    setup: python -c "import stanza; stanza.download('en', processors='tokenize', verbose=False)"
+    warm: abbreviations.txt
+    note: Uses the default English tokenize pipeline.
+    py: |
+      import json, stanza
+      nlp = stanza.Pipeline("en", processors="tokenize", verbose=False)
+      text = open(IN, encoding="utf-8").read()
+      json.dump([s.text for s in nlp(text).sentences], open(OUT, "w"))
+
+not_tested: []
